@@ -1,0 +1,108 @@
+{
+ "fps": 30,
+ "bpm": 128,
+ "beat_s": 0.46875,
+ "total_s": 106.875,
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "ORIGIN",
+   "start_s": 0,
+   "dur_s": 7.5
+  },
+  {
+   "n": 2,
+   "chapter": "FINDING THE SHAPE",
+   "start_s": 7.5,
+   "dur_s": 14.531
+  },
+  {
+   "n": 3,
+   "chapter": "THE FIRST PROBLEM",
+   "start_s": 22.031,
+   "dur_s": 11.25
+  },
+  {
+   "n": 4,
+   "chapter": "THE LIMIT",
+   "start_s": 33.281,
+   "dur_s": 14.062
+  },
+  {
+   "n": 5,
+   "chapter": "A NEW APPROACH",
+   "start_s": 47.344,
+   "dur_s": 18.281
+  },
+  {
+   "n": 6,
+   "chapter": "MOTION CHECK",
+   "start_s": 65.625,
+   "dur_s": 9.375
+  },
+  {
+   "n": 7,
+   "chapter": "REFINEMENT",
+   "start_s": 75.0,
+   "dur_s": 12.656
+  },
+  {
+   "n": 8,
+   "chapter": "WHAT'S NEXT",
+   "start_s": 87.656,
+   "dur_s": 19.219
+  }
+ ],
+ "vo": [
+  {
+   "id": "VO1",
+   "start_s": 0.469,
+   "dur_s": 5.76
+  },
+  {
+   "id": "VO2",
+   "start_s": 7.969,
+   "dur_s": 13.26
+  },
+  {
+   "id": "VO3",
+   "start_s": 22.5,
+   "dur_s": 9.92
+  },
+  {
+   "id": "VO4",
+   "start_s": 33.75,
+   "dur_s": 12.64
+  },
+  {
+   "id": "VO5a",
+   "start_s": 47.812,
+   "dur_s": 10.08
+  },
+  {
+   "id": "VO5b",
+   "start_s": 58.392,
+   "dur_s": 6.0
+  },
+  {
+   "id": "VO6",
+   "start_s": 66.094,
+   "dur_s": 6.64
+  },
+  {
+   "id": "VO7",
+   "start_s": 75.469,
+   "dur_s": 11.36
+  },
+  {
+   "id": "VO8a",
+   "start_s": 88.125,
+   "dur_s": 8.48
+  },
+  {
+   "id": "VO8b",
+   "start_s": 97.305,
+   "dur_s": 5.52
+  }
+ ]
+}

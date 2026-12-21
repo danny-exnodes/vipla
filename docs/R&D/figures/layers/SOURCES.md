@@ -1,0 +1,52 @@
+# SOURCES — figures/layers
+
+> **Ảnh của bên thứ ba, chỉ dùng tham khảo nội bộ, không phát hành lại.**
+> Third-party copyrighted images, kept strictly as internal engineering reference. Do not republish.
+> Collected 2026-12-21. Files named `build-video-frames` / `review-video-frames` are composites of 480×270 preview frames taken from the video site's own thumbnail strip (low resolution); the "image URL" is that strip. Contact sheets are composites of the listed article's photos.
+
+| Local path | Page URL | Image URL | What it shows |
+|---|---|---|---|
+| motor-nuclear-zhaoyun-xh05/01-alloy-skeleton-box-line-drawing.jpg | https://www.ptt.cc/bbs/model/M.1785923766.A.DB3.html | https://i.imgur.com/kJHZqGa.jpg | Lid of the "合金骨架 / Bionic Alloy Skeleton" box, MNP-XH05: line drawing of the whole humanoid skeleton |
+| motor-nuclear-zhaoyun-xh05/02-horse-alloy-skeleton-bagged.jpg | same | https://i.imgur.com/JjkAmcS.jpg | Horse alloy skeleton parts in bags marked MGJ1/MGJ2: flat die-cast plates with pin/screw pivots, one blue plastic block |
+| motor-nuclear-zhaoyun-xh05/03-body-with-skirt-shoulder-modules-laid-out-cm-mat.jpg | same | https://i.imgur.com/lavslGB.jpg | Finished Zhao Yun body with skirt/tail/weapon assemblies laid beside it on a cm-ruled A3 mat |
+| motor-nuclear-zhaoyun-xh05/04-horse-subassemblies-white-shells-cm-mat.jpg | same | https://i.imgur.com/SQpbmr2.jpg | Horse sub-assemblies on a cm-ruled mat: large smooth white shells with inset detail parts, alloy visible at leg joints |
+| motor-nuclear-zhaoyun-xh05/05-side-skirt-trim-parts-that-pop-off.jpg | same | https://i.imgur.com/4R2y9QY.jpg | Side skirt close-up; builder circled the silver and light-blue trim parts that "fly off easily" |
+| motor-nuclear-zhaoyun-xh05/06-build-video-frames-runners-chest-head.jpg | https://www.bilibili.com/video/BV1xhULYmEfp/ | https://bimp.hdslb.com/videoshotpvhdboss/26756647755_m6b10b-0001.jpg | Frames: bagged skeleton, runners on an A3 mat, chest alloy block being clad, head |
+| motor-nuclear-zhaoyun-xh05/07-build-video-frames-leg-horse-frame-shells.jpg | same | same strip | Frames: leg, finished body on mat, horse leg alloy plates, white shells closing over frame, horse torso core |
+| motor-nuclear-aobing-xh03/01-legs-on-mm-mat-frame-visible-at-knee.jpg | https://post.smzdm.com/p/a5opkk4l/ | https://am.zdmimg.com/202301/31/63d8f918ccc777728.jpg_e1080.jpg | Two finished legs on a mm-ruled mat: white shells, dark frame visible at the knee, ball at hip |
+| motor-nuclear-aobing-xh03/02-runner-F4-on-manual-GJ1-chest-frame-drawing.jpg | https://www.bilibili.com/read/cv20854644/ | https://i0.hdslb.com/bfs/article/eba8a96f924281f6ae22c6a874d365a41993b942.jpg | Empty runner F4 (tag "F4 / MNP-03") lying on manual step 2[5]: drawing of alloy chest frame "GJ-1" |
+| motor-nuclear-aobing-xh03/03-runner-E3-on-manual-steps-2-5-2-6.jpg | same | https://i0.hdslb.com/bfs/article/8af41e46d0b3308d7157ae94bb417da54c19aea5.jpg | Empty runner E3 on manual steps 2[5]–2[6]: F2-18 block plugging into GJ-1, D5/F2-13 parts pressed on sideways |
+| motor-nuclear-aobing-xh03/04-runner-F3-on-manual-chest-steps.jpg | same | https://i0.hdslb.com/bfs/article/5bd9409f037d0defd71410978d9e63df856a8cde.jpg | Empty runner F3 on the same manual spread, more of steps 2[5]–2[6] visible |
+| motor-nuclear-aobing-xh03/05-runners-contact-sheet-A-B-C-D-E.jpg | same | 12 article photos (hashes 1556078e…, da78af03…, 1066a1e6…, e29f0938…, 5b57e9a8…, d31adc9a…, 6dbb629a…, 004609f7…, ec09655c…, 5df005cb…, 8af41e46…, 52be23b5…) under https://i0.hdslb.com/bfs/article/ | Contact sheet of empty runners A1, A2, B, C1, C2, C4 (gold), C5, D1, D4, D5, E3, E5 |
+| motor-nuclear-aobing-xh03/06-runners-contact-sheet-F-I-J-X-built.jpg | same | 8 article photos (f1a1c43c…, 5bd9409f…, eba8a96f…, a98ae5a9…, ef23ad82…, d2b09c0b…, a72b5517…, bef4bab7…) | Contact sheet of empty runners F1, F3, F4, F5, I (clear green), J3 (clear), X (hands) and the built body |
+| motor-nuclear-lubu-xh15/01-build-video-frames-runners-tags-manual.jpg | https://www.bilibili.com/video/BV1QyRFB9EWG/ | https://bimp.hdslb.com/videoshotpvhdboss/38068357622_y628ab-0001.jpg | Frames: runners in several colours, tags "F1 / J / G1 MNP-XH15", manual spread, bagged skeleton |
+| motor-nuclear-lubu-xh15/02-build-video-frames-bare-skeleton-screws-chest-layers.jpg | same | same strip | Frames: bare skeleton standing, cross-head screws at shoulder brackets, chest frame → grey core → lilac armor with gold modules |
+| motor-nuclear-lubu-xh15/03-build-video-frames-skirt-arm-shin-modules.jpg | same | same strip | Frames: skirt panel front and back (carrier plate with trim parts, one socket), bare arm, shin shell |
+| motor-nuclear-jihu2-cr02/01-build-video-frames-runners-head-inner-body.jpg | https://www.bilibili.com/video/BV1YGorByE3J/ | https://bimp.hdslb.com/videoshotpvhdboss/37877712034_jt210b-0001.jpg | Frames: bagged alloy frame, runners on A3 mat, gold runner, head, black inner body with red/silver detail |
+| motor-nuclear-jihu2-cr02/02-build-video-frames-body-armor-open-arm-hip.jpg | same | same strip | Frames: green armor over the inner body, panels opened, arm, hip with thigh blocks |
+| motor-nuclear-jihu2-cr02/03-build-video-frames-inner-leg-then-armor-open.jpg | same | same strip | Frames: black inner leg with silver/copper detail, green leg armor closed and opened |
+| motor-nuclear-moliqing-xh14/01-rear-skirt-metal-hinge-arm.jpg | https://www.toy-people.com/?p=107855 | https://img.toy-people.com/member/177140406980_1200.jpg | Rear skirt carried on a black hinge arm with a visible metal pin |
+| motor-nuclear-weiyuan-xh06/01-build-video-frames-body-hip-arm.jpg | https://www.bilibili.com/video/BV1yN4y1D7Bo/ | https://bimp.hdslb.com/videoshotpvhdboss/1330027626_cftaqb-0001.jpg | Frames from the 99-RMB trainee kit: pre-painted part, hand runner, torso, hip, arm with alloy joint |
+| moshow/01-bontenmaru-double-layer-thigh.jpg | https://www.toy-people.com/?p=76591 | https://img.toy-people.com/member/167025255673.JPG | Bontenmaru thigh: blue outer plates over a dark grey inner layer |
+| moshow/02-bontenmaru-thigh-plates-split-leg-raised.jpg | same | https://img.toy-people.com/member/167025277364.JPG | Bontenmaru, leg raised: outer thigh plates spread apart |
+| moshow/03-scourge-of-god-sleeve-armor-knee-bent.jpg | https://www.toy-people.com/?p=116153 | https://img.toy-people.com/member/179284112285_1200.jpg | Scourge of God, knee bent: armor moved, inner structure exposed |
+| in-era-ruling/01-review-video-frames-diecast-frame-armor-on.jpg | https://www.bilibili.com/video/BV1Qv4y1b72S/ | https://bimp.hdslb.com/videoshotpvhdboss/1041503166_5uqszb-0001.jpg | Frames: bare die-cast frame beside a 1/100 Bandai kit, frame on a scale (239.5), armor going on, half-armored leg |
+| bandai-pgu-rx78/01-phase1-insert-frame-photo.jpg | https://www.dalong.net/reviews/pg/p19/p19_p_e.htm | https://www.dalong.net/reviews/pg/p19/p/p19_32.jpg | PGU RX-78-2 Phase 1 insert-frame skeleton, full body |
+| bandai-pgu-rx78/02-phase2-mechanical-parts-photo.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19_24.jpg | Phase 2: skeleton plus mechanical parts |
+| bandai-pgu-rx78/03-phase3-truss-frame-armor-removed-photo.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19_14.jpg | Phase 3 truss frame, outer armor removed |
+| bandai-pgu-rx78/04-manual-p14-phase01-02-legs-frame.jpg | https://www.dalong.net/reviews/pg/p19/p19_i_e.htm | https://www.dalong.net/reviews/pg/p19/p/p19m_0014.jpg | Manual p14: Phase 01▸02 leg frame, runners used, gate-cutting guide |
+| bandai-pgu-rx78/05-manual-p33-phase03-truss-frame.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19m_0033.jpg | Manual p33: truss plates pressed onto the Phase 2 leg |
+| bandai-pgu-rx78/06-manual-p41-phase04-leg-armor-attach.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19m_0041.jpg | Manual p41: leg armor sub-assemblies (insert into shell) pressed onto the frame |
+| bandai-pgu-rx78/07-manual-p09-runner-chart.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19m_0009.jpg | Manual p9: runner chart B–J with material and colour labels |
+| bandai-pgu-rx78/08-runner-system-insert-MSF.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19_runner6.jpg | MSF-1/MSF-2 pre-moulded articulated frame runners |
+| bandai-pgu-rx78/09-runner-G-multicolour.jpg | same | https://www.dalong.net/reviews/pg/p19/p/p19_r08.jpg | Runner G1/G2, four colours on one tree |
+| bandai-pgu-nu/02-phase2-frame-armor-removed-photo.jpg | https://www.dalong.net/reviews/pg/p20/p20_p_e.htm | https://www.dalong.net/reviews/pg/p20/p/p20_23.jpg | PGU Nu full body, outer armor removed |
+| bandai-pgu-nu/03-runner-A-multicolour.jpg | https://www.dalong.net/reviews/pg/p20/p20_i_e.htm | https://www.dalong.net/reviews/pg/p20/p/p20_r01.jpg | Runner A, four colours, sub-sections A1…A8 |
+| bandai-rg/01-rg-nu-armor-removed-frame-photo.jpg | https://www.dalong.net/reviews/rg/rg32/rg32_p_e.htm | https://www.dalong.net/reviews/rg/rg32/p/rg32_17.jpg | RG Nu inner frame, armor removed |
+| bandai-rg/02-rg-nu-manual-p06-leg-armor-on-sliding-frame.jpg | https://www.dalong.net/reviews/rg/rg32/rg32_i_e.htm | https://www.dalong.net/reviews/rg/rg32/p/rg32m_0006.jpg | Manual p6: armor pieces onto leg frame; note "The frame slides along with the movement of joints" |
+| bandai-rg/03-rg-nu-manual-p03-runner-chart.jpg | same | https://www.dalong.net/reviews/rg/rg32/p/rg32m_0003.jpg | Manual p3: parts list with material and under-gate marks |
+| bandai-rg/05-rg-nu-runner-B-solid-injection-hinges.jpg | same | https://www.dalong.net/reviews/rg/rg32/p/rg32_runner2.jpg | Runner B, pre-moulded ABS+PP hinge units |
+| bandai-mg/01-mg-rx78-v3-inner-frame-photo.jpg | https://www.dalong.net/reviews/mg/m172/m172_p_e.htm | https://www.dalong.net/reviews/mg/m172/p/m172_20.jpg | MG RX-78-2 Ver.3.0 inner frame, upper body |
+| bandai-mg/02-mg-rx78-v3-thigh-armor-slide-photo.jpg | same | https://www.dalong.net/reviews/mg/m172/p/m172_78.jpg | Thigh armor slid at a deep knee bend, grey inner plate exposed |
+| bandai-mg/03-mg-rx78-v3-manual-p16-leg-armor-submodules.jpg | https://www.dalong.net/reviews/mg/m172/m172_i_e.htm | https://www.dalong.net/reviews/mg/m172/p/m172_m0016.JPG | Manual p16: small tone-separated plates clipped into a carrier armor part, then onto the frame |
+| bandai-mg/04-mg-rx78-v3-manual-p04-runner-chart.jpg | same | https://www.dalong.net/reviews/mg/m172/p/m172_m0004.JPG | Manual p4: parts list A–I |

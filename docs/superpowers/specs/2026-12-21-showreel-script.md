@@ -1,6 +1,6 @@
 # Kịch bản showreel: VIPLA – VPII TUSKER (bản 2, Danny viết lại)
 
-Ngày 2026-12-21. Lời đọc: Danny. Biên tập và kiểm số: Claude. Trạng thái: **Danny đã viết lại lời; còn 4 điểm chờ xác nhận ở cuối.**
+Ngày 2026-12-21. Lời đọc: Danny. Biên tập và kiểm số: Claude. Trạng thái: **đã duyệt, đã dựng bản chỉ có lời đọc.**
 
 Nguồn số liệu: `docs/vipla/research/2026-12-20-vpii-tusker-report.md`, `2026-12-19-fidelity-90.md`.
 Lời đọc dùng để sinh giọng: `docs/vipla/showreel/vo-lines.json` (nguồn chuẩn; bảng dưới chép lại để đọc).
@@ -33,9 +33,14 @@ Mốc giây là của bản 90–92 giây; khi dựng, mốc đi theo độ dài
 - Cảnh 6: `294 POSES` → `290 POSES`. Báo cáo ghi 290 tư thế ("hai trăm chín mươi tư thế" ở bản 1 đọc nhầm thành 294).
 - Cảnh 8: thay câu "Đó là Tusker. Một ý tưởng, được biến thành kỹ thuật… bằng mã." bằng câu kết ba tầng Danny đề xuất.
 
-## Chờ xác nhận
+## Danny đã chốt (2026-12-21)
 
-1. **Độ dài.** Lời bản 2 không vừa 92 giây ở tốc độ đọc tự nhiên. Chọn: để video dài theo lời, hoặc cắt lời.
-2. **Cảnh 4, "Chúng tôi thử sửa tiếp. Rồi thử thêm."** Thực tế trần 81 % được *đo* (tính giáp lý tưởng), không phải thử sửa nhiều lần rồi mới thấy.
-3. **Cảnh 7 và 8, "86 phần trăm".** Bản 2 bỏ chú thích 9 mảnh còn dán keo (chỉ mảnh có chốt: 79,7 %).
-4. **Giọng đọc và nguồn nhạc.**
+- Độ dài theo lời đọc (bản dựng: 106,9 giây), không cắt lời.
+- Giữ nguyên lời thoại, kể cả "Chúng tôi thử sửa tiếp. Rồi thử thêm." ở cảnh 4.
+- Giọng Hải Đăng (VieNeu-TTS v3 Turbo).
+- Logo "s1001": Claude hiểu là hướng a (lục giác), `brand/logo/vipla-logo_a_s1001_v01.png`. `?` Danny chưa nói rõ hướng.
+- Nhạc chèn sau. Điểm cắt đặt theo lưới 128 BPM; mốc ở `docs/vipla/showreel/out/timeline.json`.
+
+Chú thích 9 mảnh dán keo: Danny chưa trả lời; bản dựng để một dòng chữ nhỏ ở cảnh 7 (đề xuất của Claude).
+
+Dựng bằng `docs/vipla/tools/showreel/make_showreel.py`.

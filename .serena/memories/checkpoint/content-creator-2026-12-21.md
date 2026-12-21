@@ -1,25 +1,27 @@
 # Checkpoint: content-creator — 2026-12-21
 
 ## What was done
-- Showreel quá trình nghiên cứu VPII Tusker: kịch bản bản 1 (Claude), Danny viết lại lời thành bản 2 (giọng kể chuyện, chữ màn hình tiếng Anh, 8 cảnh) và chọn câu kết ba tầng "Một ý tưởng bắt đầu từ hình ảnh…".
-- Claude sửa trong bản 2: `294 POSES` → `290` (theo báo cáo); thay câu kết cảnh 8 theo đề xuất của Danny.
-- Ước độ dài lời: ~100 s ở 4 âm tiết/giây (mục tiêu 90–92 s).
-- Nghe thử 3 giọng nam VieNeu v3 Turbo (Hải Đăng, Thái Sơn, Adam), 2 câu mỗi giọng. Hải Đăng đọc nhanh nhất (~0,82× ước), Thái Sơn chậm nhất (~1,05×).
-- Logo VIPLA: Danny yêu cầu dùng Qwen. 4 hướng × 2 seed = 8 ảnh, chữ VIPLA đúng chính tả cả 8.
+- Showreel VPII Tusker: Danny viết lại lời (bản 2, 8 cảnh, chữ màn hình tiếng Anh) và chốt ngày 2026-12-21: độ dài theo lời, giữ nguyên lời thoại, giọng Hải Đăng, logo "s1001", nhạc chèn sau.
+- Claude sửa số: `294 POSES` → `290`; câu kết cảnh 8 theo đề xuất của Danny.
+- Sinh giọng VieNeu v3 Turbo (Hải Đăng, đọc số kiểu Bắc); VO2 seed 11, VO8b seed 7 vì bản đầu bị vỡ tiếng.
+- Viết `make_showreel.py` (Pillow + numpy + ffmpeg), dựng video 1920×1080, 30 fps, 106,9 s, chỉ có lời đọc. Điểm cắt theo lưới 128 BPM.
+- Logo VIPLA: 8 concept Qwen (4 hướng × 2 seed); video dùng `vipla-logo_a_s1001_v01.png`.
 
 ## Files changed
-- `docs/superpowers/specs/2026-12-21-showreel-script.md` (bản 2)
-- Mới: `docs/vipla/showreel/vo-lines.json`, `docs/vipla/showreel/audition/` (6 wav + log)
-- Mới: `docs/vipla/brand/logo/` (DESIGN-OPTIONS.md, ledger.csv, 8 png + sidecar, `vipla-logo_sheet_v01.png`). Thư mục `brand/` là mới trong `docs/vipla/`, Danny chưa xác nhận vị trí.
+- `docs/superpowers/specs/2026-12-21-showreel-script.md`
+- Mới: `docs/vipla/tools/showreel/make_showreel.py`
+- Mới: `docs/vipla/showreel/` (vo-lines.json, vo/, audition/, out/: mp4 gốc 286 MB, bản nén 17 MB, vo_mix.wav, timeline.json)
+- Mới: `docs/vipla/brand/logo/` (thư mục `brand/` mới, Danny chưa xác nhận vị trí)
 
 ## Current state
-- Chưa dựng video, chưa sinh giọng chính thức, chưa có nhạc.
+- Video xong, đã kiểm khung hình từ file mp4 và mức âm (đỉnh −3,4 dB). Chưa có nhạc.
 
 ## Next steps
-- Chờ Danny: độ dài (theo lời hay cắt lời), câu "thử sửa tiếp" cảnh 4, chú thích 9 mảnh keo, giọng, nhạc, hướng logo.
-- Sau đó: sinh giọng từ `vo-lines.json`, dựng theo độ dài thật của từng câu.
+- Danny xem và góp ý; xác nhận logo là hướng a; đưa nhạc 128 BPM để chèn (mốc ở `out/timeline.json`).
+- Trước khi đăng công khai: cân nhắc bỏ ảnh `tusker_frame_a_s3001_v03*.png` khỏi đoạn lướt concept (đầu giống mecha của hãng khác).
 
 ## Blockers / Risks
-- TTS chạy qua WSL: `MSYS_NO_PATHCONV=1 wsl.exe -d Ubuntu --exec bash /mnt/d/Projects/Danny/.tts.sh …` (venv và cache ở `D:\Projects\Danny\.venvs`, ngoài `en-gunpla/env/`; dùng sẵn của film lab, không cài mới).
+- Ảnh render VPII trong `armors/Tusker/vpii/renders/` đã đổi hôm nay (có mảnh gối vàng, phiên khác đang làm giáp trượt); số 86 % / 42 mảnh trong video là của báo cáo 2026-12-20, có thể lệch với hình.
+- Đoạn lướt concept có 37 ảnh đơn; "~50" là tính cả 12 bảng tổng hợp.
+- TTS chạy qua WSL: `wsl.exe -d Ubuntu --exec bash /mnt/d/Projects/Danny/.tts.sh …`.
 - Logo AI chỉ là concept: cần vẽ lại vector và tra cứu nhãn hiệu (`?`).
-- Công cụ nhạc của film lab (`tools/audio/score.py`) chưa kiểm.

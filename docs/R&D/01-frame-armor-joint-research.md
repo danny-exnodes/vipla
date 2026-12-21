@@ -3,6 +3,8 @@
 > Loại: nghiên cứu, chỉ đọc. Không sửa mã, không sửa tài liệu khác, không cài đặt gì.
 > Nguồn yêu cầu: Danny, 2026-12-21: tìm hiểu bản vẽ và kỹ thuật thiết kế khung xương, giáp trượt, khớp nối của đồ chơi Gundam, các hãng Nhật và Trung Quốc.
 > Phiên: `researcher`. Tra cứu web bằng bốn luồng song song (bằng sáng chế, hãng Nhật, hãng Trung Quốc, quy tắc thiết kế cho in 3D).
+>
+> **Đính chính sau khi xem hình thật (2026-12-21, đợt 2):** tài liệu này viết khi chưa xem hình vẽ. Sau khi xem hình, có các chỗ sai: (1) ở JP5025033B1, các nắp trượt nằm ở **mặt sau gối**, không phải mặt trước; khối lưỡi liềm mới là phần ở mặt trước khi gập; (2) ở CN112675554A/JP7203005B2 có một chi tiết **lắc khoảng 8°** ở đầu hành trình, chính nó nhả tấm sau và nâng tấm trước; (3) ở JP7479556B1 chi tiết ống chân **vừa trượt vừa xoay 45–50°**; (4) ở JP6059786B1 chi tiết che là một **chụp có lỗ** bị kẹp giữa hai chi tiết, không phải vòng mềm; (5) ở JP7069288B1 các viên bi nằm trên eo và trên giáp, tay đòn là thanh hai ổ. Khi hai bên lệch nhau, lấy `figures/patents/FIGURE-NOTES.md` làm chuẩn. Phần §8 (đề xuất) được thay bằng kết luận hội đồng trong `03-council-review.md`.
 
 ## Cách đọc tài liệu này
 

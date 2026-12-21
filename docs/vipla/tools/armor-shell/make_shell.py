@@ -9,7 +9,7 @@ mảnh là trụ đỡ có lỗ lục giác sâu 4,5 tại các lỗ D3.1x5 củ
 chốt sợi nhựa Ø1,75 nếu style cho phép. Mảnh của các khâu khác nhau được khoét theo vùng quét của nhau.
 
 Mọi số liệu trong báo cáo (shell_report.json) đo trên lưới thật. Không sửa file nào của khung."""
-import argparse, collections, hashlib, importlib.util, json, math, os, time
+import argparse, collections, concurrent.futures as cf, hashlib, importlib.util, json, math, os, time
 import numpy as np
 import trimesh
 import manifold3d as m3
@@ -614,8 +614,94 @@ def main():
     ap.add_argument("--frame", required=True); ap.add_argument("--style", required=True)
     ap.add_argument("--keepout", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--no-cross", action="store_true", help="bỏ bước khoét giáp theo vùng quét của giáp khâu khác")
+    ap.add_argument("--jobs", type=int, default=1, help="số tiến trình chạy song song theo khâu (mỗi tiến trình nạp riêng dữ liệu khung)")
     a = ap.parse_args()
     t0 = time.time()
+    global CTX
+    CTX = setup(a)
+    style, rig, H, poses, env_m = CTX["style"], CTX["rig"], CTX["H"], CTX["poses"], CTX["env_m"]
+    usable, swept = CTX["usable"], CTX["swept"]
+    print(f"   nạp khung, vùng cấm, lỗ dùng được: {time.time() - t0:6.1f} s", flush=True)
+    ex = cf.ProcessPoolExecutor(a.jobs, initializer=_init, initargs=(a,)) if a.jobs > 1 else SyncExecutor()
+    pins_out = collections.Counter()
+    # dựng vỏ: mỗi khâu là một việc độc lập (các mảnh cùng khâu làm tuần tự trong một việc, mảnh sau chừa khe với mảnh trước)
+    groups = collections.OrderedDict()
+    for key, st in style["links"].items():
+        base = st.get("link", key)
+        for link in ([base] if base in env_m else [base + "_R", base + "_L"]):
+            groups.setdefault(link, []).append((key, st))
+    futs = [ex.submit(build_group, link, items) for link, items in groups.items()]
+    built = {}
+    for fu in cf.as_completed(futs):
+        link, res, pins, log = fu.result()
+        built[link] = dict(unpack(res)); pins_out.update(pins)
+        for s_ in log:
+            print(s_ + f"   (tổng {time.time() - t0:6.1f} s)", flush=True)
+    parts = []                                                    # giữ đúng thứ tự như khi chạy tuần tự
+    for key, st in style["links"].items():
+        base = st.get("link", key)
+        for link in ([base] if base in env_m else [base + "_R", base + "_L"]):
+            parts.extend(built[link][key])
+    # khoét chéo theo thứ tự ưu tiên: khâu sau bị khoét theo vùng quét (mọi tư thế) của giáp các khâu đứng trước nó.
+    # Song song: khâu L chỉ phải chờ các khâu đứng trước có thể chạm tới nó (hộp bao chưa khoét, nới 2 mm, ở mọi tư thế);
+    # khâu không chạm tới thì đằng nào cũng bị bỏ qua khi lọc hộp bao, nên kết quả giống hệt chạy tuần tự.
+    if not a.no_cross:
+        Ts = [rig.world(ang) for ang in poses.values()]
+        prio = style.get("priority", list(style["links"]))
+        def rank(l):                                              # cùng loại khâu: bên phải đứng trước bên trái
+            b = l[:-2] if side(l) else l
+            return (prio.index(b) if b in prio else len(prio)) * 2 + (1 if side(l) == "L" else 0)
+        by_link = collections.defaultdict(list)
+        for pc in parts:
+            by_link[pc["link"]].append(pc)
+        for pc in parts:                                          # kiểm tính hợp lệ trước khi khoét chéo
+            st_ = pc["solid"].status()
+            if st_ != m3.Error.NoError:
+                print("   CẢNH BÁO: khối không hợp lệ", pc["link"], pc["dir"], st_, flush=True)
+        bbs = {}
+        for L, ps in by_link.items():
+            bb = np.array(m3.Manifold.batch_boolean([p["solid"] for p in ps], m3.OpType.Add).bounding_box())
+            bbs[L] = (bb[:3] - 2, bb[3:] + 2)
+        corners = lambda lo, hi: np.array([[x, y, z, 1.0] for x in (lo[0], hi[0]) for y in (lo[1], hi[1]) for z in (lo[2], hi[2])])
+        order = sorted(by_link, key=rank)
+        deps = {}
+        for L in order:
+            lo, hi = bbs[L]; deps[L] = []
+            for K in order:
+                if rank(K) >= rank(L):
+                    break
+                ck = corners(*bbs[K])
+                for T in Ts:
+                    p = (np.linalg.inv(T[L]) @ T[K] @ ck.T).T[:, :3]
+                    if not ((p.min(0) > hi).any() or (p.max(0) < lo).any()):
+                        deps[L].append(K); break
+        done, pend, run = {}, list(order), {}
+        while pend or run:
+            for L in list(pend):
+                if len(run) >= max(a.jobs, 1):
+                    break
+                if all(K in done for K in deps[L]):
+                    higher = [(K, done[K]) for K in deps[L]]
+                    run[ex.submit(cross_link, L, pack(by_link[L]), pack(higher))] = L
+                    pend.remove(L)
+            fin, _ = cf.wait(list(run), return_when=cf.FIRST_COMPLETED)
+            for fu in fin:
+                L = run.pop(fu)
+                ps_new, dn, log = fu.result()
+                ps_new = unpack(ps_new)
+                for pc, new in zip(by_link[L], ps_new):           # ghi đè tại chỗ để danh sách parts giữ thứ tự
+                    pc.clear(); pc.update(new)
+                done[L] = unpack(dn)
+                for s_ in log:
+                    print(s_, flush=True)
+                print(f"   khoét chéo {L:10s}: " + ", ".join(f"{p.get('cross_removed_mm3', 0)} mm³" for p in by_link[L])
+                      + f"   (chờ {len(deps[L])} khâu; tổng {time.time() - t0:6.1f} s)", flush=True)
+    ex.shutdown()
+    output(a, style, parts, pins_out, H, usable, swept, env_m, t0)
+
+
+def setup(a):
+    """Phần nạp dữ liệu dùng chung: chạy một lần ở tiến trình chính và một lần ở mỗi tiến trình con."""
     style = json.load(open(a.style, encoding="utf-8"))
     global DENSITY, GAP, SKIN
     DENSITY = style.get("density", DENSITY)
@@ -657,88 +743,132 @@ def main():
             usable.add(h["id"])
         else:
             swept.append(h["id"])
-    pins_out = collections.Counter()
-    parts = []
-    made = collections.defaultdict(list)
-    for key, st in style["links"].items():
-        base = st.get("link", key)
-        links = [base] if base in env_m else [base + "_R", base + "_L"]
-        for link in links:
-            kp = keep_sym(link)
-            if made[link]:                                        # mảnh làm trước của cùng khâu: chừa khe 0,3 mm
-                kp = kp + grow(m3.Manifold.batch_boolean(made[link], m3.OpType.Add), 0.3)
-            if st.get("kind") == "blade":
-                b = build_blade(link, st, H, env_m, kp, usable, pins_out)
-                ps = [b] if b else []
+    return dict(style=style, rig=rig, H=H, envtm=envtm, poses=poses, env_m=env_m, keep_sym=keep_sym,
+                usable=usable, swept=swept, base_dir=os.path.dirname(os.path.abspath(a.style)))
+
+
+CTX = None
+
+
+def _init(a):
+    global CTX
+    CTX = setup(a)
+
+
+class SyncExecutor:
+    """--jobs 1: chạy ngay trong tiến trình chính, cùng giao diện với ProcessPoolExecutor."""
+    def submit(self, fn, *args):
+        f = cf.Future()
+        f.set_result(fn(*args))
+        return f
+
+    def shutdown(self):
+        pass
+
+
+def pack(o):
+    """Manifold không gửi được giữa các tiến trình: đổi sang lưới (đỉnh, tam giác)."""
+    if isinstance(o, m3.Manifold):
+        me = o.to_mesh()
+        return ("__M__", np.asarray(me.vert_properties, np.float32).reshape(len(me.vert_properties), -1)[:, :3].copy(),
+                np.asarray(me.tri_verts, np.uint32).reshape(-1, 3).copy())
+    if isinstance(o, dict):
+        return {k: pack(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [pack(v) for v in o]
+    if isinstance(o, tuple):
+        return tuple(pack(v) for v in o)
+    return o
+
+
+def unpack(o):
+    if isinstance(o, tuple) and len(o) == 3 and isinstance(o[0], str) and o[0] == "__M__":
+        if len(o[2]) == 0:
+            return m3.Manifold()
+        return m3.Manifold(m3.Mesh(vert_properties=o[1], tri_verts=o[2]))
+    if isinstance(o, dict):
+        return {k: unpack(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [unpack(v) for v in o]
+    if isinstance(o, tuple):
+        return tuple(unpack(v) for v in o)
+    return o
+
+
+def build_group(link, items):
+    """Dựng mọi mục style của một khâu (theo thứ tự style); mảnh làm sau chừa khe 0,3 mm với mảnh làm trước."""
+    c, t = CTX, time.time()
+    pins, made, out, log = collections.Counter(), [], [], []
+    for key, st in items:
+        kp = c["keep_sym"](link)
+        if made:
+            kp = kp + grow(m3.Manifold.batch_boolean(made, m3.OpType.Add), 0.3)
+        if st.get("kind") == "blade":
+            b = build_blade(link, st, c["H"], c["env_m"], kp, c["usable"], pins)
+            ps = [b] if b else []
+        else:
+            ps, _ = build_link(link, st, c["H"], c["env_m"], c["envtm"], kp, c["usable"], pins, c["base_dir"])
+        for pc in ps:
+            pc["style"] = key
+        log.append(f"   {link:10s} {len(ps)} mảnh  [{key}] {time.time() - t:6.1f} s")
+        out.append((key, ps)); made += [pc["solid"] for pc in ps]
+    return link, pack(out), pins, log
+
+
+def coarse(m, pitch=0.4):
+    """Bản thô để tính vùng quét: voxel hoá, nở 1 ô (bao ngoài thật), dựng mặt bằng marching cubes (luôn hợp lệ)."""
+    import scipy.ndimage as nd
+    from skimage import measure
+    M, lo3, pitch = voxels(m, pitch)
+    M = nd.binary_dilation(M)
+    v, f, _, _ = measure.marching_cubes(np.pad(M, 1).astype(np.float32), 0.5)
+    v = (v - 1) * pitch + lo3 + pitch / 2
+    c = to_man(trimesh.Trimesh(v, f[:, ::-1], process=True))
+    return c if c.status() == m3.Error.NoError and c.volume() > 0 else m
+
+
+def cross_link(L, ps, higher):
+    """Khoét các mảnh của khâu L theo vùng quét (mọi tư thế) của giáp các khâu đứng trước (higher: [(K, khối thô)])."""
+    ps, higher, log = unpack(ps), unpack(higher), []
+    if "Ts" not in CTX:
+        CTX["Ts"] = [CTX["rig"].world(ang) for ang in CTX["poses"].values()]
+    if higher:
+        u = m3.Manifold.batch_boolean([p["solid"] for p in ps], m3.OpType.Add); bb = np.array(u.bounding_box())
+        lo, hi = bb[:3] - 2, bb[3:] + 2
+        pieces = []
+        for T in CTX["Ts"]:
+            inv = np.linalg.inv(T[L])
+            for K, m in higher:
+                mk = xf(m, inv @ T[K]); kb = np.array(mk.bounding_box())
+                if (kb[:3] > hi).any() or (kb[3:] < lo).any():
+                    continue
+                pieces.append(mk)
+        if pieces:
+            if len(pieces) > 120:                                 # nhiều bản sao: hợp theo voxel từng lô (giữ bộ nhớ có giới hạn)
+                sw = swept_voxel(pieces, lo, hi)
             else:
-                ps, _ = build_link(link, st, H, env_m, envtm, kp, usable, pins_out, os.path.dirname(os.path.abspath(a.style)))
+                sw = grow(m3.Manifold.batch_boolean(pieces, m3.OpType.Add), 0.5)
+            log.append(f"   vùng quét cho {L}: {len(pieces)} bản sao, trạng thái {sw.status()}, {sw.volume() / 1000:.1f} cm³")
             for pc in ps:
-                pc["style"] = key
-            print(f"   {link:10s} {len(ps)} mảnh  {time.time() - t0:6.1f} s", flush=True)
-            parts.extend(ps); made[link] += [pc["solid"] for pc in ps]
-    # khoét chéo theo thứ tự ưu tiên: khâu sau bị khoét theo vùng quét (mọi tư thế) của giáp các khâu đứng trước nó
-    if not a.no_cross:
-        import fast_simplification as fsimp
-        Ts = [rig.world(ang) for ang in poses.values()]
-        prio = style.get("priority", list(style["links"]))
-        def rank(l):                                              # cùng loại khâu: bên phải đứng trước bên trái
-            b = l[:-2] if side(l) else l
-            return (prio.index(b) if b in prio else len(prio)) * 2 + (1 if side(l) == "L" else 0)
-        by_link = collections.defaultdict(list)
-        for pc in parts:
-            by_link[pc["link"]].append(pc)
-        def coarse(m, pitch=0.4):
-            """Bản thô để tính vùng quét: voxel hoá, nở 1 ô (bao ngoài thật), dựng mặt bằng marching cubes (luôn hợp lệ)."""
-            import scipy.ndimage as nd
-            from skimage import measure
-            M, lo3, pitch = voxels(m, pitch)
-            M = nd.binary_dilation(M)
-            v, f, _, _ = measure.marching_cubes(np.pad(M, 1).astype(np.float32), 0.5)
-            v = (v - 1) * pitch + lo3 + pitch / 2
-            c = to_man(trimesh.Trimesh(v, f[:, ::-1], process=True))
-            return c if c.status() == m3.Error.NoError and c.volume() > 0 else m
-        for pc in parts:                                          # kiểm tính hợp lệ trước khi khoét chéo
-            st_ = pc["solid"].status()
-            if st_ != m3.Error.NoError:
-                print("   CẢNH BÁO: khối không hợp lệ", pc["link"], pc["dir"], st_, flush=True)
-        done = {}
-        for L in sorted(by_link, key=rank):
-            ps = by_link[L]
-            higher = {K: done[K] for K in done if rank(K) < rank(L)}
-            if higher:
-                u = m3.Manifold.batch_boolean([p["solid"] for p in ps], m3.OpType.Add); bb = np.array(u.bounding_box())
-                lo, hi = bb[:3] - 2, bb[3:] + 2
-                pieces = []
-                for T in Ts:
-                    inv = np.linalg.inv(T[L])
-                    for K, m in higher.items():
-                        mk = xf(m, inv @ T[K]); kb = np.array(mk.bounding_box())
-                        if (kb[:3] > hi).any() or (kb[3:] < lo).any():
-                            continue
-                        pieces.append(mk)
-                if pieces:
-                    if len(pieces) > 120:                        # nhiều bản sao: hợp theo voxel từng lô (giữ bộ nhớ có giới hạn)
-                        sw = swept_voxel(pieces, lo, hi)
-                    else:
-                        sw = grow(m3.Manifold.batch_boolean(pieces, m3.OpType.Add), 0.5)
-                    print(f"   vùng quét cho {L}: {len(pieces)} bản sao, trạng thái {sw.status()}, {sw.volume() / 1000:.1f} cm³", flush=True)
-                    for pc in ps:
-                        print(f"      mảnh {pc['dir']} {pc['name']}: {pc['solid'].status()} {pc['solid'].volume():.0f} mm³", flush=True)
-                        before = pc["solid"].volume()
-                        cut = pc["solid"] - sw
-                        if before - cut.volume() > 1.0:
-                            clean, th = remesh_open(cut)
-                            clean = clean - sw - pc.get("cut", m3.Manifold())
-                            if pc.get("region") is not None:
-                                clean = clean ^ pc["region"]
-                            for zone, sock in pc.get("zones", []):     # giữ nguyên hình học quanh lỗ chốt
-                                clean = (clean - zone) + (cut ^ zone)
-                            for zone, sock in pc.get("zones", []):
-                                clean = clean - sock
-                            pc["solid"] = clean
-                            pc["cross_removed_mm3"] = round(before - clean.volume(), 1)
-            done[L] = coarse(m3.Manifold.batch_boolean([p["solid"] for p in ps], m3.OpType.Add))
-            print(f"   khoét chéo {L:10s}: " + ", ".join(f"{p.get('cross_removed_mm3', 0)} mm³" for p in ps))
+                log.append(f"      mảnh {pc['dir']} {pc['name']}: {pc['solid'].status()} {pc['solid'].volume():.0f} mm³")
+                before = pc["solid"].volume()
+                cut = pc["solid"] - sw
+                if before - cut.volume() > 1.0:
+                    clean, th = remesh_open(cut)
+                    clean = clean - sw - pc.get("cut", m3.Manifold())
+                    if pc.get("region") is not None:
+                        clean = clean ^ pc["region"]
+                    for zone, sock in pc.get("zones", []):        # giữ nguyên hình học quanh lỗ chốt
+                        clean = (clean - zone) + (cut ^ zone)
+                    for zone, sock in pc.get("zones", []):
+                        clean = clean - sock
+                    pc["solid"] = clean
+                    pc["cross_removed_mm3"] = round(before - clean.volume(), 1)
+    dn = coarse(m3.Manifold.batch_boolean([p["solid"] for p in ps], m3.OpType.Add))
+    return pack(ps), pack(dn), log
+
+
+def output(a, style, parts, pins_out, H, usable, swept, env_m, t0):
     # tên, mặt cắt, kiểm tra
     os.makedirs(f"{a.out}/assembly", exist_ok=True)
     for f in os.listdir(f"{a.out}/assembly"):
