@@ -1,0 +1,716 @@
+{
+ "G1": {
+  "title": "Giáp Tusker · trắng bóng (1/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G1",
+    "Mũ · trái",
+    "assembly/head_nx.stl",
+    "chốt ×1"
+   ],
+   [
+    "G2",
+    "Mũ · phải",
+    "assembly/head_px.stl",
+    "chốt ×1"
+   ]
+  ]
+ },
+ "G2": {
+  "title": "Giáp Tusker · trắng bóng (2/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G3",
+    "Ngực · sau",
+    "assembly/chest_ny.stl",
+    "chốt ×0"
+   ]
+  ]
+ },
+ "G3": {
+  "title": "Giáp Tusker · trắng bóng (3/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G4",
+    "Ngực · trước",
+    "assembly/chest_py.stl",
+    "chốt ×4"
+   ]
+  ]
+ },
+ "G4": {
+  "title": "Giáp Tusker · trắng bóng (4/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G5",
+    "Hông · trước",
+    "assembly/pelvis_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G6",
+    "Cẳng tay phải · sau",
+    "assembly/farm_R_ny.stl",
+    "chốt ×4"
+   ],
+   [
+    "G7",
+    "Ngà",
+    "assembly/farm_R_px_Ngà.stl",
+    "chốt ×2"
+   ],
+   [
+    "G8",
+    "Cẳng tay phải · trước",
+    "assembly/farm_R_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G9",
+    "Ngà",
+    "assembly/farm_L_nx_Ngà.stl",
+    "chốt ×2"
+   ]
+  ]
+ },
+ "G5": {
+  "title": "Giáp Tusker · trắng bóng (5/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G10",
+    "Cẳng tay trái · sau",
+    "assembly/farm_L_ny.stl",
+    "chốt ×4"
+   ],
+   [
+    "G11",
+    "Cẳng tay trái · trước",
+    "assembly/farm_L_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G12",
+    "Bàn tay phải · ngoài",
+    "assembly/hand_R_px.stl",
+    "chốt ×2"
+   ],
+   [
+    "G13",
+    "Bàn tay trái · ngoài",
+    "assembly/hand_L_nx.stl",
+    "chốt ×2"
+   ],
+   [
+    "G14",
+    "Đùi phải · trước",
+    "assembly/thigh_R_py.stl",
+    "chốt ×6"
+   ]
+  ]
+ },
+ "G6": {
+  "title": "Giáp Tusker · trắng bóng (6/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G15",
+    "Đùi trái · trước",
+    "assembly/thigh_L_py.stl",
+    "chốt ×6"
+   ],
+   [
+    "G16",
+    "Ống chân phải · trước",
+    "assembly/shin_R_py.stl",
+    "chốt ×5"
+   ]
+  ]
+ },
+ "G7": {
+  "title": "Giáp Tusker · trắng bóng (7/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G17",
+    "Ống chân trái · trước",
+    "assembly/shin_L_py.stl",
+    "chốt ×5"
+   ],
+   [
+    "G18",
+    "Bàn chân phải · ngoài",
+    "assembly/foot_R_px.stl",
+    "chốt ×5"
+   ],
+   [
+    "G19",
+    "Bàn chân trái · ngoài",
+    "assembly/foot_L_nx.stl",
+    "chốt ×5"
+   ]
+  ]
+ },
+ "K": {
+  "title": "Giáp Tusker · đen carbon",
+  "color": "#2b2d31",
+  "parts": [
+   [
+    "K1",
+    "Bắp tay phải · ngoài",
+    "assembly/uarm2_R_px.stl",
+    "chốt ×2"
+   ],
+   [
+    "K2",
+    "Bắp tay trái · ngoài",
+    "assembly/uarm2_L_nx.stl",
+    "chốt ×2"
+   ]
+  ]
+ },
+ "L": {
+  "title": "Giáp Tusker · vàng",
+  "color": "#c9a227",
+  "parts": [
+   [
+    "L1",
+    "Hông · trước · Đai",
+    "assembly/pelvis_py_Đai.stl",
+    "chốt ×1"
+   ]
+  ]
+ },
+ "P1": {
+  "title": "Chốt Ø3 × 8,5 (38 cái)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "P1A",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1B",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1C",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1D",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1E",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1F",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1G",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1H",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1I",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1J",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1K",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1L",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1M",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1N",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1O",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1P",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1Q",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1R",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1S",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1T",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1U",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1V",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1W",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1X",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1Y",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P1Z",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P127",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P128",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P129",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P130",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P131",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P132",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P133",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P134",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P135",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P136",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P137",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P138",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ]
+  ]
+ },
+ "P2": {
+  "title": "Chốt Ø3 × 8,5 (38 cái)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "P2A",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2B",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2C",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2D",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2E",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2F",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2G",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2H",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2I",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2J",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2K",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2L",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2M",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2N",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2O",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2P",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2Q",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2R",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2S",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2T",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2U",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2V",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2W",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2X",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2Y",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P2Z",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P227",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P228",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P229",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P230",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P231",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P232",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P233",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P234",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P235",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P236",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P237",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P238",
+    "Chốt Ø3 × 8,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ]
+  ]
+ },
+ "P3": {
+  "title": "Chốt Ø3 × 11 (3 cái)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "P3A",
+    "Chốt Ø3 × 11",
+    "pins/pin_D31x5_long.stl",
+    ""
+   ],
+   [
+    "P3B",
+    "Chốt Ø3 × 11",
+    "pins/pin_D31x5_long.stl",
+    ""
+   ],
+   [
+    "P3C",
+    "Chốt Ø3 × 11",
+    "pins/pin_D31x5_long.stl",
+    ""
+   ]
+  ]
+ },
+ "P4": {
+  "title": "Chốt nối Ø3 × 6,5 (5 cái)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "P4A",
+    "Chốt nối Ø3 × 6,5",
+    "pins/pin_seam.stl",
+    ""
+   ],
+   [
+    "P4B",
+    "Chốt nối Ø3 × 6,5",
+    "pins/pin_seam.stl",
+    ""
+   ],
+   [
+    "P4C",
+    "Chốt nối Ø3 × 6,5",
+    "pins/pin_seam.stl",
+    ""
+   ],
+   [
+    "P4D",
+    "Chốt nối Ø3 × 6,5",
+    "pins/pin_seam.stl",
+    ""
+   ],
+   [
+    "P4E",
+    "Chốt nối Ø3 × 6,5",
+    "pins/pin_seam.stl",
+    ""
+   ]
+  ]
+ }
+}

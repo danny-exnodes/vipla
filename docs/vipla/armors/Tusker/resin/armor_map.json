@@ -1,0 +1,22 @@
+{
+ "head_px.stl": "head",
+ "head_nx.stl": "head",
+ "chest_py.stl": "chest",
+ "pelvis_py.stl": "pelvis",
+ "uarm_L_py.stl": "uarm_L",
+ "uarm_L_ny.stl": "uarm_L",
+ "farm_R_px_Ng\u00e0.stl": "farm_R",
+ "farm_L_nx_Ng\u00e0.stl": "farm_L",
+ "farm_R_ny.stl": "farm_R",
+ "farm_L_ny.stl": "farm_L",
+ "hand_R_px.stl": "hand_R",
+ "hand_L_nx.stl": "hand_L",
+ "thigh_R_py.stl": "thigh_R",
+ "thigh_R_ny.stl": "thigh_R",
+ "thigh_L_py.stl": "thigh_L",
+ "thigh_L_ny.stl": "thigh_L",
+ "shin_R_py.stl": "shin_R",
+ "shin_R_ny.stl": "shin_R",
+ "shin_L_py.stl": "shin_L",
+ "shin_L_ny.stl": "shin_L"
+}

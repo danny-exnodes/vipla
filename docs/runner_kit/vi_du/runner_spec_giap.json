@@ -1,0 +1,30 @@
+{
+ "G": {
+  "title": "Giáp vàng · chân phải",
+  "color": "#d4a73a",
+  "parts": [
+   [
+    "G1",
+    "Ống quyển phải · trước",
+    "lap_rap/G_shin_R_truoc_01.stl",
+    "chốt D3.1 ×2"
+   ],
+   [
+    "G2",
+    "Ống quyển phải · sau",
+    "lap_rap/G_shin_R_sau_01.stl"
+   ]
+  ]
+ },
+ "H": {
+  "title": "Giáp trắng ngọc · chân phải",
+  "color": "#ece6d6",
+  "parts": [
+   [
+    "H1",
+    "Gối phải · tai voi",
+    "lap_rap/G_thigh_R_goi_01.stl"
+   ]
+  ]
+ }
+}

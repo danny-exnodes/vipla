@@ -1,0 +1,322 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-edit",
+  "model": "comfy:qwen-edit",
+  "workflow_file_sha256": "0cd4defe76d2403cc212dc67c761cc8a2e7af847bbd6dc35af6262d35f5b59cc",
+  "graph_sha256": "3ae4268b6954a4f69f2bab07c6d249f8ca5fe71373d4169e2d5eef1af42a516b",
+  "prompt_id": "6caf2a10-ac27-4ae6-8426-e4c64e06573a",
+  "req": "f046cebab8c942d785a83316eebabefb",
+  "seed": 22,
+  "prompt": "Dress the grey robot skeleton in Picture 1 in the exact armor design of the robot in Picture 2, so it looks exactly like the robot in Picture 2. Copy every armor part onto the matching body part: smooth glossy white helmet whose face is a single dark sensor cluster with round lenses on the sides and a thin gold stripe on top, broad sculpted white chest plates and rounded white shoulder domes, black carbon-fibre mechanical abdomen with exposed pistons and orange cables, gold waist belt, white upper-arm and forearm shells with gold rings, one long curved white tusk-shaped blade mounted along the outside of each forearm, white thigh and shin shells with exposed black mechanical knee and ankle joints, white boots. Keep the pose, the height, the limb lengths and the joint positions of Picture 1 exactly; the armor surrounds the skeleton. Straight orthographic front view, arms slightly away from the body, full body from head to feet, plain white background, soft even studio light, no shadow.",
+  "negative": "stormtrooper, mouth grille, face, eyes, gundam, v-fin antenna, cropped, shadow, background scenery, text",
+  "width": 1104,
+  "height": 1472,
+  "steps": 40,
+  "cfg": 4.0,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_edit_2511_fp8mixed.safetensors",
+      "folder": "diffusion_models",
+      "size": 20533762817,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 199.9,
+  "wall_seconds": 200.3,
+  "output": {
+    "filename": "qwen-edit_00027_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-19T01:30:40Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_edit_2511_fp8mixed.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "5": {
+      "class_type": "CFGNorm",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "strength": 1.0
+      }
+    },
+    "10": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_f046cebab8c9_image1.png"
+      }
+    },
+    "20": {
+      "class_type": "ImageScaleToTotalPixels",
+      "inputs": {
+        "image": [
+          "10",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "megapixels": 1.0,
+        "resolution_steps": 16
+      }
+    },
+    "30": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "Dress the grey robot skeleton in Picture 1 in the exact armor design of the robot in Picture 2, so it looks exactly like the robot in Picture 2. Copy every armor part onto the matching body part: smooth glossy white helmet whose face is a single dark sensor cluster with round lenses on the sides and a thin gold stripe on top, broad sculpted white chest plates and rounded white shoulder domes, black carbon-fibre mechanical abdomen with exposed pistons and orange cables, gold waist belt, white upper-arm and forearm shells with gold rings, one long curved white tusk-shaped blade mounted along the outside of each forearm, white thigh and shin shells with exposed black mechanical knee and ankle joints, white boots. Keep the pose, the height, the limb lengths and the joint positions of Picture 1 exactly; the armor surrounds the skeleton. Straight orthographic front view, arms slightly away from the body, full body from head to feet, plain white background, soft even studio light, no shadow.",
+        "image1": [
+          "20",
+          0
+        ],
+        "image2": [
+          "11",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "stormtrooper, mouth grille, face, eyes, gundam, v-fin antenna, cropped, shadow, background scenery, text",
+        "image1": [
+          "20",
+          0
+        ],
+        "image2": [
+          "11",
+          0
+        ]
+      }
+    },
+    "34": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "30",
+          0
+        ],
+        "latent": [
+          "40",
+          0
+        ]
+      }
+    },
+    "35": {
+      "class_type": "ReferenceLatent",
+      "inputs": {
+        "conditioning": [
+          "31",
+          0
+        ],
+        "latent": [
+          "40",
+          0
+        ]
+      }
+    },
+    "32": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "34",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "33": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "35",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "40": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "20",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "41": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "32",
+          0
+        ],
+        "negative": [
+          "33",
+          0
+        ],
+        "latent_image": [
+          "40",
+          0
+        ],
+        "seed": 22,
+        "steps": 40,
+        "cfg": 4.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "42": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "41",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "43": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "42",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1104,
+        "height": 1472,
+        "crop": "disabled"
+      }
+    },
+    "44": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "43",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-edit"
+      }
+    },
+    "11": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_f046cebab8c9_image2.png"
+      }
+    }
+  },
+  "lightning": null,
+  "denoise": 1.0,
+  "ref_mode": "vl",
+  "megapixels": 1.0,
+  "working_size": [
+    880,
+    1184
+  ],
+  "crop": "disabled",
+  "fit": null,
+  "input_size": [
+    1104,
+    1472
+  ],
+  "inputs": {
+    "image1": {
+      "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/views/front.png",
+      "sha256": "7cbef697dc6b5be81a5e468598c1bca01ef7d8a7ebb13c8b17733ba1821d169c",
+      "size": [
+        1104,
+        1472
+      ],
+      "uploaded": "film-lab_f046cebab8c9_image1.png"
+    },
+    "image2": {
+      "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/concept/vipla_space_s7002_v07_e8001_full.png",
+      "sha256": "52b3dc82c1635a8d3e5795138e560f5d5b2fbccf38fd86e31b84d117a5104bd5",
+      "size": [
+        1104,
+        1472
+      ],
+      "uploaded": "film-lab_f046cebab8c9_image2.png"
+    }
+  },
+  "loras": []
+}

@@ -1,0 +1,16 @@
+# Môi trường cài đặt: dựng lại theo env/README.md
+env/venv/
+env/uv-cache/
+env/tools/
+env/models/
+env/blender-site/
+env/mpl/
+# Kết quả chạy thử, xoá được
+env/selftest/
+
+# File lát cắt máy in resin: sinh lại từ .stl cùng thư mục (18 file, ~10 GB)
+*.sl1
+
+# Python
+__pycache__/
+*.pyc

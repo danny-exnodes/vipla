@@ -1,0 +1,56 @@
+[
+ {
+  "no": 1,
+  "name": "Không va chạm qua 134 tư thế",
+  "ok": true,
+  "detail": "0 cặp"
+ },
+ {
+  "no": 2,
+  "name": "Không chốt nào ở lỗ bị quét",
+  "ok": true,
+  "detail": "26 lỗ bị quét; chốt sai chỗ: không"
+ },
+ {
+  "no": 3,
+  "name": "Mỗi mảnh được giữ chắc (≥ 2 chốt hoặc chặn xoay)",
+  "ok": true,
+  "detail": "22 mảnh; chưa đạt: không"
+ },
+ {
+  "no": 4,
+  "name": "Chốt in nằm, runner vừa bàn in",
+  "ok": true,
+  "detail": "pin_D31x5.stl cao 2.70 mm, nằm; pin_D31x5_long.stl cao 2.70 mm, nằm; pin_seam.stl cao 2.70 mm, nằm; 13 runner vừa bàn 256 mm"
+ },
+ {
+  "no": 5,
+  "name": "Kín nước; thành p1 ≥ 0,8, p5 ≥ 1,2, trung vị ≥ 1,5 mm",
+  "ok": true,
+  "detail": "thấp nhất p1 0.92 · p5 1.27 · trung vị 1.57 mm; chưa đạt: không"
+ },
+ {
+  "no": 6,
+  "name": "File khung không đổi",
+  "ok": true,
+  "detail": "trước 4ff87dc302a1 · sau 4ff87dc302a1"
+ },
+ {
+  "no": 8,
+  "name": "Các mảnh cùng khâu không chồng nhau",
+  "ok": true,
+  "detail": "không chồng"
+ },
+ {
+  "no": 9,
+  "name": "Có hai ngà",
+  "ok": true,
+  "detail": "farm_R_px_Ngà.stl, farm_L_nx_Ngà.stl"
+ },
+ {
+  "no": 10,
+  "name": "Khối lượng trong ngân sách, trọng tâm ngực ±15 mm",
+  "ok": true,
+  "detail": "Vai phải 0/40 g; Vai trái 0/40 g; Tay phải 38.6/60 g; Tay trái 39.9/60 g; Ngực, lưng, đầu 60.2/120 g; Chân phải 43.4/45 g; Chân trái 43.1/45 g; Hông 12.6/150 g; Bụng (ngoài bảng ngân sách) 0/None g; trọng tâm ngực+đầu y = 2.6 mm"
+ }
+]

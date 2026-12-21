@@ -1,0 +1,173 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-t2i",
+  "model": "comfy:qwen-image",
+  "workflow_file_sha256": "008dd56f3a90829711b58bd385a92cbd55ab55e43e2cf5afd8f521055933069f",
+  "graph_sha256": "6e2b01ad7c62a00c52b8f495746cea7bd9f37894f474361d8f218b9c840004a5",
+  "prompt_id": "673636c4-dfcb-4454-878a-00439c23d59c",
+  "req": "b5c38bcf33c6404d9ca05466cd03f0e7",
+  "seed": 7002,
+  "prompt": "Studio product photo of an original humanoid robot designed like a spacecraft, three-quarter view, poised athletic stance. White ceramic armor panels, gold thermal foil, carbon fibre, exposed titanium actuators and joints, small manoeuvring thrusters, sensor arrays instead of a face. Strong, fast and precise, made for work in orbit. Dramatic studio lighting on a dark backdrop. Award-winning industrial design, extremely detailed.",
+  "negative": "gundam, anime mecha, v-shaped head antenna, cartoon, toy, human face, skin, text, logo, watermark, blurry, low detail",
+  "width": 1104,
+  "height": 1472,
+  "steps": 30,
+  "cfg": 2.5,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+      "folder": "diffusion_models",
+      "size": 20430679144,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 110.6,
+  "wall_seconds": 111.0,
+  "output": {
+    "filename": "qwen-t2i_00012_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-18T09:24:07Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2512_fp8_e4m3fn.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "6": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Studio product photo of an original humanoid robot designed like a spacecraft, three-quarter view, poised athletic stance. White ceramic armor panels, gold thermal foil, carbon fibre, exposed titanium actuators and joints, small manoeuvring thrusters, sensor arrays instead of a face. Strong, fast and precise, made for work in orbit. Dramatic studio lighting on a dark backdrop. Award-winning industrial design, extremely detailed."
+      }
+    },
+    "7": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "gundam, anime mecha, v-shaped head antenna, cartoon, toy, human face, skin, text, logo, watermark, blurry, low detail"
+      }
+    },
+    "8": {
+      "class_type": "EmptySD3LatentImage",
+      "inputs": {
+        "width": 1104,
+        "height": 1472,
+        "batch_size": 1
+      }
+    },
+    "9": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "7",
+          0
+        ],
+        "latent_image": [
+          "8",
+          0
+        ],
+        "seed": 7002,
+        "steps": 30,
+        "cfg": 2.5,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "10": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "10",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-t2i"
+      }
+    }
+  }
+}

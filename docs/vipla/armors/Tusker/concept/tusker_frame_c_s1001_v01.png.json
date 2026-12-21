@@ -1,0 +1,298 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-edit",
+  "model": "comfy:qwen-edit",
+  "workflow_file_sha256": "0cd4defe76d2403cc212dc67c761cc8a2e7af847bbd6dc35af6262d35f5b59cc",
+  "graph_sha256": "cf723d7f0ce6e2fe9270ec43f3b9b585f8ad045911e20014ef9934382cdeb0b9",
+  "prompt_id": "9583a353-c9fc-4197-ae41-4260c9754548",
+  "req": "3c2cad6d94214b829e2174953925f551",
+  "seed": 1001,
+  "prompt": "Add a few minimal armor panels onto this grey robot skeleton without changing its pose, proportions, limb lengths or the camera. Flat-faceted panels in antique gold and warm ivory off-white clipped onto chest, shoulders, forearms, thighs, shins and feet, leaving most of the dark grey skeleton and all joints visible. Each shoulder panel ends in one bold forward-curving ivory tusk, simple angular knee caps, short skirt plates at the hips, low rounded helmet with a single dark visor band. Keep the plain white background.",
+  "negative": "",
+  "width": 928,
+  "height": 1664,
+  "steps": 4,
+  "cfg": 1.0,
+  "turbo": true,
+  "size": [
+    928,
+    1664
+  ],
+  "models": [
+    {
+      "file": "qwen_image_edit_2511_fp8mixed.safetensors",
+      "folder": "diffusion_models",
+      "size": 20533762817,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    },
+    {
+      "file": "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+      "folder": "loras",
+      "size": 849608296,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 13.5,
+  "wall_seconds": 14.2,
+  "output": {
+    "filename": "qwen-edit_00194_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 928,
+      "height": 1664
+    }
+  },
+  "created": "2026-12-18T06:01:21Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_edit_2511_fp8mixed.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "5": {
+      "class_type": "CFGNorm",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "strength": 1.0
+      }
+    },
+    "6": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "lora_name": "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+        "strength_model": 1.0
+      }
+    },
+    "10": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_3c2cad6d9421_image1.png"
+      }
+    },
+    "20": {
+      "class_type": "ImageScaleToTotalPixels",
+      "inputs": {
+        "image": [
+          "10",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "megapixels": 1.0,
+        "resolution_steps": 16
+      }
+    },
+    "30": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "Add a few minimal armor panels onto this grey robot skeleton without changing its pose, proportions, limb lengths or the camera. Flat-faceted panels in antique gold and warm ivory off-white clipped onto chest, shoulders, forearms, thighs, shins and feet, leaving most of the dark grey skeleton and all joints visible. Each shoulder panel ends in one bold forward-curving ivory tusk, simple angular knee caps, short skirt plates at the hips, low rounded helmet with a single dark visor band. Keep the plain white background.",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "32": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "30",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "33": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "31",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "40": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "20",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "41": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "positive": [
+          "32",
+          0
+        ],
+        "negative": [
+          "33",
+          0
+        ],
+        "latent_image": [
+          "40",
+          0
+        ],
+        "seed": 1001,
+        "steps": 4,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "42": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "41",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "43": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "42",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 928,
+        "height": 1664,
+        "crop": "disabled"
+      }
+    },
+    "44": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "43",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-edit"
+      }
+    }
+  },
+  "lightning": "4",
+  "denoise": 1.0,
+  "ref_mode": "full",
+  "megapixels": 1.0,
+  "working_size": [
+    768,
+    1376
+  ],
+  "crop": "disabled",
+  "fit": null,
+  "input_size": [
+    928,
+    1664
+  ],
+  "inputs": {
+    "image1": {
+      "path": "D:/Projects/Danny/en-gunpla/docs/vipla/frames/VPI/images/frame_front.png",
+      "sha256": "8688c82e9bb4b2c709dd161eb0fa88b1df4368c8ddf3f9c5668a805da72ca8ec",
+      "size": [
+        928,
+        1664
+      ],
+      "uploaded": "film-lab_3c2cad6d9421_image1.png"
+    }
+  },
+  "loras": []
+}

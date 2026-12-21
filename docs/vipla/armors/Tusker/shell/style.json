@@ -1,0 +1,354 @@
+{
+ "names": {
+  "head": "Mũ",
+  "chest": "Ngực",
+  "abdomen": "Bụng",
+  "pelvis": "Hông",
+  "shyoke": "Vai",
+  "uarm2": "Bắp tay",
+  "farm": "Cẳng tay",
+  "hand": "Bàn tay",
+  "thigh": "Đùi",
+  "shin": "Ống chân",
+  "foot": "Bàn chân"
+ },
+ "colors": {
+  "T": [
+   "Trắng bóng",
+   "#f2f2ee"
+  ],
+  "C": [
+   "Đen carbon",
+   "#2b2d31"
+  ],
+  "V": [
+   "Vàng",
+   "#c9a227"
+  ]
+ },
+ "runner_letters": {
+  "T": "G",
+  "C": "K",
+  "V": "L"
+ },
+ "links": {
+  "head": {
+   "axis": "z",
+   "split": "x",
+   "n": 2.6,
+   "standoff": [
+    7,
+    7
+   ],
+   "ext": [
+    -10,
+    3
+   ],
+   "open": [
+    true,
+    false
+   ],
+   "stations": [
+    [
+     0,
+     0.95,
+     0.95
+    ],
+    [
+     0.6,
+     1.0,
+     1.0
+    ],
+    [
+     1,
+     0.7,
+     0.75
+    ]
+   ],
+   "color": "T",
+   "seam_pins": true,
+   "wall": 1.75
+  },
+  "chest": {
+   "axis": "z",
+   "split": "y",
+   "n": 3.2,
+   "standoff": [
+    7,
+    8
+   ],
+   "ext": [
+    0,
+    0
+   ],
+   "stations": [
+    [
+     0,
+     0.88,
+     0.9
+    ],
+    [
+     0.55,
+     1.0,
+     1.06
+    ],
+    [
+     1,
+     0.95,
+     0.92
+    ]
+   ],
+   "color": "T",
+   "box": {
+    "y0": -26
+   },
+   "seam_pins": true,
+   "wall": 1.75
+  },
+  "pelvis": {
+   "axis": "z",
+   "split": "y",
+   "n": 3.5,
+   "standoff": [
+    7,
+    8
+   ],
+   "ext": [
+    0,
+    0
+   ],
+   "drop": [
+    "back"
+   ],
+   "color": "T",
+   "bands": [
+    {
+     "name": "Đai",
+     "range": [
+      272,
+      320
+     ],
+     "color": "V"
+    }
+   ],
+   "box": {
+    "y0": -24
+   },
+   "stations": [
+    [
+     0,
+     0.95,
+     0.95
+    ],
+    [
+     0.7,
+     1.0,
+     1.0
+    ],
+    [
+     1,
+     1.0,
+     1.0
+    ]
+   ],
+   "wall": 1.75
+  },
+  "shyoke": {
+   "axis": "x",
+   "split": "out",
+   "n": 2.4,
+   "standoff": [
+    9,
+    9
+   ],
+   "ext": [
+    0,
+    6
+   ],
+   "open": [
+    true,
+    false
+   ],
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "color": "T",
+   "wall": 1.75
+  },
+  "uarm2": {
+   "axis": "z",
+   "split": "x",
+   "n": 3.0,
+   "standoff": [
+    6,
+    6
+   ],
+   "ext": [
+    -6,
+    -6
+   ],
+   "color": "C",
+   "drop": [
+    "in"
+   ],
+   "wall": 1.75
+  },
+  "blade": {
+   "kind": "blade",
+   "link": "farm",
+   "color": "T"
+  },
+  "farm": {
+   "axis": "z",
+   "split": "y",
+   "n": 3.2,
+   "standoff": [
+    7,
+    7
+   ],
+   "ext": [
+    0,
+    -10
+   ],
+   "stations": [
+    [
+     0,
+     0.95,
+     0.95
+    ],
+    [
+     0.6,
+     1.08,
+     1.05
+    ],
+    [
+     1,
+     1.0,
+     1.0
+    ]
+   ],
+   "color": "T",
+   "seam_pins": false,
+   "wall": 1.75
+  },
+  "hand": {
+   "axis": "z",
+   "split": "out",
+   "n": 3.0,
+   "standoff": [
+    6,
+    6
+   ],
+   "ext": [
+    -4,
+    -6
+   ],
+   "color": "T",
+   "wall": 1.75
+  },
+  "thigh": {
+   "axis": "z",
+   "split": "y",
+   "n": 3.8,
+   "standoff": [
+    7,
+    7
+   ],
+   "ext": [
+    -10,
+    -8
+   ],
+   "drop": [
+    "back"
+   ],
+   "stations": [
+    [
+     0,
+     0.95,
+     0.95
+    ],
+    [
+     0.5,
+     1.05,
+     1.08
+    ],
+    [
+     1,
+     1.0,
+     1.0
+    ]
+   ],
+   "color": "T",
+   "wall": 1.6
+  },
+  "shin": {
+   "axis": "z",
+   "split": "y",
+   "n": 3.8,
+   "standoff": [
+    7,
+    7
+   ],
+   "ext": [
+    -6,
+    -4
+   ],
+   "drop": [
+    "back"
+   ],
+   "stations": [
+    [
+     0,
+     0.95,
+     0.95
+    ],
+    [
+     0.45,
+     1.08,
+     1.1
+    ],
+    [
+     1,
+     1.0,
+     1.0
+    ]
+   ],
+   "color": "T",
+   "wall": 1.6
+  },
+  "foot": {
+   "axis": "y",
+   "split": "x",
+   "n": 6,
+   "standoff": [
+    7,
+    5
+   ],
+   "ext": [
+    -2,
+    -2
+   ],
+   "clip": {
+    "z0": 0.5
+   },
+   "color": "T",
+   "drop": [
+    "in"
+   ],
+   "wall": 1.6
+  }
+ },
+ "priority": [
+  "chest",
+  "head",
+  "pelvis",
+  "thigh",
+  "uarm2",
+  "shyoke",
+  "foot",
+  "shin",
+  "hand",
+  "blade",
+  "farm"
+ ]
+}

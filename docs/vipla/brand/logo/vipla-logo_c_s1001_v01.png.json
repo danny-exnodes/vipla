@@ -1,0 +1,173 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-t2i",
+  "model": "comfy:qwen-image",
+  "workflow_file_sha256": "008dd56f3a90829711b58bd385a92cbd55ab55e43e2cf5afd8f521055933069f",
+  "graph_sha256": "6f4889e5b4614ef4cb4d38d6883a36fd134d179e8588ee9fcefee9522b5c9cb1",
+  "prompt_id": "b97de9e1-2730-4ef8-ba5a-b52cd366c8e6",
+  "req": "b3be77afda7940329125e2846174ffe3",
+  "seed": 1001,
+  "prompt": "Minimalist flat vector logo design, centered on a solid dark charcoal background. A geometric emblem to the left of a wordmark. The emblem is a sharp letter V built from two thick angular chevron strokes like code angle brackets rotated to point downward, white, with one thin gold diagonal slash crossing between them. To the right, the wordmark \"VIPLA\" in bold monospaced technical capital letters, white, evenly spaced, perfectly spelled. Clean crisp edges, two colors only: white and gold, lots of empty space, professional tech brand identity, flat design, no shading.",
+  "negative": "3d render, photograph, mockup, gradient, shadow, glow, texture, extra text, tagline, misspelled letters, duplicated letters, watermark, robot, face, busy details, border frame",
+  "width": 1328,
+  "height": 1328,
+  "steps": 30,
+  "cfg": 2.5,
+  "turbo": false,
+  "size": [
+    1328,
+    1328
+  ],
+  "models": [
+    {
+      "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+      "folder": "diffusion_models",
+      "size": 20430679144,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 129.4,
+  "wall_seconds": 130.9,
+  "output": {
+    "filename": "qwen-t2i_00021_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1328,
+      "height": 1328
+    }
+  },
+  "created": "2026-12-21T04:21:07Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2512_fp8_e4m3fn.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "6": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Minimalist flat vector logo design, centered on a solid dark charcoal background. A geometric emblem to the left of a wordmark. The emblem is a sharp letter V built from two thick angular chevron strokes like code angle brackets rotated to point downward, white, with one thin gold diagonal slash crossing between them. To the right, the wordmark \"VIPLA\" in bold monospaced technical capital letters, white, evenly spaced, perfectly spelled. Clean crisp edges, two colors only: white and gold, lots of empty space, professional tech brand identity, flat design, no shading."
+      }
+    },
+    "7": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "3d render, photograph, mockup, gradient, shadow, glow, texture, extra text, tagline, misspelled letters, duplicated letters, watermark, robot, face, busy details, border frame"
+      }
+    },
+    "8": {
+      "class_type": "EmptySD3LatentImage",
+      "inputs": {
+        "width": 1328,
+        "height": 1328,
+        "batch_size": 1
+      }
+    },
+    "9": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "7",
+          0
+        ],
+        "latent_image": [
+          "8",
+          0
+        ],
+        "seed": 1001,
+        "steps": 30,
+        "cfg": 2.5,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "10": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "10",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-t2i"
+      }
+    }
+  }
+}

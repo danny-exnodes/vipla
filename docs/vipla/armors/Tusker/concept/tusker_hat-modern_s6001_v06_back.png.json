@@ -1,0 +1,281 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-edit",
+  "model": "comfy:qwen-edit",
+  "workflow_file_sha256": "0cd4defe76d2403cc212dc67c761cc8a2e7af847bbd6dc35af6262d35f5b59cc",
+  "graph_sha256": "3bfdb8aaf20543241f66ed8c764a050d8fb1e6309e6c394d9f6012bc3cd04139",
+  "prompt_id": "c59a22d1-45a3-4e2a-902a-74dd8f98d1bf",
+  "req": "d157eb21660240cea7ca8b33b5fd18c0",
+  "seed": 6001,
+  "prompt": "Show the exact same robot figure from directly behind (rear view), same design, same colors, same conical hat, same two segmented cream pylons on the shoulders, same black hexagonal base and grey concrete studio backdrop. The back is a flat armored plate with a rectangular service hatch and recessed vents, no thrusters. Keep every proportion and detail consistent with the front.",
+  "negative": "gundam, anime mecha, v-shaped antenna, head antenna, eyes, face, face mask, backpack thrusters, wings, weapon, rivets, steampunk, animal, organic shapes, text, logo, watermark, blurry, extra limbs, second figure",
+  "width": 1104,
+  "height": 1472,
+  "steps": 40,
+  "cfg": 4.0,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_edit_2511_fp8mixed.safetensors",
+      "folder": "diffusion_models",
+      "size": 20533762817,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 196.9,
+  "wall_seconds": 197.8,
+  "output": {
+    "filename": "qwen-edit_00007_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-18T09:07:56Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_edit_2511_fp8mixed.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "5": {
+      "class_type": "CFGNorm",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "strength": 1.0
+      }
+    },
+    "10": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_d157eb216602_image1.png"
+      }
+    },
+    "20": {
+      "class_type": "ImageScaleToTotalPixels",
+      "inputs": {
+        "image": [
+          "10",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "megapixels": 1.0,
+        "resolution_steps": 16
+      }
+    },
+    "30": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "Show the exact same robot figure from directly behind (rear view), same design, same colors, same conical hat, same two segmented cream pylons on the shoulders, same black hexagonal base and grey concrete studio backdrop. The back is a flat armored plate with a rectangular service hatch and recessed vents, no thrusters. Keep every proportion and detail consistent with the front.",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "gundam, anime mecha, v-shaped antenna, head antenna, eyes, face, face mask, backpack thrusters, wings, weapon, rivets, steampunk, animal, organic shapes, text, logo, watermark, blurry, extra limbs, second figure",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "32": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "30",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "33": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "31",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "40": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "20",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "41": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "32",
+          0
+        ],
+        "negative": [
+          "33",
+          0
+        ],
+        "latent_image": [
+          "40",
+          0
+        ],
+        "seed": 6001,
+        "steps": 40,
+        "cfg": 4.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "42": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "41",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "43": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "42",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1104,
+        "height": 1472,
+        "crop": "disabled"
+      }
+    },
+    "44": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "43",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-edit"
+      }
+    }
+  },
+  "lightning": null,
+  "denoise": 1.0,
+  "ref_mode": "full",
+  "megapixels": 1.0,
+  "working_size": [
+    880,
+    1184
+  ],
+  "crop": "disabled",
+  "fit": null,
+  "input_size": [
+    1104,
+    1472
+  ],
+  "inputs": {
+    "image1": {
+      "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/concept/tusker_hat-modern_s6001_v06.png",
+      "sha256": "7d50613283c24339093201dcedd4328f56e621c0f8d863e1a5298f8058dab93a",
+      "size": [
+        1104,
+        1472
+      ],
+      "uploaded": "film-lab_d157eb216602_image1.png"
+    }
+  },
+  "loras": []
+}

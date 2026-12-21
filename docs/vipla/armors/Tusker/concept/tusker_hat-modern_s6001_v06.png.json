@@ -1,0 +1,173 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-t2i",
+  "model": "comfy:qwen-image",
+  "workflow_file_sha256": "008dd56f3a90829711b58bd385a92cbd55ab55e43e2cf5afd8f521055933069f",
+  "graph_sha256": "9ba51c1d3e84cfce948f5271ba691d8babd9c33c7778ce702287c257fcf18349",
+  "prompt_id": "0ca48479-395b-4393-9ace-e56dfd741b86",
+  "req": "28e69c06ce674cdbbd47c92cb83a21bf",
+  "seed": 6001,
+  "prompt": "Product photo of an original heavy industrial robot figure, three-quarter front view, standing in a wide stable stance on a black hexagonal display base, grey concrete studio backdrop, soft studio lighting. Its head is almost completely hidden under a huge, deep conical hat made of clean machined armor panels with crisp panel lines; under the brim there is only one dark horizontal sensor slot with a single thin amber light bar, no face. Stocky body like modern heavy construction machinery: huge layered shoulder armor, a broad chest carrying a round bronze disc engraved with concentric rings and a many-pointed star, thick pillar-like legs and wide flat feet, big empty mechanical hands holding nothing. Mounted on top of each shoulder is one curved machined pylon built from five short stacked segments with visible seams, grooves and gold collar rings, painted cream-white, ending in a flat cut tip. Modern precision-manufactured surfaces: flat and chamfered armor plates, sharp crisp panel lines, recessed vents, hydraulic pistons and exposed mechanical joints, small warning markings. Satin dark gunmetal paint with antique bronze trim and a few cream-white plates. Realistic painted plastic figure, sharp focus, very high detail.",
+  "negative": "gundam, gunpla, anime mecha, v-shaped antenna, forehead crest, horns on the head, head antenna, eyes, two glowing dots, single round eye, face, face mask, chin guard, mouth vents, cheek vents, samurai helmet, shoulder shield, sword, scythe, blade, rifle, weapon in hand, backpack thrusters, wings, white blue red color scheme, rivets, riveted iron, medieval plate armor, steampunk, rust, hammered metal, elephant, animal, real ivory tusk, bone, horn, creature, organic shapes, skin, statue, text, logo, watermark, blurry, low detail, cartoon, cropped",
+  "width": 1104,
+  "height": 1472,
+  "steps": 30,
+  "cfg": 2.5,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+      "folder": "diffusion_models",
+      "size": 20430679144,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 116.0,
+  "wall_seconds": 117.1,
+  "output": {
+    "filename": "qwen-t2i_00007_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-18T09:02:28Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2512_fp8_e4m3fn.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "6": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Product photo of an original heavy industrial robot figure, three-quarter front view, standing in a wide stable stance on a black hexagonal display base, grey concrete studio backdrop, soft studio lighting. Its head is almost completely hidden under a huge, deep conical hat made of clean machined armor panels with crisp panel lines; under the brim there is only one dark horizontal sensor slot with a single thin amber light bar, no face. Stocky body like modern heavy construction machinery: huge layered shoulder armor, a broad chest carrying a round bronze disc engraved with concentric rings and a many-pointed star, thick pillar-like legs and wide flat feet, big empty mechanical hands holding nothing. Mounted on top of each shoulder is one curved machined pylon built from five short stacked segments with visible seams, grooves and gold collar rings, painted cream-white, ending in a flat cut tip. Modern precision-manufactured surfaces: flat and chamfered armor plates, sharp crisp panel lines, recessed vents, hydraulic pistons and exposed mechanical joints, small warning markings. Satin dark gunmetal paint with antique bronze trim and a few cream-white plates. Realistic painted plastic figure, sharp focus, very high detail."
+      }
+    },
+    "7": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "gundam, gunpla, anime mecha, v-shaped antenna, forehead crest, horns on the head, head antenna, eyes, two glowing dots, single round eye, face, face mask, chin guard, mouth vents, cheek vents, samurai helmet, shoulder shield, sword, scythe, blade, rifle, weapon in hand, backpack thrusters, wings, white blue red color scheme, rivets, riveted iron, medieval plate armor, steampunk, rust, hammered metal, elephant, animal, real ivory tusk, bone, horn, creature, organic shapes, skin, statue, text, logo, watermark, blurry, low detail, cartoon, cropped"
+      }
+    },
+    "8": {
+      "class_type": "EmptySD3LatentImage",
+      "inputs": {
+        "width": 1104,
+        "height": 1472,
+        "batch_size": 1
+      }
+    },
+    "9": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "7",
+          0
+        ],
+        "latent_image": [
+          "8",
+          0
+        ],
+        "seed": 6001,
+        "steps": 30,
+        "cfg": 2.5,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "10": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "10",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-t2i"
+      }
+    }
+  }
+}

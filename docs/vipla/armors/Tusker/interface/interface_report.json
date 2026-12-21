@@ -1,0 +1,975 @@
+{
+ "frame": "docs/vipla/frames/VPI",
+ "peg": "D3.0 x 4.5",
+ "gap_mm": 0.4,
+ "thick_mm": 1.6,
+ "margin_mm": 7.0,
+ "parts": [
+  {
+   "file": "pelvis_pxa.stl",
+   "link": "pelvis",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.54,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "pelvis_pxb.stl",
+   "link": "pelvis",
+   "face": "+X",
+   "pegs": 3,
+   "volume_cm3": 1.43,
+   "mass_solid_g": 1.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "pelvis_py.stl",
+   "link": "pelvis",
+   "face": "+Y",
+   "pegs": 6,
+   "volume_cm3": 2.54,
+   "mass_solid_g": 3.1,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "pelvis_nxa.stl",
+   "link": "pelvis",
+   "face": "-X",
+   "pegs": 2,
+   "volume_cm3": 0.54,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "pelvis_nxb.stl",
+   "link": "pelvis",
+   "face": "-X",
+   "pegs": 3,
+   "volume_cm3": 1.31,
+   "mass_solid_g": 1.6,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "abdomen_px.stl",
+   "link": "abdomen",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.65,
+   "mass_solid_g": 0.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "abdomen_py.stl",
+   "link": "abdomen",
+   "face": "+Y",
+   "pegs": 1,
+   "volume_cm3": 0.14,
+   "mass_solid_g": 0.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 4.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai",
+    "mép tấm thu còn 4 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "abdomen_nx.stl",
+   "link": "abdomen",
+   "face": "-X",
+   "pegs": 1,
+   "volume_cm3": 0.35,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "chest_pxa.stl",
+   "link": "chest",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.29,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "chest_pxb.stl",
+   "link": "chest",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.43,
+   "mass_solid_g": 0.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "chest_pya.stl",
+   "link": "chest",
+   "face": "+Y",
+   "pegs": 2,
+   "volume_cm3": 0.2,
+   "mass_solid_g": 0.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.5,
+   "warnings": [
+    "mép tấm thu còn 2.5 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "chest_pyb.stl",
+   "link": "chest",
+   "face": "+Y",
+   "pegs": 4,
+   "volume_cm3": 1.97,
+   "mass_solid_g": 2.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "chest_nx.stl",
+   "link": "chest",
+   "face": "-X",
+   "pegs": 2,
+   "volume_cm3": 0.43,
+   "mass_solid_g": 0.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "chest_nya.stl",
+   "link": "chest",
+   "face": "-Y",
+   "pegs": 2,
+   "volume_cm3": 0.2,
+   "mass_solid_g": 0.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.5,
+   "warnings": [
+    "mép tấm thu còn 2.5 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "chest_nyb.stl",
+   "link": "chest",
+   "face": "-Y",
+   "pegs": 4,
+   "volume_cm3": 0.39,
+   "mass_solid_g": 0.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "head_px.stl",
+   "link": "head",
+   "face": "+X",
+   "pegs": 1,
+   "volume_cm3": 0.21,
+   "mass_solid_g": 0.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "head_py.stl",
+   "link": "head",
+   "face": "+Y",
+   "pegs": 2,
+   "volume_cm3": 0.14,
+   "mass_solid_g": 0.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 2.0,
+   "warnings": [
+    "mép tấm thu còn 2 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "head_nx.stl",
+   "link": "head",
+   "face": "-X",
+   "pegs": 1,
+   "volume_cm3": 0.27,
+   "mass_solid_g": 0.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "head_ny.stl",
+   "link": "head",
+   "face": "-Y",
+   "pegs": 1,
+   "volume_cm3": 0.15,
+   "mass_solid_g": 0.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 5.5,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai",
+    "mép tấm thu còn 5.5 mm để tránh va chạm"
+   ]
+  },
+  {
+   "file": "thigh_R_px.stl",
+   "link": "thigh_R",
+   "face": "+X",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_R_py.stl",
+   "link": "thigh_R",
+   "face": "+Y",
+   "pegs": 6,
+   "volume_cm3": 2.03,
+   "mass_solid_g": 2.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_R_nx.stl",
+   "link": "thigh_R",
+   "face": "-X",
+   "pegs": 6,
+   "volume_cm3": 2.66,
+   "mass_solid_g": 3.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_R_ny.stl",
+   "link": "thigh_R",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 3.6,
+   "mass_solid_g": 4.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_L_nx.stl",
+   "link": "thigh_L",
+   "face": "-X",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_L_py.stl",
+   "link": "thigh_L",
+   "face": "+Y",
+   "pegs": 6,
+   "volume_cm3": 2.03,
+   "mass_solid_g": 2.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_L_px.stl",
+   "link": "thigh_L",
+   "face": "+X",
+   "pegs": 6,
+   "volume_cm3": 2.66,
+   "mass_solid_g": 3.3,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "thigh_L_ny.stl",
+   "link": "thigh_L",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 3.6,
+   "mass_solid_g": 4.5,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_R_px.stl",
+   "link": "shin_R",
+   "face": "+X",
+   "pegs": 5,
+   "volume_cm3": 1.46,
+   "mass_solid_g": 1.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_R_py.stl",
+   "link": "shin_R",
+   "face": "+Y",
+   "pegs": 5,
+   "volume_cm3": 1.55,
+   "mass_solid_g": 1.9,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_R_nx.stl",
+   "link": "shin_R",
+   "face": "-X",
+   "pegs": 5,
+   "volume_cm3": 1.41,
+   "mass_solid_g": 1.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_R_ny.stl",
+   "link": "shin_R",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 2.96,
+   "mass_solid_g": 3.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_L_nx.stl",
+   "link": "shin_L",
+   "face": "-X",
+   "pegs": 5,
+   "volume_cm3": 1.46,
+   "mass_solid_g": 1.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_L_py.stl",
+   "link": "shin_L",
+   "face": "+Y",
+   "pegs": 5,
+   "volume_cm3": 1.55,
+   "mass_solid_g": 1.9,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_L_px.stl",
+   "link": "shin_L",
+   "face": "+X",
+   "pegs": 5,
+   "volume_cm3": 1.41,
+   "mass_solid_g": 1.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "shin_L_ny.stl",
+   "link": "shin_L",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 2.96,
+   "mass_solid_g": 3.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_R_px.stl",
+   "link": "foot_R",
+   "face": "+X",
+   "pegs": 6,
+   "volume_cm3": 1.68,
+   "mass_solid_g": 2.1,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_R_py.stl",
+   "link": "foot_R",
+   "face": "+Y",
+   "pegs": 2,
+   "volume_cm3": 0.58,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_R_nx.stl",
+   "link": "foot_R",
+   "face": "-X",
+   "pegs": 5,
+   "volume_cm3": 1.44,
+   "mass_solid_g": 1.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_R_ny.stl",
+   "link": "foot_R",
+   "face": "-Y",
+   "pegs": 2,
+   "volume_cm3": 0.58,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_L_nx.stl",
+   "link": "foot_L",
+   "face": "-X",
+   "pegs": 6,
+   "volume_cm3": 1.68,
+   "mass_solid_g": 2.1,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_L_py.stl",
+   "link": "foot_L",
+   "face": "+Y",
+   "pegs": 2,
+   "volume_cm3": 0.58,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_L_px.stl",
+   "link": "foot_L",
+   "face": "+X",
+   "pegs": 5,
+   "volume_cm3": 1.44,
+   "mass_solid_g": 1.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "foot_L_ny.stl",
+   "link": "foot_L",
+   "face": "-Y",
+   "pegs": 2,
+   "volume_cm3": 0.58,
+   "mass_solid_g": 0.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "uarm2_R_px.stl",
+   "link": "uarm2_R",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.65,
+   "mass_solid_g": 0.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "uarm2_R_py.stl",
+   "link": "uarm2_R",
+   "face": "+Y",
+   "pegs": 1,
+   "volume_cm3": 0.35,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "uarm2_R_nx.stl",
+   "link": "uarm2_R",
+   "face": "-X",
+   "pegs": 1,
+   "volume_cm3": 0.31,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "uarm2_R_ny.stl",
+   "link": "uarm2_R",
+   "face": "-Y",
+   "pegs": 1,
+   "volume_cm3": 0.35,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "uarm2_L_nx.stl",
+   "link": "uarm2_L",
+   "face": "-X",
+   "pegs": 2,
+   "volume_cm3": 0.65,
+   "mass_solid_g": 0.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "uarm2_L_py.stl",
+   "link": "uarm2_L",
+   "face": "+Y",
+   "pegs": 1,
+   "volume_cm3": 0.35,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "uarm2_L_px.stl",
+   "link": "uarm2_L",
+   "face": "+X",
+   "pegs": 1,
+   "volume_cm3": 0.31,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "uarm2_L_ny.stl",
+   "link": "uarm2_L",
+   "face": "-Y",
+   "pegs": 1,
+   "volume_cm3": 0.35,
+   "mass_solid_g": 0.4,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": [
+    "1 chốt: chưa chống xoay, vỏ thật cần gờ tựa hoặc chốt thứ hai"
+   ]
+  },
+  {
+   "file": "farm_R_px_blade.stl",
+   "link": "farm_R",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 7.16,
+   "mass_solid_g": 8.9,
+   "blade": true,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "blade_len_mm": 165.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_R_py.stl",
+   "link": "farm_R",
+   "face": "+Y",
+   "pegs": 4,
+   "volume_cm3": 2.19,
+   "mass_solid_g": 2.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_R_nx.stl",
+   "link": "farm_R",
+   "face": "-X",
+   "pegs": 2,
+   "volume_cm3": 0.65,
+   "mass_solid_g": 0.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_R_ny.stl",
+   "link": "farm_R",
+   "face": "-Y",
+   "pegs": 4,
+   "volume_cm3": 2.09,
+   "mass_solid_g": 2.6,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_L_nx_blade.stl",
+   "link": "farm_L",
+   "face": "-X",
+   "pegs": 2,
+   "volume_cm3": 7.16,
+   "mass_solid_g": 8.9,
+   "blade": true,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "blade_len_mm": 165.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_L_py.stl",
+   "link": "farm_L",
+   "face": "+Y",
+   "pegs": 4,
+   "volume_cm3": 2.19,
+   "mass_solid_g": 2.7,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_L_px.stl",
+   "link": "farm_L",
+   "face": "+X",
+   "pegs": 2,
+   "volume_cm3": 0.65,
+   "mass_solid_g": 0.8,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "farm_L_ny.stl",
+   "link": "farm_L",
+   "face": "-Y",
+   "pegs": 4,
+   "volume_cm3": 2.09,
+   "mass_solid_g": 2.6,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_R_px.stl",
+   "link": "hand_R",
+   "face": "+X",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_R_py.stl",
+   "link": "hand_R",
+   "face": "+Y",
+   "pegs": 3,
+   "volume_cm3": 0.95,
+   "mass_solid_g": 1.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_R_nx.stl",
+   "link": "hand_R",
+   "face": "-X",
+   "pegs": 3,
+   "volume_cm3": 0.95,
+   "mass_solid_g": 1.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_R_ny.stl",
+   "link": "hand_R",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_L_nx.stl",
+   "link": "hand_L",
+   "face": "-X",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_L_py.stl",
+   "link": "hand_L",
+   "face": "+Y",
+   "pegs": 3,
+   "volume_cm3": 0.95,
+   "mass_solid_g": 1.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_L_px.stl",
+   "link": "hand_L",
+   "face": "+X",
+   "pegs": 3,
+   "volume_cm3": 0.95,
+   "mass_solid_g": 1.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  },
+  {
+   "file": "hand_L_ny.stl",
+   "link": "hand_L",
+   "face": "-Y",
+   "pegs": 6,
+   "volume_cm3": 1.79,
+   "mass_solid_g": 2.2,
+   "blade": false,
+   "pegs_lost": 0,
+   "bodies": 1,
+   "margin_mm": 7.0,
+   "warnings": []
+  }
+ ],
+ "skipped_m2_pilot_holes": {
+  "neck": 2,
+  "hipyoke_R": 2,
+  "hipyoke_L": 2,
+  "ankle_R": 2,
+  "ankle_L": 2,
+  "shyoke_R": 2,
+  "shyoke_L": 2,
+  "uarm_R": 2,
+  "uarm_L": 2
+ },
+ "collisions_all_poses": [
+  {
+   "a": "bao:shyoke_L",
+   "b": "giap:chest_nx.stl",
+   "mm3": 213.53
+  },
+  {
+   "a": "bao:shyoke_R",
+   "b": "giap:chest_pxb.stl",
+   "mm3": 213.53
+  },
+  {
+   "a": "bao:abdomen",
+   "b": "giap:chest_pxa.stl",
+   "mm3": 170.2
+  },
+  {
+   "a": "bao:hipyoke_L",
+   "b": "giap:pelvis_py.stl",
+   "mm3": 18.79
+  },
+  {
+   "a": "bao:chest",
+   "b": "giap:chest_nyb.stl",
+   "mm3": 8.86
+  },
+  {
+   "a": "bao:chest",
+   "b": "giap:chest_pxb.stl",
+   "mm3": 0.92
+  },
+  {
+   "a": "bao:chest",
+   "b": "giap:chest_nx.stl",
+   "mm3": 0.92
+  },
+  {
+   "a": "bao:head",
+   "b": "giap:head_py.stl",
+   "mm3": 0.31
+  }
+ ]
+}

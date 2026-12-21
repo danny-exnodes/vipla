@@ -1,0 +1,100 @@
+   head       2 mảnh   150.6 s
+   chest      2 mảnh   234.8 s
+   abdomen    2 mảnh   347.8 s
+   pelvis     2 mảnh   428.7 s
+   neck       2 mảnh   470.8 s
+   shyoke_R   2 mảnh   552.0 s
+   shyoke_L   2 mảnh   632.2 s
+   uarm_R     2 mảnh   686.2 s
+   uarm_L     2 mảnh   739.7 s
+   uarm2_R    2 mảnh   829.6 s
+   uarm2_L    2 mảnh   918.8 s
+   farm_R     0 mảnh   918.8 s
+   farm_L     0 mảnh   918.8 s
+   farm_R     2 mảnh  1040.9 s
+   farm_L     2 mảnh  1163.0 s
+   hand_R     2 mảnh  1198.2 s
+   hand_L     2 mảnh  1233.4 s
+   thigh_R    2 mảnh  1268.9 s
+   thigh_L    2 mảnh  1304.0 s
+   shin_R     2 mảnh  1453.9 s
+   shin_L     2 mảnh  1603.5 s
+   foot_R     1 mảnh  1615.1 s
+   foot_L     1 mảnh  1626.6 s
+   khoét chéo chest     : 0 mm³, 0 mm³
+   vùng quét cho head: 38 bản sao, trạng thái No error, 694.7 cm³
+      mảnh +X : No error 6109 mm³
+      mảnh -X : No error 5516 mm³
+   khoét chéo head      : 163.1 mm³, 168.0 mm³
+   khoét chéo pelvis    : 0 mm³, 0 mm³
+   vùng quét cho abdomen: 268 bản sao, trạng thái No error, 76.7 cm³
+      mảnh +Y : No error 8079 mm³
+      mảnh -Y : No error 11278 mm³
+   khoét chéo abdomen   : 4150.0 mm³, 5691.2 mm³
+   vùng quét cho thigh_R: 134 bản sao, trạng thái No error, 112.4 cm³
+      mảnh +Y : No error 15110 mm³
+      mảnh -Y : No error 14022 mm³
+   khoét chéo thigh_R   : 2951.1 mm³, 3701.0 mm³
+   vùng quét cho thigh_L: 134 bản sao, trạng thái No error, 104.4 cm³
+      mảnh +Y : No error 15023 mm³
+      mảnh -Y : No error 13909 mm³
+   khoét chéo thigh_L   : 2884.4 mm³, 4037.4 mm³
+   vùng quét cho uarm_R: 136 bản sao, trạng thái No error, 20.3 cm³
+      mảnh +Y : No error 1548 mm³
+      mảnh -Y : No error 3995 mm³
+   khoét chéo uarm_R    : 84.1 mm³, 749.5 mm³
+   vùng quét cho uarm_L: 136 bản sao, trạng thái No error, 21.8 cm³
+      mảnh +Y : No error 1450 mm³
+      mảnh -Y : No error 3836 mm³
+   khoét chéo uarm_L    : 103.4 mm³, 772.0 mm³
+   vùng quét cho uarm2_R: 328 bản sao, trạng thái No error, 47.9 cm³
+      mảnh +Y : No error 7048 mm³
+      mảnh -Y : No error 7967 mm³
+   khoét chéo uarm2_R   : 2822.4 mm³, 1026.9 mm³
+   vùng quét cho uarm2_L: 374 bản sao, trạng thái No error, 51.8 cm³
+      mảnh +Y : No error 7037 mm³
+      mảnh -Y : No error 7957 mm³
+   khoét chéo uarm2_L   : 3140.5 mm³, 1113.8 mm³
+   vùng quét cho shyoke_R: 412 bản sao, trạng thái No error, 131.1 cm³
+      mảnh +Y : No error 3573 mm³
+      mảnh -Y : No error 5405 mm³
+   khoét chéo shyoke_R  : 2793.8 mm³, 3876.4 mm³
+   vùng quét cho shyoke_L: 403 bản sao, trạng thái No error, 121.6 cm³
+      mảnh +Y : No error 3523 mm³
+      mảnh -Y : No error 5305 mm³
+   khoét chéo shyoke_L  : 2576.7 mm³, 3563.5 mm³
+   vùng quét cho neck: 268 bản sao, trạng thái No error, 34.3 cm³
+      mảnh +Y : No error 3614 mm³
+      mảnh -Y : No error 3501 mm³
+   khoét chéo neck      : 3461.7 mm³, 2501.3 mm³
+   khoét chéo foot_R    : 0 mm³
+   khoét chéo foot_L    : 0 mm³
+   vùng quét cho shin_R: 278 bản sao, trạng thái No error, 122.6 cm³
+      mảnh +Y : No error 9654 mm³
+      mảnh -Y : No error 14720 mm³
+   khoét chéo shin_R    : 2239.0 mm³, 2654.8 mm³
+   vùng quét cho shin_L: 278 bản sao, trạng thái No error, 95.3 cm³
+      mảnh +Y : No error 9618 mm³
+      mảnh -Y : No error 14760 mm³
+   khoét chéo shin_L    : 1242.9 mm³, 1749.8 mm³
+   khoét chéo hand_R    : 0 mm³, 0 mm³
+   khoét chéo hand_L    : 0 mm³, 0 mm³
+   vùng quét cho farm_R: 606 bản sao, trạng thái No error, 133.3 cm³
+      mảnh +Y : No error 9850 mm³
+      mảnh -Y : No error 9394 mm³
+   khoét chéo farm_R    : 2912.2 mm³, 1676.3 mm³
+   vùng quét cho farm_L: 636 bản sao, trạng thái No error, 121.6 cm³
+      mảnh +Y : No error 9848 mm³
+      mảnh -Y : No error 9343 mm³
+   khoét chéo farm_L    : 2598.9 mm³, 885.8 mm³
+40 mảnh giữ, 0 bỏ; chốt {'seam-2': 8, 'D3.1x5': 74, 'D3.1x5-long': 2}; lỗ bị quét 14; 1 mảnh có lỗi; 3961.0 s
+   Vai phải                        2.6 g / None
+   Vai trái                        2.8 g / None
+   Tay phải                       41.6 g / None
+   Tay trái                       41.6 g / None
+   Ngực, lưng, đầu                71.8 g / None
+   Chân phải                      57.0 g / None
+   Chân trái                      58.4 g / None
+   Hông                           62.7 g / None
+   Bụng (ngoài bảng ngân sách)    10.9 g / None
+   trọng tâm ngực+đầu: {'y_mm': 1.4, 'z_mm': 381.4, 'ok': True}

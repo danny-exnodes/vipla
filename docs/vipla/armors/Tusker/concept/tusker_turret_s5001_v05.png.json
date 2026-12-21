@@ -1,0 +1,173 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-t2i",
+  "model": "comfy:qwen-image",
+  "workflow_file_sha256": "008dd56f3a90829711b58bd385a92cbd55ab55e43e2cf5afd8f521055933069f",
+  "graph_sha256": "ef4afec1f5e5c23ea2a4932875211501dc0e8d5ac114031ff1adcc04c44764ba",
+  "prompt_id": "6419a50d-057d-4d4b-a0cc-dd17df6c0b25",
+  "req": "2271e2296a454b3294d8a13e2da63d35",
+  "seed": 5001,
+  "prompt": "Product photo of an original heavy industrial robot figure, three-quarter front view, standing in a wide stable stance on a black hexagonal display base, grey concrete studio backdrop, soft studio lighting. Its head is a low, wide armored turret shaped like an upturned bowl sitting directly on the shoulders, with no face: just one narrow horizontal sensor slot glowing amber across the front and a ring of rivets around the rim. Stocky body like heavy construction machinery: huge layered shoulder armor, a broad barrel chest, thick pillar-like legs and wide flat feet, big empty mechanical hands holding nothing. Two thick curved cream-white prongs with gold collars are bolted under the front of the shoulder armor and sweep forward and upward. Dense hard-surface detail: panel lines, overlapping plates, rivets, vents, hydraulic pistons, exposed joints. Dark gunmetal finish with antique bronze trim and a few cream-white plates. Realistic painted plastic figure, sharp focus, very high detail.",
+  "negative": "gundam, gunpla, anime mecha, v-shaped antenna, forehead crest, horns on the head, head antenna, two eyes, twin eyes, single round eye, face, face mask, chin guard, mouth vents, cheek vents, samurai helmet, shoulder shield, sword, scythe, blade, rifle, weapon in hand, backpack thrusters, wings, white blue red color scheme, elephant, animal, creature, organic shapes, skin, statue, text, logo, watermark, blurry, low detail, cartoon, cropped",
+  "width": 1104,
+  "height": 1472,
+  "steps": 30,
+  "cfg": 2.5,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+      "folder": "diffusion_models",
+      "size": 20430679144,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 113.2,
+  "wall_seconds": 115.0,
+  "output": {
+    "filename": "qwen-t2i_00006_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-18T08:49:44Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_2512_fp8_e4m3fn.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "6": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "Product photo of an original heavy industrial robot figure, three-quarter front view, standing in a wide stable stance on a black hexagonal display base, grey concrete studio backdrop, soft studio lighting. Its head is a low, wide armored turret shaped like an upturned bowl sitting directly on the shoulders, with no face: just one narrow horizontal sensor slot glowing amber across the front and a ring of rivets around the rim. Stocky body like heavy construction machinery: huge layered shoulder armor, a broad barrel chest, thick pillar-like legs and wide flat feet, big empty mechanical hands holding nothing. Two thick curved cream-white prongs with gold collars are bolted under the front of the shoulder armor and sweep forward and upward. Dense hard-surface detail: panel lines, overlapping plates, rivets, vents, hydraulic pistons, exposed joints. Dark gunmetal finish with antique bronze trim and a few cream-white plates. Realistic painted plastic figure, sharp focus, very high detail."
+      }
+    },
+    "7": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "3",
+          0
+        ],
+        "text": "gundam, gunpla, anime mecha, v-shaped antenna, forehead crest, horns on the head, head antenna, two eyes, twin eyes, single round eye, face, face mask, chin guard, mouth vents, cheek vents, samurai helmet, shoulder shield, sword, scythe, blade, rifle, weapon in hand, backpack thrusters, wings, white blue red color scheme, elephant, animal, creature, organic shapes, skin, statue, text, logo, watermark, blurry, low detail, cartoon, cropped"
+      }
+    },
+    "8": {
+      "class_type": "EmptySD3LatentImage",
+      "inputs": {
+        "width": 1104,
+        "height": 1472,
+        "batch_size": 1
+      }
+    },
+    "9": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "6",
+          0
+        ],
+        "negative": [
+          "7",
+          0
+        ],
+        "latent_image": [
+          "8",
+          0
+        ],
+        "seed": 5001,
+        "steps": 30,
+        "cfg": 2.5,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "10": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "9",
+          0
+        ],
+        "vae": [
+          "4",
+          0
+        ]
+      }
+    },
+    "11": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "10",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-t2i"
+      }
+    }
+  }
+}

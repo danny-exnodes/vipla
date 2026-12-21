@@ -1,0 +1,282 @@
+{
+ "links": {
+  "abdomen": {
+   "volume_cm3": 9.75,
+   "bodies": 1,
+   "holes": 1
+  },
+  "ankle_L": {
+   "volume_cm3": 5.4,
+   "bodies": 1,
+   "holes": 0
+  },
+  "ankle_R": {
+   "volume_cm3": 5.4,
+   "bodies": 1,
+   "holes": 0
+  },
+  "chest": {
+   "volume_cm3": 46.63,
+   "bodies": 1,
+   "holes": 21
+  },
+  "farm_L": {
+   "volume_cm3": 13.93,
+   "bodies": 1,
+   "holes": 6
+  },
+  "farm_R": {
+   "volume_cm3": 13.93,
+   "bodies": 1,
+   "holes": 6
+  },
+  "foot_L": {
+   "volume_cm3": 7.14,
+   "bodies": 1,
+   "holes": 12
+  },
+  "foot_R": {
+   "volume_cm3": 7.14,
+   "bodies": 1,
+   "holes": 12
+  },
+  "hand_L": {
+   "volume_cm3": 3.11,
+   "bodies": 1,
+   "holes": 3
+  },
+  "hand_R": {
+   "volume_cm3": 3.11,
+   "bodies": 1,
+   "holes": 3
+  },
+  "head": {
+   "volume_cm3": 6.23,
+   "bodies": 1,
+   "holes": 0
+  },
+  "hipyoke_L": {
+   "volume_cm3": 10.1,
+   "bodies": 1,
+   "holes": 0
+  },
+  "hipyoke_R": {
+   "volume_cm3": 10.1,
+   "bodies": 1,
+   "holes": 0
+  },
+  "neck": {
+   "volume_cm3": 3.54,
+   "bodies": 1,
+   "holes": 1
+  },
+  "pelvis": {
+   "volume_cm3": 29.07,
+   "bodies": 1,
+   "holes": 29
+  },
+  "shin_L": {
+   "volume_cm3": 15.44,
+   "bodies": 1,
+   "holes": 14
+  },
+  "shin_R": {
+   "volume_cm3": 15.44,
+   "bodies": 1,
+   "holes": 14
+  },
+  "shyoke_L": {
+   "volume_cm3": 11.79,
+   "bodies": 1,
+   "holes": 9
+  },
+  "shyoke_R": {
+   "volume_cm3": 11.79,
+   "bodies": 1,
+   "holes": 9
+  },
+  "thigh_L": {
+   "volume_cm3": 15.32,
+   "bodies": 1,
+   "holes": 17
+  },
+  "thigh_R": {
+   "volume_cm3": 15.32,
+   "bodies": 1,
+   "holes": 17
+  },
+  "uarm2_L": {
+   "volume_cm3": 2.99,
+   "bodies": 1,
+   "holes": 1
+  },
+  "uarm2_R": {
+   "volume_cm3": 2.99,
+   "bodies": 1,
+   "holes": 1
+  },
+  "uarm_L": {
+   "volume_cm3": 5.44,
+   "bodies": 1,
+   "holes": 4
+  },
+  "uarm_R": {
+   "volume_cm3": 5.44,
+   "bodies": 1,
+   "holes": 4
+  }
+ },
+ "loose": [
+  "chest__cang_crunch",
+  "foot_L__cang_ankle_roll_L",
+  "foot_R__cang_ankle_roll_R",
+  "hipyoke_L__cang_hip_roll_L",
+  "hipyoke_R__cang_hip_roll_R",
+  "shyoke_L__cang_sh_pitch_L",
+  "shyoke_R__cang_sh_pitch_R",
+  "thigh_L__cang_hip_pitch_L",
+  "thigh_R__cang_hip_pitch_R",
+  "uarm_L__cang_sh_roll_L",
+  "uarm_R__cang_sh_roll_R"
+ ],
+ "gears": 37,
+ "hardpoints": 184,
+ "notes": {
+  "hip_roll_R": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -150° so với hướng khâu con để tránh khâu khác"
+  ],
+  "hip_pitch_R": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -30° so với hướng khâu con để tránh khâu khác"
+  ],
+  "knee_R": [
+   "chuỗi 5 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.4 mm"
+  ],
+  "ankle_pitch_R": [
+   "chuỗi 7 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.8 mm"
+  ],
+  "ankle_roll_R": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay +15° so với hướng khâu con để tránh khâu khác"
+  ],
+  "hip_roll_L": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay +150° so với hướng khâu con để tránh khâu khác"
+  ],
+  "hip_pitch_L": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay +30° so với hướng khâu con để tránh khâu khác"
+  ],
+  "knee_L": [
+   "chuỗi 5 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.4 mm"
+  ],
+  "ankle_pitch_L": [
+   "chuỗi 7 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.8 mm"
+  ],
+  "ankle_roll_L": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -15° so với hướng khâu con để tránh khâu khác"
+  ],
+  "waist_yaw": [],
+  "crunch": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -45° so với hướng khâu con để tránh khâu khác"
+  ],
+  "neck_yaw": [],
+  "neck_pitch": [
+   "chuỗi 3 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.5 mm"
+  ],
+  "sh_pitch_R": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -90° so với hướng khâu con để tránh khâu khác"
+  ],
+  "sh_roll_R": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay -60° so với hướng khâu con để tránh khâu khác"
+  ],
+  "ua_yaw_R": [
+   "ổ xoay bị động: lõi Ø10 trong vòng Ø20, ma sát bằng vòng O-ring Ø10×1,5 (?)"
+  ],
+  "elbow_R": [
+   "chuỗi 5 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.5 mm"
+  ],
+  "wrist_R": [
+   "trục nối Ø3 (thép) từ servo xuống lõi cổ tay, cặp bánh răng lệch tâm ở đầu servo (?)"
+  ],
+  "sh_pitch_L": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay +90° so với hướng khâu con để tránh khâu khác"
+  ],
+  "sh_roll_L": [
+   "càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)",
+   "giá chữ U xoay +60° so với hướng khâu con để tránh khâu khác"
+  ],
+  "ua_yaw_L": [
+   "ổ xoay bị động: lõi Ø10 trong vòng Ø20, ma sát bằng vòng O-ring Ø10×1,5 (?)"
+  ],
+  "elbow_L": [
+   "chuỗi 5 bánh răng m0,5 z24, trục Ø2 (thép), lệch zig-zag 6.5 mm"
+  ],
+  "wrist_L": [
+   "trục nối Ø3 (thép) từ servo xuống lõi cổ tay, cặp bánh răng lệch tâm ở đầu servo (?)"
+  ]
+ },
+ "module_clash": [
+  {
+   "a": "shyoke_R",
+   "b": "uarm_R",
+   "mm3": 131.2,
+   "pose": "motion_f188"
+  }
+ ],
+ "dropped": {
+  "abdomen": [
+   171.2,
+   92.9,
+   82.9,
+   82.8,
+   81.6,
+   4.9,
+   0.0,
+   0.0
+  ],
+  "ankle_R": [
+   1071.8
+  ],
+  "chest": [
+   65.2,
+   58.1,
+   19.0,
+   13.1,
+   0.1,
+   0.1
+  ],
+  "foot_R": [
+   122.4,
+   59.9
+  ],
+  "head": [
+   120.4,
+   26.7,
+   20.0,
+   6.4,
+   0.2,
+   0.1
+  ],
+  "neck": [
+   1.8
+  ],
+  "pelvis": [
+   75.0,
+   44.1
+  ],
+  "shyoke_R": [
+   74.4
+  ],
+  "uarm_R": [
+   13.9
+  ]
+ },
+ "frame_volume_cm3": 276.5
+}

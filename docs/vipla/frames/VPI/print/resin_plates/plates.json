@@ -1,0 +1,66 @@
+{
+ "printer": "docs/vipla/tools/resin/printers/msla-ideal-298x164.ini",
+ "tilt_deg": 30.0,
+ "plates": [
+  {
+   "plate": "plate_01",
+   "color": "frame",
+   "parts": [
+    "chest",
+    "pelvis",
+    "foot_L"
+   ],
+   "height_mm": 102.1,
+   "layers": 2062,
+   "resin_ml": 404.8,
+   "time_h": 3.19
+  },
+  {
+   "plate": "plate_02",
+   "color": "frame",
+   "parts": [
+    "foot_R",
+    "uarm_L",
+    "uarm_R",
+    "head",
+    "hipyoke_L",
+    "hipyoke_R",
+    "uarm2_L",
+    "uarm2_R",
+    "abdomen",
+    "shyoke_L",
+    "shyoke_R",
+    "farm_L"
+   ],
+   "height_mm": 80.6,
+   "layers": 1631,
+   "resin_ml": 267.8,
+   "time_h": 2.53
+  },
+  {
+   "plate": "plate_03",
+   "color": "frame",
+   "parts": [
+    "farm_R",
+    "ankle_L",
+    "ankle_R",
+    "shin_L",
+    "shin_R",
+    "thigh_L",
+    "thigh_R",
+    "hand_L",
+    "hand_R",
+    "neck"
+   ],
+   "height_mm": 52.1,
+   "layers": 1061,
+   "resin_ml": 352.9,
+   "time_h": 1.66
+  }
+ ],
+ "total": {
+  "plates": 3,
+  "resin_ml": 1025.5,
+  "time_h": 7.4
+ }
+}

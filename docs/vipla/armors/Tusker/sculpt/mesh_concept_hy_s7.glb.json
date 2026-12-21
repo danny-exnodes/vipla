@@ -1,0 +1,194 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "hunyuan3d",
+  "model": "comfy:hunyuan3d",
+  "workflow_file_sha256": "d8e3b5aeab261120a45fd65c9dc9f503c3388221993c22a674ff7385e413da71",
+  "graph_sha256": "39f49a8ee6aba6eb4b4791e672527e2e050291262f2496ab513ecce77bf83914",
+  "prompt_id": "70587ed8-2464-4066-97d6-79e5c3d1adcb",
+  "req": "b7a8888f7de04bd8a14630e5dd03ddac",
+  "seed": 7,
+  "steps": 50,
+  "cfg": 5.0,
+  "octree": 512,
+  "num_chunks": 32000,
+  "input": {
+    "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/concept_white_full.png",
+    "sha256": "3d1115e97ae9bca37016f07356e0ba390e3ab2be600926d3cb53c2ae30658d1e",
+    "size": [
+      1104,
+      1472
+    ],
+    "background": {
+      "ok": true,
+      "white_share": 1.0,
+      "border_px": 22,
+      "foreground": 0.2756,
+      "size": [
+        1104,
+        1472
+      ],
+      "empty": false
+    },
+    "bbox": [
+      229,
+      34,
+      861,
+      1434
+    ],
+    "touches_edge": false,
+    "uploaded": "film-lab_b7a8888f7de0_concept.png",
+    "uploaded_sha256": "6facfb2526bed951b8282533cc4427ccfa23a9890b8c15296af9a0384581096f",
+    "uploaded_size": [
+      1024,
+      1024
+    ]
+  },
+  "mesh": {
+    "verts": 373243,
+    "tris": 754426
+  },
+  "bytes": 13534456,
+  "licence": "Tencent Hunyuan 3D 2.1 Community License: not valid in the EU, the UK or South Korea; commercial use has conditions (monthly active users, attribution): read the licence that ships with the model before publishing",
+  "models": [
+    {
+      "file": "hunyuan_3d_v2.1.safetensors",
+      "folder": "checkpoints",
+      "size": 7365943290,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 153.2,
+  "wall_seconds": 154.0,
+  "output": {
+    "filename": "hunyuan3d_00001_.glb",
+    "subfolder": "film-lab",
+    "type": "output"
+  },
+  "created": "2026-12-19T01:35:27Z",
+  "next": "python tools/blender/blender.py mesh-prep D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/mesh_concept_hy_s7.glb --out <dir> --concept D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/concept_white_full.png",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_b7a8888f7de0_concept.png"
+      }
+    },
+    "2": {
+      "class_type": "ImageOnlyCheckpointLoader",
+      "inputs": {
+        "ckpt_name": "hunyuan_3d_v2.1.safetensors"
+      }
+    },
+    "3": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "2",
+          0
+        ],
+        "shift": 1.0
+      }
+    },
+    "4": {
+      "class_type": "CLIPVisionEncode",
+      "inputs": {
+        "clip_vision": [
+          "2",
+          1
+        ],
+        "image": [
+          "1",
+          0
+        ],
+        "crop": "center"
+      }
+    },
+    "5": {
+      "class_type": "Hunyuan3Dv2Conditioning",
+      "inputs": {
+        "clip_vision_output": [
+          "4",
+          0
+        ]
+      }
+    },
+    "6": {
+      "class_type": "EmptyLatentHunyuan3Dv2",
+      "inputs": {
+        "resolution": 4096,
+        "batch_size": 1
+      }
+    },
+    "7": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "3",
+          0
+        ],
+        "positive": [
+          "5",
+          0
+        ],
+        "negative": [
+          "5",
+          1
+        ],
+        "latent_image": [
+          "6",
+          0
+        ],
+        "seed": 7,
+        "steps": 50,
+        "cfg": 5.0,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 1.0
+      }
+    },
+    "8": {
+      "class_type": "VAEDecodeHunyuan3D",
+      "inputs": {
+        "samples": [
+          "7",
+          0
+        ],
+        "vae": [
+          "2",
+          2
+        ],
+        "num_chunks": 32000,
+        "octree_resolution": 512
+      }
+    },
+    "9": {
+      "class_type": "VoxelToMesh",
+      "inputs": {
+        "voxel": [
+          "8",
+          0
+        ],
+        "algorithm": "surface net",
+        "threshold": 0.6
+      }
+    },
+    "10": {
+      "class_type": "SaveGLB",
+      "inputs": {
+        "mesh": [
+          "9",
+          0
+        ],
+        "filename_prefix": "film-lab/hunyuan3d"
+      }
+    }
+  }
+}

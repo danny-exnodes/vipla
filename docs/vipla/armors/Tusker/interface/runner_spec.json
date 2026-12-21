@@ -1,0 +1,428 @@
+{
+ "G": {
+  "title": "Giáp giao diện · đầu và thân",
+  "color": "#e9e9e6",
+  "parts": [
+   [
+    "G1",
+    "Đầu · phải",
+    "assembly/head_px.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "G2",
+    "Đầu · trước",
+    "assembly/head_py.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G3",
+    "Đầu · trái",
+    "assembly/head_nx.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "G4",
+    "Đầu · sau",
+    "assembly/head_ny.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "G5",
+    "Ngực · phải",
+    "assembly/chest_pxa.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G6",
+    "Ngực · phải",
+    "assembly/chest_pxb.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G7",
+    "Ngực · trước",
+    "assembly/chest_pya.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G8",
+    "Ngực · trước",
+    "assembly/chest_pyb.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "G9",
+    "Ngực · trái",
+    "assembly/chest_nx.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G10",
+    "Ngực · sau",
+    "assembly/chest_nya.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G11",
+    "Ngực · sau",
+    "assembly/chest_nyb.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "G12",
+    "Bụng · phải",
+    "assembly/abdomen_px.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G13",
+    "Bụng · trước",
+    "assembly/abdomen_py.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "G14",
+    "Bụng · trái",
+    "assembly/abdomen_nx.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "G15",
+    "Hông · phải",
+    "assembly/pelvis_pxa.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G16",
+    "Hông · phải",
+    "assembly/pelvis_pxb.stl",
+    "chốt Ø3 ×3"
+   ],
+   [
+    "G17",
+    "Hông · trước",
+    "assembly/pelvis_py.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "G18",
+    "Hông · trái",
+    "assembly/pelvis_nxa.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "G19",
+    "Hông · trái",
+    "assembly/pelvis_nxb.stl",
+    "chốt Ø3 ×3"
+   ]
+  ]
+ },
+ "H": {
+  "title": "Giáp giao diện · hai tay",
+  "color": "#e9e9e6",
+  "parts": [
+   [
+    "H1",
+    "Bắp tay phải · ngoài",
+    "assembly/uarm2_R_px.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "H2",
+    "Bắp tay phải · trước",
+    "assembly/uarm2_R_py.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H3",
+    "Bắp tay phải · trong",
+    "assembly/uarm2_R_nx.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H4",
+    "Bắp tay phải · sau",
+    "assembly/uarm2_R_ny.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H5",
+    "Bắp tay trái · ngoài",
+    "assembly/uarm2_L_nx.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "H6",
+    "Bắp tay trái · trước",
+    "assembly/uarm2_L_py.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H7",
+    "Bắp tay trái · trong",
+    "assembly/uarm2_L_px.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H8",
+    "Bắp tay trái · sau",
+    "assembly/uarm2_L_ny.stl",
+    "chốt Ø3 ×1"
+   ],
+   [
+    "H9",
+    "Cẳng tay phải · trước",
+    "assembly/farm_R_py.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "H10",
+    "Cẳng tay phải · trong",
+    "assembly/farm_R_nx.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "H11",
+    "Cẳng tay phải · sau",
+    "assembly/farm_R_ny.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "H12",
+    "Cẳng tay trái · trước",
+    "assembly/farm_L_py.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "H13",
+    "Cẳng tay trái · trong",
+    "assembly/farm_L_px.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "H14",
+    "Cẳng tay trái · sau",
+    "assembly/farm_L_ny.stl",
+    "chốt Ø3 ×4"
+   ],
+   [
+    "H15",
+    "Bàn tay phải · ngoài",
+    "assembly/hand_R_px.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "H16",
+    "Bàn tay phải · trước",
+    "assembly/hand_R_py.stl",
+    "chốt Ø3 ×3"
+   ],
+   [
+    "H17",
+    "Bàn tay phải · trong",
+    "assembly/hand_R_nx.stl",
+    "chốt Ø3 ×3"
+   ],
+   [
+    "H18",
+    "Bàn tay phải · sau",
+    "assembly/hand_R_ny.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "H19",
+    "Bàn tay trái · ngoài",
+    "assembly/hand_L_nx.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "H20",
+    "Bàn tay trái · trước",
+    "assembly/hand_L_py.stl",
+    "chốt Ø3 ×3"
+   ],
+   [
+    "H21",
+    "Bàn tay trái · trong",
+    "assembly/hand_L_px.stl",
+    "chốt Ø3 ×3"
+   ],
+   [
+    "H22",
+    "Bàn tay trái · sau",
+    "assembly/hand_L_ny.stl",
+    "chốt Ø3 ×6"
+   ]
+  ]
+ },
+ "J": {
+  "title": "Giáp giao diện · hai chân",
+  "color": "#e9e9e6",
+  "parts": [
+   [
+    "J1",
+    "Đùi phải · ngoài",
+    "assembly/thigh_R_px.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J2",
+    "Đùi phải · trước",
+    "assembly/thigh_R_py.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J3",
+    "Đùi phải · trong",
+    "assembly/thigh_R_nx.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J4",
+    "Đùi phải · sau",
+    "assembly/thigh_R_ny.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J5",
+    "Đùi trái · ngoài",
+    "assembly/thigh_L_nx.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J6",
+    "Đùi trái · trước",
+    "assembly/thigh_L_py.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J7",
+    "Đùi trái · trong",
+    "assembly/thigh_L_px.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J8",
+    "Đùi trái · sau",
+    "assembly/thigh_L_ny.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J9",
+    "Ống chân phải · ngoài",
+    "assembly/shin_R_px.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J10",
+    "Ống chân phải · trước",
+    "assembly/shin_R_py.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J11",
+    "Ống chân phải · trong",
+    "assembly/shin_R_nx.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J12",
+    "Ống chân phải · sau",
+    "assembly/shin_R_ny.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J13",
+    "Ống chân trái · ngoài",
+    "assembly/shin_L_nx.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J14",
+    "Ống chân trái · trước",
+    "assembly/shin_L_py.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J15",
+    "Ống chân trái · trong",
+    "assembly/shin_L_px.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J16",
+    "Ống chân trái · sau",
+    "assembly/shin_L_ny.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J17",
+    "Bàn chân phải · ngoài",
+    "assembly/foot_R_px.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J18",
+    "Bàn chân phải · trước",
+    "assembly/foot_R_py.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "J19",
+    "Bàn chân phải · trong",
+    "assembly/foot_R_nx.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J20",
+    "Bàn chân phải · sau",
+    "assembly/foot_R_ny.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "J21",
+    "Bàn chân trái · ngoài",
+    "assembly/foot_L_nx.stl",
+    "chốt Ø3 ×6"
+   ],
+   [
+    "J22",
+    "Bàn chân trái · trước",
+    "assembly/foot_L_py.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "J23",
+    "Bàn chân trái · trong",
+    "assembly/foot_L_px.stl",
+    "chốt Ø3 ×5"
+   ],
+   [
+    "J24",
+    "Bàn chân trái · sau",
+    "assembly/foot_L_ny.stl",
+    "chốt Ø3 ×2"
+   ]
+  ]
+ },
+ "M": {
+  "title": "Ngà",
+  "color": "#f2f0e8",
+  "parts": [
+   [
+    "M1",
+    "Ngà phải",
+    "assembly/farm_R_px_blade.stl",
+    "chốt Ø3 ×2"
+   ],
+   [
+    "M2",
+    "Ngà trái",
+    "assembly/farm_L_nx_blade.stl",
+    "chốt Ø3 ×2"
+   ]
+  ]
+ }
+}

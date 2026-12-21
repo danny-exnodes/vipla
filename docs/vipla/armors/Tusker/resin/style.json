@@ -1,0 +1,222 @@
+{
+ "density": 1.15,
+ "names": {
+  "head": "Mũ",
+  "chest": "Ngực",
+  "abdomen": "Bụng",
+  "pelvis": "Hông",
+  "hipyoke": "Khớp hông",
+  "shyoke": "Vai",
+  "uarm": "Vai dưới",
+  "uarm2": "Bắp tay",
+  "farm": "Cẳng tay",
+  "hand": "Bàn tay",
+  "thigh": "Đùi",
+  "shin": "Ống chân",
+  "ankle": "Cổ chân",
+  "foot": "Bàn chân",
+  "neck": "Cổ"
+ },
+ "colors": {
+  "T": [
+   "Trắng bóng",
+   "#f2f2ee"
+  ],
+  "C": [
+   "Đen carbon",
+   "#2b2d31"
+  ],
+  "V": [
+   "Vàng",
+   "#c9a227"
+  ]
+ },
+ "runner_letters": {
+  "T": "G",
+  "C": "K",
+  "V": "L"
+ },
+ "priority": [
+  "chest",
+  "head",
+  "pelvis",
+  "abdomen",
+  "thigh",
+  "hipyoke",
+  "uarm",
+  "uarm2",
+  "shyoke",
+  "neck",
+  "foot",
+  "ankle",
+  "shin",
+  "hand",
+  "farm"
+ ],
+ "links": {
+  "head": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "x",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "chest": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "abdomen": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "y",
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "pelvis": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "hipyoke": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "y",
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "neck": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "y",
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "shyoke": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "uarm": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "uarm2": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "x",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "blade": {
+   "kind": "blade",
+   "link": "farm",
+   "color": "T",
+   "length": 175.0,
+   "width": 15.0,
+   "sweep": 26.0
+  },
+  "farm": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "hand": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "x",
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "thigh": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "shin": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "y",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  },
+  "ankle": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "C",
+   "split": "y",
+   "pin_types": [
+    "M2-pilot-D1.8x5"
+   ],
+   "gap": 0.3,
+   "clamshell": true,
+   "seam_pins": true
+  },
+  "foot": {
+   "outer_mesh": "../sculpt/fit2/outer/{link}.stl",
+   "wall": 1.4,
+   "color": "T",
+   "split": "x",
+   "seam_pins": true,
+   "gap": 0.3,
+   "clamshell": true
+  }
+ },
+ "pins": {
+  "gap": 0.2,
+  "depth": 3.0,
+  "skin": 0.6
+ },
+ "mass_budget": "advisory"
+}

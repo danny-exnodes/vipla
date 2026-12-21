@@ -1,0 +1,118 @@
+{
+ "total_g": 1241.776602292061,
+ "frame_g": 510.28479528427124,
+ "servo_check": [
+  {
+   "joint": "hip_roll_R",
+   "servo": "STS3032",
+   "tau": 0.826,
+   "pose": "dang_chan",
+   "sf_rated": 1.82,
+   "sf_stall": 5.45
+  },
+  {
+   "joint": "hip_pitch_R",
+   "servo": "STS3032",
+   "tau": 1.063,
+   "pose": "da_chan_truoc",
+   "sf_rated": 1.41,
+   "sf_stall": 4.23
+  },
+  {
+   "joint": "knee_R",
+   "servo": "STS3032",
+   "tau": 0.44,
+   "pose": "nhac_goi",
+   "sf_rated": 3.41,
+   "sf_stall": 10.23
+  },
+  {
+   "joint": "ankle_pitch_R",
+   "servo": "SCS0009",
+   "tau": 0.018,
+   "pose": "dung_yen",
+   "sf_rated": 42.11,
+   "sf_stall": 129.13
+  },
+  {
+   "joint": "ankle_roll_R",
+   "servo": "SCS0009",
+   "tau": 0.015,
+   "pose": "dang_chan",
+   "sf_rated": 49.07,
+   "sf_stall": 150.47
+  },
+  {
+   "joint": "sh_pitch_R",
+   "servo": "STS3032",
+   "tau": 1.034,
+   "pose": "tay_ngang_truoc",
+   "sf_rated": 1.45,
+   "sf_stall": 4.35
+  },
+  {
+   "joint": "sh_roll_R",
+   "servo": "STS3032",
+   "tau": 1.034,
+   "pose": "tay_dang_ngang",
+   "sf_rated": 1.45,
+   "sf_stall": 4.35
+  },
+  {
+   "joint": "ua_yaw_R",
+   "servo": "SCS0009",
+   "tau": 0.277,
+   "pose": "tay_gio_cao_vay",
+   "sf_rated": 2.71,
+   "sf_stall": 8.31
+  },
+  {
+   "joint": "elbow_R",
+   "servo": "SCS0009",
+   "tau": 0.277,
+   "pose": "tay_ngang_truoc",
+   "sf_rated": 2.71,
+   "sf_stall": 8.31
+  },
+  {
+   "joint": "wrist_R",
+   "servo": "SCS0009",
+   "tau": 0.003,
+   "pose": "tay_dang_ngang",
+   "sf_rated": 257.16,
+   "sf_stall": 788.62
+  },
+  {
+   "joint": "waist_yaw",
+   "servo": "STS3032",
+   "tau": 0.0,
+   "pose": "",
+   "sf_rated": 1500.0,
+   "sf_stall": 4500.0
+  },
+  {
+   "joint": "crunch",
+   "servo": "STS3032",
+   "tau": 1.621,
+   "pose": "cui_tay_truoc",
+   "sf_rated": 0.93,
+   "sf_stall": 2.78
+  },
+  {
+   "joint": "neck_yaw",
+   "servo": "SCS0009",
+   "tau": 0.001,
+   "pose": "nga_sau",
+   "sf_rated": 750.0,
+   "sf_stall": 2300.0
+  },
+  {
+   "joint": "neck_pitch",
+   "servo": "SCS0009",
+   "tau": 0.012,
+   "pose": "nghieng_dau",
+   "sf_rated": 61.15,
+   "sf_stall": 187.54
+  }
+ ]
+}

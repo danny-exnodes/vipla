@@ -1,0 +1,648 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "pixal3d-mv",
+  "model": "comfy:pixal3d-mv",
+  "workflow_file_sha256": "5bba5ff387a72c502718c013f24666e5e82455f1a6fbc70c49b9bed56c2b7182",
+  "graph_sha256": "b45b660bc88f986841540d8567faeacd3e4ce1824df7f4b14fbe75a975e8b6a0",
+  "prompt_id": "670042cd-b8d4-4472-aa3d-25ce6fc09492",
+  "req": "cfdfac5de8bc4ea288dfce8726f37bc1",
+  "seed": 7,
+  "steps": 20,
+  "cfg": 7.5,
+  "voxel_res": 1536,
+  "faces": 200000,
+  "texture_size": 2048,
+  "fov": {
+    "source": "given",
+    "deg": 20.0
+  },
+  "input": {
+    "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_front_vl_s12.png",
+    "sha256": "4d887bbda41cf54c365919404577a1f9d698825cad353eced6653de896e25b21",
+    "size": [
+      1104,
+      1472
+    ],
+    "background": {
+      "ok": true,
+      "white_share": 0.9996,
+      "border_px": 22,
+      "foreground": 0.2356,
+      "size": [
+        1104,
+        1472
+      ],
+      "empty": false
+    },
+    "views": {
+      "front": {
+        "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_front_vl_s12.png",
+        "sha256": "4d887bbda41cf54c365919404577a1f9d698825cad353eced6653de896e25b21",
+        "uploaded": "film-lab_cfdfac5de8bc_front.png",
+        "uploaded_sha256": "aca23296579ae1d656e02b6a4dba75da267797a23b0b9dfeb8b5b2e89a15a871",
+        "background": {
+          "ok": true,
+          "white_share": 0.9996,
+          "border_px": 22,
+          "foreground": 0.2356,
+          "size": [
+            1104,
+            1472
+          ],
+          "empty": false
+        },
+        "bbox": [
+          242,
+          30,
+          862,
+          1451
+        ],
+        "side": 1564,
+        "opaque_share": 0.1565,
+        "mask": "white"
+      },
+      "left": {
+        "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_left_s12.png",
+        "sha256": "68a83b45480bfabf2c6058900b4cd63263bf1cd1c417e524808e3e409e2f2d73",
+        "uploaded": "film-lab_cfdfac5de8bc_left.png",
+        "uploaded_sha256": "0bf0bf4c125970bebae6241912525853ff28d5a74c780853b44e3dbf0bf0e6eb",
+        "background": {
+          "ok": true,
+          "white_share": 1.0,
+          "border_px": 22,
+          "foreground": 0.1407,
+          "size": [
+            1104,
+            1472
+          ],
+          "empty": false
+        },
+        "bbox": [
+          366,
+          110,
+          746,
+          1383
+        ],
+        "side": 1564,
+        "opaque_share": 0.0934,
+        "mask": "white"
+      },
+      "back": {
+        "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_back_s13.png",
+        "sha256": "d41711cb287d6c3116791011001a1c583ca762cf190dd4f7d6f512698e4319a3",
+        "uploaded": "film-lab_cfdfac5de8bc_back.png",
+        "uploaded_sha256": "320cc80d4cade59af892b32d5db80ca36af9c1777a8a83fa3f44a6339ed01d51",
+        "background": {
+          "ok": true,
+          "white_share": 1.0,
+          "border_px": 22,
+          "foreground": 0.2247,
+          "size": [
+            1104,
+            1472
+          ],
+          "empty": false
+        },
+        "bbox": [
+          286,
+          96,
+          818,
+          1378
+        ],
+        "side": 1564,
+        "opaque_share": 0.1493,
+        "mask": "white"
+      },
+      "right": {
+        "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_right_s12.png",
+        "sha256": "07fd94689ae55c79d9ab61fee6f5e4596eb8d920b761d090791855b760ca2a9d",
+        "uploaded": "film-lab_cfdfac5de8bc_right.png",
+        "uploaded_sha256": "e70ae95a8e971c311035d4e4074abf1b69cfdbd2637cda8d1c90c23c2dcf5093",
+        "background": {
+          "ok": true,
+          "white_share": 1.0,
+          "border_px": 22,
+          "foreground": 0.1391,
+          "size": [
+            1104,
+            1472
+          ],
+          "empty": false
+        },
+        "bbox": [
+          342,
+          93,
+          719,
+          1381
+        ],
+        "side": 1564,
+        "opaque_share": 0.0924,
+        "mask": "white"
+      }
+    }
+  },
+  "plate": {
+    "status": "WARN",
+    "reasons": [
+      "clipped (5.2% of the pixels black or white): hard sun, rays or deep shadow"
+    ],
+    "metrics": {
+      "haze": 0.0,
+      "contrast": 0.3018,
+      "sharpness": 0.017251,
+      "brightness": 0.5834,
+      "clipped": 0.0517,
+      "size": [
+        768,
+        1024
+      ],
+      "subject_share": 0.2376
+    },
+    "scope": "subject",
+    "line": "clean plate WARN (subject on white, measured on the subject only): D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_front_vl_s12.png: clipped (5.2% of the pixels black or white): hard sun, rays or deep shadow (the subject must be clear, evenly lit, high contrast)"
+  },
+  "mesh": {
+    "verts": 234010,
+    "tris": 190243
+  },
+  "textures": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": false,
+    "occlusion": false,
+    "images": 2
+  },
+  "bytes": 15550212,
+  "licence": "Pixal3D (TencentARC): MIT (code and weights); DINOv3 ViT-L/16: Meta DINOv3 licence; NAF upsampler (valeoai): Apache-2.0",
+  "models": [
+    {
+      "file": "dino_v3_L_naf_fp32.safetensors",
+      "folder": "clip_vision",
+      "size": 1215214176,
+      "sha256": "4ad2ec4e0879a5b5b04cd97325cc37da954a7b6edca5170b86510f17f2b2290f"
+    },
+    {
+      "file": "pixal3d_multiview_int8_convrot.safetensors",
+      "folder": "diffusion_models",
+      "size": 5584555824,
+      "sha256": "6b1eb3328930d921d3b57508d9c46cceec1c174dcedeebc14f176ab67d49f477"
+    },
+    {
+      "file": "trellis_2_shape_vae_bf16.safetensors",
+      "folder": "vae",
+      "size": 1095844024,
+      "sha256": null
+    },
+    {
+      "file": "trellis_2_texture_vae_bf16.safetensors",
+      "folder": "vae",
+      "size": 948461364,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 56.2,
+  "wall_seconds": 56.9,
+  "output": {
+    "filename": "pixal3d-mv_00001_.glb",
+    "subfolder": "film-lab",
+    "type": "output"
+  },
+  "created": "2026-12-19T01:22:26Z",
+  "next": "python tools/blender/blender.py mesh-check D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/mesh_mv_s7.glb --concept D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/sculpt/dress_front_vl_s12.png",
+  "graph": {
+    "1": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_cfdfac5de8bc_front.png"
+      }
+    },
+    "4": {
+      "class_type": "CLIPVisionLoader",
+      "inputs": {
+        "clip_name": "dino_v3_L_naf_fp32.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "Pixal3DMultiViewConditioning",
+      "inputs": {
+        "clip_vision_model": [
+          "4",
+          0
+        ],
+        "fov": 20.0,
+        "front": [
+          "1",
+          0
+        ],
+        "left": [
+          "31",
+          0
+        ],
+        "back": [
+          "32",
+          0
+        ],
+        "right": [
+          "33",
+          0
+        ]
+      }
+    },
+    "6": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "pixal3d_multiview_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "7": {
+      "class_type": "CFGOverride",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "cfg": 1.0,
+        "start_percent": 0.667,
+        "end_percent": 1.0
+      }
+    },
+    "8": {
+      "class_type": "RescaleCFG",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "multiplier": 0.7
+      }
+    },
+    "9": {
+      "class_type": "ModelSamplingSD3",
+      "inputs": {
+        "model": [
+          "8",
+          0
+        ],
+        "shift": 5.0
+      }
+    },
+    "10": {
+      "class_type": "CFGOverride",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "cfg": 1.0,
+        "start_percent": 0.769,
+        "end_percent": 1.0
+      }
+    },
+    "11": {
+      "class_type": "RescaleCFG",
+      "inputs": {
+        "model": [
+          "10",
+          0
+        ],
+        "multiplier": 0.5
+      }
+    },
+    "12": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "trellis_2_shape_vae_bf16.safetensors"
+      }
+    },
+    "13": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "trellis_2_texture_vae_bf16.safetensors"
+      }
+    },
+    "14": {
+      "class_type": "EmptyTrellis2LatentStructure",
+      "inputs": {
+        "batch_size": 1
+      }
+    },
+    "15": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "9",
+          0
+        ],
+        "positive": [
+          "5",
+          0
+        ],
+        "negative": [
+          "5",
+          1
+        ],
+        "latent_image": [
+          "14",
+          0
+        ],
+        "seed": 7,
+        "steps": 12,
+        "cfg": 7.5,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 1.0
+      }
+    },
+    "16": {
+      "class_type": "VaeDecodeStructureTrellis2",
+      "inputs": {
+        "samples": [
+          "15",
+          0
+        ],
+        "vae": [
+          "12",
+          0
+        ],
+        "resolution": "32"
+      }
+    },
+    "17": {
+      "class_type": "Trellis2ShapeStage",
+      "inputs": {
+        "positive": [
+          "5",
+          0
+        ],
+        "negative": [
+          "5",
+          1
+        ],
+        "voxel": [
+          "16",
+          0
+        ]
+      }
+    },
+    "18": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "11",
+          0
+        ],
+        "positive": [
+          "17",
+          0
+        ],
+        "negative": [
+          "17",
+          1
+        ],
+        "latent_image": [
+          "17",
+          2
+        ],
+        "seed": 7,
+        "steps": 20,
+        "cfg": 7.5,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 1.0
+      }
+    },
+    "19": {
+      "class_type": "Trellis2UpsampleStage",
+      "inputs": {
+        "positive": [
+          "17",
+          0
+        ],
+        "negative": [
+          "17",
+          1
+        ],
+        "shape_latent": [
+          "18",
+          0
+        ],
+        "vae": [
+          "12",
+          0
+        ],
+        "target_resolution": 1536
+      }
+    },
+    "20": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "11",
+          0
+        ],
+        "positive": [
+          "19",
+          0
+        ],
+        "negative": [
+          "19",
+          1
+        ],
+        "latent_image": [
+          "19",
+          2
+        ],
+        "seed": 7,
+        "steps": 12,
+        "cfg": 7.5,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "21": {
+      "class_type": "VaeDecodeShapeTrellis",
+      "inputs": {
+        "samples": [
+          "20",
+          0
+        ],
+        "vae": [
+          "12",
+          0
+        ]
+      }
+    },
+    "22": {
+      "class_type": "Trellis2TextureStage",
+      "inputs": {
+        "positive": [
+          "19",
+          0
+        ],
+        "negative": [
+          "19",
+          1
+        ],
+        "shape_latent": [
+          "20",
+          0
+        ]
+      }
+    },
+    "23": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "positive": [
+          "22",
+          0
+        ],
+        "negative": [
+          "22",
+          1
+        ],
+        "latent_image": [
+          "22",
+          2
+        ],
+        "seed": 7,
+        "steps": 12,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "denoise": 1.0
+      }
+    },
+    "24": {
+      "class_type": "VaeDecodeTextureTrellis",
+      "inputs": {
+        "samples": [
+          "23",
+          0
+        ],
+        "vae": [
+          "13",
+          0
+        ],
+        "shape_subdivides": [
+          "21",
+          1
+        ]
+      }
+    },
+    "25": {
+      "class_type": "DecimateMesh",
+      "inputs": {
+        "mesh": [
+          "21",
+          0
+        ],
+        "target_face_count": 200000,
+        "placement_mode": "midpoint"
+      }
+    },
+    "26": {
+      "class_type": "MeshSmoothNormals",
+      "inputs": {
+        "mesh": [
+          "25",
+          0
+        ],
+        "crease_angle": 180.0
+      }
+    },
+    "27": {
+      "class_type": "UnwrapMesh",
+      "inputs": {
+        "mesh": [
+          "26",
+          0
+        ],
+        "segmenter": "pec",
+        "resolution": 2048,
+        "padding": 1,
+        "weld_distance": 0.0002
+      }
+    },
+    "28": {
+      "class_type": "BakeTextureFromVoxel",
+      "inputs": {
+        "mesh": [
+          "27",
+          0
+        ],
+        "voxel_colors": [
+          "24",
+          0
+        ],
+        "texture_size": 2048,
+        "reference_mesh": [
+          "21",
+          0
+        ]
+      }
+    },
+    "29": {
+      "class_type": "ApplyTextureToMesh",
+      "inputs": {
+        "mesh": [
+          "27",
+          0
+        ],
+        "base_color": [
+          "28",
+          0
+        ],
+        "metallic": [
+          "28",
+          1
+        ],
+        "roughness": [
+          "28",
+          2
+        ]
+      }
+    },
+    "30": {
+      "class_type": "SaveGLB",
+      "inputs": {
+        "mesh": [
+          "29",
+          0
+        ],
+        "filename_prefix": "film-lab/pixal3d-mv"
+      }
+    },
+    "31": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_cfdfac5de8bc_left.png"
+      }
+    },
+    "32": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_cfdfac5de8bc_back.png"
+      }
+    },
+    "33": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_cfdfac5de8bc_right.png"
+      }
+    }
+  }
+}

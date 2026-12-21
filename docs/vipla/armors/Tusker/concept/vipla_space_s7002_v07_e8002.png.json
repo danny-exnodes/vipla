@@ -1,0 +1,281 @@
+{
+  "tool": "tools/comfy/comfy.py",
+  "workflow": "qwen-edit",
+  "model": "comfy:qwen-edit",
+  "workflow_file_sha256": "0cd4defe76d2403cc212dc67c761cc8a2e7af847bbd6dc35af6262d35f5b59cc",
+  "graph_sha256": "38743d822b4475f8ab4ea350ce7afd7683af5c5d1c9ca53bb4c9b13083a0f71b",
+  "prompt_id": "f88f65d9-805f-42fc-864d-108e1065db82",
+  "req": "a6920d812f0848d6bd951a7cbd22c616",
+  "seed": 8002,
+  "prompt": "Keep this robot, its pose, proportions, white, gold and carbon colors, lighting and background. Make the armor shells smooth, seamless and glossy like polished aerospace composite, with fewer panel lines and clean flowing surfaces. Add one weapon on each forearm: a long, sleek, gently curved tusk-shaped blade of white ceramic with a gold mount, fixed along the outside of the wrist and extending forward past the hand. Both hands stay empty.",
+  "negative": "gundam, anime mecha, v-shaped head antenna, human face, skin, animal, real ivory, bone, sword held in hand, text, logo, watermark, blurry, extra arms",
+  "width": 1104,
+  "height": 1472,
+  "steps": 40,
+  "cfg": 4.0,
+  "turbo": false,
+  "size": [
+    1104,
+    1472
+  ],
+  "models": [
+    {
+      "file": "qwen_image_edit_2511_fp8mixed.safetensors",
+      "folder": "diffusion_models",
+      "size": 20533762817,
+      "sha256": null
+    },
+    {
+      "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "folder": "text_encoders",
+      "size": 9384670680,
+      "sha256": null
+    },
+    {
+      "file": "qwen_image_vae.safetensors",
+      "folder": "vae",
+      "size": 253806246,
+      "sha256": null
+    }
+  ],
+  "comfyui": {
+    "version": "0.43.1",
+    "pytorch": "2.12.1+cu130",
+    "python": "3.13.12",
+    "device": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+    "offline": true,
+    "url": "http://127.0.0.1:8188"
+  },
+  "gpu_seconds": 194.3,
+  "wall_seconds": 195.8,
+  "output": {
+    "filename": "qwen-edit_00010_.png",
+    "subfolder": "film-lab",
+    "type": "output",
+    "metadata": {
+      "kind": "image",
+      "width": 1104,
+      "height": 1472
+    }
+  },
+  "created": "2026-12-18T09:49:15Z",
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "qwen_image_edit_2511_fp8mixed.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+        "type": "qwen_image",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.1
+      }
+    },
+    "5": {
+      "class_type": "CFGNorm",
+      "inputs": {
+        "model": [
+          "4",
+          0
+        ],
+        "strength": 1.0
+      }
+    },
+    "10": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "film-lab_a6920d812f08_image1.png"
+      }
+    },
+    "20": {
+      "class_type": "ImageScaleToTotalPixels",
+      "inputs": {
+        "image": [
+          "10",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "megapixels": 1.0,
+        "resolution_steps": 16
+      }
+    },
+    "30": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "Keep this robot, its pose, proportions, white, gold and carbon colors, lighting and background. Make the armor shells smooth, seamless and glossy like polished aerospace composite, with fewer panel lines and clean flowing surfaces. Add one weapon on each forearm: a long, sleek, gently curved tusk-shaped blade of white ceramic with a gold mount, fixed along the outside of the wrist and extending forward past the hand. Both hands stay empty.",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "TextEncodeQwenImageEditPlus",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "prompt": "gundam, anime mecha, v-shaped head antenna, human face, skin, animal, real ivory, bone, sword held in hand, text, logo, watermark, blurry, extra arms",
+        "vae": [
+          "3",
+          0
+        ],
+        "image1": [
+          "20",
+          0
+        ]
+      }
+    },
+    "32": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "30",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "33": {
+      "class_type": "FluxKontextMultiReferenceLatentMethod",
+      "inputs": {
+        "conditioning": [
+          "31",
+          0
+        ],
+        "reference_latents_method": "index_timestep_zero"
+      }
+    },
+    "40": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "20",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "41": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "positive": [
+          "32",
+          0
+        ],
+        "negative": [
+          "33",
+          0
+        ],
+        "latent_image": [
+          "40",
+          0
+        ],
+        "seed": 8002,
+        "steps": 40,
+        "cfg": 4.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "42": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "41",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "43": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": [
+          "42",
+          0
+        ],
+        "upscale_method": "lanczos",
+        "width": 1104,
+        "height": 1472,
+        "crop": "disabled"
+      }
+    },
+    "44": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "43",
+          0
+        ],
+        "filename_prefix": "film-lab/qwen-edit"
+      }
+    }
+  },
+  "lightning": null,
+  "denoise": 1.0,
+  "ref_mode": "full",
+  "megapixels": 1.0,
+  "working_size": [
+    880,
+    1184
+  ],
+  "crop": "disabled",
+  "fit": null,
+  "input_size": [
+    1104,
+    1472
+  ],
+  "inputs": {
+    "image1": {
+      "path": "D:/Projects/Danny/en-gunpla/docs/vipla/armors/Tusker/concept/vipla_space_s7002_v07.png",
+      "sha256": "7ce9de9a8078b5ce0d4f7c184b819a47268201f2e75dd7fea03161a032641f1a",
+      "size": [
+        1104,
+        1472
+      ],
+      "uploaded": "film-lab_a6920d812f08_image1.png"
+    }
+  },
+  "loras": []
+}

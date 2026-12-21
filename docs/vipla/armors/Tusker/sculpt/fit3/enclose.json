@@ -1,0 +1,231 @@
+{
+ "margin_mm": 2.0,
+ "quantile": 0.95,
+ "links": {
+  "abdomen": {
+   "inside_before_pct": 87.4,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "ankle_L": {
+   "inside_before_pct": 67.6,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "ankle_R": {
+   "inside_before_pct": 67.5,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "chest": {
+   "inside_before_pct": 80.4,
+   "shift_mm": [
+    10.0,
+    -8.0
+   ],
+   "radial_scale": 1.397,
+   "feasible": true
+  },
+  "farm_L": {
+   "inside_before_pct": 69.5,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "farm_R": {
+   "inside_before_pct": 67.9,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "foot_L": {
+   "inside_before_pct": 34.6,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "foot_R": {
+   "inside_before_pct": 36.7,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "hand_L": {
+   "inside_before_pct": 31.8,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "hand_R": {
+   "inside_before_pct": 30.6,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "head": {
+   "inside_before_pct": 93.6,
+   "shift_mm": [
+    4.0,
+    -2.0
+   ],
+   "radial_scale": 1.104,
+   "feasible": true
+  },
+  "hipyoke_L": {
+   "inside_before_pct": 94.0,
+   "shift_mm": [
+    -2.0,
+    0.0
+   ],
+   "radial_scale": 1.033,
+   "feasible": true
+  },
+  "hipyoke_R": {
+   "inside_before_pct": 94.8,
+   "shift_mm": [
+    -2.0,
+    0.0
+   ],
+   "radial_scale": 1.037,
+   "feasible": true
+  },
+  "neck": {
+   "inside_before_pct": 88.7,
+   "shift_mm": [
+    2.0,
+    2.0
+   ],
+   "radial_scale": 1.08,
+   "feasible": true
+  },
+  "pelvis": {
+   "inside_before_pct": 46.3,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "shin_L": {
+   "inside_before_pct": 75.1,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "shin_R": {
+   "inside_before_pct": 74.2,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "shyoke_L": {
+   "inside_before_pct": 29.5,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "shyoke_R": {
+   "inside_before_pct": 30.9,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "thigh_L": {
+   "inside_before_pct": 86.4,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "thigh_R": {
+   "inside_before_pct": 87.0,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "uarm2_L": {
+   "inside_before_pct": 22.7,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "uarm2_R": {
+   "inside_before_pct": 23.1,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "uarm_L": {
+   "inside_before_pct": 57.2,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  },
+  "uarm_R": {
+   "inside_before_pct": 57.3,
+   "shift_mm": [
+    0.0,
+    0.0
+   ],
+   "radial_scale": 1.8,
+   "feasible": false
+  }
+ }
+}

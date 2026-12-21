@@ -1,0 +1,188 @@
+{
+ "G1": {
+  "title": "Giáp Tusker · trắng bóng (1/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G1",
+    "Mũ · trái",
+    "assembly/head_nx.stl",
+    "chốt ×1"
+   ],
+   [
+    "G2",
+    "Mũ · phải",
+    "assembly/head_px.stl",
+    "chốt ×1"
+   ]
+  ]
+ },
+ "G2": {
+  "title": "Giáp Tusker · trắng bóng (2/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G3",
+    "Ngực · sau",
+    "assembly/chest_ny.stl",
+    "chốt ×0"
+   ]
+  ]
+ },
+ "G3": {
+  "title": "Giáp Tusker · trắng bóng (3/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G4",
+    "Ngực · trước",
+    "assembly/chest_py.stl",
+    "chốt ×4"
+   ]
+  ]
+ },
+ "G4": {
+  "title": "Giáp Tusker · trắng bóng (4/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G5",
+    "Hông · trước",
+    "assembly/pelvis_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G6",
+    "Cẳng tay phải · sau",
+    "assembly/farm_R_ny.stl",
+    "chốt ×4"
+   ],
+   [
+    "G7",
+    "Ngà",
+    "assembly/farm_R_px_Ngà.stl",
+    "chốt ×2"
+   ],
+   [
+    "G8",
+    "Cẳng tay phải · trước",
+    "assembly/farm_R_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G9",
+    "Ngà",
+    "assembly/farm_L_nx_Ngà.stl",
+    "chốt ×2"
+   ]
+  ]
+ },
+ "G5": {
+  "title": "Giáp Tusker · trắng bóng (5/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G10",
+    "Cẳng tay trái · sau",
+    "assembly/farm_L_ny.stl",
+    "chốt ×4"
+   ],
+   [
+    "G11",
+    "Cẳng tay trái · trước",
+    "assembly/farm_L_py.stl",
+    "chốt ×4"
+   ],
+   [
+    "G12",
+    "Bàn tay phải · ngoài",
+    "assembly/hand_R_px.stl",
+    "chốt ×2"
+   ],
+   [
+    "G13",
+    "Bàn tay trái · ngoài",
+    "assembly/hand_L_nx.stl",
+    "chốt ×2"
+   ],
+   [
+    "G14",
+    "Đùi phải · trước",
+    "assembly/thigh_R_py.stl",
+    "chốt ×6"
+   ]
+  ]
+ },
+ "G6": {
+  "title": "Giáp Tusker · trắng bóng (6/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G15",
+    "Đùi trái · trước",
+    "assembly/thigh_L_py.stl",
+    "chốt ×6"
+   ],
+   [
+    "G16",
+    "Ống chân phải · trước",
+    "assembly/shin_R_py.stl",
+    "chốt ×5"
+   ]
+  ]
+ },
+ "G7": {
+  "title": "Giáp Tusker · trắng bóng (7/7)",
+  "color": "#f2f2ee",
+  "parts": [
+   [
+    "G17",
+    "Ống chân trái · trước",
+    "assembly/shin_L_py.stl",
+    "chốt ×5"
+   ],
+   [
+    "G18",
+    "Bàn chân phải · ngoài",
+    "assembly/foot_R_px.stl",
+    "chốt ×5"
+   ],
+   [
+    "G19",
+    "Bàn chân trái · ngoài",
+    "assembly/foot_L_nx.stl",
+    "chốt ×5"
+   ]
+  ]
+ },
+ "K": {
+  "title": "Giáp Tusker · đen carbon",
+  "color": "#2b2d31",
+  "parts": [
+   [
+    "K1",
+    "Bắp tay phải · ngoài",
+    "assembly/uarm2_R_px.stl",
+    "chốt ×2"
+   ],
+   [
+    "K2",
+    "Bắp tay trái · ngoài",
+    "assembly/uarm2_L_nx.stl",
+    "chốt ×2"
+   ]
+  ]
+ },
+ "L": {
+  "title": "Giáp Tusker · vàng",
+  "color": "#c9a227",
+  "parts": [
+   [
+    "L1",
+    "Hông · trước · Đai",
+    "assembly/pelvis_py_Đai.stl",
+    "chốt ×1"
+   ]
+  ]
+ }
+}

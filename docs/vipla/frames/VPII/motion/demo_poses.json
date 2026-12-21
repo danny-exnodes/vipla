@@ -1,0 +1,509 @@
+{
+ "demo_000": {
+  "sh_pitch_R": 15.0,
+  "sh_pitch_L": -15.0
+ },
+ "demo_001": {
+  "sh_pitch_R": 30.0,
+  "sh_pitch_L": -30.0
+ },
+ "demo_002": {
+  "sh_pitch_R": 45.0,
+  "sh_pitch_L": -45.0
+ },
+ "demo_003": {
+  "sh_pitch_R": 60.0,
+  "sh_pitch_L": -60.0
+ },
+ "demo_004": {
+  "sh_pitch_R": 75.0,
+  "sh_pitch_L": -75.0
+ },
+ "demo_005": {
+  "sh_pitch_R": 90.0,
+  "sh_pitch_L": -90.0
+ },
+ "demo_006": {
+  "sh_pitch_R": 90,
+  "sh_pitch_L": -90
+ },
+ "demo_007": {
+  "sh_pitch_R": 90,
+  "sh_pitch_L": -90
+ },
+ "demo_008": {
+  "sh_pitch_R": 90,
+  "sh_pitch_L": -90
+ },
+ "demo_009": {
+  "sh_pitch_R": 67.5,
+  "sh_pitch_L": -67.5
+ },
+ "demo_010": {
+  "sh_pitch_R": 45.0,
+  "sh_pitch_L": -45.0
+ },
+ "demo_011": {
+  "sh_pitch_R": 22.5,
+  "sh_pitch_L": -22.5
+ },
+ "demo_012": {
+  "sh_pitch_R": 0.0,
+  "sh_pitch_L": 0.0
+ },
+ "demo_013": {
+  "sh_roll_R": -15.0,
+  "sh_roll_L": 15.0
+ },
+ "demo_014": {
+  "sh_roll_R": -30.0,
+  "sh_roll_L": 30.0
+ },
+ "demo_015": {
+  "sh_roll_R": -45.0,
+  "sh_roll_L": 45.0
+ },
+ "demo_016": {
+  "sh_roll_R": -60.0,
+  "sh_roll_L": 60.0
+ },
+ "demo_017": {
+  "sh_roll_R": -75.0,
+  "sh_roll_L": 75.0
+ },
+ "demo_018": {
+  "sh_roll_R": -90.0,
+  "sh_roll_L": 90.0
+ },
+ "demo_019": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90
+ },
+ "demo_020": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90
+ },
+ "demo_021": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90
+ },
+ "demo_022": {
+  "sh_roll_R": -67.5,
+  "sh_roll_L": 67.5
+ },
+ "demo_023": {
+  "sh_roll_R": -45.0,
+  "sh_roll_L": 45.0
+ },
+ "demo_024": {
+  "sh_roll_R": -22.5,
+  "sh_roll_L": 22.5
+ },
+ "demo_025": {
+  "sh_roll_R": 0.0,
+  "sh_roll_L": 0.0
+ },
+ "demo_026": {
+  "sh_roll_R": -15.0,
+  "elbow_R": -15.0,
+  "sh_roll_L": 15.0
+ },
+ "demo_027": {
+  "sh_roll_R": -30.0,
+  "elbow_R": -30.0,
+  "sh_roll_L": 30.0
+ },
+ "demo_028": {
+  "sh_roll_R": -45.0,
+  "elbow_R": -45.0,
+  "sh_roll_L": 45.0
+ },
+ "demo_029": {
+  "sh_roll_R": -60.0,
+  "elbow_R": -60.0,
+  "sh_roll_L": 60.0
+ },
+ "demo_030": {
+  "sh_roll_R": -75.0,
+  "elbow_R": -75.0,
+  "sh_roll_L": 75.0
+ },
+ "demo_031": {
+  "sh_roll_R": -90.0,
+  "elbow_R": -90.0,
+  "sh_roll_L": 90.0
+ },
+ "demo_032": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90,
+  "elbow_R": -90
+ },
+ "demo_033": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90,
+  "elbow_R": -90
+ },
+ "demo_034": {
+  "sh_roll_R": -90,
+  "sh_roll_L": 90,
+  "elbow_R": -90
+ },
+ "demo_035": {
+  "sh_roll_R": -67.5,
+  "elbow_R": -67.5,
+  "sh_roll_L": 67.5
+ },
+ "demo_036": {
+  "sh_roll_R": -45.0,
+  "elbow_R": -45.0,
+  "sh_roll_L": 45.0
+ },
+ "demo_037": {
+  "sh_roll_R": -22.5,
+  "elbow_R": -22.5,
+  "sh_roll_L": 22.5
+ },
+ "demo_038": {
+  "sh_roll_R": 0.0,
+  "elbow_R": 0.0,
+  "sh_roll_L": 0.0
+ },
+ "demo_039": {
+  "crunch": -4.17,
+  "sh_pitch_R": 10.0,
+  "sh_pitch_L": -10.0
+ },
+ "demo_040": {
+  "crunch": -8.33,
+  "sh_pitch_R": 20.0,
+  "sh_pitch_L": -20.0
+ },
+ "demo_041": {
+  "crunch": -12.5,
+  "sh_pitch_R": 30.0,
+  "sh_pitch_L": -30.0
+ },
+ "demo_042": {
+  "crunch": -16.67,
+  "sh_pitch_R": 40.0,
+  "sh_pitch_L": -40.0
+ },
+ "demo_043": {
+  "crunch": -20.83,
+  "sh_pitch_R": 50.0,
+  "sh_pitch_L": -50.0
+ },
+ "demo_044": {
+  "crunch": -25.0,
+  "sh_pitch_R": 60.0,
+  "sh_pitch_L": -60.0
+ },
+ "demo_045": {
+  "crunch": -25,
+  "sh_pitch_R": 60,
+  "sh_pitch_L": -60
+ },
+ "demo_046": {
+  "crunch": -25,
+  "sh_pitch_R": 60,
+  "sh_pitch_L": -60
+ },
+ "demo_047": {
+  "crunch": -25,
+  "sh_pitch_R": 60,
+  "sh_pitch_L": -60
+ },
+ "demo_048": {
+  "crunch": -18.75,
+  "sh_pitch_R": 45.0,
+  "sh_pitch_L": -45.0
+ },
+ "demo_049": {
+  "crunch": -12.5,
+  "sh_pitch_R": 30.0,
+  "sh_pitch_L": -30.0
+ },
+ "demo_050": {
+  "crunch": -6.25,
+  "sh_pitch_R": 15.0,
+  "sh_pitch_L": -15.0
+ },
+ "demo_051": {
+  "crunch": 0.0,
+  "sh_pitch_R": 0.0,
+  "sh_pitch_L": 0.0
+ },
+ "demo_052": {
+  "crunch": 5.0
+ },
+ "demo_053": {
+  "crunch": 10.0
+ },
+ "demo_054": {
+  "crunch": 15.0
+ },
+ "demo_055": {
+  "crunch": 20.0
+ },
+ "demo_056": {
+  "crunch": 25.0
+ },
+ "demo_057": {
+  "crunch": 30.0
+ },
+ "demo_058": {
+  "crunch": 30
+ },
+ "demo_059": {
+  "crunch": 30
+ },
+ "demo_060": {
+  "crunch": 30
+ },
+ "demo_061": {
+  "crunch": 22.5
+ },
+ "demo_062": {
+  "crunch": 15.0
+ },
+ "demo_063": {
+  "crunch": 7.5
+ },
+ "demo_064": {
+  "crunch": 0.0
+ },
+ "demo_065": {
+  "hip_pitch_R": 10.0,
+  "knee_R": -10.0
+ },
+ "demo_066": {
+  "hip_pitch_R": 20.0,
+  "knee_R": -20.0
+ },
+ "demo_067": {
+  "hip_pitch_R": 30.0,
+  "knee_R": -30.0
+ },
+ "demo_068": {
+  "hip_pitch_R": 40.0,
+  "knee_R": -40.0
+ },
+ "demo_069": {
+  "hip_pitch_R": 50.0,
+  "knee_R": -50.0
+ },
+ "demo_070": {
+  "hip_pitch_R": 60.0,
+  "knee_R": -60.0
+ },
+ "demo_071": {
+  "hip_pitch_R": 60,
+  "knee_R": -60
+ },
+ "demo_072": {
+  "hip_pitch_R": 60,
+  "knee_R": -60
+ },
+ "demo_073": {
+  "hip_pitch_R": 60,
+  "knee_R": -60
+ },
+ "demo_074": {
+  "hip_pitch_R": 45.0,
+  "knee_R": -45.0
+ },
+ "demo_075": {
+  "hip_pitch_R": 30.0,
+  "knee_R": -30.0
+ },
+ "demo_076": {
+  "hip_pitch_R": 15.0,
+  "knee_R": -15.0
+ },
+ "demo_077": {
+  "hip_pitch_R": 0.0,
+  "knee_R": 0.0
+ },
+ "demo_078": {
+  "hip_pitch_R": 7.5,
+  "ankle_pitch_R": 7.5,
+  "knee_R": -15.0
+ },
+ "demo_079": {
+  "hip_pitch_R": 15.0,
+  "ankle_pitch_R": 15.0,
+  "knee_R": -30.0
+ },
+ "demo_080": {
+  "hip_pitch_R": 22.5,
+  "ankle_pitch_R": 22.5,
+  "knee_R": -45.0
+ },
+ "demo_081": {
+  "hip_pitch_R": 30.0,
+  "ankle_pitch_R": 30.0,
+  "knee_R": -60.0
+ },
+ "demo_082": {
+  "hip_pitch_R": 37.5,
+  "ankle_pitch_R": 37.5,
+  "knee_R": -75.0
+ },
+ "demo_083": {
+  "hip_pitch_R": 45.0,
+  "ankle_pitch_R": 45.0,
+  "knee_R": -90.0
+ },
+ "demo_084": {
+  "hip_pitch_R": 45,
+  "knee_R": -90,
+  "ankle_pitch_R": 45
+ },
+ "demo_085": {
+  "hip_pitch_R": 45,
+  "knee_R": -90,
+  "ankle_pitch_R": 45
+ },
+ "demo_086": {
+  "hip_pitch_R": 45,
+  "knee_R": -90,
+  "ankle_pitch_R": 45
+ },
+ "demo_087": {
+  "hip_pitch_R": 33.75,
+  "ankle_pitch_R": 33.75,
+  "knee_R": -67.5
+ },
+ "demo_088": {
+  "hip_pitch_R": 22.5,
+  "ankle_pitch_R": 22.5,
+  "knee_R": -45.0
+ },
+ "demo_089": {
+  "hip_pitch_R": 11.25,
+  "ankle_pitch_R": 11.25,
+  "knee_R": -22.5
+ },
+ "demo_090": {
+  "hip_pitch_R": 0.0,
+  "ankle_pitch_R": 0.0,
+  "knee_R": 0.0
+ },
+ "demo_091": {
+  "sh_roll_R": -4.17,
+  "hip_roll_L": -3.33,
+  "sh_roll_L": 4.17,
+  "hip_roll_R": 3.33
+ },
+ "demo_092": {
+  "sh_roll_R": -8.33,
+  "hip_roll_L": -6.67,
+  "sh_roll_L": 8.33,
+  "hip_roll_R": 6.67
+ },
+ "demo_093": {
+  "sh_roll_R": -12.5,
+  "hip_roll_L": -10.0,
+  "sh_roll_L": 12.5,
+  "hip_roll_R": 10.0
+ },
+ "demo_094": {
+  "sh_roll_R": -16.67,
+  "hip_roll_L": -13.33,
+  "sh_roll_L": 16.67,
+  "hip_roll_R": 13.33
+ },
+ "demo_095": {
+  "sh_roll_R": -20.83,
+  "hip_roll_L": -16.67,
+  "sh_roll_L": 20.83,
+  "hip_roll_R": 16.67
+ },
+ "demo_096": {
+  "sh_roll_R": -25.0,
+  "hip_roll_L": -20.0,
+  "sh_roll_L": 25.0,
+  "hip_roll_R": 20.0
+ },
+ "demo_097": {
+  "hip_roll_R": 20,
+  "hip_roll_L": -20,
+  "sh_roll_R": -25,
+  "sh_roll_L": 25
+ },
+ "demo_098": {
+  "hip_roll_R": 20,
+  "hip_roll_L": -20,
+  "sh_roll_R": -25,
+  "sh_roll_L": 25
+ },
+ "demo_099": {
+  "hip_roll_R": 20,
+  "hip_roll_L": -20,
+  "sh_roll_R": -25,
+  "sh_roll_L": 25
+ },
+ "demo_100": {
+  "sh_roll_R": -18.75,
+  "hip_roll_L": -15.0,
+  "sh_roll_L": 18.75,
+  "hip_roll_R": 15.0
+ },
+ "demo_101": {
+  "sh_roll_R": -12.5,
+  "hip_roll_L": -10.0,
+  "sh_roll_L": 12.5,
+  "hip_roll_R": 10.0
+ },
+ "demo_102": {
+  "sh_roll_R": -6.25,
+  "hip_roll_L": -5.0,
+  "sh_roll_L": 6.25,
+  "hip_roll_R": 5.0
+ },
+ "demo_103": {
+  "sh_roll_R": 0.0,
+  "hip_roll_L": 0.0,
+  "sh_roll_L": 0.0,
+  "hip_roll_R": 0.0
+ },
+ "demo_104": {
+  "neck_pitch": -5.0
+ },
+ "demo_105": {
+  "neck_pitch": -10.0
+ },
+ "demo_106": {
+  "neck_pitch": -15.0
+ },
+ "demo_107": {
+  "neck_pitch": -20.0
+ },
+ "demo_108": {
+  "neck_pitch": -25.0
+ },
+ "demo_109": {
+  "neck_pitch": -30.0
+ },
+ "demo_110": {
+  "neck_pitch": -30
+ },
+ "demo_111": {
+  "neck_pitch": -30
+ },
+ "demo_112": {
+  "neck_pitch": -30
+ },
+ "demo_113": {
+  "neck_pitch": -22.5
+ },
+ "demo_114": {
+  "neck_pitch": -15.0
+ },
+ "demo_115": {
+  "neck_pitch": -7.5
+ },
+ "demo_116": {
+  "neck_pitch": 0.0
+ }
+}

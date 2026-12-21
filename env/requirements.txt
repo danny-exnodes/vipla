@@ -1,0 +1,14 @@
+# Runner kit + kin_check (docs/vipla/tools/runner-kit, docs/vipla/frames/VPI/kin_check.py)
+numpy
+trimesh
+manifold3d
+shapely>=2
+matplotlib
+# cairocffi cần libcairo-2.dll cài ngoài dự án; dùng pycairo (wheel có sẵn cairo) qua env/shims/cairocffi.py
+pycairo
+rtree
+scipy
+networkx
+scikit-image
+fast-simplification
+rembg[cpu]

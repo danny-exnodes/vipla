@@ -1,0 +1,559 @@
+{
+ "units": "mm, deg",
+ "frame": "Z up, robot faces +Y, +X = robot's right; rest pose = all joints 0",
+ "root": "pelvis (fixed to stand)",
+ "joints": [
+  {
+   "id": 1,
+   "name": "hip_roll_R",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "pelvis",
+   "child": "hipyoke_R",
+   "pivot": [
+    34.0,
+    -13.6,
+    262.0
+   ],
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -5,
+    30
+   ]
+  },
+  {
+   "id": 2,
+   "name": "hip_pitch_R",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "hipyoke_R",
+   "child": "thigh_R",
+   "pivot": [
+    47.1,
+    0.0,
+    238.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -15,
+    70
+   ]
+  },
+  {
+   "id": 3,
+   "name": "knee_R",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "thigh_R",
+   "child": "shin_R",
+   "pivot": [
+    47.1,
+    0.0,
+    138.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -110,
+    110
+   ]
+  },
+  {
+   "id": 4,
+   "name": "ankle_pitch_R",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "shin_R",
+   "child": "ankle_R",
+   "pivot": [
+    45.475,
+    0.0,
+    46.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -105,
+    100
+   ]
+  },
+  {
+   "id": 5,
+   "name": "ankle_roll_R",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "ankle_R",
+   "child": "foot_R",
+   "pivot": [
+    34.0,
+    11.475,
+    22.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -15,
+    60
+   ]
+  },
+  {
+   "id": 6,
+   "name": "hip_roll_L",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "pelvis",
+   "child": "hipyoke_L",
+   "pivot": [
+    -34.0,
+    -13.6,
+    262.0
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    -0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -30,
+    5
+   ]
+  },
+  {
+   "id": 7,
+   "name": "hip_pitch_L",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "hipyoke_L",
+   "child": "thigh_L",
+   "pivot": [
+    -47.1,
+    0.0,
+    238.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -70,
+    15
+   ]
+  },
+  {
+   "id": 8,
+   "name": "knee_L",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "thigh_L",
+   "child": "shin_L",
+   "pivot": [
+    -47.1,
+    0.0,
+    138.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -110,
+    110
+   ]
+  },
+  {
+   "id": 9,
+   "name": "ankle_pitch_L",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "shin_L",
+   "child": "ankle_L",
+   "pivot": [
+    -45.475,
+    0.0,
+    46.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -100,
+    105
+   ]
+  },
+  {
+   "id": 10,
+   "name": "ankle_roll_L",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "ankle_L",
+   "child": "foot_L",
+   "pivot": [
+    -34.0,
+    11.475,
+    22.0
+   ],
+   "axis": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -60,
+    15
+   ]
+  },
+  {
+   "id": 11,
+   "name": "waist_yaw",
+   "servo": "STS3032",
+   "kind": "B",
+   "parent": "pelvis",
+   "child": "abdomen",
+   "pivot": [
+    0.0,
+    0.0,
+    288.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -70,
+    70
+   ]
+  },
+  {
+   "id": 12,
+   "name": "crunch",
+   "servo": "STS3032",
+   "kind": "G",
+   "parent": "abdomen",
+   "child": "chest",
+   "pivot": [
+    0.0,
+    0.0,
+    322.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 2.0,
+   "range_deg": [
+    -95,
+    50
+   ]
+  },
+  {
+   "id": 13,
+   "name": "neck_yaw",
+   "servo": "SCS0009",
+   "kind": "D",
+   "parent": "chest",
+   "child": "neck",
+   "pivot": [
+    0.0,
+    0.0,
+    404.0
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 14,
+   "name": "neck_pitch",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "neck",
+   "child": "head",
+   "pivot": [
+    11.475,
+    0.0,
+    420.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -80,
+    20
+   ]
+  },
+  {
+   "id": 15,
+   "name": "sh_pitch_R",
+   "servo": "STS3032",
+   "kind": "B",
+   "parent": "chest",
+   "child": "shyoke_R",
+   "pivot": [
+    38.2,
+    0.0,
+    388.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 16,
+   "name": "sh_roll_R",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "shyoke_R",
+   "child": "uarm_R",
+   "pivot": [
+    70.0,
+    13.1,
+    388.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    0
+   ]
+  },
+  {
+   "id": 17,
+   "name": "ua_yaw_R",
+   "servo": "SCS0009",
+   "kind": "B",
+   "parent": "uarm_R",
+   "child": "uarm2_R",
+   "pivot": [
+    70.0,
+    0.0,
+    347.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 18,
+   "name": "elbow_R",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "uarm2_R",
+   "child": "farm_R",
+   "pivot": [
+    81.475,
+    0.0,
+    300.0
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -110,
+    110
+   ]
+  },
+  {
+   "id": 19,
+   "name": "wrist_R",
+   "servo": "SCS0009",
+   "kind": "D",
+   "parent": "farm_R",
+   "child": "hand_R",
+   "pivot": [
+    70.0,
+    0.0,
+    230.0
+   ],
+   "axis": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 20,
+   "name": "sh_pitch_L",
+   "servo": "STS3032",
+   "kind": "B",
+   "parent": "chest",
+   "child": "shyoke_L",
+   "pivot": [
+    -38.2,
+    0.0,
+    388.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 21,
+   "name": "sh_roll_L",
+   "servo": "STS3032",
+   "kind": "U",
+   "parent": "shyoke_L",
+   "child": "uarm_L",
+   "pivot": [
+    -70.0,
+    13.1,
+    388.0
+   ],
+   "axis": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    0,
+    180
+   ]
+  },
+  {
+   "id": 22,
+   "name": "ua_yaw_L",
+   "servo": "SCS0009",
+   "kind": "B",
+   "parent": "uarm_L",
+   "child": "uarm2_L",
+   "pivot": [
+    -70.0,
+    0.0,
+    347.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  },
+  {
+   "id": 23,
+   "name": "elbow_L",
+   "servo": "SCS0009",
+   "kind": "U",
+   "parent": "uarm2_L",
+   "child": "farm_L",
+   "pivot": [
+    -81.475,
+    0.0,
+    300.0
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -110,
+    110
+   ]
+  },
+  {
+   "id": 24,
+   "name": "wrist_L",
+   "servo": "SCS0009",
+   "kind": "D",
+   "parent": "farm_L",
+   "child": "hand_L",
+   "pivot": [
+    -70.0,
+    0.0,
+    230.0
+   ],
+   "axis": [
+    0.0,
+    -0.0,
+    -1.0
+   ],
+   "ratio": 1.0,
+   "range_deg": [
+    -180,
+    180
+   ]
+  }
+ ]
+}
