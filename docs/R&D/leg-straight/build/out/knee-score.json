@@ -1,0 +1,999 @@
+{
+ "pitch": 0.22,
+ "alone": {
+  "zone": "knee",
+  "stance": "view",
+  "triangles": 1585744,
+  "mean": {
+   "sil": 0.9644,
+   "colour": 0.8638,
+   "dark": 0.8988,
+   "outline": [
+    2.057,
+    10.0
+   ],
+   "border": [
+    0.466,
+    1.606
+   ],
+   "seam": [
+    3.36,
+    10.0
+   ],
+   "class_iou": {
+    "gunmetal": 0.81,
+    "black": 0.727,
+    "white": 0.919,
+    "mesh": 0.82,
+    "light": 0.589,
+    "carbon": 0.0
+   },
+   "class_mm2": {
+    "white": 1859.1,
+    "carbon": 155.3,
+    "mesh": 1059.7,
+    "black": 2607.7,
+    "gunmetal": 2611.9,
+    "light": 427.6
+   },
+   "part_iou": {
+    "knee_cap": 0.921,
+    "knee_arch": 0.773,
+    "knee_disc_out": 0.845,
+    "knee_skirt": 0.851,
+    "knee_disc_in": 0.785,
+    "cup_liner": 0.574,
+    "knee_hub_out": 0.575,
+    "knee_post_frame": 0.702,
+    "knee_barrel": 0.827,
+    "knee_post_insert": 0.711,
+    "knee_cap_slot": 0.392,
+    "cup_rim": 0.465,
+    "knee_hub_in": 0.369,
+    "knee_drum_out": 0.663,
+    "knee_drum_in": 0.591,
+    "cup_strut": 0.496,
+    "knee_barrel_gap": 0.309,
+    "knee_link_bar": 0.718,
+    "knee_cap_bracket": 0.168,
+    "knee_cap_seat": 0.128
+   },
+   "part_mm2": {
+    "knee_arch": 1492.3,
+    "cup_liner": 435.1,
+    "cup_strut": 69.6,
+    "cup_rim": 175.1,
+    "knee_hub_out": 356.7,
+    "knee_skirt": 1021.1,
+    "knee_cap_slot": 183.4,
+    "knee_cap_bracket": 38.5,
+    "knee_disc_out": 1148.5,
+    "knee_cap": 1855.5,
+    "knee_hub_in": 162.3,
+    "knee_disc_in": 611.5,
+    "knee_cap_seat": 4.4,
+    "knee_barrel": 261.3,
+    "knee_link_bar": 56.7,
+    "knee_drum_out": 119.4,
+    "knee_drum_in": 91.6,
+    "knee_post_frame": 302.0,
+    "knee_barrel_gap": 64.8,
+    "knee_post_insert": 185.0
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.954,
+    "area_mm2": 1600.9,
+    "sil": 0.9595634163981853,
+    "colour": 0.8266158195805116,
+    "dark": 0.9001906765730817,
+    "outline": [
+     3.494,
+     10.0
+    ],
+    "border": [
+     0.723,
+     3.565
+    ],
+    "seam": [
+     6.115,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.785,
+    "area_mm2": 1693.0,
+    "sil": 0.9767320065838695,
+    "colour": 0.8871764177764477,
+    "dark": 0.907526559928176,
+    "outline": [
+     2.462,
+     10.0
+    ],
+    "border": [
+     0.359,
+     1.135
+    ],
+    "seam": [
+     2.5,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.966,
+    "area_mm2": 1740.1,
+    "sil": 0.9643037018383279,
+    "colour": 0.873394610929237,
+    "dark": 0.8980105766809368,
+    "outline": [
+     1.493,
+     9.844
+    ],
+    "border": [
+     0.42,
+     1.216
+    ],
+    "seam": [
+     5.191,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.729,
+    "area_mm2": 258.0,
+    "sil": 0.7331300038124285,
+    "colour": 0.5291650781547846,
+    "dark": 0.6686999618757148,
+    "outline": [
+     1.796,
+     3.982
+    ],
+    "border": [
+     2.072,
+     5.606
+    ],
+    "seam": null
+   },
+   "back_L": {
+    "px_per_mm": 2.912,
+    "area_mm2": 1319.8,
+    "sil": 0.962756052141527,
+    "colour": 0.8648576749135408,
+    "dark": 0.8919925512104283,
+    "outline": [
+     1.448,
+     7.762
+    ],
+    "border": [
+     0.394,
+     1.457
+    ],
+    "seam": [
+     1.433,
+     3.59
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.899,
+    "area_mm2": 1303.5,
+    "sil": 0.9584047640530542,
+    "colour": 0.8667328340701976,
+    "dark": 0.896237480826491,
+    "outline": [
+     1.387,
+     6.62
+    ],
+    "border": [
+     0.435,
+     2.011
+    ],
+    "seam": [
+     1.563,
+     3.626
+    ]
+   }
+  },
+  "spots": [
+   {
+    "view": "full_R",
+    "px": [
+     540.2,
+     933.9
+    ],
+    "mm2": 75.5,
+    "want": "thigh_carbon_front",
+    "got": "knee_arch"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     484.7,
+     1004.6
+    ],
+    "mm2": 55.9,
+    "want": "knee_cap",
+    "got": "nothing"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     488.1,
+     941.9
+    ],
+    "mm2": 27.4,
+    "want": "thigh_carbon_front",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "side2",
+    "px": [
+     530.2,
+     1049.7
+    ],
+    "mm2": 18.9,
+    "want": "background",
+    "got": "knee_cap"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     703.2,
+     941.7
+    ],
+    "mm2": 17.3,
+    "want": "knee_arch",
+    "got": "knee_disc_out"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     463.0,
+     952.0
+    ],
+    "mm2": 16.8,
+    "want": "thigh_carbon_front",
+    "got": "knee_barrel_gap"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     380.8,
+     941.5
+    ],
+    "mm2": 14.1,
+    "want": "knee_disc_out",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     525.7,
+     943.8
+    ],
+    "mm2": 13.6,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap_slot"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     484.6,
+     944.2
+    ],
+    "mm2": 13.0,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     457.5,
+     951.0
+    ],
+    "mm2": 12.0,
+    "want": "thigh_carbon_front",
+    "got": "knee_arch"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     506.4,
+     1015.3
+    ],
+    "mm2": 12.0,
+    "want": "background",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     479.2,
+     921.4
+    ],
+    "mm2": 11.1,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap_slot"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     470.5,
+     927.0
+    ],
+    "mm2": 11.1,
+    "want": "background",
+    "got": "knee_cap"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     388.8,
+     929.1
+    ],
+    "mm2": 10.7,
+    "want": "knee_disc_out",
+    "got": "knee_arch"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     652.4,
+     1021.7
+    ],
+    "mm2": 10.4,
+    "want": "knee_disc_in",
+    "got": "nothing"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     746.8,
+     926.8
+    ],
+    "mm2": 10.1,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap_slot"
+   },
+   {
+    "view": "side2",
+    "px": [
+     582.1,
+     1023.1
+    ],
+    "mm2": 9.4,
+    "want": "knee_hub_out",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     410.8,
+     976.3
+    ],
+    "mm2": 9.3,
+    "want": "background",
+    "got": "knee_disc_out"
+   },
+   {
+    "view": "side2",
+    "px": [
+     602.1,
+     1012.9
+    ],
+    "mm2": 9.2,
+    "want": "knee_disc_out",
+    "got": "cup_liner"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     396.3,
+     974.8
+    ],
+    "mm2": 8.6,
+    "want": "knee_hub_out",
+    "got": "knee_disc_out"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     736.5,
+     927.0
+    ],
+    "mm2": 8.2,
+    "want": "knee_disc_out",
+    "got": "knee_arch"
+   },
+   {
+    "view": "side2",
+    "px": [
+     538.2,
+     964.7
+    ],
+    "mm2": 8.1,
+    "want": "knee_cap",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     743.8,
+     939.1
+    ],
+    "mm2": 8.1,
+    "want": "knee_disc_out",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     495.8,
+     1061.6
+    ],
+    "mm2": 8.0,
+    "want": "knee_skirt",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     541.7,
+     962.1
+    ],
+    "mm2": 7.9,
+    "want": "background",
+    "got": "knee_arch"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     755.7,
+     1016.6
+    ],
+    "mm2": 7.9,
+    "want": "cup_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     533.3,
+     979.6
+    ],
+    "mm2": 7.8,
+    "want": "knee_cap",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     415.8,
+     1003.7
+    ],
+    "mm2": 6.9,
+    "want": "cup_liner",
+    "got": "cup_strut"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     643.8,
+     1015.2
+    ],
+    "mm2": 6.6,
+    "want": "cup_rim",
+    "got": "cup_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     572.7,
+     1002.4
+    ],
+    "mm2": 6.6,
+    "want": "knee_skirt",
+    "got": "knee_hub_out"
+   }
+  ],
+  "seconds": 0.31
+ },
+ "with_thigh_and_shin": {
+  "zone": "knee",
+  "stance": "view",
+  "triangles": 5473824,
+  "mean": {
+   "sil": 0.9713,
+   "colour": 0.8593,
+   "dark": 0.888,
+   "outline": [
+    1.158,
+    6.279
+   ],
+   "border": [
+    0.477,
+    1.457
+   ],
+   "seam": [
+    2.793,
+    9.687
+   ],
+   "class_iou": {
+    "gunmetal": 0.81,
+    "black": 0.722,
+    "white": 0.848,
+    "mesh": 0.82,
+    "light": 0.598,
+    "carbon": 0.0
+   },
+   "class_mm2": {
+    "white": 2016.1,
+    "carbon": 110.3,
+    "mesh": 1052.2,
+    "black": 2487.8,
+    "gunmetal": 2587.5,
+    "light": 421.3
+   },
+   "part_iou": {
+    "knee_cap": 0.921,
+    "knee_arch": 0.79,
+    "knee_disc_out": 0.845,
+    "knee_skirt": 0.848,
+    "knee_disc_in": 0.785,
+    "cup_liner": 0.557,
+    "knee_hub_out": 0.577,
+    "knee_post_frame": 0.635,
+    "knee_barrel": 0.827,
+    "knee_post_insert": 0.711,
+    "cup_rim": 0.476,
+    "knee_cap_slot": 0.39,
+    "knee_hub_in": 0.371,
+    "knee_drum_out": 0.663,
+    "knee_drum_in": 0.591,
+    "cup_strut": 0.496,
+    "knee_barrel_gap": 0.309,
+    "knee_link_bar": 0.718,
+    "knee_cap_bracket": 0.168,
+    "knee_cap_seat": 0.128
+   },
+   "part_mm2": {
+    "knee_arch": 1394.4,
+    "cup_liner": 432.9,
+    "cup_strut": 69.6,
+    "cup_rim": 170.9,
+    "knee_hub_out": 355.4,
+    "knee_skirt": 1017.4,
+    "knee_cap_slot": 170.6,
+    "knee_cap_bracket": 38.5,
+    "knee_disc_out": 1148.5,
+    "knee_cap": 1855.5,
+    "knee_hub_in": 161.1,
+    "knee_disc_in": 611.5,
+    "knee_cap_seat": 4.4,
+    "knee_barrel": 261.3,
+    "knee_link_bar": 56.7,
+    "knee_drum_out": 119.4,
+    "knee_drum_in": 91.6,
+    "knee_post_frame": 302.0,
+    "knee_barrel_gap": 64.8,
+    "knee_post_insert": 185.0
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.954,
+    "area_mm2": 1600.9,
+    "sil": 0.9733379742429517,
+    "colour": 0.8650887573964497,
+    "dark": 0.8916811695092238,
+    "outline": [
+     1.448,
+     7.896
+    ],
+    "border": [
+     0.5,
+     1.354
+    ],
+    "seam": [
+     3.721,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.785,
+    "area_mm2": 1693.0,
+    "sil": 0.9813337347583923,
+    "colour": 0.8687340057203071,
+    "dark": 0.906894475387626,
+    "outline": [
+     0.981,
+     6.035
+    ],
+    "border": [
+     0.42,
+     1.27
+    ],
+    "seam": [
+     2.515,
+     6.795
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.966,
+    "area_mm2": 1740.1,
+    "sil": 0.9682268965952877,
+    "colour": 0.8645063483039606,
+    "dark": 0.8885730528709495,
+    "outline": [
+     0.899,
+     2.762
+    ],
+    "border": [
+     0.47,
+     1.39
+    ],
+    "seam": [
+     4.827,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.729,
+    "area_mm2": 258.0,
+    "sil": 0.7062339880444065,
+    "colour": 0.5926558497011102,
+    "dark": 0.6511528608027327,
+    "outline": [
+     1.777,
+     3.827
+    ],
+    "border": [
+     1.158,
+     3.593
+    ],
+    "seam": null
+   },
+   "back_L": {
+    "px_per_mm": 2.912,
+    "area_mm2": 1319.8,
+    "sil": 0.969495433182584,
+    "colour": 0.8466790813159528,
+    "dark": 0.873015873015873,
+    "outline": [
+     1.144,
+     6.307
+    ],
+    "border": [
+     0.476,
+     1.536
+    ],
+    "seam": [
+     1.426,
+     3.595
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.899,
+    "area_mm2": 1303.5,
+    "sil": 0.9639794168096055,
+    "colour": 0.8516746411483254,
+    "dark": 0.8798411122144985,
+    "outline": [
+     1.319,
+     6.752
+    ],
+    "border": [
+     0.52,
+     2.195
+    ],
+    "seam": [
+     1.478,
+     3.56
+    ]
+   }
+  },
+  "spots": [
+   {
+    "view": "side2_far",
+    "px": [
+     484.7,
+     1004.6
+    ],
+    "mm2": 55.9,
+    "want": "knee_cap",
+    "got": "nothing"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     701.2,
+     939.5
+    ],
+    "mm2": 29.0,
+    "want": "knee_arch",
+    "got": "thigh_carbon_front"
+   },
+   {
+    "view": "side2",
+    "px": [
+     530.2,
+     1049.7
+    ],
+    "mm2": 18.9,
+    "want": "background",
+    "got": "knee_cap"
+   },
+   {
+    "view": "side2",
+    "px": [
+     635.0,
+     930.8
+    ],
+    "mm2": 16.4,
+    "want": "knee_arch",
+    "got": "thigh_shell_outer"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     506.4,
+     1015.3
+    ],
+    "mm2": 12.0,
+    "want": "background",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     492.8,
+     949.8
+    ],
+    "mm2": 11.5,
+    "want": "thigh_carbon_front",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     470.5,
+     927.1
+    ],
+    "mm2": 10.9,
+    "want": "background",
+    "got": "knee_cap"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     534.5,
+     948.9
+    ],
+    "mm2": 10.7,
+    "want": "knee_cap_slot",
+    "got": "thigh_carbon_front"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     388.8,
+     929.1
+    ],
+    "mm2": 10.7,
+    "want": "knee_disc_out",
+    "got": "knee_arch"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     379.5,
+     944.7
+    ],
+    "mm2": 9.7,
+    "want": "knee_disc_out",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     582.1,
+     1023.1
+    ],
+    "mm2": 9.4,
+    "want": "knee_hub_out",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     410.8,
+     976.3
+    ],
+    "mm2": 9.3,
+    "want": "background",
+    "got": "knee_disc_out"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     729.0,
+     947.8
+    ],
+    "mm2": 9.3,
+    "want": "knee_cap_slot",
+    "got": "thigh_carbon_front"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     639.8,
+     1006.0
+    ],
+    "mm2": 9.3,
+    "want": "cup_liner",
+    "got": "shin_shell"
+   },
+   {
+    "view": "side2",
+    "px": [
+     602.1,
+     1012.9
+    ],
+    "mm2": 9.2,
+    "want": "knee_disc_out",
+    "got": "cup_liner"
+   },
+   {
+    "view": "side2_far",
+    "px": [
+     487.3,
+     948.8
+    ],
+    "mm2": 9.0,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     396.3,
+     974.8
+    ],
+    "mm2": 8.6,
+    "want": "knee_hub_out",
+    "got": "knee_disc_out"
+   },
+   {
+    "view": "side2",
+    "px": [
+     524.4,
+     944.3
+    ],
+    "mm2": 8.2,
+    "want": "thigh_carbon_front",
+    "got": "knee_cap_slot"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     736.5,
+     927.0
+    ],
+    "mm2": 8.2,
+    "want": "knee_disc_out",
+    "got": "knee_arch"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     642.1,
+     931.9
+    ],
+    "mm2": 8.1,
+    "want": "knee_arch",
+    "got": "thigh_shell_inner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     538.2,
+     964.7
+    ],
+    "mm2": 8.1,
+    "want": "knee_cap",
+    "got": "knee_skirt"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     447.8,
+     1005.9
+    ],
+    "mm2": 8.1,
+    "want": "knee_post_frame",
+    "got": "shin_shell"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     495.8,
+     1061.6
+    ],
+    "mm2": 8.0,
+    "want": "knee_skirt",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     755.7,
+     1016.6
+    ],
+    "mm2": 7.9,
+    "want": "cup_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     533.3,
+     979.6
+    ],
+    "mm2": 7.8,
+    "want": "knee_cap",
+    "got": "nothing"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     651.5,
+     1020.5
+    ],
+    "mm2": 7.6,
+    "want": "knee_disc_in",
+    "got": "nothing"
+   },
+   {
+    "view": "full_L",
+    "px": [
+     643.8,
+     1014.4
+    ],
+    "mm2": 7.2,
+    "want": "cup_rim",
+    "got": "cup_liner"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     415.8,
+     1003.7
+    ],
+    "mm2": 6.9,
+    "want": "cup_liner",
+    "got": "cup_strut"
+   },
+   {
+    "view": "side2",
+    "px": [
+     572.7,
+     1002.4
+    ],
+    "mm2": 6.6,
+    "want": "knee_skirt",
+    "got": "knee_hub_out"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     744.9,
+     941.3
+    ],
+    "mm2": 5.8,
+    "want": "knee_disc_out",
+    "got": "nothing"
+   }
+  ],
+  "seconds": 0.49
+ }
+}

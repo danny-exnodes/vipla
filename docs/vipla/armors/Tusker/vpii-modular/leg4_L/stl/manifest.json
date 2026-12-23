@@ -1,0 +1,2334 @@
+{
+ "frame": "world mm, left leg, mean concept stance; the right leg is its mirror image",
+ "note": "built at 0.25 mm, simplified to 0.03 mm. Paint areas: attribute bytes of each STL triangle = index in 'paint' ({area: [colour class, id in parts-ref.json]})",
+ "parts": [
+  {
+   "file": "thigh_shell_outer.stl",
+   "name": "thigh_shell_outer",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_shell_outer",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_carbon_front (rim and tucked edge), thigh_carbon_rear (tucked edge), frame",
+   "volume_mm3": 10912.8,
+   "triangles": 55324,
+   "paint": {
+    "thigh_shell_outer": [
+     "white",
+     "thigh_shell_outer"
+    ],
+    "hip_shell_u": [
+     "white",
+     "hip_shell_u"
+    ],
+    "thigh_shell_outer_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "thigh_shell_inner.stl",
+   "name": "thigh_shell_inner",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_shell_inner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_carbon_rear (tucked edge), thigh_shell_outer (tongue at the rear seam), frame",
+   "volume_mm3": 1756.9,
+   "triangles": 14424,
+   "paint": {
+    "thigh_shell_inner": [
+     "white",
+     "thigh_shell_inner"
+    ]
+   }
+  },
+  {
+   "file": "thigh_gold.stl",
+   "name": "thigh_gold",
+   "colour": "gold",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_gold",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_shell_inner, thigh_carbon_front",
+   "volume_mm3": 434.1,
+   "triangles": 5644,
+   "paint": {
+    "thigh_gold": [
+     "gold",
+     "thigh_gold"
+    ],
+    "thigh_gold_edge": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "thigh_carbon_rear.stl",
+   "name": "thigh_carbon_rear",
+   "colour": "carbon",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_carbon_rear",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_inner_black, frame",
+   "volume_mm3": 2851.4,
+   "triangles": 21550,
+   "paint": {
+    "thigh_carbon_rear": [
+     "carbon",
+     "thigh_carbon_rear"
+    ]
+   }
+  },
+  {
+   "file": "thigh_carbon_front.stl",
+   "name": "thigh_carbon_front",
+   "colour": "carbon",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_carbon_front",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: frame, thigh_inner_black",
+   "volume_mm3": 3541.8,
+   "triangles": 42080,
+   "paint": {
+    "thigh_carbon_front": [
+     "carbon",
+     "thigh_carbon_front"
+    ],
+    "thigh_carbon_front_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "thigh_inner_black.stl",
+   "name": "thigh_inner_black",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_inner_black",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: frame",
+   "volume_mm3": 2648.2,
+   "triangles": 22526,
+   "paint": {
+    "thigh_inner_black": [
+     "black",
+     "thigh_inner_black"
+    ]
+   }
+  },
+  {
+   "file": "thigh_gap.stl",
+   "name": "thigh_gap",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_gap",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_carbon_rear, thigh_carbon_front (glued behind the joint)",
+   "volume_mm3": 153.5,
+   "triangles": 3474,
+   "paint": {
+    "thigh_gap": [
+     "black",
+     "thigh_gap"
+    ]
+   }
+  },
+  {
+   "file": "hip_well.stl",
+   "name": "hip_well",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "hip_well",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_shell_outer (collar in the hip hole from inside, flange behind the wall)",
+   "volume_mm3": 1648.9,
+   "triangles": 20126,
+   "paint": {
+    "hip_well": [
+     "black",
+     "hip_well"
+    ]
+   }
+  },
+  {
+   "file": "hip_disc.stl",
+   "name": "hip_disc",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "hip_disc",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: hip_well",
+   "volume_mm3": 1720.3,
+   "triangles": 11666,
+   "paint": {
+    "hip_disc": [
+     "gunmetal",
+     "hip_disc"
+    ],
+    "hip_disc_centre": [
+     "gunmetal",
+     "hip_disc"
+    ],
+    "hip_disc_valley": [
+     "gunmetal",
+     "hip_disc"
+    ]
+   }
+  },
+  {
+   "file": "thigh_slot.stl",
+   "name": "thigh_slot",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_slot",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: thigh_shell_outer (from inside)",
+   "volume_mm3": 1441.2,
+   "triangles": 18328,
+   "paint": {
+    "thigh_slot": [
+     "black",
+     "thigh_slot"
+    ],
+    "thigh_slot_insert": [
+     "mesh",
+     "thigh_slot_insert"
+    ]
+   }
+  },
+  {
+   "file": "hip_strut.stl",
+   "name": "hip_strut",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "hip_strut",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: hip pivot of the frame (eye), thigh_carbon_front (foot)",
+   "volume_mm3": 526.1,
+   "triangles": 6342,
+   "paint": {
+    "hip_strut": [
+     "gunmetal",
+     "hip_strut"
+    ]
+   }
+  },
+  {
+   "file": "knee_cap.stl",
+   "name": "knee_cap",
+   "colour": "white",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_cap",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_cap_seat",
+   "volume_mm3": 1726.9,
+   "triangles": 11848,
+   "paint": {
+    "knee_cap": [
+     "white",
+     "knee_cap"
+    ]
+   }
+  },
+  {
+   "file": "knee_skirt.stl",
+   "name": "knee_skirt",
+   "colour": "mesh",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_skirt",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: cap carrier of the frame",
+   "volume_mm3": 3083.2,
+   "triangles": 31426,
+   "paint": {
+    "knee_skirt": [
+     "mesh",
+     "knee_skirt"
+    ],
+    "knee_cap_seat": [
+     "black",
+     "knee_cap_seat"
+    ]
+   }
+  },
+  {
+   "file": "knee_disc_out.stl",
+   "name": "knee_disc_out",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_disc_out",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_hub_out",
+   "volume_mm3": 895.8,
+   "triangles": 17730,
+   "paint": {
+    "knee_disc_out": [
+     "gunmetal",
+     "knee_disc_out"
+    ],
+    "knee_disc_out_centre": [
+     "gunmetal",
+     "knee_disc_out"
+    ],
+    "knee_disc_out_valley": [
+     "gunmetal",
+     "knee_disc_out"
+    ]
+   }
+  },
+  {
+   "file": "knee_disc_in.stl",
+   "name": "knee_disc_in",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_disc_in",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_hub_in",
+   "volume_mm3": 864.8,
+   "triangles": 17942,
+   "paint": {
+    "knee_disc_in": [
+     "gunmetal",
+     "knee_disc_in"
+    ],
+    "knee_disc_in_centre": [
+     "gunmetal",
+     "knee_disc_in"
+    ],
+    "knee_disc_in_valley": [
+     "gunmetal",
+     "knee_disc_in"
+    ]
+   }
+  },
+  {
+   "file": "knee_hub_out.stl",
+   "name": "knee_hub_out",
+   "colour": "black",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_hub_out",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee block of the frame",
+   "volume_mm3": 412.8,
+   "triangles": 10424,
+   "paint": {
+    "knee_hub_out": [
+     "black",
+     "knee_hub_out"
+    ]
+   }
+  },
+  {
+   "file": "knee_hub_in.stl",
+   "name": "knee_hub_in",
+   "colour": "black",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_hub_in",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee block of the frame",
+   "volume_mm3": 209.7,
+   "triangles": 8390,
+   "paint": {
+    "knee_hub_in": [
+     "black",
+     "knee_hub_in"
+    ]
+   }
+  },
+  {
+   "file": "knee_drum_out.stl",
+   "name": "knee_drum_out",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_drum_out",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee block of the frame (rear face)",
+   "volume_mm3": 71.7,
+   "triangles": 3058,
+   "paint": {
+    "knee_drum_out": [
+     "gunmetal",
+     "knee_drum_out"
+    ]
+   }
+  },
+  {
+   "file": "knee_drum_in.stl",
+   "name": "knee_drum_in",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_drum_in",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee block of the frame (rear face)",
+   "volume_mm3": 70.7,
+   "triangles": 3310,
+   "paint": {
+    "knee_drum_in": [
+     "gunmetal",
+     "knee_drum_in"
+    ]
+   }
+  },
+  {
+   "file": "knee_barrel.stl",
+   "name": "knee_barrel",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_barrel",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_barrel_gap",
+   "volume_mm3": 251.5,
+   "triangles": 8526,
+   "paint": {
+    "knee_barrel": [
+     "gunmetal",
+     "knee_barrel"
+    ]
+   }
+  },
+  {
+   "file": "knee_link_bar.stl",
+   "name": "knee_link_bar",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_link_bar",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_barrel_gap",
+   "volume_mm3": 38.0,
+   "triangles": 2732,
+   "paint": {
+    "knee_link_bar": [
+     "gunmetal",
+     "knee_link_bar"
+    ]
+   }
+  },
+  {
+   "file": "knee_barrel_gap.stl",
+   "name": "knee_barrel_gap",
+   "colour": "black",
+   "zone": "knee",
+   "link": "core",
+   "ref": "knee_barrel_gap",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee block of the frame (rear face)",
+   "volume_mm3": 162.6,
+   "triangles": 8436,
+   "paint": {
+    "knee_barrel_gap": [
+     "black",
+     "knee_barrel_gap"
+    ],
+    "knee_barrel_gap_edge": [
+     "gunmetal",
+     "knee_post_frame"
+    ]
+   }
+  },
+  {
+   "file": "knee_post_frame.stl",
+   "name": "knee_post_frame",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "knee_post_frame",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: shin frame",
+   "volume_mm3": 358.9,
+   "triangles": 6394,
+   "paint": {
+    "knee_post_frame": [
+     "gunmetal",
+     "knee_post_frame"
+    ]
+   }
+  },
+  {
+   "file": "knee_post_insert.stl",
+   "name": "knee_post_insert",
+   "colour": "light",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "knee_post_insert",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: knee_post_frame",
+   "volume_mm3": 132.0,
+   "triangles": 4474,
+   "paint": {
+    "knee_post_insert": [
+     "light",
+     "knee_post_insert"
+    ]
+   }
+  },
+  {
+   "file": "cup_liner_out.stl",
+   "name": "cup_liner_out",
+   "colour": "black",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "cup_liner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: shin_shell (inside), shin frame",
+   "volume_mm3": 581.0,
+   "triangles": 8902,
+   "paint": {
+    "cup_liner_out": [
+     "black",
+     "cup_liner"
+    ],
+    "cup_rim_out": [
+     "light",
+     "cup_rim"
+    ],
+    "cup_strut_out": [
+     "light",
+     "cup_strut"
+    ]
+   }
+  },
+  {
+   "file": "cup_liner_inn.stl",
+   "name": "cup_liner_inn",
+   "colour": "black",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "cup_liner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: shin_shell (inside), shin frame",
+   "volume_mm3": 540.6,
+   "triangles": 10054,
+   "paint": {
+    "cup_liner_inn": [
+     "black",
+     "cup_liner"
+    ],
+    "cup_rim_inn": [
+     "light",
+     "cup_rim"
+    ],
+    "cup_strut_inn": [
+     "light",
+     "cup_strut"
+    ]
+   }
+  },
+  {
+   "file": "shin_shell.stl",
+   "name": "shin_shell",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: inner frame",
+   "volume_mm3": 12287.9,
+   "triangles": 47318,
+   "paint": {
+    "shin_shell": [
+     "white",
+     "shin_shell"
+    ]
+   }
+  },
+  {
+   "file": "calf_strip.stl",
+   "name": "calf_strip",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "calf_strip",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: shin_lining",
+   "volume_mm3": 710.6,
+   "triangles": 9214,
+   "paint": {
+    "calf_strip": [
+     "carbon",
+     "calf_strip"
+    ]
+   }
+  },
+  {
+   "file": "toe_cap.stl",
+   "name": "toe_cap",
+   "colour": "white",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "toe_cap",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 1820.8,
+   "triangles": 14116,
+   "paint": {
+    "toe_cap": [
+     "white",
+     "toe_cap"
+    ]
+   }
+  },
+  {
+   "file": "instep_plate.stl",
+   "name": "instep_plate",
+   "colour": "white",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "instep_plate",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 1777.9,
+   "triangles": 23868,
+   "paint": {
+    "instep_plate": [
+     "white",
+     "instep_plate"
+    ]
+   }
+  },
+  {
+   "file": "heel_shell.stl",
+   "name": "heel_shell",
+   "colour": "white",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "heel_shell",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 1373.2,
+   "triangles": 12518,
+   "paint": {
+    "heel_shell": [
+     "white",
+     "heel_shell"
+    ]
+   }
+  },
+  {
+   "file": "heel_tab.stl",
+   "name": "heel_tab",
+   "colour": "black",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "heel_tab",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 187.9,
+   "triangles": 2864,
+   "paint": {
+    "heel_tab": [
+     "black",
+     "heel_tab"
+    ]
+   }
+  },
+  {
+   "file": "foot_disc_out.stl",
+   "name": "foot_disc_out",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "foot_disc_out",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 125.3,
+   "triangles": 4504,
+   "paint": {
+    "foot_disc_out": [
+     "gunmetal",
+     "foot_disc_out"
+    ]
+   }
+  },
+  {
+   "file": "foot_disc_in.stl",
+   "name": "foot_disc_in",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "foot_disc_in",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 120.7,
+   "triangles": 4876,
+   "paint": {
+    "foot_disc_in": [
+     "gunmetal",
+     "foot_disc_in"
+    ]
+   }
+  },
+  {
+   "file": "foot_strap.stl",
+   "name": "foot_strap",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "foot_strap",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot_core",
+   "volume_mm3": 500.2,
+   "triangles": 10458,
+   "paint": {
+    "foot_strap": [
+     "mesh",
+     "foot_strap"
+    ],
+    "foot_strap_glint": [
+     "mesh",
+     "foot_strap"
+    ]
+   }
+  },
+  {
+   "file": "foot_core.stl",
+   "name": "foot_core",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "foot_core",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: sole_welt",
+   "volume_mm3": 4472.7,
+   "triangles": 45764,
+   "paint": {
+    "foot_core": [
+     "mesh",
+     "foot_core"
+    ],
+    "ankle_cup": [
+     "mesh",
+     "ankle_core"
+    ],
+    "heel_liner": [
+     "gunmetal",
+     "heel_liner"
+    ]
+   }
+  },
+  {
+   "file": "sole_welt.stl",
+   "name": "sole_welt",
+   "colour": "black",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "sole_welt",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: sole_outsole",
+   "volume_mm3": 2204.2,
+   "triangles": 15212,
+   "paint": {
+    "sole_welt": [
+     "black",
+     "sole_welt"
+    ],
+    "sole_welt_line": [
+     "black",
+     "sole_welt"
+    ]
+   }
+  },
+  {
+   "file": "sole_outsole.stl",
+   "name": "sole_outsole",
+   "colour": "black",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "sole_outsole",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: floor",
+   "volume_mm3": 6924.1,
+   "triangles": 15130,
+   "paint": {
+    "sole_outsole": [
+     "black",
+     "sole_outsole"
+    ]
+   }
+  },
+  {
+   "file": "ankle_disc_out.stl",
+   "name": "ankle_disc_out",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "core",
+   "ref": "ankle_disc_out",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: ankle cross",
+   "volume_mm3": 938.2,
+   "triangles": 10642,
+   "paint": {
+    "ankle_disc_out": [
+     "gunmetal",
+     "ankle_disc_out"
+    ],
+    "ankle_disc_out_centre": [
+     "gunmetal",
+     "ankle_disc_out"
+    ],
+    "ankle_disc_out_valley": [
+     "gunmetal",
+     "ankle_disc_out"
+    ]
+   }
+  },
+  {
+   "file": "ankle_disc_in.stl",
+   "name": "ankle_disc_in",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "core",
+   "ref": "ankle_disc_in",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: ankle cross",
+   "volume_mm3": 1251.4,
+   "triangles": 10558,
+   "paint": {
+    "ankle_disc_in": [
+     "gunmetal",
+     "ankle_disc_in"
+    ],
+    "ankle_disc_in_centre": [
+     "gunmetal",
+     "ankle_disc_in"
+    ],
+    "ankle_disc_in_valley": [
+     "gunmetal",
+     "ankle_disc_in"
+    ]
+   }
+  },
+  {
+   "file": "ankle_core.stl",
+   "name": "ankle_core",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "shin",
+   "ref": "ankle_core",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: shin_shell",
+   "volume_mm3": 2817.3,
+   "triangles": 41316,
+   "paint": {
+    "ankle_core": [
+     "mesh",
+     "ankle_core"
+    ],
+    "ankle_fork": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "ankle_fork_in": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "shin_lining": [
+     "mesh",
+     "ankle_core"
+    ]
+   }
+  },
+  {
+   "file": "ankle_column.stl",
+   "name": "ankle_column",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "core",
+   "ref": "ankle_core",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "sits on: foot bone",
+   "volume_mm3": 2236.6,
+   "triangles": 16568,
+   "paint": {
+    "ankle_column": [
+     "mesh",
+     "ankle_core"
+    ],
+    "ankle_rear_plate": [
+     "gunmetal",
+     "ankle_rear_plate"
+    ]
+   }
+  },
+  {
+   "file": "thigh_bone.stl",
+   "name": "thigh_bone",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one piece",
+   "volume_mm3": 19372.9,
+   "triangles": 99100,
+   "paint": {
+    "thigh_bone": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_block.stl",
+   "name": "knee_block",
+   "colour": "black",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one piece",
+   "volume_mm3": 4886.9,
+   "triangles": 37032,
+   "paint": {
+    "knee_block": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "carrier_out.stl",
+   "name": "carrier_out",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; holds pins, hub and disc",
+   "volume_mm3": 1104.6,
+   "triangles": 10714,
+   "paint": {
+    "carrier_out": [
+     "gunmetal",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "carrier_in.stl",
+   "name": "carrier_in",
+   "colour": "gunmetal",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; holds pins, hub, disc and rear sleeve",
+   "volume_mm3": 1045.0,
+   "triangles": 11658,
+   "paint": {
+    "carrier_in": [
+     "gunmetal",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_servo.stl",
+   "name": "knee_servo",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "servo_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech STS3032, uncut, ears used",
+   "volume_mm3": 7804.1,
+   "triangles": 15718,
+   "paint": {
+    "knee_servo": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_horn.stl",
+   "name": "knee_horn",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "horn_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 18 x 2 of the servo",
+   "volume_mm3": 498.7,
+   "triangles": 11700,
+   "paint": {
+    "knee_horn": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_link.stl",
+   "name": "knee_link",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "rod_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "brass or steel strip 1.5 thick, holes 3.1, 40.25 apart; blackened",
+   "volume_mm3": 268.3,
+   "triangles": 7094,
+   "paint": {
+    "knee_link": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_pin_upper.stl",
+   "name": "knee_pin_upper",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel 3 mm, 19.5 long, M2 tapped 5 deep at both ends",
+   "volume_mm3": 114.4,
+   "triangles": 4046,
+   "paint": {
+    "knee_pin_upper": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_carrier_upper_out.stl",
+   "name": "screw_carrier_upper_out",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 7 pan head",
+   "volume_mm3": 33.4,
+   "triangles": 1760,
+   "paint": {
+    "screw_carrier_upper_out": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_carrier_upper_in.stl",
+   "name": "screw_carrier_upper_in",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 7 pan head",
+   "volume_mm3": 33.4,
+   "triangles": 1824,
+   "paint": {
+    "screw_carrier_upper_in": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "knee_pin_lower.stl",
+   "name": "knee_pin_lower",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel 3 mm, 19.5 long, M2 tapped 5 deep at both ends",
+   "volume_mm3": 114.4,
+   "triangles": 4110,
+   "paint": {
+    "knee_pin_lower": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_carrier_lower_out.stl",
+   "name": "screw_carrier_lower_out",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 7 pan head",
+   "volume_mm3": 33.4,
+   "triangles": 1766,
+   "paint": {
+    "screw_carrier_lower_out": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_carrier_lower_in.stl",
+   "name": "screw_carrier_lower_in",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 7 pan head",
+   "volume_mm3": 33.4,
+   "triangles": 1842,
+   "paint": {
+    "screw_carrier_lower_in": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "link_dowel.stl",
+   "name": "link_dowel",
+   "colour": "light",
+   "zone": "knee",
+   "link": "block",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel dowel 3 x 7, pressed into the block",
+   "volume_mm3": 49.4,
+   "triangles": 1192,
+   "paint": {
+    "link_dowel": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "link_sleeve.stl",
+   "name": "link_sleeve",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "horn_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "brass sleeve 3 / 2.1, 1.8 long: the link turns on it",
+   "volume_mm3": 6.2,
+   "triangles": 1206,
+   "paint": {
+    "link_sleeve": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_link.stl",
+   "name": "screw_link",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "horn_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 4 into the horn",
+   "volume_mm3": 26.2,
+   "triangles": 1498,
+   "paint": {
+    "screw_link": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_horn.stl",
+   "name": "screw_horn",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "horn_knee",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2.3 x 5, comes with the servo",
+   "volume_mm3": 39.1,
+   "triangles": 1706,
+   "paint": {
+    "screw_horn": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_ear_1.stl",
+   "name": "screw_ear_1",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6 self-tapping into the thigh bone",
+   "volume_mm3": 31.4,
+   "triangles": 1736,
+   "paint": {
+    "screw_ear_1": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_ear_2.stl",
+   "name": "screw_ear_2",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6 self-tapping into the thigh bone",
+   "volume_mm3": 31.4,
+   "triangles": 1688,
+   "paint": {
+    "screw_ear_2": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_ear_3.stl",
+   "name": "screw_ear_3",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6 self-tapping into the thigh bone",
+   "volume_mm3": 31.4,
+   "triangles": 1662,
+   "paint": {
+    "screw_ear_3": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_ear_4.stl",
+   "name": "screw_ear_4",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6 self-tapping into the thigh bone",
+   "volume_mm3": 31.4,
+   "triangles": 1674,
+   "paint": {
+    "screw_ear_4": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hip_1.stl",
+   "name": "screw_hip_1",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the horn of the hip servo",
+   "volume_mm3": 29.4,
+   "triangles": 1526,
+   "paint": {
+    "screw_hip_1": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hip_2.stl",
+   "name": "screw_hip_2",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the horn of the hip servo",
+   "volume_mm3": 29.4,
+   "triangles": 1508,
+   "paint": {
+    "screw_hip_2": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hip_3.stl",
+   "name": "screw_hip_3",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the horn of the hip servo",
+   "volume_mm3": 29.4,
+   "triangles": 1520,
+   "paint": {
+    "screw_hip_3": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hip_4.stl",
+   "name": "screw_hip_4",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the horn of the hip servo",
+   "volume_mm3": 29.4,
+   "triangles": 1550,
+   "paint": {
+    "screw_hip_4": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_cup_out.stl",
+   "name": "screw_cup_out",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6, low black head on the floor of the cup well",
+   "volume_mm3": 24.9,
+   "triangles": 1584,
+   "paint": {
+    "screw_cup_out": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_cup_in.stl",
+   "name": "screw_cup_in",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6, low black head on the floor of the cup well",
+   "volume_mm3": 24.9,
+   "triangles": 1572,
+   "paint": {
+    "screw_cup_in": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "shin_bone.stl",
+   "name": "shin_bone",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one solid with shin_head of frame_upper.py",
+   "volume_mm3": 13288.6,
+   "triangles": 62378,
+   "paint": {
+    "shin_bone": [
+     "black",
+     ""
+    ],
+    "shin_head": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_servo_upper.stl",
+   "name": "ankle_servo_upper",
+   "colour": "black",
+   "zone": "shin",
+   "link": "servo_ankle_upper",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech SCS0009, both ears cut off flush",
+   "volume_mm3": 6566.6,
+   "triangles": 10954,
+   "paint": {
+    "ankle_servo_upper": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_horn_upper.stl",
+   "name": "ankle_horn_upper",
+   "colour": "light",
+   "zone": "shin",
+   "link": "horn_ankle_upper",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 20T, arm 9.4, with ball stud 3 mm",
+   "volume_mm3": 181.2,
+   "triangles": 5438,
+   "paint": {
+    "ankle_horn_upper": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_horn_upper.stl",
+   "name": "screw_horn_upper",
+   "colour": "light",
+   "zone": "shin",
+   "link": "horn_ankle_upper",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6, comes with the servo",
+   "volume_mm3": 22.7,
+   "triangles": 1442,
+   "paint": {
+    "screw_horn_upper": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_rod_upper.stl",
+   "name": "ankle_rod_upper",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "rod_ankle_upper",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 85.75 between the balls; blackened",
+   "volume_mm3": 197.8,
+   "triangles": 11982,
+   "paint": {
+    "ankle_rod_upper": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_servo_lower.stl",
+   "name": "ankle_servo_lower",
+   "colour": "black",
+   "zone": "shin",
+   "link": "servo_ankle_lower",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech SCS0009, upper ear cut off flush, lower ear used",
+   "volume_mm3": 6641.2,
+   "triangles": 14216,
+   "paint": {
+    "ankle_servo_lower": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_horn_lower.stl",
+   "name": "ankle_horn_lower",
+   "colour": "light",
+   "zone": "shin",
+   "link": "horn_ankle_lower",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 20T, arm 9.4, with ball stud 3 mm",
+   "volume_mm3": 181.2,
+   "triangles": 5628,
+   "paint": {
+    "ankle_horn_lower": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_horn_lower.stl",
+   "name": "screw_horn_lower",
+   "colour": "light",
+   "zone": "shin",
+   "link": "horn_ankle_lower",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6, comes with the servo",
+   "volume_mm3": 22.7,
+   "triangles": 1550,
+   "paint": {
+    "screw_horn_lower": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_rod_lower.stl",
+   "name": "ankle_rod_lower",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "rod_ankle_lower",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 62.99 between the balls; blackened",
+   "volume_mm3": 152.0,
+   "triangles": 9726,
+   "paint": {
+    "ankle_rod_lower": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "servo_clamp_top.stl",
+   "name": "servo_clamp_top",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, 2 screws M2 x 6 from the sides, in front of the crank",
+   "volume_mm3": 242.4,
+   "triangles": 5482,
+   "paint": {
+    "servo_clamp_top": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "servo_clamp_mid.stl",
+   "name": "servo_clamp_mid",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, 4 screws M2 x 4 from the sides; carries the upper set screws of the white shell",
+   "volume_mm3": 1042.3,
+   "triangles": 17060,
+   "paint": {
+    "servo_clamp_mid": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_1.stl",
+   "name": "screw_clamp_1",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6",
+   "volume_mm3": 26.2,
+   "triangles": 1612,
+   "paint": {
+    "screw_clamp_1": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_2.stl",
+   "name": "screw_clamp_2",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 6",
+   "volume_mm3": 26.2,
+   "triangles": 1606,
+   "paint": {
+    "screw_clamp_2": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_3.stl",
+   "name": "screw_clamp_3",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 4",
+   "volume_mm3": 22.6,
+   "triangles": 1386,
+   "paint": {
+    "screw_clamp_3": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_4.stl",
+   "name": "screw_clamp_4",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 4",
+   "volume_mm3": 22.6,
+   "triangles": 1390,
+   "paint": {
+    "screw_clamp_4": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_5.stl",
+   "name": "screw_clamp_5",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 4",
+   "volume_mm3": 22.6,
+   "triangles": 1418,
+   "paint": {
+    "screw_clamp_5": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_clamp_6.stl",
+   "name": "screw_clamp_6",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 4",
+   "volume_mm3": 22.6,
+   "triangles": 1384,
+   "paint": {
+    "screw_clamp_6": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_ear.stl",
+   "name": "screw_ear",
+   "colour": "light",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 7 self-tapping through the ear into the bone",
+   "volume_mm3": 28.2,
+   "triangles": 1726,
+   "paint": {
+    "screw_ear": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_screw_1.stl",
+   "name": "set_screw_1",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M1.6 x 4 set screw, from outside through the shell into the collar; sunk 0.8",
+   "volume_mm3": 4.8,
+   "triangles": 956,
+   "paint": {
+    "set_screw_1": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_plug_1.stl",
+   "name": "set_plug_1",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept",
+   "volume_mm3": 1.1,
+   "triangles": 414,
+   "paint": {
+    "set_plug_1": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_screw_2.stl",
+   "name": "set_screw_2",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M1.6 x 6 set screw, from outside through the shell into the yoke; sunk 0.8",
+   "volume_mm3": 7.5,
+   "triangles": 1174,
+   "paint": {
+    "set_screw_2": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_plug_2.stl",
+   "name": "set_plug_2",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept",
+   "volume_mm3": 1.1,
+   "triangles": 494,
+   "paint": {
+    "set_plug_2": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_screw_3.stl",
+   "name": "set_screw_3",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M1.6 x 4 set screw, from outside through the shell into the collar; sunk 0.8",
+   "volume_mm3": 4.8,
+   "triangles": 1010,
+   "paint": {
+    "set_screw_3": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_plug_3.stl",
+   "name": "set_plug_3",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept",
+   "volume_mm3": 1.1,
+   "triangles": 404,
+   "paint": {
+    "set_plug_3": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_screw_4.stl",
+   "name": "set_screw_4",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M1.6 x 6 set screw, from outside through the shell into the yoke; sunk 0.8",
+   "volume_mm3": 7.5,
+   "triangles": 1146,
+   "paint": {
+    "set_screw_4": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "set_plug_4.stl",
+   "name": "set_plug_4",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept",
+   "volume_mm3": 1.1,
+   "triangles": 458,
+   "paint": {
+    "set_plug_4": [
+     "white",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_cross.stl",
+   "name": "ankle_cross",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; pitch axis 33.1, roll axis 26.1 above the floor",
+   "volume_mm3": 735.5,
+   "triangles": 8844,
+   "paint": {
+    "ankle_cross": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_hub_out.stl",
+   "name": "ankle_hub_out",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "brass, hexagon 5.0: carries cross, column and disc",
+   "volume_mm3": 89.6,
+   "triangles": 4294,
+   "paint": {
+    "ankle_hub_out": [
+     "gunmetal",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hub_out.stl",
+   "name": "screw_hub_out",
+   "colour": "light",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the pitch pin",
+   "volume_mm3": 22.3,
+   "triangles": 1494,
+   "paint": {
+    "screw_hub_out": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_hub_in.stl",
+   "name": "ankle_hub_in",
+   "colour": "gunmetal",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "brass, hexagon 5.0: carries cross, column and disc",
+   "volume_mm3": 100.5,
+   "triangles": 4126,
+   "paint": {
+    "ankle_hub_in": [
+     "gunmetal",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_hub_in.stl",
+   "name": "screw_hub_in",
+   "colour": "light",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 5 into the pitch pin",
+   "volume_mm3": 22.3,
+   "triangles": 1518,
+   "paint": {
+    "screw_hub_in": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_pin_pitch.stl",
+   "name": "ankle_pin_pitch",
+   "colour": "light",
+   "zone": "foot",
+   "link": "ankle",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel 3 mm, 16.6 long, M2 tapped at both ends",
+   "volume_mm3": 92.0,
+   "triangles": 3922,
+   "paint": {
+    "ankle_pin_pitch": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ankle_pin_roll.stl",
+   "name": "ankle_pin_roll",
+   "colour": "light",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel 3 mm, 12.1 long, pressed into the riser, held by the column",
+   "volume_mm3": 85.1,
+   "triangles": 1730,
+   "paint": {
+    "ankle_pin_roll": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "foot_riser.stl",
+   "name": "foot_riser",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, 3 screws M2 from below",
+   "volume_mm3": 1877.5,
+   "triangles": 13224,
+   "paint": {
+    "foot_riser": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "foot_base.stl",
+   "name": "foot_base",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, carries the shells of the foot",
+   "volume_mm3": 6804.7,
+   "triangles": 30248,
+   "paint": {
+    "foot_base": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ball_stud_up.stl",
+   "name": "ball_stud_up",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel ball 3 mm on an M2 stud, glued",
+   "volume_mm3": 20.3,
+   "triangles": 1654,
+   "paint": {
+    "ball_stud_up": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "ball_stud_lo.stl",
+   "name": "ball_stud_lo",
+   "colour": "mesh",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel ball 3 mm on an M2 stud, glued",
+   "volume_mm3": 20.1,
+   "triangles": 1658,
+   "paint": {
+    "ball_stud_lo": [
+     "mesh",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_sole_1.stl",
+   "name": "screw_sole_1",
+   "colour": "light",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 12 from below",
+   "volume_mm3": 38.1,
+   "triangles": 976,
+   "paint": {
+    "screw_sole_1": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_sole_2.stl",
+   "name": "screw_sole_2",
+   "colour": "light",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 12 from below",
+   "volume_mm3": 38.1,
+   "triangles": 996,
+   "paint": {
+    "screw_sole_2": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "screw_sole_3.stl",
+   "name": "screw_sole_3",
+   "colour": "light",
+   "zone": "foot",
+   "link": "foot",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "M2 x 12 from below",
+   "volume_mm3": 38.1,
+   "triangles": 994,
+   "paint": {
+    "screw_sole_3": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "front_plate.stl",
+   "name": "front_plate",
+   "colour": "black",
+   "zone": "knee",
+   "link": "front_slide",
+   "ref": "knee_cap_slot",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin: slot tray with apron, slides on two rods, pulled by the wire",
+   "volume_mm3": 736.8,
+   "triangles": 12056,
+   "paint": {
+    "front_plate": [
+     "black",
+     "knee_cap_slot"
+    ],
+    "knee_cap_bracket": [
+     "gunmetal",
+     "knee_cap_bracket"
+    ]
+   }
+  },
+  {
+   "file": "slide_rod_1.stl",
+   "name": "slide_rod_1",
+   "colour": "light",
+   "zone": "knee",
+   "link": "front_slide",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel rod 1.5, pressed into the lugs of front_plate",
+   "volume_mm3": 45.1,
+   "triangles": 84,
+   "paint": {
+    "slide_rod_1": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "slide_rod_2.stl",
+   "name": "slide_rod_2",
+   "colour": "light",
+   "zone": "knee",
+   "link": "front_slide",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel rod 1.5, pressed into the lugs of front_plate",
+   "volume_mm3": 45.1,
+   "triangles": 84,
+   "paint": {
+    "slide_rod_2": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "slide_wire.stl",
+   "name": "slide_wire",
+   "colour": "light",
+   "zone": "knee",
+   "link": "slide_wire",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel wire 1.0, both ends bent square",
+   "volume_mm3": 15.6,
+   "triangles": 336,
+   "paint": {
+    "slide_wire": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "wire_stop.stl",
+   "name": "wire_stop",
+   "colour": "light",
+   "zone": "knee",
+   "link": "slide_wire",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "collar 2.4 x 0.7, glued on the end of the wire inside the knee block: keeps it from sliding out",
+   "volume_mm3": 2.6,
+   "triangles": 198,
+   "paint": {
+    "wire_stop": [
+     "light",
+     ""
+    ]
+   }
+  },
+  {
+   "file": "arch_side_in.stl",
+   "name": "arch_side_in",
+   "colour": "black",
+   "zone": "knee",
+   "link": "thigh",
+   "ref": "knee_arch",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin: side of the old arch, glued to the white shell",
+   "volume_mm3": 1033.4,
+   "triangles": 15596,
+   "paint": {
+    "arch_side_in": [
+     "black",
+     "knee_arch"
+    ]
+   }
+  },
+  {
+   "file": "arch_side_out.stl",
+   "name": "arch_side_out",
+   "colour": "black",
+   "zone": "knee",
+   "link": "thigh",
+   "ref": "knee_arch",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin: side of the old arch, glued to the white shell",
+   "volume_mm3": 441.9,
+   "triangles": 12608,
+   "paint": {
+    "arch_side_out": [
+     "black",
+     "knee_arch"
+    ]
+   }
+  }
+ ]
+}

@@ -7,19 +7,19 @@
     "G1",
     "Mũ · trái",
     "assembly/head_nx.stl",
-    "chốt ×0"
+    "chốt ×2"
    ],
    [
     "G2",
     "Mũ · phải",
     "assembly/head_px.stl",
-    "chốt ×0"
+    "chốt ×6"
    ],
    [
     "G3",
     "Ngực · sau",
     "assembly/chest_ny.stl",
-    "chốt ×6"
+    "chốt ×3"
    ],
    [
     "G4",
@@ -40,28 +40,16 @@
     "chốt ×3"
    ],
    [
-    "G7",
-    "Vai phải · sau",
-    "assembly/shyoke_R_ny.stl",
-    "chốt ×0"
-   ],
-   [
     "G8",
     "Vai phải · trước",
     "assembly/shyoke_R_py.stl",
-    "chốt ×1"
-   ],
-   [
-    "G9",
-    "Vai trái · sau",
-    "assembly/shyoke_L_ny.stl",
     "chốt ×0"
    ],
    [
     "G10",
     "Vai trái · trước",
     "assembly/shyoke_L_py.stl",
-    "chốt ×1"
+    "chốt ×0"
    ],
    [
     "G11",
@@ -73,7 +61,7 @@
     "G12",
     "Vai dưới phải · trước",
     "assembly/uarm_R_py.stl",
-    "chốt ×0"
+    "chốt ×1"
    ],
    [
     "G13",
@@ -85,7 +73,7 @@
     "G14",
     "Vai dưới trái · trước",
     "assembly/uarm_L_py.stl",
-    "chốt ×0"
+    "chốt ×1"
    ],
    [
     "G15",
@@ -163,7 +151,7 @@
     "G27",
     "Bàn chân phải · trên",
     "assembly/foot_R_pz.stl",
-    "chốt ×2"
+    "chốt ×3"
    ],
    [
     "G28",
@@ -181,13 +169,13 @@
     "K1",
     "Bụng · sau",
     "assembly/abdomen_ny.stl",
-    "chốt ×0"
+    "chốt ×4"
    ],
    [
     "K2",
     "Bụng · trước",
     "assembly/abdomen_py.stl",
-    "chốt ×0"
+    "chốt ×4"
    ],
    [
     "K3",
@@ -199,7 +187,7 @@
     "K4",
     "Cổ · trước",
     "assembly/neck_py.stl",
-    "chốt ×0"
+    "chốt ×2"
    ],
    [
     "K5",
@@ -252,7 +240,7 @@
   ]
  },
  "P1": {
-  "title": "Chốt Ø3 × 7,5 (28 cái)",
+  "title": "Chốt Ø3 × 7,5 (34 cái)",
   "color": "#f2f2ee",
   "parts": [
    [
@@ -422,11 +410,47 @@
     "Chốt Ø3 × 7,5",
     "pins/pin_D31x5.stl",
     ""
+   ],
+   [
+    "P129",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P130",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P131",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P132",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P133",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P134",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
    ]
   ]
  },
  "P2": {
-  "title": "Chốt Ø3 × 7,5 (28 cái)",
+  "title": "Chốt Ø3 × 7,5 (34 cái)",
   "color": "#f2f2ee",
   "parts": [
    [
@@ -596,11 +620,47 @@
     "Chốt Ø3 × 7,5",
     "pins/pin_D31x5.stl",
     ""
+   ],
+   [
+    "P229",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P230",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P231",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P232",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P233",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P234",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
    ]
   ]
  },
  "P3": {
-  "title": "Chốt Ø3 × 7,5 (28 cái)",
+  "title": "Chốt Ø3 × 7,5 (34 cái)",
   "color": "#f2f2ee",
   "parts": [
    [
@@ -770,11 +830,47 @@
     "Chốt Ø3 × 7,5",
     "pins/pin_D31x5.stl",
     ""
+   ],
+   [
+    "P329",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P330",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P331",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P332",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P333",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
+   ],
+   [
+    "P334",
+    "Chốt Ø3 × 7,5",
+    "pins/pin_D31x5.stl",
+    ""
    ]
   ]
  },
  "P4": {
-  "title": "Chốt Ø3 × 10,2 (3 cái)",
+  "title": "Chốt Ø3 × 10,2 (2 cái)",
   "color": "#f2f2ee",
   "parts": [
    [
@@ -787,72 +883,6 @@
     "P4B",
     "Chốt Ø3 × 10,2",
     "pins/pin_D31x5_long.stl",
-    ""
-   ],
-   [
-    "P4C",
-    "Chốt Ø3 × 10,2",
-    "pins/pin_D31x5_long.stl",
-    ""
-   ]
-  ]
- },
- "P5": {
-  "title": "Chốt nối Ø2 × 4,5 (9 cái)",
-  "color": "#f2f2ee",
-  "parts": [
-   [
-    "P5A",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5B",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5C",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5D",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5E",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5F",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5G",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5H",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
-    ""
-   ],
-   [
-    "P5I",
-    "Chốt nối Ø2 × 4,5",
-    "pins/pin_seam_2.stl",
     ""
    ]
   ]

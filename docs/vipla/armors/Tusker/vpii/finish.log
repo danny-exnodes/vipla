@@ -1,0 +1,8 @@
+bỏ mảnh không đặt được chốt: uarm_R_py.stl
+bỏ mảnh không đặt được chốt: uarm_L_py.stl
+bỏ mảnh không đặt được chốt: ankle_L_nx.stl
+vòng 1: uarm2_L_py.stl               cắt     30.5 mm³ (135 lần chạm)
+vòng 1: uarm2_R_py.stl               cắt     30.7 mm³ (135 lần chạm)
+vòng 1: thành mỏng neck_py.stl: p1 0.13 → 1.06 (bỏ 58 mm³, t 1.0)
+vòng 1: thành mỏng shyoke_L_px.stl: p1 0.04 → 1.71 (bỏ 61 mm³, t 1.0)
+vòng 2: hết va chạm; sạch

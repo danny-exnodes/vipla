@@ -1,44 +1,69 @@
 {
  "summary": {
-  "parts": 40,
+  "parts": 41,
   "dropped": [
-   "uarm_R_py.stl",
-   "uarm_L_py.stl"
+   "shyoke_R_ny.stl",
+   "shyoke_L_ny.stl",
+   "ankle_L_nx.stl"
   ],
   "pins": {
-   "seam-2": 8,
-   "D3.1x5": 74,
-   "D3.1x5-long": 2
+   "D3.1x5": 91,
+   "D3.1x5-long": 1
   },
-  "holes_total": 184,
+  "holes_total": 256,
   "holes_swept": [
-   "chest.-X.0",
+   "abdomen.-X.3",
+   "abdomen.+Z.1",
+   "abdomen.-Z.1",
+   "chest.-X.2",
+   "chest.-Z.2",
    "chest.-Z.3",
+   "chest.-Z.5",
+   "head.-Z.2",
+   "neck.-X.0",
+   "neck.-Y.0",
+   "pelvis.+X.0",
    "pelvis.-X.0",
    "pelvis.+Y.2",
    "shin_R.+Y.0",
    "shin_L.+Y.0",
-   "shyoke_R.+X.0",
-   "shyoke_R.+X.1",
-   "shyoke_L.-X.0",
-   "shyoke_L.-X.1",
-   "uarm2_R.-Y.0",
-   "uarm2_L.-Y.0",
-   "uarm_R.+Y.0",
-   "uarm_L.+Y.0"
+   "shyoke_R.+Y.0",
+   "shyoke_R.+Z.1",
+   "shyoke_L.+Y.0",
+   "shyoke_L.+Z.1"
   ],
   "holes_usable_unused": [
+   "abdomen.+X.1",
+   "abdomen.+X.2",
+   "abdomen.+Y.4",
+   "abdomen.-X.0",
    "abdomen.-X.1",
+   "abdomen.-Y.0",
+   "abdomen.-Y.5",
+   "abdomen.-Z.0",
+   "abdomen.-Z.2",
+   "chest.+X.0",
+   "chest.+X.2",
+   "chest.+X.3",
    "chest.+X.4",
    "chest.+X.5",
    "chest.+Z.0",
    "chest.+Z.1",
+   "chest.+Z.2",
+   "chest.+Z.3",
+   "chest.+Z.4",
+   "chest.+Z.5",
+   "chest.-X.0",
+   "chest.-X.1",
+   "chest.-X.3",
+   "chest.-X.4",
+   "chest.-X.5",
+   "chest.-Y.0",
+   "chest.-Y.1",
+   "chest.-Y.5",
    "chest.-Z.0",
    "chest.-Z.1",
-   "chest.-Z.4",
-   "farm_L.-X.0",
    "farm_L.-Y.0",
-   "farm_R.+X.0",
    "farm_R.-Y.0",
    "foot_L.+X.0",
    "foot_L.+X.1",
@@ -48,8 +73,10 @@
    "foot_L.+Y.3",
    "foot_L.+Y.4",
    "foot_L.+Y.5",
+   "foot_L.+Z.0",
    "foot_L.-X.0",
    "foot_L.-X.1",
+   "foot_L.-Z.0",
    "foot_R.+X.0",
    "foot_R.+X.1",
    "foot_R.+Y.0",
@@ -60,17 +87,42 @@
    "foot_R.+Y.5",
    "foot_R.-X.0",
    "foot_R.-X.1",
+   "foot_R.-Z.0",
+   "hand_L.-X.0",
    "hand_L.-Z.0",
+   "hand_R.+X.0",
    "hand_R.-Z.0",
-   "pelvis.+X.0",
+   "head.+Y.0",
+   "head.+Y.1",
+   "head.+Y.2",
+   "head.+Y.3",
+   "head.+Y.4",
+   "head.+Y.5",
+   "head.+Z.0",
+   "head.+Z.1",
+   "head.+Z.2",
+   "head.+Z.3",
+   "head.-X.2",
+   "head.-Y.0",
+   "head.-Y.1",
+   "head.-Y.2",
+   "head.-Y.3",
+   "head.-Y.4",
+   "head.-Y.5",
+   "head.-Z.0",
+   "head.-Z.1",
+   "head.-Z.3",
+   "head.-Z.4",
+   "head.-Z.5",
+   "neck.+X.0",
+   "neck.+Y.1",
    "pelvis.+X.1",
-   "pelvis.+X.2",
    "pelvis.+X.3",
    "pelvis.+X.4",
+   "pelvis.+X.5",
    "pelvis.+Y.0",
    "pelvis.+Y.1",
    "pelvis.+Z.2",
-   "pelvis.+Z.3",
    "pelvis.-X.1",
    "pelvis.-X.2",
    "pelvis.-X.3",
@@ -95,17 +147,19 @@
    "shin_R.-X.2",
    "shin_R.-Z.0",
    "shyoke_L.+X.0",
-   "shyoke_L.+Y.0",
+   "shyoke_L.+X.1",
+   "shyoke_L.+X.2",
    "shyoke_L.+Z.0",
-   "shyoke_L.+Z.1",
    "shyoke_L.+Z.2",
-   "shyoke_L.-X.2",
-   "shyoke_R.+X.2",
-   "shyoke_R.+Y.0",
+   "shyoke_L.+Z.4",
+   "shyoke_L.-X.0",
+   "shyoke_R.+X.0",
    "shyoke_R.+Z.0",
-   "shyoke_R.+Z.1",
    "shyoke_R.+Z.2",
+   "shyoke_R.+Z.4",
    "shyoke_R.-X.0",
+   "shyoke_R.-X.1",
+   "shyoke_R.-X.2",
    "thigh_L.+X.0",
    "thigh_L.+Y.0",
    "thigh_L.-X.0",
@@ -120,71 +174,73 @@
    "thigh_R.-X.0",
    "thigh_R.-Z.0",
    "thigh_R.-Z.1",
+   "uarm_L.+Z.0",
    "uarm_L.-X.0",
-   "uarm_R.+X.0"
+   "uarm_R.+X.0",
+   "uarm_R.+Z.0"
   ],
   "mass": [
    {
     "region": "Vai phải",
-    "mass_g": 2.6,
+    "mass_g": 5.0,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Vai trái",
-    "mass_g": 2.8,
+    "mass_g": 6.7,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Tay phải",
-    "mass_g": 41.6,
+    "mass_g": 40.5,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Tay trái",
-    "mass_g": 41.6,
+    "mass_g": 43.9,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Ngực, lưng, đầu",
-    "mass_g": 71.8,
+    "mass_g": 74.0,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Chân phải",
-    "mass_g": 57.0,
+    "mass_g": 59.7,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Chân trái",
-    "mass_g": 58.4,
+    "mass_g": 61.4,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Hông",
-    "mass_g": 62.7,
+    "mass_g": 64.0,
     "budget_g": null,
     "ok": null
    },
    {
     "region": "Bụng (ngoài bảng ngân sách)",
-    "mass_g": 10.9,
+    "mass_g": 12.0,
     "budget_g": null,
     "ok": null
    }
   ],
   "chest_cg": {
-   "y_mm": 1.4,
-   "z_mm": 381.4,
+   "y_mm": 1.5,
+   "z_mm": 383.9,
    "ok": true
   },
-  "seconds": 3961.0
+  "seconds": 2339.4
  },
  "parts": [
   {
@@ -193,28 +249,29 @@
    "link": "head",
    "dir": "+X",
    "color": "T",
-   "pins": 2,
-   "cross_removed_mm3": 163.1,
+   "pins": 6,
+   "cross_removed_mm3": 154.9,
    "seam_pins": 0,
    "pin_ids": [
-    "head.pf.head_px.0",
-    "head.pf.head_px.1"
+    "head.+X.0",
+    "head.+X.1",
+    "head.+X.2",
+    "head.+X.3",
+    "head.+X.4",
+    "head.+X.5"
    ],
    "pins_lost": [],
-   "volume_cm3": 6.21,
-   "mass_g": 6.8,
+   "volume_cm3": 6.71,
+   "mass_g": 7.7,
    "wall_mm_p1_p5_p50": [
-    1.09,
+    1.03,
     1.2,
-    1.47
+    1.49
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "dfcaee636093ff92",
-   "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
-   ],
+   "sha256": "495d01d38327b922",
+   "warnings": [],
    "failures": []
   },
   {
@@ -224,28 +281,29 @@
    "dir": "-X",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 168.0,
-   "seam_pins": 4,
+   "cross_removed_mm3": 203.5,
+   "seam_pins": 0,
    "pin_ids": [
-    "head.pf.head_nx.0",
-    "head.pf.head_nx.1"
+    "head.-X.0",
+    "head.-X.1"
    ],
-   "pins_lost": [],
-   "volume_cm3": 5.62,
-   "mass_g": 6.2,
+   "pins_lost": [
+    {
+     "id": "head.-X.2",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    }
+   ],
+   "volume_cm3": 5.24,
+   "mass_g": 6.0,
    "wall_mm_p1_p5_p50": [
-    1.09,
+    1.0,
     1.19,
     1.32
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "a286fb7b09d66c21",
-   "warnings": [
-    "gắn vào mảnh +X cùng khâu bằng 4 chốt nối",
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
-   ],
+   "sha256": "b5b829c4c0701789",
+   "warnings": [],
    "failures": []
   },
   {
@@ -266,18 +324,24 @@
     "chest.+Y.5"
    ],
    "pins_lost": [],
-   "volume_cm3": 25.74,
-   "mass_g": 29.6,
+   "volume_cm3": 25.1,
+   "mass_g": 28.9,
    "wall_mm_p1_p5_p50": [
-    1.1,
+    1.04,
     1.2,
-    1.45
+    1.44
    ],
-   "thin_removed_mm3": 483.4,
+   "thin_removed_mm3": 334.5,
    "watertight": true,
-   "sha256": "889a837ba5bf0f79",
-   "warnings": [],
-   "failures": []
+   "sha256": "2d0b3a76aa7524e1",
+   "warnings": [
+    "2 khối rời"
+   ],
+   "failures": [],
+   "finish_cut_mm3": 23.3,
+   "finish_notes": [
+    "shyoke_L"
+   ]
   },
   {
    "file": "chest_ny.stl",
@@ -285,30 +349,46 @@
    "link": "chest",
    "dir": "-Y",
    "color": "T",
-   "pins": 6,
+   "pins": 3,
    "cross_removed_mm3": 0.0,
    "seam_pins": 0,
    "pin_ids": [
-    "chest.-Y.0",
-    "chest.-Y.1",
     "chest.-Y.2",
     "chest.-Y.3",
-    "chest.-Y.4",
-    "chest.-Y.5"
+    "chest.-Y.4"
    ],
-   "pins_lost": [],
-   "volume_cm3": 24.26,
-   "mass_g": 27.9,
+   "pins_lost": [
+    {
+     "id": "chest.-Y.0",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    },
+    {
+     "id": "chest.-Y.1",
+     "why": "bao của khâu che trụ đỡ; trụ đỡ nằm sau một phần nhô của khâu theo hướng lắp"
+    },
+    {
+     "id": "chest.-Y.5",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    }
+   ],
+   "volume_cm3": 24.49,
+   "mass_g": 28.2,
    "wall_mm_p1_p5_p50": [
-    1.1,
-    1.19,
+    1.08,
+    1.18,
     1.27
    ],
-   "thin_removed_mm3": 0.0,
+   "thin_removed_mm3": 24.6,
    "watertight": true,
-   "sha256": "42f1d16b64496164",
-   "warnings": [],
-   "failures": []
+   "sha256": "662db5fb268e8f14",
+   "warnings": [
+    "3 khối rời"
+   ],
+   "failures": [],
+   "finish_cut_mm3": 80.4,
+   "finish_notes": [
+    "shyoke_L"
+   ]
   },
   {
    "file": "abdomen_py.stl",
@@ -316,28 +396,32 @@
    "link": "abdomen",
    "dir": "+Y",
    "color": "C",
-   "pins": 2,
-   "cross_removed_mm3": 4150.0,
+   "pins": 4,
+   "cross_removed_mm3": 4689.2,
    "seam_pins": 0,
    "pin_ids": [
-    "abdomen.pf.abdomen_py.0",
-    "abdomen.pf.abdomen_py.1"
+    "abdomen.+Y.0",
+    "abdomen.+Y.1",
+    "abdomen.+Y.3",
+    "abdomen.+Y.5"
    ],
-   "pins_lost": [],
-   "volume_cm3": 4.18,
-   "mass_g": 4.5,
+   "pins_lost": [
+    {
+     "id": "abdomen.+Y.4",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    }
+   ],
+   "volume_cm3": 4.68,
+   "mass_g": 5.4,
    "wall_mm_p1_p5_p50": [
-    1.1,
+    1.15,
     1.29,
-    1.52
+    1.53
    ],
-   "thin_removed_mm3": 117.1,
+   "thin_removed_mm3": 185.9,
    "watertight": true,
-   "sha256": "9311ecadcdfe4e0e",
-   "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
-   ],
+   "sha256": "dd46bea3ded0a78e",
+   "warnings": [],
    "failures": []
   },
   {
@@ -346,32 +430,37 @@
    "link": "abdomen",
    "dir": "-Y",
    "color": "C",
-   "pins": 2,
-   "cross_removed_mm3": 5691.2,
+   "pins": 4,
+   "cross_removed_mm3": 5474.8,
    "seam_pins": 0,
    "pin_ids": [
-    "abdomen.pf.abdomen_ny.0",
-    "abdomen.pf.abdomen_ny.1"
+    "abdomen.-Y.1",
+    "abdomen.-Y.2",
+    "abdomen.-Y.3",
+    "abdomen.-Y.4"
    ],
    "pins_lost": [
     {
-     "id": "seam",
-     "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
+     "id": "abdomen.-Y.0",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    },
+    {
+     "id": "abdomen.-Y.5",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
     }
    ],
-   "volume_cm3": 5.88,
-   "mass_g": 6.4,
+   "volume_cm3": 5.75,
+   "mass_g": 6.6,
    "wall_mm_p1_p5_p50": [
-    1.16,
+    1.07,
     1.21,
-    1.33
+    1.32
    ],
-   "thin_removed_mm3": 0.0,
+   "thin_removed_mm3": 187.4,
    "watertight": true,
-   "sha256": "563c52102b1bbee4",
+   "sha256": "5a066425470eae66",
    "warnings": [
-    "4 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "2 khối rời"
    ],
    "failures": []
   },
@@ -399,16 +488,16 @@
      "why": "bao của khâu che trụ đỡ; trụ đỡ nằm sau một phần nhô của khâu theo hướng lắp"
     }
    ],
-   "volume_cm3": 28.09,
+   "volume_cm3": 28.05,
    "mass_g": 32.3,
    "wall_mm_p1_p5_p50": [
-    1.1,
+    1.12,
     1.2,
-    1.45
+    1.46
    ],
-   "thin_removed_mm3": 104.7,
+   "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "f0c17c875de988d6",
+   "sha256": "3b80d977398e401c",
    "warnings": [],
    "failures": []
   },
@@ -430,16 +519,16 @@
     "pelvis.-Y.5"
    ],
    "pins_lost": [],
-   "volume_cm3": 26.42,
-   "mass_g": 30.4,
+   "volume_cm3": 27.54,
+   "mass_g": 31.7,
    "wall_mm_p1_p5_p50": [
     1.05,
-    1.17,
-    1.32
+    1.16,
+    1.33
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "e078c1b63fbf02ff",
+   "sha256": "04f5b1e938c195fe",
    "warnings": [],
    "failures": []
   },
@@ -449,26 +538,35 @@
    "link": "neck",
    "dir": "+Y",
    "color": "C",
-   "pins": 0,
-   "cross_removed_mm3": 3461.7,
-   "seam_pins": 2,
-   "pin_ids": [],
-   "pins_lost": [],
-   "volume_cm3": 0.15,
-   "mass_g": 0.2,
+   "pins": 2,
+   "cross_removed_mm3": 3523.1,
+   "seam_pins": 0,
+   "pin_ids": [
+    "neck.+Y.0",
+    "neck.+Y.2"
+   ],
+   "pins_lost": [
+    {
+     "id": "neck.+Y.1",
+     "why": "bao của khâu che trụ đỡ; trụ đỡ nằm sau một phần nhô của khâu theo hướng lắp; vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    }
+   ],
+   "volume_cm3": 0.59,
+   "mass_g": 0.7,
    "wall_mm_p1_p5_p50": [
-    0.8,
-    1.02,
+    1.06,
+    1.22,
     1.5
    ],
-   "thin_removed_mm3": 37.0,
+   "thin_removed_mm3": 182.4,
    "watertight": true,
-   "sha256": "b81a18e3eec76cf5",
+   "sha256": "17c443b8bf09fb42",
    "warnings": [
-    "gắn vào mảnh -Y cùng khâu bằng 2 chốt nối",
-    "vỏ ôm khâu: hai nửa nối nhau, 1 chốt lục giác vào lỗ lục giác của khung khoá cả dịch lẫn xoay"
+    "4 khối rời"
    ],
-   "failures": []
+   "failures": [
+    "còn thành mỏng 0.06 mm (dưới 0,8)"
+   ]
   },
   {
    "file": "neck_ny.stl",
@@ -477,25 +575,30 @@
    "dir": "-Y",
    "color": "C",
    "pins": 1,
-   "cross_removed_mm3": 2501.3,
+   "cross_removed_mm3": 2494.8,
    "seam_pins": 0,
    "pin_ids": [
-    "neck.-Y.0"
+    "neck.-Y.1"
    ],
-   "pins_lost": [],
-   "volume_cm3": 1.0,
-   "mass_g": 1.1,
+   "pins_lost": [
+    {
+     "id": "seam",
+     "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
+    }
+   ],
+   "volume_cm3": 2.11,
+   "mass_g": 2.4,
    "wall_mm_p1_p5_p50": [
+    0.92,
     1.39,
-    1.42,
-    1.63
+    1.6
    ],
-   "thin_removed_mm3": 33.8,
+   "thin_removed_mm3": 126.5,
    "watertight": true,
-   "sha256": "d377d0dd5ac58664",
+   "sha256": "0776e15c0daa52e1",
    "warnings": [
-    "vỏ ôm khâu: hai nửa nối nhau, 1 chốt lục giác vào lỗ lục giác của khung khoá cả dịch lẫn xoay",
-    "4 khối rời"
+    "1 chốt lục giác vào lỗ lục giác của khung: không xoay được",
+    "2 khối rời"
    ],
    "failures": []
   },
@@ -505,32 +608,33 @@
    "link": "shyoke_R",
    "dir": "+Y",
    "color": "T",
-   "pins": 1,
-   "cross_removed_mm3": 2793.8,
+   "pins": 2,
+   "cross_removed_mm3": 3768.7,
    "seam_pins": 0,
    "pin_ids": [
-    "shyoke_R.+Y.1"
+    "shyoke_R.pf.shyoke_R_py.0",
+    "shyoke_R.pf.shyoke_R_py.1"
    ],
-   "pins_lost": [
-    {
-     "id": "shyoke_R.+Y.0",
-     "why": "bao của khâu che trụ đỡ; trụ đỡ nằm sau một phần nhô của khâu theo hướng lắp"
-    }
-   ],
-   "volume_cm3": 0.7,
-   "mass_g": 0.8,
+   "pins_lost": [],
+   "volume_cm3": 1.84,
+   "mass_g": 2.1,
    "wall_mm_p1_p5_p50": [
-    0.87,
-    1.04,
+    0.92,
+    1.19,
     1.48
    ],
-   "thin_removed_mm3": 86.3,
+   "thin_removed_mm3": 179.0,
    "watertight": true,
-   "sha256": "1a70a2489d410af3",
+   "sha256": "d6e2793e459d6c6b",
    "warnings": [
-    "1 chốt lục giác vào lỗ lục giác của khung: không xoay được"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "4 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 31.9,
+   "finish_notes": [
+    "shyoke_R"
+   ]
   },
   {
    "file": "shyoke_R_ny.stl",
@@ -538,31 +642,30 @@
    "link": "shyoke_R",
    "dir": "-Y",
    "color": "T",
-   "pins": 1,
-   "cross_removed_mm3": 3876.4,
+   "pins": 0,
+   "cross_removed_mm3": 819.7,
    "seam_pins": 0,
-   "pin_ids": [
-    "shyoke_R.pf.shyoke_R_ny.0"
-   ],
+   "pin_ids": [],
    "pins_lost": [
     {
      "id": "seam",
      "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 1.67,
-   "mass_g": 1.8,
+   "volume_cm3": 2.67,
+   "mass_g": 3.1,
    "wall_mm_p1_p5_p50": [
-    0.95,
-    1.16,
-    1.35
+    1.08,
+    1.19,
+    1.34
    ],
-   "thin_removed_mm3": 114.8,
+   "thin_removed_mm3": 264.6,
    "watertight": true,
-   "sha256": "98a116c983ba1db2",
+   "sha256": "bb620173a1635e41",
    "warnings": [
+    "CẦN KEO: chưa có chốt bắt khung, tạm dán vào mảnh kề (chờ duyệt)",
     "3 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 1 cột + lỗ lục giác trên khung"
+    "đã bỏ: không đặt được chốt (pin_fix), không dùng keo"
    ],
    "failures": []
   },
@@ -572,33 +675,36 @@
    "link": "shyoke_L",
    "dir": "+Y",
    "color": "T",
-   "pins": 1,
-   "cross_removed_mm3": 2576.7,
+   "pins": 2,
+   "cross_removed_mm3": 1795.5,
    "seam_pins": 0,
    "pin_ids": [
-    "shyoke_L.+Y.1"
+    "shyoke_L.pf.shyoke_L_py.0",
+    "shyoke_L.pf.shyoke_L_py.1"
    ],
-   "pins_lost": [
-    {
-     "id": "shyoke_L.+Y.0",
-     "why": "bao của khâu che trụ đỡ; trụ đỡ nằm sau một phần nhô của khâu theo hướng lắp"
-    }
-   ],
-   "volume_cm3": 0.68,
-   "mass_g": 0.8,
+   "pins_lost": [],
+   "volume_cm3": 3.68,
+   "mass_g": 4.2,
    "wall_mm_p1_p5_p50": [
-    0.84,
     1.02,
-    1.45
+    1.16,
+    1.44
    ],
-   "thin_removed_mm3": 86.3,
+   "thin_removed_mm3": 205.4,
    "watertight": true,
-   "sha256": "92f23d18607c317b",
+   "sha256": "7e8f23b1de1f883c",
    "warnings": [
-    "1 chốt lục giác vào lỗ lục giác của khung: không xoay được",
-    "2 khối rời"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "6 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 66.0,
+   "finish_notes": [
+    "chest",
+    "chest_ny.stl",
+    "chest_py.stl",
+    "shyoke_L"
+   ]
   },
   {
    "file": "shyoke_L_ny.stl",
@@ -606,31 +712,30 @@
    "link": "shyoke_L",
    "dir": "-Y",
    "color": "T",
-   "pins": 1,
-   "cross_removed_mm3": 3563.5,
+   "pins": 0,
+   "cross_removed_mm3": 1172.0,
    "seam_pins": 0,
-   "pin_ids": [
-    "shyoke_L.pf.shyoke_L_ny.0"
-   ],
+   "pin_ids": [],
    "pins_lost": [
     {
      "id": "seam",
      "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 1.88,
-   "mass_g": 2.0,
+   "volume_cm3": 2.32,
+   "mass_g": 2.7,
    "wall_mm_p1_p5_p50": [
-    0.96,
-    1.19,
-    1.32
+    1.11,
+    1.2,
+    1.3
    ],
-   "thin_removed_mm3": 113.2,
+   "thin_removed_mm3": 198.4,
    "watertight": true,
-   "sha256": "14d1982fbfa78729",
+   "sha256": "e7c4fbad131cfc87",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 1 cột + lỗ lục giác trên khung"
+    "CẦN KEO: chưa có chốt bắt khung, tạm dán vào mảnh kề (chờ duyệt)",
+    "4 khối rời",
+    "đã bỏ: không đặt được chốt (pin_fix), không dùng keo"
    ],
    "failures": []
   },
@@ -640,29 +745,34 @@
    "link": "uarm_R",
    "dir": "+Y",
    "color": "T",
-   "pins": 0,
-   "cross_removed_mm3": 84.1,
+   "pins": 1,
+   "cross_removed_mm3": 2291.2,
    "seam_pins": 0,
-   "pin_ids": [],
+   "pin_ids": [
+    "uarm_R.+Y.0"
+   ],
    "pins_lost": [
     {
      "id": "seam",
-     "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
+     "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 1.46,
-   "mass_g": 1.7,
+   "volume_cm3": 1.01,
+   "mass_g": 1.2,
    "wall_mm_p1_p5_p50": [
-    1.21,
-    1.32,
-    1.47
+    1.22,
+    1.37,
+    1.6
    ],
-   "thin_removed_mm3": 18.9,
+   "thin_removed_mm3": 77.9,
    "watertight": true,
-   "sha256": "a1c273d5b27c2722",
-   "warnings": [],
+   "sha256": "d6d478e55677a807",
+   "warnings": [
+    "1 chốt lục giác vào lỗ lục giác của khung: không xoay được",
+    "2 khối rời"
+   ],
    "failures": [
-    "không đặt được chốt nào (pin_fix: cột và trụ đỡ đều chạm mảnh bắp tay dưới hoặc khung vai ở tư thế nghỉ): đã bỏ"
+    "còn thành mỏng 0.35 mm (dưới 0,8)"
    ]
   },
   {
@@ -672,24 +782,26 @@
    "dir": "-Y",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 749.5,
+   "cross_removed_mm3": 2417.7,
    "seam_pins": 0,
    "pin_ids": [
     "uarm_R.-Y.0",
     "uarm_R.-Y.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 3.11,
-   "mass_g": 3.6,
+   "volume_cm3": 1.2,
+   "mass_g": 1.4,
    "wall_mm_p1_p5_p50": [
-    1.14,
-    1.22,
-    1.41
+    0.93,
+    1.15,
+    1.4
    ],
-   "thin_removed_mm3": 33.9,
+   "thin_removed_mm3": 156.7,
    "watertight": true,
-   "sha256": "e0a9e1cd5365cb8e",
-   "warnings": [],
+   "sha256": "f90ca6d39912aab6",
+   "warnings": [
+    "2 khối rời"
+   ],
    "failures": []
   },
   {
@@ -698,29 +810,37 @@
    "link": "uarm_L",
    "dir": "+Y",
    "color": "T",
-   "pins": 0,
-   "cross_removed_mm3": 103.4,
+   "pins": 1,
+   "cross_removed_mm3": 1901.0,
    "seam_pins": 0,
-   "pin_ids": [],
+   "pin_ids": [
+    "uarm_L.+Y.0"
+   ],
    "pins_lost": [
     {
      "id": "seam",
      "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 1.35,
-   "mass_g": 1.5,
+   "volume_cm3": 1.21,
+   "mass_g": 1.4,
    "wall_mm_p1_p5_p50": [
     1.21,
-    1.28,
+    1.3,
     1.4
    ],
-   "thin_removed_mm3": 20.8,
+   "thin_removed_mm3": 127.8,
    "watertight": true,
-   "sha256": "236109b8900ee3d1",
-   "warnings": [],
+   "sha256": "f22cb808a1759cc9",
+   "warnings": [
+    "1 chốt lục giác vào lỗ lục giác của khung: không xoay được"
+   ],
    "failures": [
-    "không đặt được chốt nào (pin_fix: cột và trụ đỡ đều chạm mảnh bắp tay dưới hoặc khung vai ở tư thế nghỉ): đã bỏ"
+    "còn thành mỏng 0.44 mm (dưới 0,8)"
+   ],
+   "finish_cut_mm3": 0.5,
+   "finish_notes": [
+    "shyoke_L"
    ]
   },
   {
@@ -730,24 +850,26 @@
    "dir": "-Y",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 772.0,
+   "cross_removed_mm3": 1554.2,
    "seam_pins": 0,
    "pin_ids": [
     "uarm_L.-Y.0",
     "uarm_L.-Y.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 2.85,
-   "mass_g": 3.3,
+   "volume_cm3": 2.47,
+   "mass_g": 2.8,
    "wall_mm_p1_p5_p50": [
-    1.15,
-    1.2,
+    0.94,
+    1.16,
     1.32
    ],
-   "thin_removed_mm3": 21.9,
+   "thin_removed_mm3": 159.4,
    "watertight": true,
-   "sha256": "a9c31b3b01fba52b",
-   "warnings": [],
+   "sha256": "cf10cb1df35f0a9b",
+   "warnings": [
+    "3 khối rời"
+   ],
    "failures": []
   },
   {
@@ -757,28 +879,32 @@
    "dir": "+Y",
    "color": "C",
    "pins": 2,
-   "cross_removed_mm3": 2822.4,
+   "cross_removed_mm3": 3295.9,
    "seam_pins": 0,
    "pin_ids": [
     "uarm2_R.pf.uarm2_R_py.0",
     "uarm2_R.pf.uarm2_R_py.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 4.47,
+   "volume_cm3": 4.29,
    "mass_g": 4.9,
    "wall_mm_p1_p5_p50": [
     1.03,
-    1.23,
+    1.22,
     1.5
    ],
-   "thin_removed_mm3": 54.9,
+   "thin_removed_mm3": 1.0,
    "watertight": true,
-   "sha256": "0f06455c03609cfe",
+   "sha256": "2b71fc0593475e4c",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 14.8,
+   "finish_notes": [
+    "uarm2_R"
+   ]
   },
   {
    "file": "uarm2_R_ny.stl",
@@ -787,7 +913,7 @@
    "dir": "-Y",
    "color": "C",
    "pins": 2,
-   "cross_removed_mm3": 1026.9,
+   "cross_removed_mm3": 1086.8,
    "seam_pins": 0,
    "pin_ids": [
     "uarm2_R.pf.uarm2_R_ny.0",
@@ -799,21 +925,26 @@
      "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 7.14,
-   "mass_g": 8.0,
+   "volume_cm3": 7.25,
+   "mass_g": 8.3,
    "wall_mm_p1_p5_p50": [
-    0.99,
-    1.08,
-    1.42
+    0.96,
+    1.07,
+    1.41
    ],
-   "thin_removed_mm3": 156.6,
+   "thin_removed_mm3": 168.8,
    "watertight": true,
-   "sha256": "a8ad6fe01d88dc9c",
+   "sha256": "7344c4e08b89e4cc",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 77.5,
+   "finish_notes": [
+    "farm_R",
+    "uarm2_R"
+   ]
   },
   {
    "file": "uarm2_L_py.stl",
@@ -822,28 +953,32 @@
    "dir": "+Y",
    "color": "C",
    "pins": 2,
-   "cross_removed_mm3": 3140.5,
+   "cross_removed_mm3": 2861.3,
    "seam_pins": 0,
    "pin_ids": [
     "uarm2_L.pf.uarm2_L_py.0",
     "uarm2_L.pf.uarm2_L_py.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 4.14,
-   "mass_g": 4.5,
+   "volume_cm3": 4.73,
+   "mass_g": 5.4,
    "wall_mm_p1_p5_p50": [
-    1.03,
-    1.22,
-    1.42
+    1.07,
+    1.24,
+    1.41
    ],
-   "thin_removed_mm3": 56.8,
+   "thin_removed_mm3": 7.9,
    "watertight": true,
-   "sha256": "e38f1f7cc63a17ce",
+   "sha256": "cdd4f8ee3c761c2e",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 15.6,
+   "finish_notes": [
+    "uarm2_L"
+   ]
   },
   {
    "file": "uarm2_L_ny.stl",
@@ -852,7 +987,7 @@
    "dir": "-Y",
    "color": "C",
    "pins": 2,
-   "cross_removed_mm3": 1113.8,
+   "cross_removed_mm3": 966.6,
    "seam_pins": 0,
    "pin_ids": [
     "uarm2_L.pf.uarm2_L_ny.0",
@@ -864,21 +999,25 @@
      "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 7.04,
-   "mass_g": 7.9,
+   "volume_cm3": 7.37,
+   "mass_g": 8.5,
    "wall_mm_p1_p5_p50": [
-    0.97,
+    0.99,
     1.1,
     1.38
    ],
-   "thin_removed_mm3": 156.2,
+   "thin_removed_mm3": 169.0,
    "watertight": true,
-   "sha256": "9770d04481ce0247",
+   "sha256": "978c2786a9c18213",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 60.8,
+   "finish_notes": [
+    "uarm2_L"
+   ]
   },
   {
    "file": "farm_R_py.stl",
@@ -887,7 +1026,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 1,
-   "cross_removed_mm3": 2912.2,
+   "cross_removed_mm3": 1945.8,
    "seam_pins": 0,
    "pin_ids": [
     "farm_R.+Y.0"
@@ -898,16 +1037,16 @@
      "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 6.27,
-   "mass_g": 7.2,
+   "volume_cm3": 6.51,
+   "mass_g": 7.5,
    "wall_mm_p1_p5_p50": [
-    1.08,
+    1.15,
     1.27,
-    1.48
+    1.44
    ],
-   "thin_removed_mm3": 163.6,
+   "thin_removed_mm3": 166.4,
    "watertight": true,
-   "sha256": "69d2a50ef02981e4",
+   "sha256": "180707ed43814828",
    "warnings": [
     "1 chốt lục giác vào lỗ lục giác của khung: không xoay được",
     "2 khối rời"
@@ -921,7 +1060,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 3,
-   "cross_removed_mm3": 1676.3,
+   "cross_removed_mm3": 1678.3,
    "seam_pins": 0,
    "pin_ids": [
     "farm_R.-Y.1",
@@ -934,16 +1073,16 @@
      "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
     }
    ],
-   "volume_cm3": 6.94,
-   "mass_g": 8.0,
+   "volume_cm3": 7.05,
+   "mass_g": 8.1,
    "wall_mm_p1_p5_p50": [
-    1.17,
-    1.22,
-    1.34
+    1.16,
+    1.21,
+    1.35
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "bd9d76d3be80838c",
+   "sha256": "5da8b7cd226fc854",
    "warnings": [
     "2 khối rời"
    ],
@@ -956,7 +1095,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 1,
-   "cross_removed_mm3": 2598.9,
+   "cross_removed_mm3": 1596.1,
    "seam_pins": 0,
    "pin_ids": [
     "farm_L.+Y.0"
@@ -967,16 +1106,16 @@
      "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 6.51,
-   "mass_g": 7.5,
+   "volume_cm3": 6.79,
+   "mass_g": 7.8,
    "wall_mm_p1_p5_p50": [
-    1.1,
-    1.23,
-    1.49
+    1.14,
+    1.24,
+    1.48
    ],
-   "thin_removed_mm3": 173.9,
+   "thin_removed_mm3": 167.3,
    "watertight": true,
-   "sha256": "c05917acf15509e0",
+   "sha256": "4ff4ab8eb3d2ba11",
    "warnings": [
     "1 chốt lục giác vào lỗ lục giác của khung: không xoay được"
    ],
@@ -989,7 +1128,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 3,
-   "cross_removed_mm3": 885.8,
+   "cross_removed_mm3": 861.1,
    "seam_pins": 0,
    "pin_ids": [
     "farm_L.-Y.1",
@@ -1002,16 +1141,16 @@
      "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
     }
    ],
-   "volume_cm3": 7.74,
-   "mass_g": 8.9,
+   "volume_cm3": 7.87,
+   "mass_g": 9.0,
    "wall_mm_p1_p5_p50": [
-    1.06,
-    1.2,
-    1.34
+    1.07,
+    1.19,
+    1.33
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "fa5c903cca40a4ee",
+   "sha256": "953a1d96b465cb35",
    "warnings": [
     "2 khối rời"
    ],
@@ -1031,18 +1170,22 @@
     "hand_R.+Y.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 5.18,
-   "mass_g": 6.0,
+   "volume_cm3": 5.6,
+   "mass_g": 6.4,
    "wall_mm_p1_p5_p50": [
     1.08,
-    1.15,
-    1.44
+    1.18,
+    1.46
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "2e91a60377806218",
+   "sha256": "bb030514241cf267",
    "warnings": [],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 4.6,
+   "finish_notes": [
+    "hand_R"
+   ]
   },
   {
    "file": "hand_R_ny.stl",
@@ -1052,27 +1195,35 @@
    "color": "C",
    "pins": 2,
    "cross_removed_mm3": 0.0,
-   "seam_pins": 2,
+   "seam_pins": 0,
    "pin_ids": [
     "hand_R.pf.hand_R_ny.0",
     "hand_R.pf.hand_R_ny.1"
    ],
-   "pins_lost": [],
-   "volume_cm3": 2.14,
-   "mass_g": 2.2,
+   "pins_lost": [
+    {
+     "id": "seam",
+     "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
+    }
+   ],
+   "volume_cm3": 2.81,
+   "mass_g": 3.2,
    "wall_mm_p1_p5_p50": [
-    1.08,
-    1.19,
-    1.34
+    1.17,
+    1.21,
+    1.35
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "c8e0663fc9c28b13",
+   "sha256": "e22a782247c519d4",
    "warnings": [
-    "gắn vào mảnh +Y cùng khâu bằng 2 chốt nối",
     "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 11.3,
+   "finish_notes": [
+    "hand_R"
+   ]
   },
   {
    "file": "hand_L_py.stl",
@@ -1088,18 +1239,22 @@
     "hand_L.+Y.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 5.12,
-   "mass_g": 5.9,
+   "volume_cm3": 5.52,
+   "mass_g": 6.3,
    "wall_mm_p1_p5_p50": [
-    1.12,
+    1.1,
     1.18,
-    1.41
+    1.42
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "28915817fea9896c",
+   "sha256": "88485bcf795beb84",
    "warnings": [],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 5.1,
+   "finish_notes": [
+    "hand_L"
+   ]
   },
   {
    "file": "hand_L_ny.stl",
@@ -1117,23 +1272,27 @@
    "pins_lost": [
     {
      "id": "seam",
-     "why": "không đủ chỗ cho chốt nối hai mảnh (3 vị trí thử đạt)"
+     "why": "không đủ chỗ cho chốt nối hai mảnh (2 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 2.11,
-   "mass_g": 2.1,
+   "volume_cm3": 2.79,
+   "mass_g": 3.2,
    "wall_mm_p1_p5_p50": [
-    1.15,
-    1.19,
+    1.05,
+    1.18,
     1.35
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "9b3989d8e33976a3",
+   "sha256": "d6452283b6dc3155",
    "warnings": [
     "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 12.9,
+   "finish_notes": [
+    "hand_L"
+   ]
   },
   {
    "file": "thigh_R_py.stl",
@@ -1142,7 +1301,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 4,
-   "cross_removed_mm3": 2951.1,
+   "cross_removed_mm3": 3048.7,
    "seam_pins": 0,
    "pin_ids": [
     "thigh_R.+Y.1",
@@ -1159,13 +1318,13 @@
    "volume_cm3": 10.71,
    "mass_g": 12.3,
    "wall_mm_p1_p5_p50": [
-    0.84,
-    1.08,
+    0.8,
+    1.07,
     1.49
    ],
-   "thin_removed_mm3": 332.9,
+   "thin_removed_mm3": 327.5,
    "watertight": true,
-   "sha256": "64dfe9a6a36109d6",
+   "sha256": "79115c5f80dc9efd",
    "warnings": [
     "3 khối rời"
    ],
@@ -1178,7 +1337,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 6,
-   "cross_removed_mm3": 3701.0,
+   "cross_removed_mm3": 3898.0,
    "seam_pins": 0,
    "pin_ids": [
     "thigh_R.-Y.0",
@@ -1192,13 +1351,13 @@
    "volume_cm3": 8.91,
    "mass_g": 10.2,
    "wall_mm_p1_p5_p50": [
-    0.85,
-    1.1,
-    1.44
+    0.84,
+    1.15,
+    1.45
    ],
-   "thin_removed_mm3": 49.9,
+   "thin_removed_mm3": 34.1,
    "watertight": true,
-   "sha256": "31611a8daf85dc71",
+   "sha256": "cd1e8d1da9aa64c0",
    "warnings": [
     "3 khối rời"
    ],
@@ -1211,7 +1370,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 4,
-   "cross_removed_mm3": 2884.4,
+   "cross_removed_mm3": 3020.1,
    "seam_pins": 0,
    "pin_ids": [
     "thigh_L.+Y.1",
@@ -1225,16 +1384,16 @@
      "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
     }
    ],
-   "volume_cm3": 10.69,
+   "volume_cm3": 10.66,
    "mass_g": 12.3,
    "wall_mm_p1_p5_p50": [
-    0.81,
-    1.1,
+    0.9,
+    1.15,
     1.44
    ],
-   "thin_removed_mm3": 346.8,
+   "thin_removed_mm3": 340.1,
    "watertight": true,
-   "sha256": "b737437c9a5a6832",
+   "sha256": "5fb167c9d7735297",
    "warnings": [
     "2 khối rời"
    ],
@@ -1247,7 +1406,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 6,
-   "cross_removed_mm3": 4037.4,
+   "cross_removed_mm3": 4251.0,
    "seam_pins": 0,
    "pin_ids": [
     "thigh_L.-Y.0",
@@ -1262,12 +1421,12 @@
    "mass_g": 9.7,
    "wall_mm_p1_p5_p50": [
     1.11,
-    1.18,
+    1.19,
     1.35
    ],
-   "thin_removed_mm3": 149.9,
+   "thin_removed_mm3": 129.9,
    "watertight": true,
-   "sha256": "265bc1dee2d91d73",
+   "sha256": "c1f5249e991e0cfb",
    "warnings": [
     "3 khối rời"
    ],
@@ -1280,7 +1439,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 2239.0,
+   "cross_removed_mm3": 2336.7,
    "seam_pins": 0,
    "pin_ids": [
     "shin_R.pf.shin_R_py.0",
@@ -1289,24 +1448,28 @@
    "pins_lost": [
     {
      "id": "seam",
-     "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
+     "why": "không đủ chỗ cho chốt nối hai mảnh (0 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 7.67,
-   "mass_g": 8.5,
+   "volume_cm3": 8.64,
+   "mass_g": 9.9,
    "wall_mm_p1_p5_p50": [
-    0.87,
-    1.07,
+    0.88,
+    1.11,
     1.43
    ],
-   "thin_removed_mm3": 179.3,
+   "thin_removed_mm3": 35.0,
    "watertight": true,
-   "sha256": "a64d0ef0efd9e9d0",
+   "sha256": "08b80bcf75920d14",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 18.1,
+   "finish_notes": [
+    "shin_R"
+   ]
   },
   {
    "file": "shin_R_ny.stl",
@@ -1315,7 +1478,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 6,
-   "cross_removed_mm3": 2654.8,
+   "cross_removed_mm3": 2740.8,
    "seam_pins": 0,
    "pin_ids": [
     "shin_R.-Y.0",
@@ -1326,16 +1489,16 @@
     "shin_R.-Y.5"
    ],
    "pins_lost": [],
-   "volume_cm3": 11.95,
+   "volume_cm3": 11.92,
    "mass_g": 13.7,
    "wall_mm_p1_p5_p50": [
-    1.14,
-    1.19,
-    1.35
+    1.15,
+    1.2,
+    1.36
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "3c56310232978676",
+   "sha256": "5dfb7e0ec0a536b1",
    "warnings": [],
    "failures": []
   },
@@ -1346,7 +1509,7 @@
    "dir": "+Y",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 1242.9,
+   "cross_removed_mm3": 1320.3,
    "seam_pins": 0,
    "pin_ids": [
     "shin_L.pf.shin_L_py.0",
@@ -1358,21 +1521,25 @@
      "why": "không đủ chỗ cho chốt nối hai mảnh (1 vị trí thử đạt)"
     }
    ],
-   "volume_cm3": 8.64,
-   "mass_g": 9.6,
+   "volume_cm3": 9.58,
+   "mass_g": 11.0,
    "wall_mm_p1_p5_p50": [
-    1.01,
-    1.12,
-    1.43
+    1.03,
+    1.17,
+    1.42
    ],
-   "thin_removed_mm3": 213.6,
+   "thin_removed_mm3": 73.8,
    "watertight": true,
-   "sha256": "d8e73bf7241158ed",
+   "sha256": "5427d321deb78a73",
    "warnings": [
-    "2 khối rời",
-    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung"
+    "chốt bổ sung theo mảnh (pin_fix): 2 cột + lỗ lục giác trên khung",
+    "2 khối rời"
    ],
-   "failures": []
+   "failures": [],
+   "finish_cut_mm3": 28.9,
+   "finish_notes": [
+    "shin_L"
+   ]
   },
   {
    "file": "shin_L_ny.stl",
@@ -1381,7 +1548,7 @@
    "dir": "-Y",
    "color": "T",
    "pins": 6,
-   "cross_removed_mm3": 1749.8,
+   "cross_removed_mm3": 1797.5,
    "seam_pins": 0,
    "pin_ids": [
     "shin_L.-Y.0",
@@ -1392,16 +1559,16 @@
     "shin_L.-Y.5"
    ],
    "pins_lost": [],
-   "volume_cm3": 12.76,
+   "volume_cm3": 12.77,
    "mass_g": 14.7,
    "wall_mm_p1_p5_p50": [
-    1.06,
-    1.18,
+    1.11,
+    1.19,
     1.34
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
-   "sha256": "d65853e2b5e8d04b",
+   "sha256": "7c4fb21bfa94d4b7",
    "warnings": [],
    "failures": []
   },
@@ -1411,24 +1578,25 @@
    "link": "foot_R",
    "dir": "+Z",
    "color": "T",
-   "pins": 2,
+   "pins": 3,
    "cross_removed_mm3": 0.0,
    "seam_pins": 0,
    "pin_ids": [
     "foot_R.+Z.0",
-    "foot_R.+Z.1"
+    "foot_R.+Z.1",
+    "foot_R.+Z.2"
    ],
    "pins_lost": [],
-   "volume_cm3": 10.71,
-   "mass_g": 12.3,
+   "volume_cm3": 11.97,
+   "mass_g": 13.8,
    "wall_mm_p1_p5_p50": [
-    1.05,
-    1.15,
-    1.35
+    1.03,
+    1.1,
+    1.33
    ],
-   "thin_removed_mm3": 146.7,
+   "thin_removed_mm3": 430.7,
    "watertight": true,
-   "sha256": "c0b77447df38ce4e",
+   "sha256": "4aeecf862824e1ed",
    "warnings": [],
    "failures": []
   },
@@ -1442,22 +1610,56 @@
    "cross_removed_mm3": 0.0,
    "seam_pins": 0,
    "pin_ids": [
-    "foot_L.+Z.0",
-    "foot_L.+Z.1"
+    "foot_L.+Z.1",
+    "foot_L.+Z.2"
    ],
-   "pins_lost": [],
-   "volume_cm3": 10.56,
-   "mass_g": 12.1,
+   "pins_lost": [
+    {
+     "id": "foot_L.+Z.0",
+     "why": "vỏ quá sát mặt khung: trụ đỡ không đủ dài"
+    }
+   ],
+   "volume_cm3": 12.06,
+   "mass_g": 13.9,
    "wall_mm_p1_p5_p50": [
-    1.06,
-    1.15,
-    1.35
+    1.03,
+    1.07,
+    1.32
    ],
-   "thin_removed_mm3": 170.7,
+   "thin_removed_mm3": 357.0,
    "watertight": true,
-   "sha256": "ec2a46f812f05bad",
+   "sha256": "f571a7bfd4c781a9",
    "warnings": [],
    "failures": []
+  },
+  {
+   "file": "ankle_L_nx.stl",
+   "name": "Cổ chân trái · ngoài",
+   "link": "ankle_L",
+   "dir": "-X",
+   "color": "C",
+   "pins": 0,
+   "cross_removed_mm3": 81.9,
+   "seam_pins": 0,
+   "pin_ids": [],
+   "pins_lost": [],
+   "volume_cm3": 0.0,
+   "mass_g": 0.0,
+   "wall_mm_p1_p5_p50": [
+    0.77,
+    0.87,
+    1.06
+   ],
+   "thin_removed_mm3": 1.0,
+   "watertight": true,
+   "sha256": "5dde08d7972b130a",
+   "warnings": [
+    "CẦN KEO: chưa có chốt bắt khung, tạm dán vào mảnh kề (chờ duyệt)",
+    "đã bỏ: không đặt được chốt (pin_fix), không dùng keo"
+   ],
+   "failures": [
+    "còn thành mỏng 0.77 mm (dưới 0,8)"
+   ]
   },
   {
    "file": "kneecap_L.stl",
@@ -1520,21 +1722,21 @@
    "dir": "+X",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 2386.9,
+   "cross_removed_mm3": 2280.4,
    "seam_pins": 0,
    "pin_ids": [
     "farm_R.blade.0",
     "farm_R.blade.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 4.92,
-   "mass_g": 8.4,
+   "volume_cm3": 5.2,
+   "mass_g": 6.0,
    "wall_mm_p1_p5_p50": [
-    0.97,
-    1.84,
-    3.18
+    1.53,
+    2.54,
+    3.0
    ],
-   "thin_removed_mm3": 88.1,
+   "thin_removed_mm3": 72.2,
    "watertight": true,
    "sha256": "",
    "failures": [],
@@ -1549,26 +1751,27 @@
    "dir": "-X",
    "color": "T",
    "pins": 2,
-   "cross_removed_mm3": 2264.3,
+   "cross_removed_mm3": 259.4,
    "seam_pins": 0,
    "pin_ids": [
     "farm_L.blade.0",
     "farm_L.blade.1"
    ],
    "pins_lost": [],
-   "volume_cm3": 5.26,
+   "volume_cm3": 7.52,
    "mass_g": 8.7,
    "wall_mm_p1_p5_p50": [
-    1.02,
-    1.83,
-    3.21
+    0.98,
+    1.96,
+    3.33
    ],
    "thin_removed_mm3": 0.0,
    "watertight": true,
    "sha256": "",
    "failures": [],
    "warnings": [
-    "dựng lại bằng blade_fix.py: 2 lỗ ngoài cẳng tay"
+    "dựng lại bằng blade_fix.py: 2 lỗ ngoài cẳng tay",
+    "2 khối rời"
    ]
   }
  ]

@@ -35,8 +35,10 @@ Mọi công cụ nằm trong `env/` của dự án: PrusaSlicer và UVtools bả
 |---|---|---|
 | Thành vỏ thiết kế | 1,4 mm | Resin in mỏng tốt hơn FDM; 1,4 mm đủ cứng cho vỏ ~100 mm và còn chỗ chà |
 | Thành tối thiểu đo được | ≥ 0,8 mm (p1), ≥ 1,0 mm (p5) | Dưới 0,8 mm resin giòn, dễ vỡ khi gỡ đỡ |
-| Khe hở với khung | 0,6 mm | Như bản FDM; resin chính xác hơn nên có thể giảm sau khi in thử |
-| Khe giữa hai mảnh ghép | 0,1 mm | Như bản FDM |
+| Khe hở với khung | 0,3 mm (bộ Tusker VPII, `style.json` từng khâu); mặc định trong mã 0,6 mm | Khe tĩnh giữa mặt trong vỏ và bao khâu (bao đã có khe của khung). Chưa in thử (2026-12-21) |
+| Khe giữa hai mảnh ghép | 0,1 mm (`SEAM` trong make_shell.py) | Khe giữa hai nửa vỏ cùng khâu |
+| Khe đầu trụ chốt – mặt khung | 0,2 mm (`style.json` → `pins.gap`) | Không phải khe lắp chốt |
+| Khe lắp chốt | 0,05 mm mỗi phía (lỗ lục giác 3,1, chốt 3,0) | Nguồn tham khảo cho MSLA: 0,05 giữ chặt, 0,06 quay được, 0,07 lỏng (docs/R&D/sources). Cần in mẫu thử |
 | Chốt | Ø3 × 8,5 / 11 / 6,5, in resin dai (ABS-like hoặc tough) | Resin thường giòn, chốt dễ gãy khi lắp |
 | Lỗ chốt trong giáp | Lục giác, khoảng cách cạnh đối 3,1 mm | Cần in mẫu thử: resin nở do phơi sáng thừa có thể làm lỗ chặt hơn ~0,05 mm |
 | Bề mặt | Gợn ≤ ~0,1 mm sau bước làm sạch voxel | Nhỏ hơn lớp sơn lót; resin in lớp 0,05 mm |

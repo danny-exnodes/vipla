@@ -191,6 +191,51 @@ def build(j, child_pt, P, seg_parent, seg_child, near, with_cap=True):
     return new_par, new_chi, xf(cap, M), info
 
 
+AXIAL = ["waist_yaw", "neck_yaw", "ua_yaw_R", "wrist_R", "sh_pitch_R"]   # khớp có khâu con nằm dọc trục quay (2026-12-21):
+# mặt tách phẳng + cổ tròn xoay. Vai gập (sh_pitch) cũng vậy: cánh tay chìa theo trục x của khớp. Eo từng bị bỏ do nhầm
+# (lỗ hông mất là lỗi cột khâu giữa không đối xứng trong build_frame, đã sửa).
+AX_R_J = {"neck_yaw": 24.0, "sh_pitch_R": 40.0}   # bán kính vùng chia lại riêng (cổ nhỏ: không kéo vai/thang theo đầu)
+AX_R, AX_H = 48.0, 25.0                          # vùng chia lại quanh tâm khớp: bán kính, nửa chiều dài dọc trục
+COLLAR_IN, COLLAR_OUT = 8.0, 2.0                 # cổ của khâu con luồn vào dưới vỏ khâu cha 8 mm, lấn sang khâu con 2 mm
+
+
+def axial_seam(j, Psurf, seg_parent, seg_child):  # Psurf: lưới concept
+    """Khớp xoay dọc trục (cổ tay, xoay bắp tay, xoay eo): quay quanh trục giữ nguyên toạ độ dọc trục, nên nếu hai khâu
+    tách nhau đúng bằng mặt phẳng vuông góc trục qua tâm khớp thì giáp hai bên không bao giờ chạm nhau dù hình gì.
+    Chia lại concept quanh khớp theo mặt phẳng đó (khe 0,3 mm), rồi thêm cổ tròn xoay của khâu con luồn dưới vỏ khâu cha
+    (bán kính ngoài = bán kính concept nhỏ nhất ở mỗi lát − 2,0 mm: vỏ 1,4 + khe 0,3 + 0,3): khe tách không lộ khung."""
+    axr = AX_R_J.get(j["name"], AX_R)
+    c = np.array(j["pivot"], float); ez = unit(j["axis"])
+    cc = np.array(to_tm(seg_child).centroid)
+    s = 1.0 if (cc - c) @ ez > 0 else -1.0; ez = ez * s                 # u > 0: phía khâu con
+    ex = unit(np.cross(ez, [0.0, 0.0, 1.0]) if abs(ez[2]) < 0.9 else np.cross(ez, [1.0, 0.0, 0.0])); ey = np.cross(ez, ex)
+    M = np.eye(4); M[:3, 0] = ex; M[:3, 1] = ey; M[:3, 2] = ez; M[:3, 3] = c
+    us, Rs = [], []                                     # bán kính concept nhỏ nhất quanh trục: bắn 72 tia từ trục ra
+    th = np.radians(np.arange(0, 360, 5.0))
+    dirs = np.outer(np.cos(th), ex) + np.outer(np.sin(th), ey)
+    for uu in np.arange(-COLLAR_IN, COLLAR_OUT + 0.01, 1.0):
+        o = c + ez * uu
+        loc, ri, _ = Psurf.ray.intersects_location(np.tile(o, (len(th), 1)), dirs, multiple_hits=False)
+        if len(ri) == len(th):
+            us.append(uu); Rs.append(min(float(np.linalg.norm(np.asarray(loc) - o, axis=1).min()), axr - 2.0))
+    us, Rs = np.array(us), np.array(Rs)
+    zone = xf(m3.Manifold.cylinder(2 * AX_H, axr, axr, 96).translate((0.0, 0.0, -AX_H)), M)
+    U = seg_parent + seg_child
+    hp = xf(m3.Manifold.cube((4 * AX_R, 4 * AX_R, 2 * AX_H), True).translate((0.0, 0.0, -AX_H - 0.15)), M)   # u < −0,15
+    hc = xf(m3.Manifold.cube((4 * AX_R, 4 * AX_R, 2 * AX_H), True).translate((0.0, 0.0, AX_H + 0.15)), M)    # u > 0,15
+    new_p = (seg_parent - zone) + (U ^ zone ^ hp)
+    new_c = (seg_child - zone) + (U ^ zone ^ hc)
+    collar = m3.Manifold()
+    if len(us) >= 3:
+        Ro = np.convolve(np.pad(Rs, 1, mode="edge"), np.ones(3) / 3, mode="valid") - 2.0
+        Ro = np.full_like(Ro, Ro.min())                                   # trụ tròn đều: quay êm, dễ in
+        collar = xf(ring(us, Ro + 0.0, 0.0, us[0], us[-1], 0.0, 360.0), M)
+        new_c = new_c + collar
+    info = dict(kind="axial", collar_R_mm=round(float(Ro.min()), 1) if len(us) >= 3 else None,
+                collar_u_mm=[float(us[0]), float(us[-1])] if len(us) else None)
+    return new_p, new_c, info
+
+
 def in_arc(x, a, b):
     x, a, b = x % 360, a % 360, b % 360
     return a <= x <= b if a <= b else (x >= a or x <= b)
@@ -283,6 +328,17 @@ def main():
                                range_deg=[r / 2 for r in jj.get("range_deg", jj["pose_range"])],
                                module="cap", servo=None))
         report[base] = info
+    for name in AXIAL:
+        j = by[name]
+        sp = to_man(trimesh.load(dst / f"{j['parent']}.stl")); sc = to_man(trimesh.load(dst / f"{j['child']}.stl"))
+        npar, nchi, info = axial_seam(j, concept, sp, sc)
+        sides = [(j, npar, nchi)]
+        if name.endswith("_R"):
+            sides.append((by[name[:-2] + "_L"], npar.mirror(MX), nchi.mirror(MX)))
+        for jj, pm, cm in sides:
+            to_tm(pm).export(dst / f"{jj['parent']}.stl")
+            to_tm(cm).export(dst / f"{jj['child']}.stl")
+        report[name[:-2] if name.endswith("_R") else name] = info
     nid = max(j["id"] for j in J) + 1
     for k, f in enumerate(follow):
         f["id"] = nid + k
@@ -290,7 +346,10 @@ def main():
     (vp / "joints.json").write_text(json.dumps(JJ, indent=1, ensure_ascii=False), encoding="utf-8")
     (vp / "joint_armor.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
     for k, v in report.items():
-        print(k, v["hw_mm"], v["R0_mm"], "hai chiều" if v["bilateral"] else "một chiều", v["cap_sectors_deg"])
+        if v.get("kind") == "axial":
+            print(k, "xoay dọc trục: mặt tách phẳng, cổ R", v["collar_R_mm"], "u", v["collar_u_mm"])
+        else:
+            print(k, v["hw_mm"], v["R0_mm"], "hai chiều" if v["bilateral"] else "một chiều", v["cap_sectors_deg"])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1465 @@
+{
+ "parts": {
+  "ankle_column": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.11,
+   "thin": 3.1,
+   "cm3": 2.2365364586322416
+  },
+  "ankle_core": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.4,
+   "thin": 6.3,
+   "cm3": 2.817174821754403
+  },
+  "ankle_cross": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.33,
+   "thin": 0.0,
+   "cm3": 0.7354837559691771
+  },
+  "ankle_disc_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.57,
+   "thin": 13.8,
+   "cm3": 1.2496587322793085
+  },
+  "ankle_disc_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.56,
+   "thin": 15.4,
+   "cm3": 0.9365147260762745
+  },
+  "ankle_horn_lower": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.7,
+   "thin": 5.6,
+   "cm3": 0.18117243115634565
+  },
+  "ankle_horn_upper": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.7,
+   "thin": 4.8,
+   "cm3": 0.18115479470183812
+  },
+  "ankle_hub_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.55,
+   "thin": 13.0,
+   "cm3": 0.100485390630076
+  },
+  "ankle_hub_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.55,
+   "thin": 14.9,
+   "cm3": 0.08960294995013969
+  },
+  "ankle_pin_pitch": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.64,
+   "thin": 69.2,
+   "cm3": 0.09199139266956394
+  },
+  "ankle_pin_roll": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 2.97,
+   "thin": 0.0,
+   "cm3": 0.08504575730849276
+  },
+  "ankle_rod_lower": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.28,
+   "thin": 15.6,
+   "cm3": 0.15193790314574815
+  },
+  "ankle_rod_upper": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.25,
+   "thin": 13.4,
+   "cm3": 0.19773701437671048
+  },
+  "ankle_servo_lower": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.13,
+   "thin": 0.0,
+   "cm3": 6.6411980147477125
+  },
+  "ankle_servo_upper": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.13,
+   "thin": 0.0,
+   "cm3": 6.56674786641562
+  },
+  "arch_side_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.35,
+   "thin": 5.4,
+   "cm3": 1.0334347307838498
+  },
+  "arch_side_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.12,
+   "thin": 9.4,
+   "cm3": 0.4418678070925434
+  },
+  "ball_stud_lo": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.08,
+   "thin": 9.6,
+   "cm3": 0.02005394677776496
+  },
+  "ball_stud_up": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.09,
+   "thin": 9.4,
+   "cm3": 0.020260134452575625
+  },
+  "calf_strip": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.78,
+   "thin": 3.4,
+   "cm3": 0.7105736930597996
+  },
+  "carrier_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.27,
+   "thin": 0.3,
+   "cm3": 1.0450155532771477
+  },
+  "carrier_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.27,
+   "thin": 0.0,
+   "cm3": 1.1045636947041766
+  },
+  "cup_liner_inn": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.4,
+   "thin": 6.4,
+   "cm3": 0.5406659862733622
+  },
+  "cup_liner_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.26,
+   "thin": 7.2,
+   "cm3": 0.5809531851855557
+  },
+  "foot_base": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.2,
+   "thin": 0.3,
+   "cm3": 6.804375581263492
+  },
+  "foot_core": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.5,
+   "thin": 2.3,
+   "cm3": 4.472561304132812
+  },
+  "foot_disc_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.65,
+   "thin": 2.3,
+   "cm3": 0.12072023278858045
+  },
+  "foot_disc_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.84,
+   "thin": 0.1,
+   "cm3": 0.12528794392153259
+  },
+  "foot_riser": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.52,
+   "thin": 0.0,
+   "cm3": 1.8774771034928872
+  },
+  "foot_strap": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.63,
+   "thin": 1.8,
+   "cm3": 0.5002029858650802
+  },
+  "front_plate": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.74,
+   "thin": 3.0,
+   "cm3": 0.737133922763599
+  },
+  "heel_shell": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.62,
+   "thin": 2.3,
+   "cm3": 1.3730938082764834
+  },
+  "heel_tab": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.51,
+   "thin": 3.4,
+   "cm3": 0.18791190980723171
+  },
+  "hip_disc": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.58,
+   "thin": 0.0,
+   "cm3": 1.7164772089156712
+  },
+  "hip_strut": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.46,
+   "thin": 0.2,
+   "cm3": 0.5260531121013595
+  },
+  "hip_well": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.85,
+   "thin": 0.4,
+   "cm3": 1.6488033880884656
+  },
+  "instep_plate": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.72,
+   "thin": 1.4,
+   "cm3": 1.7779200354743534
+  },
+  "knee_barrel": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.67,
+   "thin": 1.5,
+   "cm3": 0.25142355759744883
+  },
+  "knee_barrel_gap": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.06,
+   "thin": 12.5,
+   "cm3": 0.16257383869236341
+  },
+  "knee_block": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.27,
+   "thin": 0.3,
+   "cm3": 4.886932702049373
+  },
+  "knee_cap": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.38,
+   "thin": 0.0,
+   "cm3": 1.7267783704546316
+  },
+  "knee_disc_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.4,
+   "thin": 14.6,
+   "cm3": 0.8623047672230759
+  },
+  "knee_disc_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.4,
+   "thin": 14.9,
+   "cm3": 0.8933026492119425
+  },
+  "knee_drum_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.78,
+   "thin": 1.2,
+   "cm3": 0.07069151370409568
+  },
+  "knee_drum_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.07,
+   "thin": 10.2,
+   "cm3": 0.07169459106142897
+  },
+  "knee_horn": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.94,
+   "thin": 0.0,
+   "cm3": 0.49866793262383446
+  },
+  "knee_hub_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.23,
+   "thin": 0.3,
+   "cm3": 0.2096632768457382
+  },
+  "knee_hub_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.55,
+   "thin": 4.5,
+   "cm3": 0.4127401004727979
+  },
+  "knee_link": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.43,
+   "thin": 0.0,
+   "cm3": 0.26834500289238644
+  },
+  "knee_link_bar": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.92,
+   "thin": 0.0,
+   "cm3": 0.03794998794307053
+  },
+  "knee_pin_lower": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.64,
+   "thin": 58.3,
+   "cm3": 0.114359808701285
+  },
+  "knee_pin_upper": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.64,
+   "thin": 57.4,
+   "cm3": 0.11435297127947833
+  },
+  "knee_post_frame": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.2,
+   "thin": 6.2,
+   "cm3": 0.35888792666154434
+  },
+  "knee_post_insert": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.48,
+   "thin": 3.8,
+   "cm3": 0.1320143868806814
+  },
+  "knee_servo": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.28,
+   "thin": 0.2,
+   "cm3": 7.8040691364290105
+  },
+  "knee_skirt": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.53,
+   "thin": 6.0,
+   "cm3": 3.083185277174637
+  },
+  "link_dowel": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 2.97,
+   "thin": 0.0,
+   "cm3": 0.04934985220268118
+  },
+  "link_sleeve": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.44,
+   "thin": 83.3,
+   "cm3": 0.006238362553241082
+  },
+  "screw_carrier_lower_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03336390075936921
+  },
+  "screw_carrier_lower_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.033363811193714676
+  },
+  "screw_carrier_upper_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03336831710674123
+  },
+  "screw_carrier_upper_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03336499011794333
+  },
+  "screw_clamp_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.026154766360990747
+  },
+  "screw_clamp_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.02615294901001148
+  },
+  "screw_clamp_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.022577917192420974
+  },
+  "screw_clamp_4": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.02257510524722306
+  },
+  "screw_clamp_5": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.022571154872607097
+  },
+  "screw_clamp_6": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.022572381625274505
+  },
+  "screw_cup_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.024926382195733482
+  },
+  "screw_cup_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.024923453139308594
+  },
+  "screw_ear": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.0281489739263763
+  },
+  "screw_ear_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03137958484634491
+  },
+  "screw_ear_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03137510102531869
+  },
+  "screw_ear_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.0313767873875298
+  },
+  "screw_ear_4": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.03137902360866444
+  },
+  "screw_hip_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.029396778986982515
+  },
+  "screw_hip_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.029396512062708074
+  },
+  "screw_hip_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.029393656507310472
+  },
+  "screw_hip_4": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.57,
+   "thin": 0.0,
+   "cm3": 0.029392752913104857
+  },
+  "screw_horn": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.49,
+   "thin": 0.0,
+   "cm3": 0.039137771903329004
+  },
+  "screw_horn_lower": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.02266143421435565
+  },
+  "screw_horn_upper": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.022670088277649707
+  },
+  "screw_hub_in": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.02234120903531067
+  },
+  "screw_hub_out": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.19,
+   "thin": 0.0,
+   "cm3": 0.022337471232597533
+  },
+  "screw_link": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.47,
+   "thin": 0.0,
+   "cm3": 0.02621972713535128
+  },
+  "screw_sole_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.03806691782631058
+  },
+  "screw_sole_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.03805696740867791
+  },
+  "screw_sole_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.29,
+   "thin": 0.0,
+   "cm3": 0.03805816738909117
+  },
+  "servo_clamp_mid": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.03,
+   "thin": 0.1,
+   "cm3": 1.0423016371002425
+  },
+  "servo_clamp_top": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.87,
+   "thin": 0.0,
+   "cm3": 0.24240948840052048
+  },
+  "set_plug_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.5,
+   "thin": 63.0,
+   "cm3": 0.0010889306726838985
+  },
+  "set_plug_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.5,
+   "thin": 64.3,
+   "cm3": 0.001088581705633733
+  },
+  "set_plug_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.5,
+   "thin": 63.2,
+   "cm3": 0.0010876089550274878
+  },
+  "set_plug_4": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.5,
+   "thin": 64.2,
+   "cm3": 0.0010880941833423833
+  },
+  "set_screw_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.26,
+   "thin": 33.3,
+   "cm3": 0.004842813113849475
+  },
+  "set_screw_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.26,
+   "thin": 24.1,
+   "cm3": 0.007490001277338483
+  },
+  "set_screw_3": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.26,
+   "thin": 31.1,
+   "cm3": 0.004842003702471905
+  },
+  "set_screw_4": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.26,
+   "thin": 22.7,
+   "cm3": 0.007485808058612256
+  },
+  "shin_bone": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.85,
+   "thin": 0.3,
+   "cm3": 13.289058304674448
+  },
+  "shin_shell": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.18,
+   "thin": 0.6,
+   "cm3": 12.287426937934454
+  },
+  "slide_rod_1": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.47,
+   "thin": 0.3,
+   "cm3": 0.04489211607005032
+  },
+  "slide_rod_2": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.47,
+   "thin": 0.2,
+   "cm3": 0.04488176511259355
+  },
+  "slide_wire": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.97,
+   "thin": 0.2,
+   "cm3": 0.015526584769874032
+  },
+  "sole_outsole": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.38,
+   "thin": 0.4,
+   "cm3": 6.923842278450106
+  },
+  "sole_welt": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.8,
+   "thin": 0.8,
+   "cm3": 2.204252098577763
+  },
+  "thigh_bone": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.12,
+   "thin": 0.3,
+   "cm3": 19.372734195012434
+  },
+  "thigh_carbon_front": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.16,
+   "thin": 0.0,
+   "cm3": 3.541701327366352
+  },
+  "thigh_carbon_rear": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.17,
+   "thin": 0.0,
+   "cm3": 2.851187551817486
+  },
+  "thigh_gap": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.96,
+   "thin": 0.0,
+   "cm3": 0.15351847270196445
+  },
+  "thigh_gold": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.25,
+   "thin": 0.0,
+   "cm3": 0.4341050173951116
+  },
+  "thigh_inner_black": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.65,
+   "thin": 4.7,
+   "cm3": 2.6481238286883126
+  },
+  "thigh_shell_inner": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.92,
+   "thin": 0.6,
+   "cm3": 1.7568790543460233
+  },
+  "thigh_shell_outer": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.03,
+   "thin": 0.2,
+   "cm3": 10.912462592886985
+  },
+  "thigh_slot": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.78,
+   "thin": 1.5,
+   "cm3": 1.441101549417798
+  },
+  "toe_cap": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 1.2,
+   "thin": 0.2,
+   "cm3": 1.820708909448628
+  },
+  "wire_stop": {
+   "watertight": true,
+   "bodies": 1,
+   "ok": true,
+   "wall_p1": 0.69,
+   "thin": 100.0,
+   "cm3": 0.0026014898365915406
+  }
+ },
+ "overlaps": [
+  [
+   "ankle_pin_roll",
+   "foot_riser",
+   0.285
+  ]
+ ],
+ "steps": [
+  [
+   "T thigh: knee servo",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: 4 ear screws",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: servo horn and its screw",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: link on its sleeve",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: link screw",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: black suit",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: front plate",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: steel rod 1 through lugs of the plate and bore of the thigh bone, from below",
+   0.008,
+   "slide_rod_1 × front_plate",
+   21
+  ],
+  [
+   "T thigh: steel rod 2 through lugs of the plate and bore of the thigh bone, from below",
+   0.004,
+   "slide_rod_2 × front_plate",
+   21
+  ],
+  [
+   "T thigh: dark joint strip",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: rear carbon",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: front carbon, front plate slid 12 mm down on its rods",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: hip strut",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "T thigh: inner white shell with its half of the black arch",
+   0.0,
+   "thigh_shell_inner × thigh_bone",
+   1
+  ],
+  [
+   "T thigh: gold panel",
+   0.091,
+   "thigh_gold × thigh_carbon_front",
+   2.5
+  ],
+  [
+   "S shin: lower ankle servo",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: its ear screw",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: upper ankle servo",
+   0.003,
+   "ankle_servo_upper × shin_bone",
+   13
+  ],
+  [
+   "S shin: lower horn screw",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: yoke, upper horn and its rod as one group along the upper shaft",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: upper horn screw",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: yoke screws outer",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: yoke screws inner",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: top clamp, over the upper horn",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: clamp screw outer",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: clamp screw inner",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: set screw 1 through the shell",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: set screw 2 through the shell",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: set screw 3 through the shell",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: set screw 4 through the shell",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: outer cup",
+   0.0,
+   "cup_liner_out × shin_shell",
+   5
+  ],
+  [
+   "S shin: inner cup",
+   0.211,
+   "cup_liner_inn × shin_shell",
+   2
+  ],
+  [
+   "S shin: cup screw outer",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: cup screw inner",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "S shin: centre post",
+   0.098,
+   "knee_post_frame × shin_shell",
+   6
+  ],
+  [
+   "S shin: post inlay",
+   0.045,
+   "knee_post_insert × knee_post_frame",
+   0.3
+  ],
+  [
+   "K knee: barrel carrier (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "K knee: barrel (bench)",
+   0.077,
+   "knee_barrel × knee_barrel_gap",
+   0.6
+  ],
+  [
+   "K knee: link bar (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "K knee: outer rear sleeve (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "K knee: lower knee pin",
+   0.0,
+   "knee_pin_lower × knee_block",
+   18
+  ],
+  [
+   "K knee: knee skirt",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: riser on the cross (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: roll pin (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: ankle column over it (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: pitch pin",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: ankle_hub_out",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: screw_hub_out",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: ankle_disc_out",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: ankle_hub_in",
+   0.0,
+   "ankle_hub_in × ankle_cross",
+   1.5
+  ],
+  [
+   "A ankle, foot: screw_hub_in",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: ankle_disc_in",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: foot_base (bench)",
+   0.012,
+   "foot_base × foot_core",
+   8
+  ],
+  [
+   "A ankle, foot: foot_disc_out (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: foot_disc_in (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: foot_strap (bench)",
+   0.02,
+   "foot_strap × foot_core",
+   3
+  ],
+  [
+   "A ankle, foot: toe_cap (bench)",
+   0.076,
+   "toe_cap × foot_core",
+   5
+  ],
+  [
+   "A ankle, foot: instep_plate (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: heel_shell (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: heel_tab (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: sole_welt (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: sole_outsole (bench)",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: finished shoe from below",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "A ankle, foot: 3 sole screws",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: upper knee pin",
+   0.0,
+   "knee_pin_upper × knee_block",
+   11
+  ],
+  [
+   "E joining: link dowel",
+   0.0,
+   "link_dowel × knee_block",
+   1.5
+  ],
+  [
+   "E joining: wire of the front plate into both eyes, from the outer side",
+   1.45,
+   "slide_wire × front_plate",
+   1
+  ],
+  [
+   "E joining: collar on the inner end of the wire, knee bent to 90 deg, in from the inner side through the open hub, 0.5 mm higher until the last 13 mm",
+   2.41,
+   "wire_stop × front_plate",
+   8
+  ],
+  [
+   "E joining: outer white shell with hip collar, slot and its half of the black arch",
+   0.211,
+   "thigh_shell_outer × thigh_carbon_front",
+   1.5
+  ],
+  [
+   "E joining: outer hub",
+   0.019,
+   "knee_hub_out × knee_skirt",
+   0.6
+  ],
+  [
+   "E joining: inner hub",
+   0.094,
+   "knee_hub_in × arch_side_in",
+   2.5
+  ],
+  [
+   "E joining: outer disc carrier",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: inner disc carrier with rear sleeve",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: carrier screws out",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: knee disc out",
+   0.0,
+   "knee_disc_out × carrier_out",
+   2.5
+  ],
+  [
+   "E joining: carrier screws in",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: knee disc in",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: knee cap",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: 4 screws into the horn of the hip servo",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: hip disc",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: white filler dot 1",
+   0.0,
+   "set_plug_1 × shin_shell",
+   0.3
+  ],
+  [
+   "E joining: white filler dot 2",
+   0.0,
+   null,
+   0
+  ],
+  [
+   "E joining: white filler dot 3",
+   0.0,
+   "set_plug_3 × shin_shell",
+   0.3
+  ],
+  [
+   "E joining: white filler dot 4",
+   0.0,
+   "set_plug_4 × shin_shell",
+   0.3
+  ]
+ ],
+ "not_in_order": [],
+ "curved_not_tested": [
+  "T thigh: front plate back up on its rods",
+  "S shin: lower rod snapped on its horn (bench)",
+  "S shin: upper rod snapped on its horn (bench)",
+  "S shin: lower horn with its rod along the shaft, crank turned by -20 deg, then turned back",
+  "S shin: upper rod through the yoke from above, its foot cup not yet screwed on (bench); then the cup, set to length",
+  "S shin: calf strip into the empty shin shell from above: down behind its window, then 8 mm back",
+  "S shin: ankle collar into the shell from below, tilting",
+  "S shin: finished shin frame with hanging rods into the one-piece shin shell from the top, on the path of insert-path.json",
+  "K knee: knee block into the shin fork, slanting: its rear sleeve passes behind the gear teeth",
+  "A ankle, foot: ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods",
+  "A ankle, foot: both rods 2.25 mm aside, unit further up to 4 mm under its place",
+  "A ankle, foot: upper rod: cup over its ball (the snap itself)",
+  "A ankle, foot: upper rod pushed sideways onto its ball, against all other parts",
+  "A ankle, foot: lower rod: cup over its ball (the snap itself)",
+  "A ankle, foot: lower rod pushed sideways onto its ball, against all other parts",
+  "A ankle, foot: ankle unit lifted into its place, the cranks turn back",
+  "E joining: whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm"
+ ]
+}

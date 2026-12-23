@@ -1,0 +1,59 @@
+{
+ "notes": [
+  {
+   "part": "shin_shell",
+   "why": "instep plate, toe up; inside of the hem only",
+   "removed_mm3": 45.3,
+   "of_mm3": 12333.2,
+   "loose_pieces_dropped_mm3": []
+  },
+  {
+   "part": "instep_plate",
+   "why": "shin hem, toe up; upper end sunk along a smooth depth map, wall kept",
+   "deepest_mm": 1.45,
+   "volume_change_mm3": -15.6
+  },
+  {
+   "part": "instep_plate",
+   "why": "inside: ankle discs and rods",
+   "removed_mm3": 0.0,
+   "of_mm3": 1777.9,
+   "loose_pieces_dropped_mm3": []
+  },
+  {
+   "part": "ankle_column",
+   "why": "shin bone, rods, foot frame",
+   "removed_mm3": 573.8,
+   "of_mm3": 2810.4,
+   "loose_pieces_dropped_mm3": []
+  },
+  {
+   "part": "ankle_core",
+   "why": "instep, column, rods, discs",
+   "removed_mm3": 476.3,
+   "of_mm3": 3314.1,
+   "loose_pieces_dropped_mm3": []
+  },
+  {
+   "part": "ankle_core",
+   "why": "way into the shin shell",
+   "removed_mm3": 20.5
+  },
+  {
+   "part": "foot_core",
+   "why": "discs, column, collar, hem",
+   "removed_mm3": 31.9,
+   "of_mm3": 4532.6,
+   "loose_pieces_dropped_mm3": []
+  },
+  {
+   "part": "foot_core",
+   "why": "inside of the instep plate",
+   "removed_mm3": 28.0
+  }
+ ],
+ "box": {
+  "pitch": 18,
+  "roll": 9
+ }
+}

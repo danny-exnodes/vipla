@@ -1,0 +1,57 @@
+   giá chữ U hip_roll_R: xoay -150°, chạm còn 38488 mm³·tư thế
+   giá chữ U hip_pitch_R: xoay -30°, chạm còn 1 mm³·tư thế
+   giá chữ U ankle_roll_R: xoay +0°, chạm còn 112994 mm³·tư thế
+   giá chữ U crunch: xoay +0°, chạm còn 0 mm³·tư thế
+   giá chữ U sh_roll_R: xoay -60°, chạm còn 15905 mm³·tư thế
+   giá chữ U hip_roll_R: xoay -150°, chạm còn 38488 mm³·tư thế
+   giá chữ U hip_pitch_R: xoay -30°, chạm còn 1 mm³·tư thế
+   giá chữ U ankle_roll_R: xoay +0°, chạm còn 112994 mm³·tư thế
+   giá chữ U crunch: xoay +0°, chạm còn 0 mm³·tư thế
+   giá chữ U sh_roll_R: xoay -60°, chạm còn 15905 mm³·tư thế
+   lỗ đề xuất abdomen: 24
+only got 2471/2500 samples!
+   lỗ đề xuất chest: 36
+   lỗ đề xuất farm_R: 5
+   lỗ đề xuất foot_R: 14
+   lỗ đề xuất hand_R: 4
+   lỗ đề xuất head: 31
+   lỗ đề xuất neck: 7
+   lỗ đề xuất pelvis: 31
+   lỗ đề xuất shin_R: 15
+   lỗ đề xuất shyoke_R: 12
+   lỗ đề xuất thigh_R: 18
+   lỗ đề xuất uarm2_R: 0
+   lỗ đề xuất uarm_R: 5
+khoét vòng 0: 19 cặp chạm, khoét 19; chạm mô-đun–mô-đun 0 cặp: 
+khoét vòng 1: 4 cặp chạm, khoét 4; chạm mô-đun–mô-đun 0 cặp: 
+khoét vòng 2: 0 cặp chạm, khoét 0; chạm mô-đun–mô-đun 0 cặp: 
+lỗ bỏ vì vùng trụ đỡ bị quét: 13; còn 262; theo khâu {'abdomen': 2, 'chest': 2, 'pelvis': 1, 'shin_R': 1, 'shin_L': 1, 'shyoke_R': 3, 'shyoke_L': 3}
+cắt phần thanh lộ ra ngoài: ['chest', 'foot_L', 'foot_R', 'hand_L', 'hand_R', 'head', 'pelvis', 'shin_L', 'shin_R']
+khoét vòng 0: 0 cặp chạm, khoét 0; chạm mô-đun–mô-đun 0 cặp: 
+lỗ bỏ vì cột đã bị bỏ: {'abdomen': 2, 'pelvis': 2, 'thigh_R': 1, 'thigh_L': 1}
+abdomen      17.11 cm³  khối 1  lỗ 20
+ankle_L       4.94 cm³  khối 1  lỗ 0
+ankle_R       4.94 cm³  khối 1  lỗ 0
+chest        33.28 cm³  khối 1  lỗ 34
+farm_L       13.92 cm³  khối 1  lỗ 5
+farm_R       13.92 cm³  khối 1  lỗ 5
+foot_L        7.34 cm³  khối 1  lỗ 14
+foot_R        7.34 cm³  khối 1  lỗ 14
+hand_L        3.13 cm³  khối 1  lỗ 4
+hand_R        3.13 cm³  khối 1  lỗ 4
+head          9.97 cm³  khối 1  lỗ 31
+hipyoke_L    10.10 cm³  khối 1  lỗ 0
+hipyoke_R    10.10 cm³  khối 1  lỗ 0
+neck          4.84 cm³  khối 1  lỗ 7
+pelvis       26.93 cm³  khối 1  lỗ 28
+shin_L       15.40 cm³  khối 1  lỗ 14
+shin_R       15.40 cm³  khối 1  lỗ 14
+shyoke_L      6.16 cm³  khối 1  lỗ 9
+shyoke_R      6.16 cm³  khối 1  lỗ 9
+thigh_L      15.32 cm³  khối 1  lỗ 17
+thigh_R      15.32 cm³  khối 1  lỗ 17
+uarm2_L       2.99 cm³  khối 1  lỗ 0
+uarm2_R       2.99 cm³  khối 1  lỗ 0
+uarm_L        5.42 cm³  khối 1  lỗ 5
+uarm_R        5.42 cm³  khối 1  lỗ 5
+tổng 261.6 cm³; lỗ bắt giáp 256 ; chi tiết rời 9 ; bánh răng 37

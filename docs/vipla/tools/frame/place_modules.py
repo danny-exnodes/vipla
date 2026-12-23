@@ -40,7 +40,12 @@ PASSIVE = {"ua_yaw"}   # khớp xoay bắp tay: ổ xoay có ma sát, không ser
 ZONE_MIN = {"knee": 40.0, "elbow": 40.0}
 ZONE_KEEP = 44.0      # tâm hộp servo dời đi cách tâm gối/khuỷu ≥ 44 mm (vùng khớp ~28 + nửa hộp ~16)
 ZONE_PIVOTS = []      # tâm gối/khuỷu (bên phải), đặt trong main   # servo dời đi phải nằm ngoài vùng giáp khớp đồng trục (joint_armor.py)
-FORCE_REMOTE = {"elbow": "child"}      # ép kiểu remote cho khớp: {"elbow": "child" | "parent" | "any"} (thử nghiệm, hiện không dùng)
+FORCE_REMOTE = {"elbow": "child"}      # ép kiểu remote. Vai remote (2026-12-21) thử 3 cách đều chặn bắp tay khi giơ tay
+# (servo ở nách, giữa ngực, sau bả vai): bỏ; vai gập dùng horn hướng thẳng ra khâu con dọc trục (xem bảng khớp, cột axial)
+SHAFT_IN = {}                           # servo dời vào trong thân dọc trục khớp (thử với vai 2026-12-21: hai servo vai chạm nhau giữa ngực)
+REMOTE_DIRS = {"sh_pitch": [(0.0, -np.sin(np.radians(a)), np.cos(np.radians(a))) for a in (20, 40, 60, 80, 100)]}
+# hướng dời servo cho phép (vuông góc trục khớp): vai gập dời lên – ra sau (vùng cơ thang/bả vai). Dời về phía tâm ngực
+# (mặc định) thì servo nằm ở nách và chặn bắp tay khi giơ tay ngang (thu tầm sh_roll −150° → −4°, 2026-12-21)
 POSE_RANGE = {}   # tầm góc mỗi khớp dùng trong poses.json (khung VPI), đặt trong main
 
 
@@ -198,7 +203,8 @@ def joint_table(sk):
         ("crunch", "STS3032", "abdomen", "chest", waist + [0, 0, 34], X, False, neck),
         ("neck_yaw", "SCS0009", "chest", "neck", neck + [0, 0, -15], Z, True, neck),
         ("neck_pitch", "SCS0009", "neck", "head", neck + [0, 0, 10], X, False, top),
-        ("sh_pitch", "STS3032", "chest", "shyoke", sh + [-8, 0, -8], X, False, sh),
+        ("sh_pitch", "STS3032", "chest", "shyoke", sh + [-8, 0, -8], X, True, sh),   # khâu con nằm dọc trục x: horn bắt thẳng vào
+        # giá vai, không cần giá chữ U (giá chữ U cũ chĩa lên khỏi đỉnh vai 19 mm, 2026-12-21)
         ("sh_roll", "STS3032", "shyoke", "uarm", sh, orth(Y, uarm), False, elb),
         ("ua_yaw", "SCS0009", "uarm", "uarm2", sh + 0.3 * uarm, unit(uarm), True, elb),
         ("elbow", "SCS0009", "uarm2", "farm", elb, elbow_ax, False, wri),
@@ -304,6 +310,8 @@ def place_remote(al, occ, kit, r):
             if np.linalg.norm(t) < 1e-6:
                 continue
             dirs = [unit(t)]
+            if r["name"].rstrip("_RL") in REMOTE_DIRS:
+                dirs = [orth(np.array(v), ax) for v in REMOTE_DIRS[r["name"].rstrip("_RL")]]
         for u in dirs:
             d_max = min(REACH[1], np.linalg.norm(target - hp) - LINK_CLEAR)
             d_min = ZONE_MIN.get(r["name"].rstrip("_RL"), REACH[0])
@@ -389,6 +397,11 @@ def place_passive(al, occ, kit, r):
 def place(al, occ, kit, r):
     if r.get("passive"):
         return place_passive(al, occ, kit, r)
+    if r["name"].rstrip("_RL") in SHAFT_IN:
+        # servo đồng trục, lùi vào trong thân theo trục khớp, nối bằng trục (vai gập: trục x chĩa vào ngực). Dời servo
+        # vuông góc với trục thì nó nằm ở nách và chặn bắp tay khi giơ tay ngang (thu tầm sh_roll −150° → −4°, 2026-12-21)
+        inward = -r["axis"] if r["axis"] @ (np.array([0.0, r["pivot"][1], r["pivot"][2]]) - r["pivot"]) < 0 else r["axis"]
+        r = dict(r, axial=True, parent_pt=r["pivot"] + inward * SHAFT_IN[r["name"].rstrip("_RL")])
     if r["name"].rstrip("_RL") in FORCE_REMOTE:
         alt = place_remote(al, occ, kit, r)
         if alt:

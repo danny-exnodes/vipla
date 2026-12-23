@@ -1,0 +1,37 @@
+﻿loai,ten,quy_cach,so_luong_2_chan,khoi
+servo,Servo gối STS3032,"Feetech STS3032, uncut, ears used",2,knee_servo
+cơ khí,Tay quay servo gối,metal horn 18 x 2 of the servo,2,knee_horn
+cơ khí,Thanh kéo gối,"brass or steel strip 1.5 thick, holes 3.1, 40.25 apart; blackened",2,knee_link
+cơ khí,Trục gối trên,"steel 3 mm, 19.5 long, M2 tapped 5 deep at both ends",2,knee_pin_upper
+vít,,M2 x 7 pan head,8,screw_carrier_upper_out screw_carrier_upper_in screw_carrier_lower_out screw_carrier_lower_in
+cơ khí,Trục gối dưới,"steel 3 mm, 19.5 long, M2 tapped 5 deep at both ends",2,knee_pin_lower
+cơ khí,Chốt thanh kéo,"steel dowel 3 x 7, pressed into the block",2,link_dowel
+cơ khí,Ống lót thanh kéo,"brass sleeve 3 / 2.1, 1.8 long: the link turns on it",2,link_sleeve
+vít,,M2 x 4 into the horn,2,screw_link
+vít,,M2.3 x 5,2,screw_horn
+vít,,M2 x 6 self-tapping into the thigh bone,8,screw_ear_1 screw_ear_2 screw_ear_3 screw_ear_4
+vít,,M2 x 5 into the horn of the hip servo,8,screw_hip_1 screw_hip_2 screw_hip_3 screw_hip_4
+vít,,M2 x 6,12,screw_cup_out screw_cup_in screw_horn_upper screw_horn_lower screw_clamp_1 screw_clamp_2
+servo,Servo cổ chân trên SCS0009,"Feetech SCS0009, both ears cut off flush",2,ankle_servo_upper
+cơ khí,Tay quay cổ chân trên,"metal horn 20T, arm 9.4, with ball stud 3 mm",2,ankle_horn_upper
+cơ khí,Thanh đẩy cổ chân trên,"steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 85.75 between the balls; blackened",2,ankle_rod_upper
+servo,Servo cổ chân dưới SCS0009,"Feetech SCS0009, upper ear cut off flush, lower ear used",2,ankle_servo_lower
+cơ khí,Tay quay cổ chân dưới,"metal horn 20T, arm 9.4, with ball stud 3 mm",2,ankle_horn_lower
+cơ khí,Thanh đẩy cổ chân dưới,"steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 62.99 between the balls; blackened",2,ankle_rod_lower
+vít,,M2 x 4,8,screw_clamp_3 screw_clamp_4 screw_clamp_5 screw_clamp_6
+vít,,M2 x 7 self-tapping through the ear into the bone,2,screw_ear
+vít,,M1.6 x 4 set screw,4,set_screw_1 set_screw_3
+bột trám trắng,,"white filler over the set screw, scraped out for service: leaves the faint dimple of the concept",8,set_plug_1 set_plug_2 set_plug_3 set_plug_4
+vít,,M1.6 x 6 set screw,4,set_screw_2 set_screw_4
+cơ khí,Moay-ơ cổ chân ngoài,"brass, hexagon 5.0: carries cross, column and disc",2,ankle_hub_out
+vít,,M2 x 5 into the pitch pin,4,screw_hub_out screw_hub_in
+cơ khí,Moay-ơ cổ chân trong,"brass, hexagon 5.0: carries cross, column and disc",2,ankle_hub_in
+cơ khí,Trục gập cổ chân,"steel 3 mm, 16.6 long, M2 tapped at both ends",2,ankle_pin_pitch
+cơ khí,Trục nghiêng cổ chân,"steel 3 mm, 12.1 long, pressed into the riser, held by the column",2,ankle_pin_roll
+cơ khí,Bi thanh trên,"steel ball 3 mm on an M2 stud, glued",2,ball_stud_up
+cơ khí,Bi thanh dưới,"steel ball 3 mm on an M2 stud, glued",2,ball_stud_lo
+vít,,M2 x 12 from below,6,screw_sole_1 screw_sole_2 screw_sole_3
+cơ khí,Ray trượt 1,"steel rod 1.5, pressed into the lugs of front_plate",2,slide_rod_1
+cơ khí,Ray trượt 2,"steel rod 1.5, pressed into the lugs of front_plate",2,slide_rod_2
+cơ khí,Dây kéo tấm trượt,"steel wire 1.0, both ends bent square",2,slide_wire
+cơ khí,Vòng chặn dây,"collar 2.4 x 0.7, glued on the end of the wire inside the knee block: keeps it from sliding out",2,wire_stop

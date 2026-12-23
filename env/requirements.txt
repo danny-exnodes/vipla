@@ -12,3 +12,4 @@ networkx
 scikit-image
 fast-simplification
 rembg[cpu]
+psutil

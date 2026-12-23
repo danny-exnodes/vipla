@@ -1,0 +1,3331 @@
+{
+ "what": "combined motion of the left leg, computer model only",
+ "signs": "knee + flex | ankle_pitch + toe up | ankle_roll + outward (sole faces outward); degrees, 0 = straight pose",
+ "geometry": {
+  "folder": "build/out",
+  "newest_file": "2026-12-22 20:47",
+  "simulator_selftest": "11 of 11 passed on this geometry"
+ },
+ "ankle": {
+  "grid_deg": 0.5,
+  "window": [
+   -14,
+   6,
+   -5,
+   27
+  ],
+  "knee": 0,
+  "frame_touch": {
+   "area_deg2": 262.8,
+   "pitch_at_roll_0": [
+    -10.5,
+    2.5
+   ],
+   "roll_at_pitch_0": [
+    -2.0,
+    11.0
+   ],
+   "pitch_extremes": [
+    -11.0,
+    3.0
+   ],
+   "roll_extremes": [
+    -4.0,
+    23.0
+   ],
+   "roll_range_by_pitch": {
+    "-11": [
+     -4.0,
+     -3.0
+    ],
+    "-10": [
+     -3.5,
+     13.5
+    ],
+    "-9": [
+     -3.0,
+     23.0
+    ],
+    "-8": [
+     -2.5,
+     23.0
+    ],
+    "-7": [
+     -2.5,
+     23.0
+    ],
+    "-6": [
+     -2.5,
+     23.0
+    ],
+    "-5": [
+     -2.0,
+     23.0
+    ],
+    "-4": [
+     -2.0,
+     21.5
+    ],
+    "-3": [
+     -2.0,
+     19.0
+    ],
+    "-2": [
+     -2.0,
+     16.5
+    ],
+    "-1": [
+     -2.0,
+     14.0
+    ],
+    "0": [
+     -2.0,
+     11.0
+    ],
+    "1": [
+     -2.0,
+     8.0
+    ],
+    "2": [
+     -2.0,
+     4.0
+    ],
+    "3": [
+     -1.5,
+     -0.5
+    ]
+   }
+  },
+  "all_touch": {
+   "area_deg2": 4.5,
+   "pitch_at_roll_0": [
+    -0.5,
+    0.0
+   ],
+   "roll_at_pitch_0": [
+    -2.0,
+    2.0
+   ],
+   "pitch_extremes": [
+    -0.5,
+    0.0
+   ],
+   "roll_extremes": [
+    -2.0,
+    2.0
+   ],
+   "roll_range_by_pitch": {
+    "0": [
+     -2.0,
+     2.0
+    ]
+   }
+  },
+  "frame_clear": {
+   "area_deg2": 28.5,
+   "pitch_at_roll_0": [
+    -4.5,
+    1.0
+   ],
+   "roll_at_pitch_0": [
+    -0.5,
+    4.5
+   ],
+   "pitch_extremes": [
+    -4.5,
+    1.0
+   ],
+   "roll_extremes": [
+    -0.5,
+    5.0
+   ],
+   "roll_range_by_pitch": {
+    "-4": [
+     -0.5,
+     3.0
+    ],
+    "-3": [
+     -0.5,
+     4.0
+    ],
+    "-2": [
+     -0.5,
+     4.5
+    ],
+    "-1": [
+     -0.5,
+     5.0
+    ],
+    "0": [
+     -0.5,
+     4.5
+    ],
+    "1": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "all_clear": {
+   "area_deg2": 0.2,
+   "pitch_at_roll_0": [
+    0.0,
+    0.0
+   ],
+   "roll_at_pitch_0": [
+    0.0,
+    0.0
+   ],
+   "pitch_extremes": [
+    0.0,
+    0.0
+   ],
+   "roll_extremes": [
+    0.0,
+    0.0
+   ],
+   "roll_range_by_pitch": {
+    "0": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "frame_blockers_at_edge": {
+   "toe up": {
+    "ankle_rod_upper x shin_bone": 50,
+    "ankle_rod_upper x foot_riser": 5
+   },
+   "outward": {
+    "ankle_rod_upper x shin_bone": 16,
+    "ankle_rod_lower x foot_riser": 9,
+    "ankle_rod_upper x servo_clamp_mid": 4
+   },
+   "inward": {
+    "ankle_rod_upper x foot_riser": 29
+   },
+   "toe down": {
+    "ankle_rod_upper x servo_clamp_mid": 55
+   }
+  },
+  "cover_contacts_inside_frame_area_poses": {
+   "ankle_column x ankle_core": 994,
+   "ankle_column x ankle_rod_lower": 783,
+   "ankle_column x ankle_rod_upper": 874,
+   "ankle_column x foot_core": 769,
+   "ankle_column x foot_riser": 491,
+   "ankle_column x shin_bone": 949,
+   "ankle_core x ankle_rod_lower": 110,
+   "ankle_core x foot_core": 282,
+   "ankle_core x instep_plate": 880,
+   "ankle_disc_out x foot_core": 786,
+   "ankle_disc_out x instep_plate": 342,
+   "ankle_rear_plate x shin_bone": 521,
+   "ankle_core x ankle_rod_upper": 5
+  },
+  "other_rod_spin": "blocked poses that become free with another spin of the rods: 35 of 1614",
+  "in_free_area": {
+   "horn_upper_deg": [
+    -12.645043973501174,
+    3.669300458529932
+   ],
+   "horn_lower_deg": [
+    -4.381317892938284,
+    20.96567321332782
+   ],
+   "cup_tilt_max": {
+    "upper_horn": 2.6,
+    "upper_foot": 21.5,
+    "lower_horn": 3.5,
+    "lower_foot": 24.1
+   }
+  },
+  "horn_alone": {
+   "upper +": {
+    "touch": [
+     5.0,
+     "ankle_horn_upper",
+     "screw_clamp_1"
+    ],
+    "clear": [
+     1.75,
+     "ankle_horn_upper",
+     "servo_clamp_top"
+    ]
+   },
+   "upper -": {
+    "touch": [
+     -60.0,
+     "ankle_horn_upper",
+     "ankle_servo_upper"
+    ],
+    "clear": null
+   },
+   "lower +": {
+    "touch": [
+     60.0,
+     "ankle_horn_lower",
+     "ankle_servo_lower"
+    ],
+    "clear": null
+   },
+   "lower -": {
+    "touch": [
+     -20.0,
+     "ankle_horn_lower",
+     "shin_bone"
+    ],
+    "clear": [
+     -17.25,
+     "ankle_horn_lower",
+     "shin_bone"
+    ]
+   }
+  },
+  "cup_allowance": {
+   "upper_horn": {
+    "min_tilt": 11.5,
+    "max_tilt": 27.0,
+    "rows": [
+     {
+      "azimuth": 0,
+      "tilt": 26.5,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 15,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 30,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 45,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 60,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 75,
+      "tilt": 26.5,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 90,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 105,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 120,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 135,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 150,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 165,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 180,
+      "tilt": 27.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 195,
+      "tilt": 23.5,
+      "part": "ankle_servo_upper"
+     },
+     {
+      "azimuth": 210,
+      "tilt": 15.0,
+      "part": "ankle_servo_upper"
+     },
+     {
+      "azimuth": 225,
+      "tilt": 12.5,
+      "part": "ankle_servo_upper"
+     },
+     {
+      "azimuth": 240,
+      "tilt": 11.5,
+      "part": "ankle_servo_upper"
+     },
+     {
+      "azimuth": 255,
+      "tilt": 12.5,
+      "part": "ankle_servo_upper"
+     },
+     {
+      "azimuth": 270,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 285,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 300,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 315,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 330,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     },
+     {
+      "azimuth": 345,
+      "tilt": 26.0,
+      "part": "ankle_horn_upper"
+     }
+    ]
+   },
+   "upper_foot": {
+    "min_tilt": 2.0,
+    "max_tilt": 25.5,
+    "rows": [
+     {
+      "azimuth": 0,
+      "tilt": 2.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 15,
+      "tilt": 2.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 30,
+      "tilt": 2.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 45,
+      "tilt": 3.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 60,
+      "tilt": 4.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 75,
+      "tilt": 10.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 90,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 105,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 120,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 135,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 150,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 165,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 180,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 195,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 210,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 225,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 240,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 255,
+      "tilt": 25.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 270,
+      "tilt": 25.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 285,
+      "tilt": 6.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 300,
+      "tilt": 4.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 315,
+      "tilt": 3.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 330,
+      "tilt": 2.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 345,
+      "tilt": 2.0,
+      "part": "foot_riser"
+     }
+    ]
+   },
+   "lower_horn": {
+    "min_tilt": 15.0,
+    "max_tilt": 27.0,
+    "rows": [
+     {
+      "azimuth": 0,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 15,
+      "tilt": 26.5,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 30,
+      "tilt": 26.5,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 45,
+      "tilt": 26.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 60,
+      "tilt": 26.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 75,
+      "tilt": 26.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 90,
+      "tilt": 26.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 105,
+      "tilt": 17.0,
+      "part": "ankle_servo_lower"
+     },
+     {
+      "azimuth": 120,
+      "tilt": 15.0,
+      "part": "ankle_servo_lower"
+     },
+     {
+      "azimuth": 135,
+      "tilt": 15.0,
+      "part": "ankle_servo_lower"
+     },
+     {
+      "azimuth": 150,
+      "tilt": 16.5,
+      "part": "ankle_servo_lower"
+     },
+     {
+      "azimuth": 165,
+      "tilt": 20.0,
+      "part": "ankle_servo_lower"
+     },
+     {
+      "azimuth": 180,
+      "tilt": 26.5,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 195,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 210,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 225,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 240,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 255,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 270,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 285,
+      "tilt": 26.5,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 300,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 315,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 330,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     },
+     {
+      "azimuth": 345,
+      "tilt": 27.0,
+      "part": "ankle_horn_lower"
+     }
+    ]
+   },
+   "lower_foot": {
+    "min_tilt": 24.0,
+    "max_tilt": 24.5,
+    "rows": [
+     {
+      "azimuth": 0,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 15,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 30,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 45,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 60,
+      "tilt": 24.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 75,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 90,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 105,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 120,
+      "tilt": 24.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 135,
+      "tilt": 24.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 150,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 165,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 180,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 195,
+      "tilt": 24.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 210,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 225,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 240,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 255,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 270,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 285,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 300,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 315,
+      "tilt": 24.0,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 330,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     },
+     {
+      "azimuth": 345,
+      "tilt": 24.5,
+      "part": "foot_riser"
+     }
+    ]
+   }
+  },
+  "after_removing_blockers_2deg_grid": [
+   {
+    "removed": [],
+    "area_deg2": 268.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     2.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     10.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     2.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_rod_upper x shin_bone"
+   },
+   {
+    "removed": [
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 288.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     2.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     14.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     2.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_horn_upper x screw_clamp_1"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 304.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     4.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     14.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     4.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_horn_upper x shin_bone"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 320.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     4.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     16.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     4.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_horn_upper x servo_clamp_top"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x servo_clamp_top",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 548.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     8.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     22.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     14.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_rod_lower x shin_bone"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x servo_clamp_top",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_lower x shin_bone",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 668.0,
+    "pitch_at_roll_0": [
+     -10.0,
+     14.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     22.0
+    ],
+    "pitch_extremes": [
+     -10.0,
+     16.0
+    ],
+    "roll_extremes": [
+     -2.0,
+     22.0
+    ],
+    "next_removed": "ankle_rod_upper x servo_clamp_mid"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x servo_clamp_top",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_lower x shin_bone",
+     "ankle_rod_upper x servo_clamp_mid",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 880.0,
+    "pitch_at_roll_0": [
+     -16.0,
+     14.0
+    ],
+    "roll_at_pitch_0": [
+     -2.0,
+     22.0
+    ],
+    "pitch_extremes": [
+     -16.0,
+     18.0
+    ],
+    "roll_extremes": [
+     -6.0,
+     22.0
+    ],
+    "next_removed": "ankle_rod_upper x foot_riser"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x servo_clamp_top",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_lower x shin_bone",
+     "ankle_rod_upper x foot_riser",
+     "ankle_rod_upper x servo_clamp_mid",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 1192.0,
+    "pitch_at_roll_0": [
+     -16.0,
+     14.0
+    ],
+    "roll_at_pitch_0": [
+     -4.0,
+     22.0
+    ],
+    "pitch_extremes": [
+     -16.0,
+     18.0
+    ],
+    "roll_extremes": [
+     -22.0,
+     22.0
+    ],
+    "next_removed": "ankle_rod_lower x foot_riser"
+   },
+   {
+    "removed": [
+     "ankle_horn_upper x screw_clamp_1",
+     "ankle_horn_upper x servo_clamp_top",
+     "ankle_horn_upper x shin_bone",
+     "ankle_rod_lower x foot_riser",
+     "ankle_rod_lower x shin_bone",
+     "ankle_rod_upper x foot_riser",
+     "ankle_rod_upper x servo_clamp_mid",
+     "ankle_rod_upper x shin_bone"
+    ],
+    "area_deg2": 1336.0,
+    "pitch_at_roll_0": [
+     -16.0,
+     14.0
+    ],
+    "roll_at_pitch_0": [
+     -4.0,
+     26.0
+    ],
+    "pitch_extremes": [
+     -16.0,
+     18.0
+    ],
+    "roll_extremes": [
+     -24.0,
+     26.0
+    ],
+    "next_removed": "ankle_rod_upper x ankle_servo_lower"
+   }
+  ]
+ },
+ "knee_x_ankle_pitch": {
+  "grid_deg": 4,
+  "knee": [
+   -40,
+   124
+  ],
+  "pitch": [
+   -56,
+   36
+  ],
+  "poses": 1008,
+  "frame_contacts_that_need_both_joints": 0,
+  "frame_nearer_than_03mm": 0,
+  "with_roll": {
+   "poses": 540,
+   "no_solution": 50,
+   "touching": 0,
+   "nearer": 0
+  },
+  "distance_foot_to_thigh_frame": "over 25 mm at knee 90 ... 124 (largest distance searched)",
+  "cover_contacts_that_need_both": {
+   "ankle_horn_upper x knee_skirt": [
+    [
+     -40.0,
+     -56.0
+    ],
+    [
+     -40.0,
+     -52.0
+    ],
+    [
+     -40.0,
+     -48.0
+    ],
+    [
+     -40.0,
+     -44.0
+    ],
+    [
+     -40.0,
+     -40.0
+    ],
+    [
+     -40.0,
+     -36.0
+    ],
+    [
+     -40.0,
+     -32.0
+    ],
+    [
+     -40.0,
+     -28.0
+    ],
+    [
+     -40.0,
+     -24.0
+    ],
+    [
+     -40.0,
+     -20.0
+    ],
+    [
+     -40.0,
+     -16.0
+    ],
+    [
+     -40.0,
+     -12.0
+    ],
+    [
+     -40.0,
+     -8.0
+    ],
+    [
+     -40.0,
+     -4.0
+    ],
+    [
+     -40.0,
+     0.0
+    ],
+    [
+     -40.0,
+     4.0
+    ],
+    [
+     -40.0,
+     8.0
+    ],
+    [
+     -40.0,
+     12.0
+    ],
+    [
+     -36.0,
+     -56.0
+    ],
+    [
+     -36.0,
+     -52.0
+    ],
+    [
+     -36.0,
+     -48.0
+    ],
+    [
+     -36.0,
+     -44.0
+    ],
+    [
+     -36.0,
+     -40.0
+    ],
+    [
+     -36.0,
+     -36.0
+    ],
+    [
+     -36.0,
+     -32.0
+    ],
+    [
+     -36.0,
+     -28.0
+    ],
+    [
+     -36.0,
+     -24.0
+    ],
+    [
+     -36.0,
+     -20.0
+    ],
+    [
+     -36.0,
+     -16.0
+    ],
+    [
+     -36.0,
+     -12.0
+    ],
+    [
+     -36.0,
+     -8.0
+    ],
+    [
+     -36.0,
+     -4.0
+    ],
+    [
+     -36.0,
+     0.0
+    ],
+    [
+     -36.0,
+     4.0
+    ],
+    [
+     -36.0,
+     8.0
+    ],
+    [
+     -36.0,
+     12.0
+    ],
+    [
+     -32.0,
+     -56.0
+    ],
+    [
+     -32.0,
+     -52.0
+    ],
+    [
+     -32.0,
+     -48.0
+    ],
+    [
+     -32.0,
+     -44.0
+    ],
+    [
+     -32.0,
+     -40.0
+    ],
+    [
+     -32.0,
+     -36.0
+    ],
+    [
+     -32.0,
+     -32.0
+    ],
+    [
+     -32.0,
+     -28.0
+    ],
+    [
+     -32.0,
+     -24.0
+    ],
+    [
+     -32.0,
+     -20.0
+    ],
+    [
+     -32.0,
+     -16.0
+    ],
+    [
+     -32.0,
+     -12.0
+    ],
+    [
+     -32.0,
+     -8.0
+    ],
+    [
+     -32.0,
+     -4.0
+    ],
+    [
+     -32.0,
+     0.0
+    ],
+    [
+     -32.0,
+     4.0
+    ],
+    [
+     -32.0,
+     8.0
+    ],
+    [
+     -28.0,
+     -56.0
+    ],
+    [
+     -28.0,
+     -52.0
+    ],
+    [
+     -28.0,
+     -48.0
+    ],
+    [
+     -28.0,
+     -44.0
+    ],
+    [
+     -28.0,
+     -40.0
+    ],
+    [
+     -28.0,
+     -36.0
+    ],
+    [
+     -28.0,
+     -32.0
+    ],
+    [
+     -28.0,
+     -28.0
+    ],
+    [
+     -28.0,
+     -24.0
+    ],
+    [
+     -28.0,
+     -20.0
+    ],
+    [
+     -28.0,
+     -16.0
+    ],
+    [
+     -28.0,
+     -12.0
+    ],
+    [
+     -28.0,
+     -8.0
+    ],
+    [
+     -28.0,
+     -4.0
+    ],
+    [
+     -28.0,
+     0.0
+    ],
+    [
+     -28.0,
+     4.0
+    ],
+    [
+     -28.0,
+     8.0
+    ]
+   ],
+   "ankle_rod_upper x knee_skirt": [
+    [
+     -40.0,
+     -56.0
+    ],
+    [
+     -40.0,
+     -52.0
+    ],
+    [
+     -40.0,
+     -48.0
+    ],
+    [
+     -40.0,
+     -44.0
+    ],
+    [
+     -40.0,
+     -40.0
+    ],
+    [
+     -40.0,
+     -36.0
+    ],
+    [
+     -40.0,
+     -32.0
+    ],
+    [
+     -40.0,
+     -28.0
+    ],
+    [
+     -40.0,
+     -24.0
+    ],
+    [
+     -40.0,
+     -20.0
+    ],
+    [
+     -40.0,
+     -16.0
+    ],
+    [
+     -40.0,
+     -12.0
+    ],
+    [
+     -40.0,
+     -8.0
+    ],
+    [
+     -40.0,
+     -4.0
+    ],
+    [
+     -40.0,
+     0.0
+    ],
+    [
+     -40.0,
+     4.0
+    ],
+    [
+     -40.0,
+     8.0
+    ],
+    [
+     -40.0,
+     12.0
+    ],
+    [
+     -40.0,
+     16.0
+    ],
+    [
+     -40.0,
+     20.0
+    ],
+    [
+     -40.0,
+     24.0
+    ],
+    [
+     -40.0,
+     28.0
+    ],
+    [
+     -40.0,
+     32.0
+    ],
+    [
+     -40.0,
+     36.0
+    ],
+    [
+     -36.0,
+     16.0
+    ],
+    [
+     -36.0,
+     20.0
+    ],
+    [
+     -36.0,
+     24.0
+    ],
+    [
+     -36.0,
+     28.0
+    ],
+    [
+     -36.0,
+     32.0
+    ],
+    [
+     -36.0,
+     36.0
+    ],
+    [
+     -32.0,
+     24.0
+    ],
+    [
+     -32.0,
+     28.0
+    ],
+    [
+     -32.0,
+     32.0
+    ],
+    [
+     -32.0,
+     36.0
+    ],
+    [
+     -28.0,
+     32.0
+    ],
+    [
+     -28.0,
+     36.0
+    ],
+    [
+     -24.0,
+     36.0
+    ]
+   ],
+   "ankle_rod_upper x knee_arch": [
+    [
+     116.0,
+     36.0
+    ],
+    [
+     120.0,
+     36.0
+    ],
+    [
+     124.0,
+     32.0
+    ],
+    [
+     124.0,
+     36.0
+    ]
+   ],
+   "ankle_horn_upper x knee_arch": [
+    [
+     120.0,
+     36.0
+    ],
+    [
+     124.0,
+     36.0
+    ]
+   ]
+  }
+ },
+ "knee_frame_blockers": {
+  "flex": [
+   {
+    "angle": 15.41,
+    "clear_angle": 4.12,
+    "a": "knee_link",
+    "b": "thigh_bone"
+   },
+   {
+    "angle": 113.72,
+    "clear_angle": 112.58,
+    "a": "ankle_servo_upper",
+    "b": "thigh_bone"
+   },
+   {
+    "angle": 119.94,
+    "clear_angle": 118.5,
+    "a": "shin_bone",
+    "b": "thigh_bone"
+   }
+  ],
+  "extend": [
+   {
+    "angle": -11.12,
+    "clear_angle": -3.38,
+    "a": "knee_block",
+    "b": "shin_bone"
+   },
+   {
+    "angle": -14.47,
+    "clear_angle": -9.62,
+    "a": "knee_link",
+    "b": "screw_horn"
+   },
+   {
+    "angle": -17.5,
+    "clear_angle": -14.75,
+    "a": "knee_block",
+    "b": "thigh_bone"
+   },
+   {
+    "angle": -35.06,
+    "clear_angle": -31.03,
+    "a": "knee_link",
+    "b": "thigh_bone"
+   }
+  ]
+ },
+ "load": {
+  "mass_g": {
+   "thigh": {
+    "resin": 58.1,
+    "covers": 35.5,
+    "total": 60.1,
+    "frame": 24.5,
+    "metal": 1.9
+   },
+   "all": {
+    "resin": 151.9,
+    "covers": 93.8,
+    "total": 223.3,
+    "frame": 129.5,
+    "servo sheet": 47.0,
+    "metal": 24.3
+   },
+   "knee_block": {
+    "resin": 17.2,
+    "covers": 9.1,
+    "total": 20.5,
+    "frame": 11.3,
+    "metal": 3.2
+   },
+   "shin": {
+    "resin": 37.7,
+    "covers": 20.8,
+    "total": 39.6,
+    "metal": 1.9,
+    "frame": 18.8
+   },
+   "foot": {
+    "resin": 32.2,
+    "covers": 22.5,
+    "total": 34.1,
+    "metal": 1.9,
+    "frame": 11.6
+   },
+   "ankle_cross": {
+    "resin": 6.6,
+    "covers": 5.8,
+    "total": 9.3,
+    "frame": 3.5,
+    "metal": 2.7
+   },
+   "servo_knee": {
+    "servo sheet": 20.6,
+    "frame": 20.6,
+    "total": 20.6
+   },
+   "horn_knee": {
+    "metal": 4.5,
+    "frame": 4.5,
+    "total": 4.5
+   },
+   "rod_knee": {
+    "metal": 2.2,
+    "frame": 2.2,
+    "total": 2.2
+   },
+   "servo_ankle_upper": {
+    "servo sheet": 13.2,
+    "frame": 13.2,
+    "total": 13.2
+   },
+   "horn_ankle_upper": {
+    "metal": 1.5,
+    "frame": 1.5,
+    "total": 1.5
+   },
+   "rod_ankle_upper": {
+    "metal": 1.8,
+    "frame": 1.8,
+    "total": 1.8
+   },
+   "servo_ankle_lower": {
+    "servo sheet": 13.2,
+    "frame": 13.2,
+    "total": 13.2
+   },
+   "horn_ankle_lower": {
+    "metal": 1.5,
+    "frame": 1.5,
+    "total": 1.5
+   },
+   "rod_ankle_lower": {
+    "metal": 1.2,
+    "frame": 1.2,
+    "total": 1.2
+   }
+  },
+  "knee_table": [
+   {
+    "knee": -42.0,
+    "servo": -51.27,
+    "servo_per_knee": 3.2456,
+    "torque_ratio": 0.3081,
+    "lever_crank": 0.19,
+    "lever_block": 0.821,
+    "knee_worst_kgcm": 0.953,
+    "servo_worst_kgcm": 0.294,
+    "knee_upright_kgcm": 0.571,
+    "servo_upright_kgcm": 0.176,
+    "link_force_worst_N": 25.3
+   },
+   {
+    "knee": -40.0,
+    "servo": -45.9,
+    "servo_per_knee": 2.295,
+    "torque_ratio": 0.4357,
+    "lever_crank": 0.269,
+    "lever_block": 0.824,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 0.416,
+    "knee_upright_kgcm": 0.546,
+    "servo_upright_kgcm": 0.238,
+    "link_force_worst_N": 25.2
+   },
+   {
+    "knee": -38.0,
+    "servo": -41.76,
+    "servo_per_knee": 1.884,
+    "torque_ratio": 0.5308,
+    "lever_crank": 0.33,
+    "lever_block": 0.829,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 0.506,
+    "knee_upright_kgcm": 0.52,
+    "servo_upright_kgcm": 0.276,
+    "link_force_worst_N": 25.1
+   },
+   {
+    "knee": -36.0,
+    "servo": -38.25,
+    "servo_per_knee": 1.6437,
+    "torque_ratio": 0.6084,
+    "lever_crank": 0.381,
+    "lever_block": 0.835,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.581,
+    "knee_upright_kgcm": 0.494,
+    "servo_upright_kgcm": 0.301,
+    "link_force_worst_N": 24.9
+   },
+   {
+    "knee": -34.0,
+    "servo": -35.14,
+    "servo_per_knee": 1.4827,
+    "torque_ratio": 0.6745,
+    "lever_crank": 0.426,
+    "lever_block": 0.842,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.644,
+    "knee_upright_kgcm": 0.467,
+    "servo_upright_kgcm": 0.315,
+    "link_force_worst_N": 24.7
+   },
+   {
+    "knee": -32.0,
+    "servo": -32.29,
+    "servo_per_knee": 1.3659,
+    "torque_ratio": 0.7321,
+    "lever_crank": 0.466,
+    "lever_block": 0.849,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.699,
+    "knee_upright_kgcm": 0.44,
+    "servo_upright_kgcm": 0.322,
+    "link_force_worst_N": 24.5
+   },
+   {
+    "knee": -30.0,
+    "servo": -29.65,
+    "servo_per_knee": 1.2767,
+    "torque_ratio": 0.7833,
+    "lever_crank": 0.503,
+    "lever_block": 0.856,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.748,
+    "knee_upright_kgcm": 0.412,
+    "servo_upright_kgcm": 0.323,
+    "link_force_worst_N": 24.3
+   },
+   {
+    "knee": -28.0,
+    "servo": -27.17,
+    "servo_per_knee": 1.206,
+    "torque_ratio": 0.8292,
+    "lever_crank": 0.537,
+    "lever_block": 0.863,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.792,
+    "knee_upright_kgcm": 0.384,
+    "servo_upright_kgcm": 0.318,
+    "link_force_worst_N": 24.1
+   },
+   {
+    "knee": -26.0,
+    "servo": -24.82,
+    "servo_per_knee": 1.1485,
+    "torque_ratio": 0.8707,
+    "lever_crank": 0.568,
+    "lever_block": 0.87,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.832,
+    "knee_upright_kgcm": 0.355,
+    "servo_upright_kgcm": 0.309,
+    "link_force_worst_N": 23.9
+   },
+   {
+    "knee": -24.0,
+    "servo": -22.57,
+    "servo_per_knee": 1.1007,
+    "torque_ratio": 0.9085,
+    "lever_crank": 0.597,
+    "lever_block": 0.877,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 0.868,
+    "knee_upright_kgcm": 0.326,
+    "servo_upright_kgcm": 0.296,
+    "link_force_worst_N": 23.7
+   },
+   {
+    "knee": -22.0,
+    "servo": -20.41,
+    "servo_per_knee": 1.0604,
+    "torque_ratio": 0.943,
+    "lever_crank": 0.625,
+    "lever_block": 0.884,
+    "knee_worst_kgcm": 0.956,
+    "servo_worst_kgcm": 0.901,
+    "knee_upright_kgcm": 0.296,
+    "servo_upright_kgcm": 0.279,
+    "link_force_worst_N": 23.6
+   },
+   {
+    "knee": -20.0,
+    "servo": -18.33,
+    "servo_per_knee": 1.0258,
+    "torque_ratio": 0.9748,
+    "lever_crank": 0.651,
+    "lever_block": 0.891,
+    "knee_worst_kgcm": 0.956,
+    "servo_worst_kgcm": 0.931,
+    "knee_upright_kgcm": 0.266,
+    "servo_upright_kgcm": 0.26,
+    "link_force_worst_N": 23.4
+   },
+   {
+    "knee": -18.0,
+    "servo": -16.31,
+    "servo_per_knee": 0.9959,
+    "torque_ratio": 1.0041,
+    "lever_crank": 0.676,
+    "lever_block": 0.898,
+    "knee_worst_kgcm": 0.956,
+    "servo_worst_kgcm": 0.959,
+    "knee_upright_kgcm": 0.236,
+    "servo_upright_kgcm": 0.237,
+    "link_force_worst_N": 23.2
+   },
+   {
+    "knee": -16.0,
+    "servo": -14.34,
+    "servo_per_knee": 0.9698,
+    "torque_ratio": 1.0311,
+    "lever_crank": 0.699,
+    "lever_block": 0.904,
+    "knee_worst_kgcm": 0.956,
+    "servo_worst_kgcm": 0.985,
+    "knee_upright_kgcm": 0.206,
+    "servo_upright_kgcm": 0.212,
+    "link_force_worst_N": 23.0
+   },
+   {
+    "knee": -14.0,
+    "servo": -12.43,
+    "servo_per_knee": 0.9468,
+    "torque_ratio": 1.0562,
+    "lever_crank": 0.721,
+    "lever_block": 0.911,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.009,
+    "knee_upright_kgcm": 0.175,
+    "servo_upright_kgcm": 0.185,
+    "link_force_worst_N": 22.9
+   },
+   {
+    "knee": -12.0,
+    "servo": -10.55,
+    "servo_per_knee": 0.9264,
+    "torque_ratio": 1.0795,
+    "lever_crank": 0.742,
+    "lever_block": 0.917,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.031,
+    "knee_upright_kgcm": 0.144,
+    "servo_upright_kgcm": 0.155,
+    "link_force_worst_N": 22.7
+   },
+   {
+    "knee": -10.0,
+    "servo": -8.72,
+    "servo_per_knee": 0.9082,
+    "torque_ratio": 1.1011,
+    "lever_crank": 0.762,
+    "lever_block": 0.923,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.052,
+    "knee_upright_kgcm": 0.113,
+    "servo_upright_kgcm": 0.124,
+    "link_force_worst_N": 22.6
+   },
+   {
+    "knee": -8.0,
+    "servo": -6.92,
+    "servo_per_knee": 0.8919,
+    "torque_ratio": 1.1212,
+    "lever_crank": 0.781,
+    "lever_block": 0.929,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.071,
+    "knee_upright_kgcm": 0.082,
+    "servo_upright_kgcm": 0.092,
+    "link_force_worst_N": 22.4
+   },
+   {
+    "knee": -6.0,
+    "servo": -5.15,
+    "servo_per_knee": 0.8772,
+    "torque_ratio": 1.1399,
+    "lever_crank": 0.799,
+    "lever_block": 0.935,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.089,
+    "knee_upright_kgcm": 0.051,
+    "servo_upright_kgcm": 0.058,
+    "link_force_worst_N": 22.3
+   },
+   {
+    "knee": -4.0,
+    "servo": -3.41,
+    "servo_per_knee": 0.864,
+    "torque_ratio": 1.1574,
+    "lever_crank": 0.816,
+    "lever_block": 0.941,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.105,
+    "knee_upright_kgcm": 0.019,
+    "servo_upright_kgcm": 0.022,
+    "link_force_worst_N": 22.1
+   },
+   {
+    "knee": -2.0,
+    "servo": -1.69,
+    "servo_per_knee": 0.852,
+    "torque_ratio": 1.1737,
+    "lever_crank": 0.833,
+    "lever_block": 0.946,
+    "knee_worst_kgcm": 0.955,
+    "servo_worst_kgcm": 1.12,
+    "knee_upright_kgcm": -0.012,
+    "servo_upright_kgcm": 0.014,
+    "link_force_worst_N": 22.0
+   },
+   {
+    "knee": 0.0,
+    "servo": -0.0,
+    "servo_per_knee": 0.8411,
+    "torque_ratio": 1.1889,
+    "lever_crank": 0.848,
+    "lever_block": 0.951,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 1.135,
+    "knee_upright_kgcm": -0.043,
+    "servo_upright_kgcm": 0.052,
+    "link_force_worst_N": 21.9
+   },
+   {
+    "knee": 2.0,
+    "servo": 1.67,
+    "servo_per_knee": 0.8312,
+    "torque_ratio": 1.203,
+    "lever_crank": 0.863,
+    "lever_block": 0.956,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 1.148,
+    "knee_upright_kgcm": -0.075,
+    "servo_upright_kgcm": 0.09,
+    "link_force_worst_N": 21.8
+   },
+   {
+    "knee": 4.0,
+    "servo": 3.33,
+    "servo_per_knee": 0.8222,
+    "torque_ratio": 1.2162,
+    "lever_crank": 0.876,
+    "lever_block": 0.961,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 1.16,
+    "knee_upright_kgcm": -0.106,
+    "servo_upright_kgcm": 0.129,
+    "link_force_worst_N": 21.6
+   },
+   {
+    "knee": 6.0,
+    "servo": 4.96,
+    "servo_per_knee": 0.814,
+    "torque_ratio": 1.2285,
+    "lever_crank": 0.889,
+    "lever_block": 0.965,
+    "knee_worst_kgcm": 0.954,
+    "servo_worst_kgcm": 1.172,
+    "knee_upright_kgcm": -0.137,
+    "servo_upright_kgcm": 0.168,
+    "link_force_worst_N": 21.5
+   },
+   {
+    "knee": 8.0,
+    "servo": 6.58,
+    "servo_per_knee": 0.8065,
+    "torque_ratio": 1.2399,
+    "lever_crank": 0.901,
+    "lever_block": 0.969,
+    "knee_worst_kgcm": 0.953,
+    "servo_worst_kgcm": 1.182,
+    "knee_upright_kgcm": -0.168,
+    "servo_upright_kgcm": 0.208,
+    "link_force_worst_N": 21.4
+   },
+   {
+    "knee": 10.0,
+    "servo": 8.19,
+    "servo_per_knee": 0.7996,
+    "torque_ratio": 1.2506,
+    "lever_crank": 0.913,
+    "lever_block": 0.973,
+    "knee_worst_kgcm": 0.953,
+    "servo_worst_kgcm": 1.192,
+    "knee_upright_kgcm": -0.198,
+    "servo_upright_kgcm": 0.248,
+    "link_force_worst_N": 21.3
+   },
+   {
+    "knee": 12.0,
+    "servo": 9.78,
+    "servo_per_knee": 0.7934,
+    "torque_ratio": 1.2604,
+    "lever_crank": 0.924,
+    "lever_block": 0.977,
+    "knee_worst_kgcm": 0.953,
+    "servo_worst_kgcm": 1.201,
+    "knee_upright_kgcm": -0.229,
+    "servo_upright_kgcm": 0.288,
+    "link_force_worst_N": 21.3
+   },
+   {
+    "knee": 14.0,
+    "servo": 11.36,
+    "servo_per_knee": 0.7877,
+    "torque_ratio": 1.2695,
+    "lever_crank": 0.934,
+    "lever_block": 0.98,
+    "knee_worst_kgcm": 0.952,
+    "servo_worst_kgcm": 1.209,
+    "knee_upright_kgcm": -0.259,
+    "servo_upright_kgcm": 0.328,
+    "link_force_worst_N": 21.2
+   },
+   {
+    "knee": 16.0,
+    "servo": 12.93,
+    "servo_per_knee": 0.7825,
+    "torque_ratio": 1.278,
+    "lever_crank": 0.943,
+    "lever_block": 0.984,
+    "knee_worst_kgcm": 0.952,
+    "servo_worst_kgcm": 1.217,
+    "knee_upright_kgcm": -0.289,
+    "servo_upright_kgcm": 0.369,
+    "link_force_worst_N": 21.1
+   },
+   {
+    "knee": 18.0,
+    "servo": 14.49,
+    "servo_per_knee": 0.7778,
+    "torque_ratio": 1.2858,
+    "lever_crank": 0.951,
+    "lever_block": 0.986,
+    "knee_worst_kgcm": 0.951,
+    "servo_worst_kgcm": 1.223,
+    "knee_upright_kgcm": -0.318,
+    "servo_upright_kgcm": 0.409,
+    "link_force_worst_N": 21.0
+   },
+   {
+    "knee": 20.0,
+    "servo": 16.04,
+    "servo_per_knee": 0.7735,
+    "torque_ratio": 1.2929,
+    "lever_crank": 0.959,
+    "lever_block": 0.989,
+    "knee_worst_kgcm": 0.951,
+    "servo_worst_kgcm": 1.23,
+    "knee_upright_kgcm": -0.347,
+    "servo_upright_kgcm": 0.449,
+    "link_force_worst_N": 21.0
+   },
+   {
+    "knee": 22.0,
+    "servo": 17.59,
+    "servo_per_knee": 0.7696,
+    "torque_ratio": 1.2994,
+    "lever_crank": 0.966,
+    "lever_block": 0.991,
+    "knee_worst_kgcm": 0.951,
+    "servo_worst_kgcm": 1.235,
+    "knee_upright_kgcm": -0.376,
+    "servo_upright_kgcm": 0.488,
+    "link_force_worst_N": 20.9
+   },
+   {
+    "knee": 24.0,
+    "servo": 19.12,
+    "servo_per_knee": 0.7661,
+    "torque_ratio": 1.3053,
+    "lever_crank": 0.973,
+    "lever_block": 0.993,
+    "knee_worst_kgcm": 0.95,
+    "servo_worst_kgcm": 1.24,
+    "knee_upright_kgcm": -0.404,
+    "servo_upright_kgcm": 0.527,
+    "link_force_worst_N": 20.8
+   },
+   {
+    "knee": 26.0,
+    "servo": 20.65,
+    "servo_per_knee": 0.763,
+    "torque_ratio": 1.3107,
+    "lever_crank": 0.978,
+    "lever_block": 0.995,
+    "knee_worst_kgcm": 0.95,
+    "servo_worst_kgcm": 1.245,
+    "knee_upright_kgcm": -0.432,
+    "servo_upright_kgcm": 0.566,
+    "link_force_worst_N": 20.8
+   },
+   {
+    "knee": 28.0,
+    "servo": 22.17,
+    "servo_per_knee": 0.7602,
+    "torque_ratio": 1.3155,
+    "lever_crank": 0.983,
+    "lever_block": 0.997,
+    "knee_worst_kgcm": 0.949,
+    "servo_worst_kgcm": 1.249,
+    "knee_upright_kgcm": -0.459,
+    "servo_upright_kgcm": 0.603,
+    "link_force_worst_N": 20.8
+   },
+   {
+    "knee": 30.0,
+    "servo": 23.69,
+    "servo_per_knee": 0.7577,
+    "torque_ratio": 1.3197,
+    "lever_crank": 0.988,
+    "lever_block": 0.998,
+    "knee_worst_kgcm": 0.949,
+    "servo_worst_kgcm": 1.252,
+    "knee_upright_kgcm": -0.485,
+    "servo_upright_kgcm": 0.64,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 32.0,
+    "servo": 25.21,
+    "servo_per_knee": 0.7556,
+    "torque_ratio": 1.3235,
+    "lever_crank": 0.992,
+    "lever_block": 0.999,
+    "knee_worst_kgcm": 0.948,
+    "servo_worst_kgcm": 1.255,
+    "knee_upright_kgcm": -0.511,
+    "servo_upright_kgcm": 0.677,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 34.0,
+    "servo": 26.71,
+    "servo_per_knee": 0.7538,
+    "torque_ratio": 1.3267,
+    "lever_crank": 0.995,
+    "lever_block": 1.0,
+    "knee_worst_kgcm": 0.947,
+    "servo_worst_kgcm": 1.257,
+    "knee_upright_kgcm": -0.537,
+    "servo_upright_kgcm": 0.712,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 36.0,
+    "servo": 28.22,
+    "servo_per_knee": 0.7523,
+    "torque_ratio": 1.3293,
+    "lever_crank": 0.997,
+    "lever_block": 1.0,
+    "knee_worst_kgcm": 0.947,
+    "servo_worst_kgcm": 1.259,
+    "knee_upright_kgcm": -0.562,
+    "servo_upright_kgcm": 0.746,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 38.0,
+    "servo": 29.72,
+    "servo_per_knee": 0.751,
+    "torque_ratio": 1.3315,
+    "lever_crank": 0.999,
+    "lever_block": 1.0,
+    "knee_worst_kgcm": 0.946,
+    "servo_worst_kgcm": 1.26,
+    "knee_upright_kgcm": -0.586,
+    "servo_upright_kgcm": 0.78,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 40.0,
+    "servo": 31.22,
+    "servo_per_knee": 0.7501,
+    "torque_ratio": 1.3332,
+    "lever_crank": 1.0,
+    "lever_block": 1.0,
+    "knee_worst_kgcm": 0.946,
+    "servo_worst_kgcm": 1.261,
+    "knee_upright_kgcm": -0.609,
+    "servo_upright_kgcm": 0.812,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 42.0,
+    "servo": 32.72,
+    "servo_per_knee": 0.7494,
+    "torque_ratio": 1.3343,
+    "lever_crank": 1.0,
+    "lever_block": 0.999,
+    "knee_worst_kgcm": 0.945,
+    "servo_worst_kgcm": 1.261,
+    "knee_upright_kgcm": -0.632,
+    "servo_upright_kgcm": 0.843,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 44.0,
+    "servo": 34.22,
+    "servo_per_knee": 0.7491,
+    "torque_ratio": 1.335,
+    "lever_crank": 1.0,
+    "lever_block": 0.998,
+    "knee_worst_kgcm": 0.944,
+    "servo_worst_kgcm": 1.261,
+    "knee_upright_kgcm": -0.654,
+    "servo_upright_kgcm": 0.873,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 46.0,
+    "servo": 35.72,
+    "servo_per_knee": 0.749,
+    "torque_ratio": 1.3352,
+    "lever_crank": 0.999,
+    "lever_block": 0.997,
+    "knee_worst_kgcm": 0.943,
+    "servo_worst_kgcm": 1.26,
+    "knee_upright_kgcm": -0.675,
+    "servo_upright_kgcm": 0.901,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 48.0,
+    "servo": 37.22,
+    "servo_per_knee": 0.7492,
+    "torque_ratio": 1.3348,
+    "lever_crank": 0.997,
+    "lever_block": 0.996,
+    "knee_worst_kgcm": 0.943,
+    "servo_worst_kgcm": 1.258,
+    "knee_upright_kgcm": -0.695,
+    "servo_upright_kgcm": 0.928,
+    "link_force_worst_N": 20.6
+   },
+   {
+    "knee": 50.0,
+    "servo": 38.72,
+    "servo_per_knee": 0.7496,
+    "torque_ratio": 1.334,
+    "lever_crank": 0.995,
+    "lever_block": 0.994,
+    "knee_worst_kgcm": 0.942,
+    "servo_worst_kgcm": 1.257,
+    "knee_upright_kgcm": -0.715,
+    "servo_upright_kgcm": 0.953,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 52.0,
+    "servo": 40.22,
+    "servo_per_knee": 0.7504,
+    "torque_ratio": 1.3326,
+    "lever_crank": 0.991,
+    "lever_block": 0.992,
+    "knee_worst_kgcm": 0.941,
+    "servo_worst_kgcm": 1.254,
+    "knee_upright_kgcm": -0.733,
+    "servo_upright_kgcm": 0.977,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 54.0,
+    "servo": 41.72,
+    "servo_per_knee": 0.7515,
+    "torque_ratio": 1.3308,
+    "lever_crank": 0.988,
+    "lever_block": 0.99,
+    "knee_worst_kgcm": 0.94,
+    "servo_worst_kgcm": 1.252,
+    "knee_upright_kgcm": -0.751,
+    "servo_upright_kgcm": 1.0,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 56.0,
+    "servo": 43.22,
+    "servo_per_knee": 0.7528,
+    "torque_ratio": 1.3283,
+    "lever_crank": 0.983,
+    "lever_block": 0.987,
+    "knee_worst_kgcm": 0.94,
+    "servo_worst_kgcm": 1.248,
+    "knee_upright_kgcm": -0.768,
+    "servo_upright_kgcm": 1.02,
+    "link_force_worst_N": 20.7
+   },
+   {
+    "knee": 58.0,
+    "servo": 44.73,
+    "servo_per_knee": 0.7545,
+    "torque_ratio": 1.3254,
+    "lever_crank": 0.978,
+    "lever_block": 0.984,
+    "knee_worst_kgcm": 0.939,
+    "servo_worst_kgcm": 1.244,
+    "knee_upright_kgcm": -0.784,
+    "servo_upright_kgcm": 1.039,
+    "link_force_worst_N": 20.8
+   },
+   {
+    "knee": 60.0,
+    "servo": 46.24,
+    "servo_per_knee": 0.7565,
+    "torque_ratio": 1.3219,
+    "lever_crank": 0.972,
+    "lever_block": 0.981,
+    "knee_worst_kgcm": 0.938,
+    "servo_worst_kgcm": 1.24,
+    "knee_upright_kgcm": -0.799,
+    "servo_upright_kgcm": 1.057,
+    "link_force_worst_N": 20.8
+   },
+   {
+    "knee": 62.0,
+    "servo": 47.76,
+    "servo_per_knee": 0.7589,
+    "torque_ratio": 1.3178,
+    "lever_crank": 0.966,
+    "lever_block": 0.977,
+    "knee_worst_kgcm": 0.937,
+    "servo_worst_kgcm": 1.235,
+    "knee_upright_kgcm": -0.813,
+    "servo_upright_kgcm": 1.072,
+    "link_force_worst_N": 20.9
+   },
+   {
+    "knee": 64.0,
+    "servo": 49.28,
+    "servo_per_knee": 0.7616,
+    "torque_ratio": 1.3131,
+    "lever_crank": 0.958,
+    "lever_block": 0.973,
+    "knee_worst_kgcm": 0.936,
+    "servo_worst_kgcm": 1.229,
+    "knee_upright_kgcm": -0.827,
+    "servo_upright_kgcm": 1.085,
+    "link_force_worst_N": 21.0
+   },
+   {
+    "knee": 66.0,
+    "servo": 50.8,
+    "servo_per_knee": 0.7647,
+    "torque_ratio": 1.3078,
+    "lever_crank": 0.95,
+    "lever_block": 0.969,
+    "knee_worst_kgcm": 0.935,
+    "servo_worst_kgcm": 1.223,
+    "knee_upright_kgcm": -0.839,
+    "servo_upright_kgcm": 1.097,
+    "link_force_worst_N": 21.0
+   },
+   {
+    "knee": 68.0,
+    "servo": 52.34,
+    "servo_per_knee": 0.7681,
+    "torque_ratio": 1.3018,
+    "lever_crank": 0.942,
+    "lever_block": 0.964,
+    "knee_worst_kgcm": 0.935,
+    "servo_worst_kgcm": 1.217,
+    "knee_upright_kgcm": -0.85,
+    "servo_upright_kgcm": 1.107,
+    "link_force_worst_N": 21.1
+   },
+   {
+    "knee": 70.0,
+    "servo": 53.88,
+    "servo_per_knee": 0.7721,
+    "torque_ratio": 1.2952,
+    "lever_crank": 0.932,
+    "lever_block": 0.96,
+    "knee_worst_kgcm": 0.934,
+    "servo_worst_kgcm": 1.209,
+    "knee_upright_kgcm": -0.86,
+    "servo_upright_kgcm": 1.114,
+    "link_force_worst_N": 21.2
+   },
+   {
+    "knee": 72.0,
+    "servo": 55.42,
+    "servo_per_knee": 0.7765,
+    "torque_ratio": 1.2879,
+    "lever_crank": 0.922,
+    "lever_block": 0.954,
+    "knee_worst_kgcm": 0.933,
+    "servo_worst_kgcm": 1.201,
+    "knee_upright_kgcm": -0.869,
+    "servo_upright_kgcm": 1.12,
+    "link_force_worst_N": 21.3
+   },
+   {
+    "knee": 74.0,
+    "servo": 56.98,
+    "servo_per_knee": 0.7814,
+    "torque_ratio": 1.2798,
+    "lever_crank": 0.911,
+    "lever_block": 0.949,
+    "knee_worst_kgcm": 0.932,
+    "servo_worst_kgcm": 1.192,
+    "knee_upright_kgcm": -0.878,
+    "servo_upright_kgcm": 1.123,
+    "link_force_worst_N": 21.4
+   },
+   {
+    "knee": 76.0,
+    "servo": 58.55,
+    "servo_per_knee": 0.7868,
+    "torque_ratio": 1.2709,
+    "lever_crank": 0.899,
+    "lever_block": 0.943,
+    "knee_worst_kgcm": 0.931,
+    "servo_worst_kgcm": 1.183,
+    "knee_upright_kgcm": -0.885,
+    "servo_upright_kgcm": 1.124,
+    "link_force_worst_N": 21.5
+   },
+   {
+    "knee": 78.0,
+    "servo": 60.13,
+    "servo_per_knee": 0.7929,
+    "torque_ratio": 1.2612,
+    "lever_crank": 0.886,
+    "lever_block": 0.937,
+    "knee_worst_kgcm": 0.93,
+    "servo_worst_kgcm": 1.173,
+    "knee_upright_kgcm": -0.891,
+    "servo_upright_kgcm": 1.123,
+    "link_force_worst_N": 21.6
+   },
+   {
+    "knee": 80.0,
+    "servo": 61.72,
+    "servo_per_knee": 0.7996,
+    "torque_ratio": 1.2506,
+    "lever_crank": 0.873,
+    "lever_block": 0.93,
+    "knee_worst_kgcm": 0.929,
+    "servo_worst_kgcm": 1.162,
+    "knee_upright_kgcm": -0.896,
+    "servo_upright_kgcm": 1.12,
+    "link_force_worst_N": 21.8
+   },
+   {
+    "knee": 82.0,
+    "servo": 63.33,
+    "servo_per_knee": 0.807,
+    "torque_ratio": 1.2391,
+    "lever_crank": 0.858,
+    "lever_block": 0.924,
+    "knee_worst_kgcm": 0.928,
+    "servo_worst_kgcm": 1.15,
+    "knee_upright_kgcm": -0.9,
+    "servo_upright_kgcm": 1.115,
+    "link_force_worst_N": 21.9
+   },
+   {
+    "knee": 84.0,
+    "servo": 64.95,
+    "servo_per_knee": 0.8153,
+    "torque_ratio": 1.2265,
+    "lever_crank": 0.843,
+    "lever_block": 0.917,
+    "knee_worst_kgcm": 0.927,
+    "servo_worst_kgcm": 1.137,
+    "knee_upright_kgcm": -0.903,
+    "servo_upright_kgcm": 1.107,
+    "link_force_worst_N": 22.0
+   },
+   {
+    "knee": 86.0,
+    "servo": 66.59,
+    "servo_per_knee": 0.8245,
+    "torque_ratio": 1.2129,
+    "lever_crank": 0.827,
+    "lever_block": 0.909,
+    "knee_worst_kgcm": 0.926,
+    "servo_worst_kgcm": 1.123,
+    "knee_upright_kgcm": -0.905,
+    "servo_upright_kgcm": 1.097,
+    "link_force_worst_N": 22.2
+   },
+   {
+    "knee": 88.0,
+    "servo": 68.25,
+    "servo_per_knee": 0.8347,
+    "torque_ratio": 1.198,
+    "lever_crank": 0.81,
+    "lever_block": 0.901,
+    "knee_worst_kgcm": 0.925,
+    "servo_worst_kgcm": 1.108,
+    "knee_upright_kgcm": -0.905,
+    "servo_upright_kgcm": 1.085,
+    "link_force_worst_N": 22.4
+   },
+   {
+    "knee": 90.0,
+    "servo": 69.93,
+    "servo_per_knee": 0.8462,
+    "torque_ratio": 1.1818,
+    "lever_crank": 0.792,
+    "lever_block": 0.893,
+    "knee_worst_kgcm": 0.923,
+    "servo_worst_kgcm": 1.091,
+    "knee_upright_kgcm": -0.905,
+    "servo_upright_kgcm": 1.07,
+    "link_force_worst_N": 22.5
+   },
+   {
+    "knee": 92.0,
+    "servo": 71.64,
+    "servo_per_knee": 0.8589,
+    "torque_ratio": 1.1642,
+    "lever_crank": 0.773,
+    "lever_block": 0.885,
+    "knee_worst_kgcm": 0.922,
+    "servo_worst_kgcm": 1.074,
+    "knee_upright_kgcm": -0.904,
+    "servo_upright_kgcm": 1.052,
+    "link_force_worst_N": 22.7
+   },
+   {
+    "knee": 94.0,
+    "servo": 73.37,
+    "servo_per_knee": 0.8733,
+    "torque_ratio": 1.1451,
+    "lever_crank": 0.752,
+    "lever_block": 0.876,
+    "knee_worst_kgcm": 0.921,
+    "servo_worst_kgcm": 1.055,
+    "knee_upright_kgcm": -0.901,
+    "servo_upright_kgcm": 1.032,
+    "link_force_worst_N": 22.9
+   },
+   {
+    "knee": 96.0,
+    "servo": 75.13,
+    "servo_per_knee": 0.8896,
+    "torque_ratio": 1.1242,
+    "lever_crank": 0.731,
+    "lever_block": 0.867,
+    "knee_worst_kgcm": 0.92,
+    "servo_worst_kgcm": 1.034,
+    "knee_upright_kgcm": -0.898,
+    "servo_upright_kgcm": 1.009,
+    "link_force_worst_N": 23.1
+   },
+   {
+    "knee": 98.0,
+    "servo": 76.93,
+    "servo_per_knee": 0.908,
+    "torque_ratio": 1.1013,
+    "lever_crank": 0.708,
+    "lever_block": 0.857,
+    "knee_worst_kgcm": 0.919,
+    "servo_worst_kgcm": 1.012,
+    "knee_upright_kgcm": -0.894,
+    "servo_upright_kgcm": 0.984,
+    "link_force_worst_N": 23.4
+   },
+   {
+    "knee": 100.0,
+    "servo": 78.76,
+    "servo_per_knee": 0.9291,
+    "torque_ratio": 1.0763,
+    "lever_crank": 0.684,
+    "lever_block": 0.847,
+    "knee_worst_kgcm": 0.918,
+    "servo_worst_kgcm": 0.988,
+    "knee_upright_kgcm": -0.888,
+    "servo_upright_kgcm": 0.956,
+    "link_force_worst_N": 23.6
+   },
+   {
+    "knee": 102.0,
+    "servo": 80.65,
+    "servo_per_knee": 0.9534,
+    "torque_ratio": 1.0489,
+    "lever_crank": 0.659,
+    "lever_block": 0.837,
+    "knee_worst_kgcm": 0.917,
+    "servo_worst_kgcm": 0.961,
+    "knee_upright_kgcm": -0.881,
+    "servo_upright_kgcm": 0.925,
+    "link_force_worst_N": 23.9
+   },
+   {
+    "knee": 104.0,
+    "servo": 82.58,
+    "servo_per_knee": 0.9817,
+    "torque_ratio": 1.0186,
+    "lever_crank": 0.631,
+    "lever_block": 0.826,
+    "knee_worst_kgcm": 0.915,
+    "servo_worst_kgcm": 0.932,
+    "knee_upright_kgcm": -0.874,
+    "servo_upright_kgcm": 0.89,
+    "link_force_worst_N": 24.1
+   },
+   {
+    "knee": 106.0,
+    "servo": 84.58,
+    "servo_per_knee": 1.0151,
+    "torque_ratio": 0.9851,
+    "lever_crank": 0.602,
+    "lever_block": 0.815,
+    "knee_worst_kgcm": 0.914,
+    "servo_worst_kgcm": 0.901,
+    "knee_upright_kgcm": -0.865,
+    "servo_upright_kgcm": 0.852,
+    "link_force_worst_N": 24.4
+   },
+   {
+    "knee": 108.0,
+    "servo": 86.64,
+    "servo_per_knee": 1.055,
+    "torque_ratio": 0.9479,
+    "lever_crank": 0.571,
+    "lever_block": 0.804,
+    "knee_worst_kgcm": 0.913,
+    "servo_worst_kgcm": 0.865,
+    "knee_upright_kgcm": -0.856,
+    "servo_upright_kgcm": 0.811,
+    "link_force_worst_N": 24.8
+   },
+   {
+    "knee": 110.0,
+    "servo": 88.8,
+    "servo_per_knee": 1.1037,
+    "torque_ratio": 0.9061,
+    "lever_crank": 0.538,
+    "lever_block": 0.792,
+    "knee_worst_kgcm": 0.912,
+    "servo_worst_kgcm": 0.826,
+    "knee_upright_kgcm": -0.845,
+    "servo_upright_kgcm": 0.766,
+    "link_force_worst_N": 25.1
+   },
+   {
+    "knee": 112.0,
+    "servo": 91.07,
+    "servo_per_knee": 1.1644,
+    "torque_ratio": 0.8588,
+    "lever_crank": 0.502,
+    "lever_block": 0.779,
+    "knee_worst_kgcm": 0.911,
+    "servo_worst_kgcm": 0.782,
+    "knee_upright_kgcm": -0.834,
+    "servo_upright_kgcm": 0.716,
+    "link_force_worst_N": 25.5
+   },
+   {
+    "knee": 114.0,
+    "servo": 93.47,
+    "servo_per_knee": 1.2426,
+    "torque_ratio": 0.8047,
+    "lever_crank": 0.462,
+    "lever_block": 0.766,
+    "knee_worst_kgcm": 0.909,
+    "servo_worst_kgcm": 0.732,
+    "knee_upright_kgcm": -0.821,
+    "servo_upright_kgcm": 0.661,
+    "link_force_worst_N": 25.9
+   },
+   {
+    "knee": 116.0,
+    "servo": 96.06,
+    "servo_per_knee": 1.3479,
+    "torque_ratio": 0.7419,
+    "lever_crank": 0.419,
+    "lever_block": 0.752,
+    "knee_worst_kgcm": 0.908,
+    "servo_worst_kgcm": 0.674,
+    "knee_upright_kgcm": -0.808,
+    "servo_upright_kgcm": 0.599,
+    "link_force_worst_N": 26.3
+   },
+   {
+    "knee": 118.0,
+    "servo": 98.89,
+    "servo_per_knee": 1.4992,
+    "torque_ratio": 0.667,
+    "lever_crank": 0.369,
+    "lever_block": 0.738,
+    "knee_worst_kgcm": 0.907,
+    "servo_worst_kgcm": 0.605,
+    "knee_upright_kgcm": -0.793,
+    "servo_upright_kgcm": 0.529,
+    "link_force_worst_N": 26.8
+   },
+   {
+    "knee": 120.0,
+    "servo": 102.11,
+    "servo_per_knee": 1.7406,
+    "torque_ratio": 0.5745,
+    "lever_crank": 0.311,
+    "lever_block": 0.722,
+    "knee_worst_kgcm": 0.905,
+    "servo_worst_kgcm": 0.52,
+    "knee_upright_kgcm": -0.778,
+    "servo_upright_kgcm": 0.447,
+    "link_force_worst_N": 27.3
+   },
+   {
+    "knee": 122.0,
+    "servo": 106.0,
+    "servo_per_knee": 2.2127,
+    "torque_ratio": 0.4519,
+    "lever_crank": 0.239,
+    "lever_block": 0.705,
+    "knee_worst_kgcm": 0.904,
+    "servo_worst_kgcm": 0.408,
+    "knee_upright_kgcm": -0.762,
+    "servo_upright_kgcm": 0.344,
+    "link_force_worst_N": 27.9
+   },
+   {
+    "knee": 124.0,
+    "servo": 111.63,
+    "servo_per_knee": 3.9308,
+    "torque_ratio": 0.2544,
+    "lever_crank": 0.13,
+    "lever_block": 0.684,
+    "knee_worst_kgcm": 0.902,
+    "servo_worst_kgcm": 0.229,
+    "knee_upright_kgcm": -0.744,
+    "servo_upright_kgcm": 0.189,
+    "link_force_worst_N": 28.7
+   },
+   {
+    "knee": 124.5,
+    "servo": 114.02,
+    "servo_per_knee": 6.084,
+    "torque_ratio": 0.1644,
+    "lever_crank": 0.083,
+    "lever_block": 0.676,
+    "knee_worst_kgcm": 0.9,
+    "servo_worst_kgcm": 0.148,
+    "knee_upright_kgcm": -0.74,
+    "servo_upright_kgcm": 0.122,
+    "link_force_worst_N": 29.0
+   }
+  ],
+  "hip_worst": [
+   {
+    "knee": 0,
+    "worst_kgcm": 2.67
+   },
+   {
+    "knee": 15,
+    "worst_kgcm": 2.645
+   },
+   {
+    "knee": 30,
+    "worst_kgcm": 2.582
+   },
+   {
+    "knee": 60,
+    "worst_kgcm": 2.345
+   },
+   {
+    "knee": 90,
+    "worst_kgcm": 1.982
+   },
+   {
+    "knee": 120,
+    "worst_kgcm": 1.533
+   }
+  ],
+  "ankle_worst_in_free_area": {
+   "p": -11.0,
+   "r": -4.0,
+   "J": [
+    [
+     0.9329,
+     0.2077
+    ],
+    [
+     -1.2055,
+     0.2718
+    ]
+   ],
+   "det": 0.50402,
+   "smin": 0.3301,
+   "smax": 1.527,
+   "joint_worst": [
+    0.0942,
+    0.0551
+   ],
+   "servo_worst": [
+    0.1377,
+    0.1118
+   ],
+   "servo_upright": [
+    0.0035,
+    0.0286
+   ],
+   "horn": [
+    -12.65,
+    12.51
+   ],
+   "lever": [
+    0.982,
+    0.964
+   ],
+   "rod_force_N": [
+    1.59,
+    1.32
+   ],
+   "cup": {
+    "ankle_upper": [
+     1.7591904320765042,
+     3.8356665297609362
+    ],
+    "ankle_lower": [
+     1.3544396963789445,
+     3.8861084339310845
+    ]
+   }
+  },
+  "ankle_joint_moment_worst": [
+   0.0953,
+   0.0552
+  ],
+  "ankle_upright_worst_in_free_area": 0.0393,
+  "servo_backlash_deg_at_most": 0.5,
+  "foot_turn_from_backlash_deg_weakest": [
+   0.69,
+   1.51
+  ],
+  "foot_turn_per_servo_deg_weakest": [
+   1.38,
+   3.03
+  ],
+  "ankle_samples": [
+   {
+    "p": 0.0,
+    "r": 0.0,
+    "J": [
+     [
+      1.1989,
+      0.2592
+     ],
+     [
+      -1.2882,
+      0.3177
+     ]
+    ],
+    "det": 0.71484,
+    "smin": 0.406,
+    "smax": 1.7607,
+    "servo_worst": [
+     0.1063,
+     0.0997
+    ],
+    "lever": [
+     0.992,
+     0.982
+    ],
+    "rod_force_N": [
+     1.22,
+     1.15
+    ]
+   },
+   {
+    "p": 3.0,
+    "r": 0.0,
+    "J": [
+     [
+      1.2766,
+      0.2606
+     ],
+     [
+      -1.3193,
+      0.3213
+     ]
+    ],
+    "det": 0.75403,
+    "smin": 0.4106,
+    "smax": 1.8366,
+    "servo_worst": [
+     0.103,
+     0.0998
+    ],
+    "lever": [
+     0.985,
+     0.977
+    ],
+    "rod_force_N": [
+     1.19,
+     1.16
+    ]
+   },
+   {
+    "p": -11.0,
+    "r": 0.0,
+    "J": [
+     [
+      0.9344,
+      0.255
+     ],
+     [
+      -1.2054,
+      0.3128
+     ]
+    ],
+    "det": 0.59972,
+    "smin": 0.3925,
+    "smax": 1.5281,
+    "servo_worst": [
+     0.1197,
+     0.0961
+    ],
+    "lever": [
+     0.984,
+     0.959
+    ],
+    "rod_force_N": [
+     1.38,
+     1.14
+    ]
+   },
+   {
+    "p": 0.0,
+    "r": -2.0,
+    "J": [
+     [
+      1.1982,
+      0.2351
+     ],
+     [
+      -1.2903,
+      0.2983
+     ]
+    ],
+    "det": 0.66085,
+    "smin": 0.3751,
+    "smax": 1.7618,
+    "servo_worst": [
+     0.1134,
+     0.1071
+    ],
+    "lever": [
+     0.992,
+     0.981
+    ],
+    "rod_force_N": [
+     1.3,
+     1.24
+    ]
+   },
+   {
+    "p": 0.0,
+    "r": 12.0,
+    "J": [
+     [
+      1.2077,
+      0.3989
+     ],
+     [
+      -1.2796,
+      0.4249
+     ]
+    ],
+    "det": 1.02364,
+    "smin": 0.5816,
+    "smax": 1.7599,
+    "servo_worst": [
+     0.0819,
+     0.072
+    ],
+    "lever": [
+     0.986,
+     0.981
+    ],
+    "rod_force_N": [
+     0.94,
+     0.83
+    ]
+   },
+   {
+    "p": -4.0,
+    "r": 24.0,
+    "J": [
+     [
+      1.1251,
+      0.521
+     ],
+     [
+      -1.2631,
+      0.5231
+     ]
+    ],
+    "det": 1.24659,
+    "smin": 0.7367,
+    "smax": 1.6922,
+    "servo_worst": [
+     0.074,
+     0.0565
+    ],
+    "lever": [
+     0.984,
+     0.95
+    ],
+    "rod_force_N": [
+     0.85,
+     0.67
+    ]
+   },
+   {
+    "p": 20.0,
+    "r": 0.0,
+    "J": [
+     [
+      1.9256,
+      0.2828
+     ],
+     [
+      -1.6251,
+      0.3723
+     ]
+    ],
+    "det": 1.17661,
+    "smin": 0.4669,
+    "smax": 2.5198,
+    "servo_worst": [
+     0.0802,
+     0.0934
+    ],
+    "lever": [
+     0.832,
+     0.847
+    ],
+    "rod_force_N": [
+     1.09,
+     1.25
+    ]
+   },
+   {
+    "p": 30.0,
+    "r": 0.0,
+    "J": [
+     [
+      3.1238,
+      0.3559
+     ],
+     [
+      -2.0856,
+      0.4666
+     ]
+    ],
+    "det": 2.19964,
+    "smin": 0.5856,
+    "smax": 3.7562,
+    "servo_worst": [
+     0.0544,
+     0.0796
+    ],
+    "lever": [
+     0.562,
+     0.663
+    ],
+    "rod_force_N": [
+     1.1,
+     1.36
+    ]
+   },
+   {
+    "p": -40.0,
+    "r": 0.0,
+    "J": [
+     [
+      0.1433,
+      0.2176
+     ],
+     [
+      -1.1835,
+      0.3753
+     ]
+    ],
+    "det": 0.31135,
+    "smin": 0.2503,
+    "smax": 1.2437,
+    "servo_worst": [
+     0.2349,
+     0.0713
+    ],
+    "lever": [
+     0.897,
+     0.636
+    ],
+    "rod_force_N": [
+     2.97,
+     1.27
+    ]
+   },
+   {
+    "p": -50.0,
+    "r": 0.0,
+    "J": [
+     [
+      -0.1754,
+      0.1869
+     ],
+     [
+      -1.3328,
+      0.4787
+     ]
+    ],
+    "det": 0.16514,
+    "smin": 0.1151,
+    "smax": 1.4346,
+    "servo_worst": [
+     0.5137,
+     0.1193
+    ],
+    "lever": [
+     0.892,
+     0.439
+    ],
+    "rod_force_N": [
+     6.53,
+     3.08
+    ]
+   },
+   {
+    "p": 0.0,
+    "r": -10.0,
+    "J": [
+     [
+      1.1964,
+      0.137
+     ],
+     [
+      -1.2993,
+      0.2166
+     ]
+    ],
+    "det": 0.43725,
+    "smin": 0.2474,
+    "smax": 1.7675,
+    "servo_worst": [
+     0.1638,
+     0.1573
+    ],
+    "lever": [
+     0.993,
+     0.977
+    ],
+    "rod_force_N": [
+     1.87,
+     1.82
+    ]
+   },
+   {
+    "p": 0.0,
+    "r": -20.0,
+    "J": [
+     [
+      1.1962,
+      0.0118
+     ],
+     [
+      -1.3094,
+      0.1067
+     ]
+    ],
+    "det": 0.14306,
+    "smin": 0.0806,
+    "smax": 1.775,
+    "servo_worst": [
+     0.4921,
+     0.4621
+    ],
+    "lever": [
+     0.993,
+     0.972
+    ],
+    "rod_force_N": [
+     5.62,
+     5.39
+    ]
+   },
+   {
+    "p": 0.0,
+    "r": 30.0,
+    "J": [
+     [
+      1.2466,
+      0.5929
+     ],
+     [
+      -1.2943,
+      0.5576
+     ]
+    ],
+    "det": 1.46248,
+    "smin": 0.8138,
+    "smax": 1.797,
+    "servo_worst": [
+     0.0666,
+     0.0514
+    ],
+    "lever": [
+     0.958,
+     0.958
+    ],
+    "rod_force_N": [
+     0.79,
+     0.61
+    ]
+   }
+  ],
+  "knee_worst_any_attitude": {
+   "at": 40.0,
+   "load_kgcm": 1.261,
+   "rated_6V": 1.19,
+   "rated_4.8V": 0.91,
+   "stall_6V": 3.57,
+   "stall_4.8V": 2.78,
+   "lowest_efficiency_that_still_holds_at_rated_6V": 0.84
+  },
+  "knee_worst_robot_upright_hip_0": {
+   "at": 76.0,
+   "load_kgcm": 1.124,
+   "rated_6V": 1.33,
+   "rated_4.8V": 1.02,
+   "stall_6V": 4.0,
+   "stall_4.8V": 3.11
+  },
+  "hip_direct_drive_straight_leg_horizontal": {
+   "load_kgcm": 2.67,
+   "rated_6V": 0.56,
+   "rated_4.8V": 0.43,
+   "stall_6V": 1.69,
+   "stall_4.8V": 1.31
+  },
+  "ankle_worst_any_attitude": {
+   "load_kgcm": 0.1377,
+   "rated_6V": 5.45,
+   "rated_4.8V": 4.72,
+   "stall_6V": 16.7,
+   "stall_4.8V": 13.73
+  }
+ },
+ "limits": {
+  "ankle_boxes_pitch_min_max_roll_min_max": {
+   "clear_03mm": [
+    -4.5,
+    0.5,
+    -0.5,
+    3.0
+   ],
+   "touch_minus_1deg": [
+    -9.0,
+    0.0,
+    -1.0,
+    7.0
+   ]
+  },
+  "box_check_04deg": {
+   "clear_03mm": {
+    "poses": 140,
+    "touching": 0,
+    "nearer_than_margin": 0
+   },
+   "touch_minus_1deg": {
+    "poses": 528,
+    "touching": 0,
+    "nearer_than_margin": 357
+   }
+  },
+  "as_built_03mm_clearance": {
+   "knee": [
+    -3.0,
+    4.0
+   ],
+   "ankle_pitch": [
+    -4.5,
+    0.5
+   ],
+   "ankle_roll": [
+    -0.5,
+    3.0
+   ],
+   "note": "frame pairs keep 0.3 mm, or their designed gap less 0.01 mm where that is smaller; bearings excepted"
+  },
+  "as_built_bench_test_touch_minus_1deg": {
+   "knee": [
+    -10.0,
+    14.0
+   ],
+   "ankle_pitch": [
+    -9.0,
+    0.0
+   ],
+   "ankle_roll": [
+    -1.0,
+    7.0
+   ],
+   "note": "no contact in the model, but gaps below 0.3 mm"
+  },
+  "after_fixing_knee_link_x_thigh_bone": {
+   "knee": [
+    -3.0,
+    100.0
+   ],
+   "why": "next frame gap under 0.3 mm at 112.6; gear play 2.6 deg at 90, 4.9 at 100, no longer guided at 105; not simulated with a changed part"
+  },
+  "hip": "no limit can be given: hip servo and pelvis are not designed. Load only: the straight leg passes the rated 1.5 kg cm of a direct STS3032 at about 34 deg from hanging"
+ },
+ "assumptions": [
+  "resin 1.15 g/cm3 (R&D 06); STS3032 20.6 g, SCS0009 13.2 g, rated and stall torque from figures/servo-drive/DRIVE-NOTES.md",
+  "metal 7.85, brass 8.5 g/cm3: handbook values, not in R&D; POM cups counted as steel; cut servo ears not deducted",
+  "covers included; cables, paint, glue and the right leg are not",
+  "static weight only; worst attitude = gravity from any direction; no friction, no efficiency loss, no acceleration, no contact with the floor",
+  "each ankle rod is turned so that both cups face their studs equally well; other spins up to 30 deg were tried only where a rod touches"
+ ]
+}

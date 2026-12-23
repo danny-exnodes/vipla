@@ -9,7 +9,7 @@
   "no": 2,
   "name": "Không chốt nào ở lỗ bị quét",
   "ok": true,
-  "detail": "14 lỗ bị quét; chốt sai chỗ: không"
+  "detail": "19 lỗ bị quét; chốt sai chỗ: không"
  },
  {
   "no": 3,
@@ -27,7 +27,7 @@
   "no": 5,
   "name": "Kín nước; thành p1 ≥ 0.8, p5 ≥ 1, trung vị ≥ 1.2 mm",
   "ok": true,
-  "detail": "thấp nhất p1 0.8 · p5 1.02 · trung vị 1.27 mm; chưa đạt: không"
+  "detail": "thấp nhất p1 0.8 · p5 1.07 · trung vị 1.27 mm; chưa đạt: không"
  },
  {
   "no": 8,
@@ -45,6 +45,6 @@
   "no": 10,
   "name": "Khối lượng trong ngân sách, trọng tâm ngực ±15 mm",
   "ok": true,
-  "detail": "Vai phải 2.6/None g; Vai trái 2.8/None g; Tay phải 41.6/None g; Tay trái 41.6/None g; Ngực, lưng, đầu 71.8/None g; Chân phải 57.0/None g; Chân trái 58.4/None g; Hông 62.7/None g; Bụng (ngoài bảng ngân sách) 10.9/None g; trọng tâm ngực+đầu y = 1.4 mm"
+  "detail": "Vai phải 5.0/None g; Vai trái 6.7/None g; Tay phải 40.5/None g; Tay trái 43.9/None g; Ngực, lưng, đầu 74.0/None g; Chân phải 59.7/None g; Chân trái 61.4/None g; Hông 64.0/None g; Bụng (ngoài bảng ngân sách) 12.0/None g; trọng tâm ngực+đầu y = 1.5 mm"
  }
 ]

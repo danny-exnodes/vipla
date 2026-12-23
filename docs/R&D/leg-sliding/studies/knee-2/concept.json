@@ -1,0 +1,1019 @@
+{
+ "what": "Concept study, knee, direction 2: layered telescoping covers. Computer model of the left leg; nothing printed, assembled or loaded.",
+ "frame": "K = kit.F_knee: X outer, Y front, Z up, mm; upper knee axis y -8 z 6, lower knee axis y -8 z -6. STL files in out/stl are in the build world, like build/out/stl.",
+ "result": {
+  "first_contact_complete_leg_deg": {
+   "flex": 100.34,
+   "flex_with_visor_on_its_return_side": 100.31,
+   "past_straight": -6.09
+  },
+  "before": {
+   "flex": 19.4,
+   "past_straight": 0.7
+  },
+  "how": "motion/sim.py (copy with three added bodies; its 11 self tests pass) on all 124 solids in out/, knee moved alone, sliders on the prescribed laws below",
+  "smallest_gaps_mm": "-5 to 100 deg in 3 deg steps, no overlap. Pairs touching the changed parts and under 0.3 mm are listed in gaps_below_0_3",
+  "gaps_below_0_3": [
+   {
+    "a": "block_cheek",
+    "b": "visor_pin",
+    "gap": 0.049,
+    "at": 40.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "rod_cuff_0",
+    "gap": 0.066,
+    "at": 100.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "rod_cuff_1",
+    "gap": 0.066,
+    "at": 100.0
+   },
+   {
+    "a": "rod_shutter_0",
+    "b": "shutter",
+    "gap": 0.1,
+    "at": -5.0
+   },
+   {
+    "a": "rod_shutter_1",
+    "b": "shutter",
+    "gap": 0.1,
+    "at": -5.0
+   },
+   {
+    "a": "cuff_pin",
+    "b": "shutter",
+    "gap": 0.179,
+    "at": 46.0
+   },
+   {
+    "a": "thigh_bone",
+    "b": "visor",
+    "gap": 0.2,
+    "at": -5.0
+   },
+   {
+    "a": "cuff",
+    "b": "thigh_shell_outer",
+    "gap": 0.206,
+    "at": -5.0
+   },
+   {
+    "a": "slot_wings",
+    "b": "visor",
+    "gap": 0.236,
+    "at": 100.0
+   },
+   {
+    "a": "thigh_carbon_front",
+    "b": "visor",
+    "gap": 0.237,
+    "at": -5.0
+   },
+   {
+    "a": "arch_side_1",
+    "b": "visor",
+    "gap": 0.237,
+    "at": 100.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "thigh_gap",
+    "gap": 0.241,
+    "at": 100.0
+   },
+   {
+    "a": "arch_side_0",
+    "b": "cuff",
+    "gap": 0.242,
+    "at": -5.0
+   },
+   {
+    "a": "cuff",
+    "b": "shutter",
+    "gap": 0.243,
+    "at": 97.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "thigh_bone",
+    "gap": 0.244,
+    "at": 100.0
+   },
+   {
+    "a": "arch_side_1",
+    "b": "cuff_lip",
+    "gap": 0.26,
+    "at": 79.0
+   },
+   {
+    "a": "knee_barrel_gap",
+    "b": "thigh_bone",
+    "gap": 0.261,
+    "at": 100.0
+   },
+   {
+    "a": "knee_drum_out",
+    "b": "thigh_bone",
+    "gap": 0.266,
+    "at": -5.0
+   },
+   {
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap": 0.267,
+    "at": 100.0
+   },
+   {
+    "a": "arch_side_1",
+    "b": "cuff",
+    "gap": 0.267,
+    "at": 88.0
+   },
+   {
+    "a": "arch_side_1",
+    "b": "knee_disc_out",
+    "gap": 0.273,
+    "at": 100.0
+   },
+   {
+    "a": "knee_link",
+    "b": "visor",
+    "gap": 0.274,
+    "at": -5.0
+   },
+   {
+    "a": "arch_side_1",
+    "b": "cup_liner_out",
+    "gap": 0.274,
+    "at": 100.0
+   },
+   {
+    "a": "arch_side_0",
+    "b": "knee_disc_in",
+    "gap": 0.275,
+    "at": 100.0
+   },
+   {
+    "a": "knee_skirt",
+    "b": "slot_wings",
+    "gap": 0.278,
+    "at": -5.0
+   },
+   {
+    "a": "cuff",
+    "b": "thigh_carbon_rear",
+    "gap": 0.278,
+    "at": 100.0
+   },
+   {
+    "a": "cup_liner_out",
+    "b": "knee_drum_out",
+    "gap": 0.279,
+    "at": 100.0
+   },
+   {
+    "a": "knee_drum_out",
+    "b": "shin_bone",
+    "gap": 0.28,
+    "at": 7.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "thigh_carbon_front",
+    "gap": 0.28,
+    "at": 100.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "thigh_carbon_rear",
+    "gap": 0.281,
+    "at": 100.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "shutter",
+    "gap": 0.283,
+    "at": 100.0
+   },
+   {
+    "a": "cup_liner_inn",
+    "b": "knee_hub_in",
+    "gap": 0.285,
+    "at": -5.0
+   },
+   {
+    "a": "knee_drum_out",
+    "b": "knee_post_frame",
+    "gap": 0.285,
+    "at": 100.0
+   },
+   {
+    "a": "knee_barrel",
+    "b": "knee_post_frame",
+    "gap": 0.286,
+    "at": 100.0
+   },
+   {
+    "a": "cuff_lip",
+    "b": "thigh_gold",
+    "gap": 0.286,
+    "at": 100.0
+   },
+   {
+    "a": "thigh_shell_outer",
+    "b": "visor",
+    "gap": 0.287,
+    "at": 100.0
+   },
+   {
+    "a": "cup_liner_inn",
+    "b": "knee_barrel_gap",
+    "gap": 0.288,
+    "at": 100.0
+   },
+   {
+    "a": "cup_liner_inn",
+    "b": "knee_skirt",
+    "gap": 0.29,
+    "at": -5.0
+   },
+   {
+    "a": "cup_liner_inn",
+    "b": "knee_barrel",
+    "gap": 0.291,
+    "at": 100.0
+   },
+   {
+    "a": "knee_hub_in",
+    "b": "slot_wings",
+    "gap": 0.292,
+    "at": -5.0
+   },
+   {
+    "a": "cuff",
+    "b": "thigh_gold",
+    "gap": 0.292,
+    "at": 67.0
+   },
+   {
+    "a": "cuff",
+    "b": "thigh_gap",
+    "gap": 0.299,
+    "at": 100.0
+   }
+  ],
+  "with_ankle": "105 poses: knee -5, 0, 25, 50, 75, 90, 100 with the ankle box +-20 / +-10: changed knee parts keep at least 0.31 mm from ankle servo, horns, rods and foot. The ankle covers themselves are not solved here",
+  "order_of_blockers_flex": [
+   {
+    "angle": 100.34,
+    "a": "cuff_lip",
+    "b": "rod_cuff_0",
+    "gap_lost_at": 100.0
+   },
+   {
+    "angle": 100.34,
+    "a": "cuff_lip",
+    "b": "rod_cuff_1",
+    "gap_lost_at": 100.0
+   },
+   {
+    "angle": 100.6,
+    "a": "rod_shutter_1",
+    "b": "shutter",
+    "gap_lost_at": 100.42
+   },
+   {
+    "angle": 100.66,
+    "a": "shutter",
+    "b": "thigh_bone",
+    "gap_lost_at": 100.09
+   },
+   {
+    "angle": 100.76,
+    "a": "cuff",
+    "b": "shutter",
+    "gap_lost_at": 62.75
+   },
+   {
+    "angle": 100.82,
+    "a": "cuff_lip",
+    "b": "shutter",
+    "gap_lost_at": 100.0
+   },
+   {
+    "angle": 101.28,
+    "a": "cuff_lip",
+    "b": "thigh_gap",
+    "gap_lost_at": 99.72
+   },
+   {
+    "angle": 101.34,
+    "a": "arch_side_1",
+    "b": "cup_liner_out",
+    "gap_lost_at": 99.5
+   },
+   {
+    "angle": 101.44,
+    "a": "cuff_lip",
+    "b": "thigh_bone",
+    "gap_lost_at": 99.41
+   },
+   {
+    "angle": 101.5,
+    "a": "cuff",
+    "b": "thigh_gap",
+    "gap_lost_at": 100.0
+   },
+   {
+    "angle": 101.5,
+    "a": "cuff_lip",
+    "b": "thigh_gold",
+    "gap_lost_at": 99.72
+   },
+   {
+    "angle": 101.53,
+    "a": "cuff",
+    "b": "thigh_carbon_rear",
+    "gap_lost_at": 66.03
+   },
+   {
+    "angle": 101.66,
+    "a": "cuff_lip",
+    "b": "thigh_carbon_rear",
+    "gap_lost_at": 59.47
+   },
+   {
+    "angle": 101.81,
+    "a": "cuff",
+    "b": "thigh_gold",
+    "gap_lost_at": 51.66
+   }
+  ],
+  "order_of_blockers_past_straight": [
+   {
+    "angle": -6.09,
+    "a": "thigh_carbon_front",
+    "b": "visor",
+    "gap_lost_at": -2.44
+   },
+   {
+    "angle": -6.22,
+    "a": "knee_skirt",
+    "b": "shin_drum",
+    "gap_lost_at": -5.03
+   },
+   {
+    "angle": -6.91,
+    "a": "knee_skirt",
+    "b": "shin_shell",
+    "gap_lost_at": -4.31
+   },
+   {
+    "angle": -7.31,
+    "a": "knee_skirt",
+    "b": "slot_wings",
+    "gap_lost_at": -4.66
+   },
+   {
+    "angle": -7.53,
+    "a": "knee_block",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.06
+   },
+   {
+    "angle": -8.53,
+    "a": "knee_skirt",
+    "b": "screw_clamp_1",
+    "gap_lost_at": -1.19
+   },
+   {
+    "angle": -8.59,
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap_lost_at": -4.75
+   },
+   {
+    "angle": -8.62,
+    "a": "knee_block",
+    "b": "thigh_bone",
+    "gap_lost_at": -5.22
+   }
+  ],
+  "without_the_new_seam": "If the new seam in the white outer thigh shell is refused, shin_shell meets thigh_shell_outer at 81.5 deg (0.3 mm gap lost at about 80-81). Taken from the start geometry, the variant was not built"
+ },
+ "straight_pose": {
+  "score_change_in_points": {
+   "full_R": {
+    "outline": 98.32,
+    "colour": 94.01,
+    "d_outline": -0.018,
+    "d_colour": -0.045
+   },
+   "full_L": {
+    "outline": 94.08,
+    "colour": 89.84,
+    "d_outline": -0.014,
+    "d_colour": -0.012
+   },
+   "side2": {
+    "outline": 97.62,
+    "colour": 92.74,
+    "d_outline": 0.013,
+    "d_colour": 0.039
+   },
+   "side2_far": {
+    "outline": 87.9,
+    "colour": 73.74,
+    "d_outline": 0.0,
+    "d_colour": 0.008
+   },
+   "back_L": {
+    "outline": 96.93,
+    "colour": 90.05,
+    "d_outline": -0.018,
+    "d_colour": -0.106
+   },
+   "back_R": {
+    "outline": 96.9,
+    "colour": 90.48,
+    "d_outline": -0.008,
+    "d_colour": -0.087
+   },
+   "mean": {
+    "outline": 0.9677,
+    "colour": 0.9143
+   }
+  },
+  "limit": 0.1,
+  "verdict": "all views within 0.1 except back_L colour -0.106",
+  "new_seams": [
+   {
+    "part": "thigh_shell_outer",
+    "visible": true,
+    "where": "one curved line about 30 mm long on the rear outer side, from the existing vertical rear seam at (3, -32, 37) to the rim beside the disc at (19, -20, 15)",
+    "status": "BREAKS the rule 'only along existing lines'; needs a decision by Danny"
+   }
+  ],
+  "other_visible_changes": [
+   "black rear panel sits 1.8-2.5 mm deeper than now",
+   "0.2-0.35 mm gap lines round the rear cuff, backed by a dark or matching lip",
+   "top lip of knee_post_frame about 1.4 mm lower; the edge of the plate behind is painted gunmetal"
+  ]
+ },
+ "moving_bodies": [
+  {
+   "name": "shutter",
+   "replaces": "rear part of knee_arch",
+   "motion": "straight slide along (0, 0.2, 0.98) in K",
+   "law_mm": {
+    "0": 0.0,
+    "10": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "40": 0.0,
+    "50": 1.8,
+    "60": 5.0,
+    "70": 8.3,
+    "80": 11.8,
+    "90": 15.8,
+    "100": 20.6
+   },
+   "guide": "two steel rods d1.5, x 8, y -15.95 and -18.85 at z 39, lower end z 36.5, upper end in the thigh bone; sleeve 10 mm, bores 1.7; engagement 7.5 mm straight, 10 mm bent",
+   "drive": "pushed up by the calf rim through a POM strip on its lower edge, from 44 deg; returned by a light spring (0.03 N preload assumed)",
+   "exposed": "nothing: it disappears inside the thigh"
+  },
+  {
+   "name": "cuff",
+   "made_of": [
+    "whole thigh_shell_inner",
+    "rear lower corner (hem) of thigh_shell_outer",
+    "backing lip (cuff_lip)"
+   ],
+   "motion": "straight slide up, forward and slightly outward along (0.298, 0.745, 0.596)",
+   "law": "0.39 x shutter travel",
+   "law_mm": {
+    "0": 0.0,
+    "10": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "40": 0.0,
+    "50": 0.7,
+    "60": 1.95,
+    "70": 3.24,
+    "80": 4.6,
+    "90": 6.16,
+    "100": 8.03
+   },
+   "guide": "two steel rods d1.2 in the thigh bone, boss on the cuff from (-14.3, -28.6, 42.6); engagement 2.5 mm straight, 10.6 mm bent",
+   "drive": "steel pin d1.2 on the cuff at (3, -25.9, 43.4) in a slot of the shutter, slot runs along (-, 0.09, -0.75) per mm of shutter travel, about 15.5 mm long; no own drive"
+  },
+  {
+   "name": "visor",
+   "replaces": "middle of knee_cap_slot plus a hidden plate behind the front carbon",
+   "motion": "turns about the upper knee axis",
+   "law_deg_bending": {
+    "0": 0,
+    "10": 0,
+    "20": 0,
+    "30": 0,
+    "40": 1.0,
+    "50": 6.0,
+    "60": 11.0,
+    "70": 16.0,
+    "80": 21.0,
+    "90": 26.0,
+    "100": 31.0
+   },
+   "law_deg_straightening": "min(31, half the knee angle)",
+   "guide": "arc rail in a T channel on a bracket of the thigh bone, radius 20.4-22 mm, x -7 to -5, channel -6 to 24 deg",
+   "drive": "pin d1.2 on the visor at radius 19 mm in an arc slot of the knee block (block_cheek), 19 deg of lost motion: the block drags it down and pushes it back up. No spring",
+   "travel": "31 deg = 13.5 mm at the plate",
+   "note": "A pin-and-slot drag, not the slider-crank Danny described; a crank link on a concentric guide would turn 1:1 with the block and uncover the gap"
+  }
+ ],
+ "fixed_new_parts": [
+  {
+   "name": "shin_drum",
+   "body": "shin",
+   "what": "ribbed black body of revolution about the lower knee axis, radius up to 23.4 mm, hidden behind the skirt when straight; fills the front opening of the shin when bent"
+  },
+  {
+   "name": "slot_wings",
+   "body": "thigh",
+   "what": "side rest of knee_cap_slot"
+  },
+  {
+   "name": "arch_side_0 / arch_side_1",
+   "body": "thigh",
+   "what": "side rests of knee_arch, cut free of discs, hubs, liners and calf"
+  },
+  {
+   "name": "block_cheek",
+   "body": "knee_block",
+   "what": "slot plate for the visor pin, to be printed with the block"
+  }
+ ],
+ "cut": {
+  "knee_post_frame": "hidden recess on its rear face for the barrel",
+  "knee_barrel": "moved 1.0 mm towards the block, plate behind slotted",
+  "knee_drum_out": "moved 1.1 mm, trimmed by the bones",
+  "knee_barrel_gap": "slots and lower corner",
+  "thigh_carbon_rear": "hidden tuck and bevel for the cuff",
+  "thigh_gold": "hidden bevel",
+  "thigh_shell_outer": "hem removed, bevel",
+  "cup_liners": "where hubs, barrel and skirt pass",
+  "knee_skirt": "hidden edge, 28 mm3"
+ },
+ "frame_changes": {
+  "thigh_bone": "net -1.3 g: mounting arms for arch, inner shell and slot tray removed; holder for the shutter rods, arm for the cuff rods and bracket with arc channel added. Neck and lugs not cut",
+  "shin_bone": "21 mm3 off a mounting tower",
+  "strength": "not calculated; removed pieces are shell mounts only",
+  "proof": "frame range not rerun apart from the complete-leg run, which contains all frame parts"
+ },
+ "mass": {
+  "net_g": 1.22,
+  "by_part_g": {
+   "cuff": 2.421,
+   "shutter": 1.177,
+   "cuff_lip": 0.923,
+   "thigh_shell_outer": -0.444,
+   "thigh_carbon_rear": -0.418,
+   "thigh_gold": -0.067,
+   "thigh_gap": -0.001,
+   "thigh_carbon_front": -0.001,
+   "thigh_bone": -1.289,
+   "knee_barrel": -0.007,
+   "knee_drum_out": -0.025,
+   "knee_barrel_gap": -0.058,
+   "shin_bone": -0.024,
+   "cup_liner_inn": -0.004,
+   "knee_post_frame": -0.079,
+   "knee_post_insert": -0.0,
+   "cup_liner_out": -0.024,
+   "arch_side_0": 0.731,
+   "arch_side_1": 0.343,
+   "slot_wings": 0.06,
+   "visor": 1.003,
+   "visor_pin": 0.025,
+   "block_cheek": 0.044,
+   "shin_drum": 1.48,
+   "knee_skirt": -0.032,
+   "rod_shutter_0": 0.448,
+   "rod_shutter_1": 0.448,
+   "rod_cuff_0": 0.117,
+   "rod_cuff_1": 0.117,
+   "cuff_pin": 0.056,
+   "thigh_shell_inner": -2.094,
+   "knee_cap_slot": -0.36,
+   "knee_arch": -3.244
+  },
+  "not_included": "springs, POM strip, glue, missing mounts"
+ },
+ "parts": {
+  "solids_now": 124,
+  "solids_before": 112,
+  "pieces": "122 if cuff_lip is printed with the cuff and block_cheek with the block",
+  "new_metal": "4 rods, 2 pins, 2 springs (springs not modelled, not counted)"
+ },
+ "knee_servo": {
+  "start_factor": 1.28,
+  "factor_with_light_springs": 1.21,
+  "at_knee_deg": 48,
+  "assumed_springs": "0.03 N shutter + 0.05 N cuff preload, friction factor 1.3 per slide, wedge efficiency 0.55",
+  "factor_with_0_10_N_springs": 1.16,
+  "note": "hand estimate. Springs of 0.1 N each miss the 1.2 limit"
+ },
+ "walls": {
+  "cuff": {
+   "min_wall": ">= 0.8",
+   "thinner_than_0.6": {
+    "percent": 0.02,
+    "largest_mm3": 0.15,
+    "at": [
+     -25.6,
+     -2.9,
+     171.1
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 0.05,
+    "largest_mm3": 0.43,
+    "at": [
+     -59.5,
+     -8.6,
+     166.2
+    ]
+   }
+  },
+  "cuff_lip": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 11.07,
+    "largest_mm3": 41.04,
+    "at": [
+     -19.6,
+     4.4,
+     175.5
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 13.15,
+    "largest_mm3": 91.6,
+    "at": [
+     -25.5,
+     -5.4,
+     179.6
+    ]
+   }
+  },
+  "shutter": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.35,
+    "largest_mm3": 1.37,
+    "at": [
+     -45.1,
+     -8.4,
+     184.6
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 0.91,
+    "largest_mm3": 1.99,
+    "at": [
+     -45.1,
+     -8.4,
+     184.6
+    ]
+   }
+  },
+  "visor": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 2.24,
+    "largest_mm3": 17.34,
+    "at": [
+     -54.1,
+     18.9,
+     157.8
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 18.82,
+    "largest_mm3": 91.77,
+    "at": [
+     -41.2,
+     23.4,
+     153.8
+    ]
+   }
+  },
+  "shin_drum": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.12,
+    "largest_mm3": 0.68,
+    "at": [
+     -63.7,
+     9.2,
+     132.7
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 11.76,
+    "largest_mm3": 74.9,
+    "at": [
+     -47.1,
+     17.4,
+     125.9
+    ]
+   }
+  },
+  "slot_wings": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 1.99,
+    "largest_mm3": 0.97,
+    "at": [
+     -41.5,
+     27.4,
+     150.8
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 4.09,
+    "largest_mm3": 1.89,
+    "at": [
+     -41.4,
+     27.0,
+     150.5
+    ]
+   }
+  },
+  "arch_side_0": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.17,
+    "largest_mm3": 1.04,
+    "at": [
+     -26.3,
+     12.8,
+     162.4
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 0.45,
+    "largest_mm3": 2.41,
+    "at": [
+     -26.3,
+     12.5,
+     162.2
+    ]
+   }
+  },
+  "arch_side_1": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 1.47,
+    "largest_mm3": 3.92,
+    "at": [
+     -57.8,
+     -7.4,
+     164.3
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 2.2,
+    "largest_mm3": 4.73,
+    "at": [
+     -57.8,
+     -7.3,
+     164.1
+    ]
+   }
+  },
+  "knee_post_frame": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.13,
+    "largest_mm3": 0.14,
+    "at": [
+     -47.8,
+     -10.3,
+     138.6
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 1.12,
+    "largest_mm3": 3.96,
+    "at": [
+     -47.3,
+     -10.3,
+     138.8
+    ]
+   }
+  },
+  "knee_drum_out": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 1.17,
+    "largest_mm3": 0.8,
+    "at": [
+     -56.3,
+     -2.9,
+     139.0
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 2.83,
+    "largest_mm3": 1.82,
+    "at": [
+     -56.4,
+     -2.8,
+     138.9
+    ]
+   }
+  },
+  "knee_barrel": {
+   "min_wall": ">= 1.0",
+   "thinner_than_0.6": {
+    "percent": 0.0,
+    "largest_mm3": 0.0,
+    "at": null
+   },
+   "thinner_than_0.8": {
+    "percent": 0.05,
+    "largest_mm3": 0.02,
+    "at": null
+   }
+  },
+  "knee_barrel_gap": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.79,
+    "largest_mm3": 0.33,
+    "at": [
+     -38.0,
+     -0.0,
+     137.7
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 1.63,
+    "largest_mm3": 0.51,
+    "at": [
+     -47.7,
+     -2.6,
+     150.2
+    ]
+   }
+  },
+  "thigh_gold": {
+   "min_wall": "< 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.62,
+    "largest_mm3": 2.32,
+    "at": [
+     -20.8,
+     17.8,
+     170.5
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 2.01,
+    "largest_mm3": 7.4,
+    "at": [
+     -20.9,
+     18.0,
+     170.5
+    ]
+   }
+  },
+  "thigh_shell_outer": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.02,
+    "largest_mm3": 0.65,
+    "at": [
+     -60.9,
+     -9.1,
+     166.6
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 0.09,
+    "largest_mm3": 7.34,
+    "at": [
+     -58.7,
+     -11.4,
+     169.4
+    ]
+   }
+  },
+  "thigh_carbon_rear": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.01,
+    "largest_mm3": 0.03,
+    "at": null
+   },
+   "thinner_than_0.8": {
+    "percent": 0.14,
+    "largest_mm3": 1.83,
+    "at": [
+     -17.3,
+     1.6,
+     180.8
+    ]
+   }
+  },
+  "block_cheek": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.03,
+    "largest_mm3": 0.01,
+    "at": null
+   },
+   "thinner_than_0.8": {
+    "percent": 0.89,
+    "largest_mm3": 0.26,
+    "at": [
+     -47.6,
+     22.8,
+     153.4
+    ]
+   }
+  },
+  "thigh_bone": {
+   "min_wall": ">= 0.6",
+   "thinner_than_0.6": {
+    "percent": 0.0,
+    "largest_mm3": 0.16,
+    "at": [
+     -41.5,
+     2.1,
+     214.2
+    ]
+   },
+   "thinner_than_0.8": {
+    "percent": 0.01,
+    "largest_mm3": 1.62,
+    "at": [
+     -44.2,
+     25.9,
+     152.7
+    ]
+   }
+  }
+ },
+ "weaknesses": [
+  "One new visible seam in the white shell is needed to pass about 81 deg.",
+  "Motion laws are prescribed. Contact drive was not simulated: with the modelled law the shutter stands 0.8-1.8 mm off the calf, so a strip of constant height gives up to about 1 mm (cuff 0.4 mm) different travel. Clearances then change.",
+  "The strip runs over the painted calf and will leave a wear line.",
+  "Very light springs are needed for the servo limit; whether they return the sliders against friction or with the thigh horizontal is open.",
+  "Hardly any reserve above 100 deg: contacts begin at 100.3. Gear play of about 1.5 deg each way at the knee is not covered. A software limit near 97-98 would be safer.",
+  "No mounts yet for shin_drum, arch_side_0, arch_side_1 and slot_wings; they float 0.25 mm or more from their neighbours.",
+  "Thin places under 0.6 mm: cuff_lip (41 mm3 in one place), visor (17 mm3), small spots on slot_wings, arch sides, drum and gold panel. Rough solids, not print-ready.",
+  "Assembly order, insertion of rods and pins, and servo exchange were not checked.",
+  "At 50-100 deg part of the knee block and the guide show beside the visor, and from the exact side small see-through spots remain between skirt, drum and hub.",
+  "The slot tray moves with the visor and stands in front of the knee like a small beak when bent.",
+  "Knee with hip, and the knee cable, not checked."
+ ],
+ "files": {
+  "geometry": "out/stl, out/kinematics.json",
+  "simulator": "motion/sim.py, motion/laws.py",
+  "code": [
+   "kx.py",
+   "base.py",
+   "cfg.py",
+   "s3c.py",
+   "s6.py",
+   "s8.py",
+   "rear.py",
+   "knee.py",
+   "front.py",
+   "mech.py",
+   "export.py",
+   "all.sh"
+  ],
+  "pictures": [
+   "pics/knee-straight-half-full.png",
+   "pics/moving-parts-in-colour.png",
+   "pics/leg-whole.png"
+  ],
+  "raw": [
+   "tmp/peel-flex.json",
+   "tmp/peel-ext.json",
+   "tmp/peel-back.json",
+   "tmp/gaps.json",
+   "tmp/torque.json",
+   "tmp/score.json",
+   "tmp/walls.json"
+  ]
+ }
+}

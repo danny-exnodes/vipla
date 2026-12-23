@@ -1,0 +1,1167 @@
+{
+ "superseded": "The assembly order in this file was tested on the source parts before the last changes (ball cups instead of brass eyes, shorter set screws). Valid order: build-order.json. rods and insertion_into_shin_shell are current.",
+ "pitch": 0.3,
+ "parts": [
+  {
+   "name": "shin_bone",
+   "link": "shin",
+   "colour": "black",
+   "what": "resin, one solid with shin_head of frame_upper.py"
+  },
+  {
+   "name": "ankle_servo_upper",
+   "link": "servo_ankle_upper",
+   "colour": "black",
+   "what": "Feetech SCS0009, both ears cut off flush"
+  },
+  {
+   "name": "ankle_horn_upper",
+   "link": "horn_ankle_upper",
+   "colour": "light",
+   "what": "metal horn 20T, arm 9.4, with ball stud 3 mm"
+  },
+  {
+   "name": "screw_horn_upper",
+   "link": "horn_ankle_upper",
+   "colour": "light",
+   "what": "M2 x 6, comes with the servo"
+  },
+  {
+   "name": "ankle_rod_upper",
+   "link": "rod_ankle_upper",
+   "colour": "gunmetal",
+   "what": "steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 85.75 between the balls; blackened"
+  },
+  {
+   "name": "ankle_servo_lower",
+   "link": "servo_ankle_lower",
+   "colour": "black",
+   "what": "Feetech SCS0009, upper ear cut off flush, lower ear used"
+  },
+  {
+   "name": "ankle_horn_lower",
+   "link": "horn_ankle_lower",
+   "colour": "light",
+   "what": "metal horn 20T, arm 9.4, with ball stud 3 mm"
+  },
+  {
+   "name": "screw_horn_lower",
+   "link": "horn_ankle_lower",
+   "colour": "light",
+   "what": "M2 x 6, comes with the servo"
+  },
+  {
+   "name": "ankle_rod_lower",
+   "link": "rod_ankle_lower",
+   "colour": "gunmetal",
+   "what": "steel rod 1.6, both ends cut M1.6, POM ball cups 4.4 x 1.95 that snap on, 62.99 between the balls; blackened"
+  },
+  {
+   "name": "servo_clamp_top",
+   "link": "shin",
+   "colour": "black",
+   "what": "resin, 2 screws M2 x 6 from the sides, in front of the crank"
+  },
+  {
+   "name": "servo_clamp_mid",
+   "link": "shin",
+   "colour": "black",
+   "what": "resin, 4 screws M2 x 4 from the sides; carries the upper set screws of the white shell"
+  },
+  {
+   "name": "screw_clamp_1",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 6"
+  },
+  {
+   "name": "screw_clamp_2",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 6"
+  },
+  {
+   "name": "screw_clamp_3",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 4"
+  },
+  {
+   "name": "screw_clamp_4",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 4"
+  },
+  {
+   "name": "screw_clamp_5",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 4"
+  },
+  {
+   "name": "screw_clamp_6",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 4"
+  },
+  {
+   "name": "screw_ear",
+   "link": "shin",
+   "colour": "light",
+   "what": "M2 x 7 self-tapping through the ear into the bone"
+  },
+  {
+   "name": "set_screw_1",
+   "link": "shin",
+   "colour": "white",
+   "what": "M1.6 x 4 set screw, from outside through the shell into the collar; sunk 0.8"
+  },
+  {
+   "name": "set_plug_1",
+   "link": "shin",
+   "colour": "white",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept"
+  },
+  {
+   "name": "set_screw_2",
+   "link": "shin",
+   "colour": "white",
+   "what": "M1.6 x 6 set screw, from outside through the shell into the yoke; sunk 0.8"
+  },
+  {
+   "name": "set_plug_2",
+   "link": "shin",
+   "colour": "white",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept"
+  },
+  {
+   "name": "set_screw_3",
+   "link": "shin",
+   "colour": "white",
+   "what": "M1.6 x 4 set screw, from outside through the shell into the collar; sunk 0.8"
+  },
+  {
+   "name": "set_plug_3",
+   "link": "shin",
+   "colour": "white",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept"
+  },
+  {
+   "name": "set_screw_4",
+   "link": "shin",
+   "colour": "white",
+   "what": "M1.6 x 6 set screw, from outside through the shell into the yoke; sunk 0.8"
+  },
+  {
+   "name": "set_plug_4",
+   "link": "shin",
+   "colour": "white",
+   "what": "white filler over the set screw, scraped out for service: leaves the faint dimple of the concept"
+  },
+  {
+   "name": "ankle_cross",
+   "link": "ankle",
+   "colour": "black",
+   "what": "resin; pitch axis 33.1, roll axis 26.1 above the floor"
+  },
+  {
+   "name": "ankle_hub_out",
+   "link": "ankle",
+   "colour": "gunmetal",
+   "what": "brass, hexagon 5.0: carries cross, column and disc"
+  },
+  {
+   "name": "screw_hub_out",
+   "link": "ankle",
+   "colour": "light",
+   "what": "M2 x 5 into the pitch pin"
+  },
+  {
+   "name": "ankle_hub_in",
+   "link": "ankle",
+   "colour": "gunmetal",
+   "what": "brass, hexagon 5.0: carries cross, column and disc"
+  },
+  {
+   "name": "screw_hub_in",
+   "link": "ankle",
+   "colour": "light",
+   "what": "M2 x 5 into the pitch pin"
+  },
+  {
+   "name": "ankle_pin_pitch",
+   "link": "ankle",
+   "colour": "light",
+   "what": "steel 3 mm, 16.6 long, M2 tapped at both ends"
+  },
+  {
+   "name": "ankle_pin_roll",
+   "link": "foot",
+   "colour": "light",
+   "what": "steel 3 mm, 12.1 long, pressed into the riser, held by the column"
+  },
+  {
+   "name": "foot_riser",
+   "link": "foot",
+   "colour": "black",
+   "what": "resin, 3 screws M2 from below"
+  },
+  {
+   "name": "foot_base",
+   "link": "foot",
+   "colour": "black",
+   "what": "resin, carries the shells of the foot"
+  },
+  {
+   "name": "ball_stud_up",
+   "link": "foot",
+   "colour": "light",
+   "what": "steel ball 3 mm on an M2 stud, glued"
+  },
+  {
+   "name": "ball_stud_lo",
+   "link": "foot",
+   "colour": "light",
+   "what": "steel ball 3 mm on an M2 stud, glued"
+  },
+  {
+   "name": "screw_sole_1",
+   "link": "foot",
+   "colour": "light",
+   "what": "M2 x 12 from below"
+  },
+  {
+   "name": "screw_sole_2",
+   "link": "foot",
+   "colour": "light",
+   "what": "M2 x 12 from below"
+  },
+  {
+   "name": "screw_sole_3",
+   "link": "foot",
+   "colour": "light",
+   "what": "M2 x 12 from below"
+  }
+ ],
+ "shell_mounts": {
+  "toe_cap: toe": {
+   "kind": "hex",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "heel_shell: heel": {
+   "kind": "hex",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "instep_plate: instep_in": {
+   "kind": "hex",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "instep_plate: instep_out": {
+   "kind": "hex",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "foot_strap: strap": {
+   "kind": "round",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "foot_disc_out: disc_out": {
+   "kind": "round",
+   "on": "foot_base",
+   "through": []
+  },
+  "foot_disc_in: disc_in": {
+   "kind": "round",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  },
+  "heel_tab: tab": {
+   "kind": "round",
+   "on": "foot_base",
+   "through": [
+    "foot_core"
+   ]
+  }
+ },
+ "print_as_one": {
+  "ankle_fork": "ankle_core",
+  "ankle_fork_in": "ankle_core",
+  "ankle_cup": "foot_core",
+  "heel_liner": "ankle_cup"
+ },
+ "held_without_fastener": {
+  "shin_lining": "between shin_shell and ankle_core",
+  "calf_strip": "behind the window of shin_shell; lower end in front of shin_lining and ankle_core, upper end 0.4 in front of the rear bridge of the bone",
+  "foot_core": "by the studs of toe, heel, instep and strap that pass it, and between them and sole_welt",
+  "sole_welt": "between foot_base and sole_outsole",
+  "sole_outsole": "three screws from below",
+  "ankle_column": "by the two hubs",
+  "ankle_core": "two set screws into shin_shell"
+ },
+ "frame_alone": {
+  "problems": [],
+  "clashes_mm3": [
+   [
+    0.28,
+    "ankle_pin_roll",
+    "foot_riser"
+   ]
+  ]
+ },
+ "overlap_with_shells_mm3": {
+  "clearance_pairs": 0.0,
+  "plug_joints_and_screws": 0.005,
+  "pairs": [
+   [
+    "foot_base",
+    "toe_cap",
+    0.001,
+    0.0
+   ],
+   [
+    "foot_base",
+    "instep_plate",
+    0.003,
+    0.0
+   ],
+   [
+    "foot_base",
+    "heel_shell",
+    0.001,
+    0.0
+   ]
+  ]
+ },
+ "clearance_to_shells_mm": {
+  "set_plug_1 - shin_shell": 0.0,
+  "set_plug_2 - shin_shell": 0.0,
+  "set_plug_3 - shin_shell": 0.0,
+  "set_plug_4 - shin_shell": 0.0,
+  "foot_base - sole_welt": 0.12,
+  "ankle_rod_upper - ankle_core": 0.28,
+  "ankle_rod_lower - ankle_column": 0.28,
+  "shin_bone - calf_strip": 0.32,
+  "shin_bone - ankle_column": 0.33,
+  "shin_bone - cup_liner_inn": 0.34,
+  "ankle_rod_upper - ankle_column": 0.34,
+  "ankle_rod_lower - ankle_core": 0.34,
+  "ankle_cross - ankle_column": 0.34,
+  "foot_base - foot_core": 0.34,
+  "foot_riser - foot_disc_out": 0.37,
+  "foot_riser - ankle_column": 0.37,
+  "ankle_rod_upper - shin_lining": 0.44,
+  "shin_bone - shin_shell": 0.45,
+  "ankle_servo_lower - calf_strip": 0.45,
+  "ankle_pin_roll - ankle_column": 0.53,
+  "shin_bone - cup_liner_out": 0.57,
+  "foot_riser - foot_disc_in": 0.57,
+  "ankle_servo_lower - shin_shell": 0.9,
+  "set_plug_1 - shin_lining": 0.92,
+  "set_plug_3 - shin_lining": 0.92,
+  "ankle_servo_upper - shin_shell": 0.93,
+  "foot_riser - foot_core": 0.94
+ },
+ "play_in_joints_mm": {
+  "foot_base - toe_cap": 0.0,
+  "foot_base - instep_plate": 0.0,
+  "foot_base - heel_shell": 0.0,
+  "set_screw_1 - ankle_core": 0.01,
+  "set_screw_3 - ankle_core": 0.01,
+  "ankle_hub_out - ankle_disc_out": 0.01,
+  "ankle_hub_out - ankle_column": 0.01,
+  "ankle_hub_in - ankle_disc_in": 0.01,
+  "ankle_hub_in - ankle_column": 0.01,
+  "foot_base - heel_tab": 0.03,
+  "foot_base - foot_disc_out": 0.03,
+  "foot_base - foot_disc_in": 0.03,
+  "foot_base - foot_strap": 0.03,
+  "screw_sole_1 - sole_outsole": 0.05,
+  "screw_sole_2 - sole_outsole": 0.05,
+  "screw_sole_3 - sole_outsole": 0.05,
+  "set_screw_1 - shin_shell": 0.19,
+  "set_screw_2 - shin_shell": 0.19,
+  "set_screw_3 - shin_shell": 0.19,
+  "set_screw_4 - shin_shell": 0.19,
+  "set_screw_1 - shin_lining": 0.29,
+  "set_screw_3 - shin_lining": 0.29,
+  "screw_hub_out - ankle_disc_out": 0.33,
+  "screw_hub_in - ankle_disc_in": 0.33,
+  "screw_sole_1 - sole_welt": 0.35,
+  "screw_sole_2 - sole_welt": 0.35,
+  "screw_sole_3 - sole_welt": 0.35,
+  "screw_clamp_1 - knee_skirt": 0.37,
+  "ball_stud_up - ankle_column": 0.85,
+  "ball_stud_lo - ankle_core": 0.9,
+  "screw_clamp_2 - knee_skirt": 0.93
+ },
+ "to_frame_upper": {
+  "shin_bone - shin_head": {
+   "overlap": 91.26,
+   "gap": 0.0
+  },
+  "servo_clamp_top - shin_head": {
+   "overlap": 0.0,
+   "gap": 0.2
+  },
+  "screw_clamp_1 - shin_head": {
+   "overlap": 0.0,
+   "gap": 0.74
+  },
+  "screw_clamp_2 - shin_head": {
+   "overlap": 0.0,
+   "gap": 0.74
+  }
+ },
+ "inside_frame_mm": {
+  "ankle_servo_lower - screw_ear": 0.0,
+  "servo_clamp_mid - screw_clamp_3": 0.0,
+  "servo_clamp_mid - screw_clamp_4": 0.0,
+  "servo_clamp_mid - screw_clamp_5": 0.0,
+  "servo_clamp_mid - screw_clamp_6": 0.0,
+  "ankle_cross - ankle_hub_out": 0.0,
+  "ankle_cross - ankle_hub_in": 0.0,
+  "ankle_pin_roll - foot_riser": 0.0,
+  "foot_riser - ball_stud_up": 0.0,
+  "foot_riser - ball_stud_lo": 0.0,
+  "shin_bone - screw_clamp_1": 0.01,
+  "shin_bone - screw_clamp_2": 0.01,
+  "servo_clamp_mid - set_screw_2": 0.01,
+  "servo_clamp_mid - set_screw_4": 0.01,
+  "shin_bone - servo_clamp_mid": 0.02,
+  "shin_bone - screw_clamp_3": 0.02,
+  "shin_bone - screw_clamp_4": 0.02,
+  "shin_bone - screw_clamp_5": 0.02,
+  "shin_bone - screw_clamp_6": 0.02,
+  "shin_bone - screw_ear": 0.02,
+  "ankle_horn_upper - screw_horn_upper": 0.02,
+  "ankle_horn_lower - screw_horn_lower": 0.02,
+  "ankle_hub_out - screw_hub_out": 0.02,
+  "ankle_hub_in - screw_hub_in": 0.02,
+  "shin_bone - ankle_pin_pitch": 0.03,
+  "ankle_servo_upper - ankle_horn_upper": 0.03,
+  "ankle_servo_lower - ankle_horn_lower": 0.03,
+  "ankle_hub_out - ankle_pin_pitch": 0.03,
+  "ankle_hub_in - ankle_pin_pitch": 0.03,
+  "foot_riser - screw_sole_1": 0.03,
+  "foot_riser - screw_sole_2": 0.03,
+  "foot_riser - screw_sole_3": 0.03,
+  "ankle_servo_upper - screw_horn_upper": 0.04,
+  "ankle_servo_lower - screw_horn_lower": 0.04,
+  "servo_clamp_top - screw_clamp_1": 0.04,
+  "servo_clamp_top - screw_clamp_2": 0.04,
+  "ankle_cross - ankle_pin_roll": 0.04,
+  "screw_hub_out - ankle_pin_pitch": 0.04,
+  "screw_hub_in - ankle_pin_pitch": 0.04,
+  "ankle_servo_upper - servo_clamp_top": 0.05,
+  "ankle_servo_upper - servo_clamp_mid": 0.05,
+  "ankle_horn_upper - ankle_rod_upper": 0.05,
+  "ankle_rod_upper - ball_stud_up": 0.05,
+  "ankle_servo_lower - servo_clamp_mid": 0.05,
+  "ankle_horn_lower - ankle_rod_lower": 0.05,
+  "ankle_rod_lower - ball_stud_lo": 0.05,
+  "set_screw_1 - set_plug_1": 0.05,
+  "set_screw_2 - set_plug_2": 0.05,
+  "set_screw_3 - set_plug_3": 0.05,
+  "set_screw_4 - set_plug_4": 0.05,
+  "foot_riser - foot_base": 0.05,
+  "shin_bone - servo_clamp_top": 0.1,
+  "shin_bone - ankle_servo_lower": 0.19,
+  "shin_bone - ankle_servo_upper": 0.2,
+  "ankle_cross - foot_riser": 0.23,
+  "shin_bone - ankle_cross": 0.3,
+  "foot_base - screw_sole_1": 0.33,
+  "foot_base - screw_sole_3": 0.33,
+  "foot_base - screw_sole_2": 0.34,
+  "ankle_horn_lower - servo_clamp_mid": 0.43,
+  "shin_bone - ankle_hub_out": 0.45,
+  "shin_bone - ankle_hub_in": 0.45,
+  "ankle_servo_upper - ankle_servo_lower": 0.47,
+  "ankle_rod_upper - servo_clamp_mid": 0.47,
+  "ankle_servo_upper - screw_clamp_3": 0.55,
+  "ankle_servo_upper - screw_clamp_4": 0.55,
+  "ankle_servo_upper - screw_clamp_5": 0.55,
+  "ankle_servo_upper - screw_clamp_6": 0.55
+ },
+ "cable_way_mm": {
+  "shin_bone": 0.92,
+  "knee_skirt": 0.4,
+  "shin_shell": 0.72
+ },
+ "shells_split_by_the_mounts": {},
+ "volume_cm3": {
+  "shin_bone": 11.04,
+  "ankle_servo_upper": 6.57,
+  "ankle_servo_lower": 6.64,
+  "servo_clamp_mid": 1.04,
+  "ankle_cross": 0.73,
+  "foot_riser": 1.88,
+  "foot_base": 6.8
+ },
+ "resin_cm3": 21.7,
+ "rods": {
+  "up": {
+   "length_between_balls": 85.75,
+   "crank_to_rod_deg": 93.1,
+   "eye_tilt_at_horn_deg": 3.8,
+   "eye_tilt_at_foot_deg": 5.0,
+   "buckling_load_N": 96.0,
+   "in_front_of_pitch_axis": 10.71,
+   "beside_roll_axis": 4.6
+  },
+  "lo": {
+   "length_between_balls": 62.99,
+   "crank_to_rod_deg": 92.0,
+   "eye_tilt_at_horn_deg": 12.1,
+   "eye_tilt_at_foot_deg": 9.9,
+   "buckling_load_N": 185.0,
+   "in_front_of_pitch_axis": 11.22,
+   "beside_roll_axis": -4.9
+  },
+  "straight_pose_solved_from_rod_lengths": {
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0
+  },
+  "per_servo_degree_pitch_roll": {
+   "both_arms_same_way": [
+    0.87,
+    -0.012
+   ],
+   "arms_opposite": [
+    -0.247,
+    -2.016
+   ]
+  },
+  "force_at_crank_N": {
+   "rated": 7.8,
+   "stall": 24.0
+  },
+  "ankle_pitch_torque_kgcm_at_rated": 1.75
+ },
+ "walls": {
+  "shin_bone": {
+   "thinner_than_1.2": {
+    "percent": 0.7,
+    "largest_mm3_at": [
+     [
+      18.3,
+      [
+       -3.1,
+       -35.2,
+       -33.2
+      ]
+     ],
+     [
+      15.0,
+      [
+       5.6,
+       -35.2,
+       -33.2
+      ]
+     ],
+     [
+      5.2,
+      [
+       5.9,
+       -38.5,
+       -54.5
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 1.1,
+    "largest_mm3_at": [
+     [
+      18.9,
+      [
+       -3.1,
+       -35.2,
+       -33.2
+      ]
+     ],
+     [
+      15.8,
+      [
+       5.7,
+       -35.2,
+       -33.2
+      ]
+     ],
+     [
+      14.4,
+      [
+       9.9,
+       -30.9,
+       -70.9
+      ]
+     ]
+    ]
+   }
+  },
+  "servo_clamp_top": {
+   "thinner_than_1.2": {
+    "percent": 1.1,
+    "largest_mm3_at": [
+     [
+      0.7,
+      [
+       -3.4,
+       -2.6,
+       -21.9
+      ]
+     ],
+     [
+      0.7,
+      [
+       5.7,
+       -2.6,
+       -21.9
+      ]
+     ],
+     [
+      0.5,
+      [
+       5.6,
+       -3.9,
+       -23.5
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 65.4,
+    "largest_mm3_at": [
+     [
+      159.3,
+      [
+       1.6,
+       -5.9,
+       -21.6
+      ]
+     ],
+     [
+      0.0,
+      [
+       -3.2,
+       -10.4,
+       -22.3
+      ]
+     ],
+     [
+      0.0,
+      [
+       -2.8,
+       -6.4,
+       -20.3
+      ]
+     ]
+    ]
+   }
+  },
+  "servo_clamp_mid": {
+   "thinner_than_1.2": {
+    "percent": 0.6,
+    "largest_mm3_at": [
+     [
+      1.0,
+      [
+       -8.6,
+       -20.2,
+       -40.6
+      ]
+     ],
+     [
+      1.0,
+      [
+       10.9,
+       -20.2,
+       -40.6
+      ]
+     ],
+     [
+      0.7,
+      [
+       8.9,
+       -16.0,
+       -48.3
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 19.0,
+    "largest_mm3_at": [
+     [
+      157.0,
+      [
+       4.3,
+       -11.0,
+       -41.9
+      ]
+     ],
+     [
+      22.9,
+      [
+       6.4,
+       -14.6,
+       -46.4
+      ]
+     ],
+     [
+      16.3,
+      [
+       12.2,
+       -10.9,
+       -47.8
+      ]
+     ]
+    ]
+   }
+  },
+  "ankle_cross": {
+   "thinner_than_1.2": {
+    "percent": 0.1,
+    "largest_mm3_at": [
+     [
+      0.0,
+      [
+       -3.2,
+       -3.9,
+       4.3
+      ]
+     ],
+     [
+      0.0,
+      [
+       -3.2,
+       4.5,
+       4.3
+      ]
+     ],
+     [
+      0.0,
+      [
+       -3.2,
+       4.6,
+       -3.2
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 7.8,
+    "largest_mm3_at": [
+     [
+      57.3,
+      [
+       0.8,
+       0.2,
+       -4.0
+      ]
+     ]
+    ]
+   }
+  },
+  "foot_riser": {
+   "thinner_than_1.2": {
+    "percent": 0.0,
+    "largest_mm3_at": [
+     [
+      0.3,
+      [
+       2.6,
+       9.2,
+       32.6
+      ]
+     ],
+     [
+      0.0,
+      [
+       -5.6,
+       4.2,
+       14.4
+      ]
+     ],
+     [
+      0.0,
+      [
+       -4.5,
+       9.4,
+       14.4
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 8.5,
+    "largest_mm3_at": [
+     [
+      68.6,
+      [
+       0.8,
+       -4.9,
+       24.8
+      ]
+     ],
+     [
+      33.0,
+      [
+       0.8,
+       5.5,
+       27.0
+      ]
+     ],
+     [
+      27.7,
+      [
+       0.5,
+       7.8,
+       12.8
+      ]
+     ]
+    ]
+   }
+  },
+  "foot_base": {
+   "thinner_than_1.2": {
+    "percent": 0.6,
+    "largest_mm3_at": [
+     [
+      8.7,
+      [
+       7.7,
+       4.3,
+       14.6
+      ]
+     ],
+     [
+      1.2,
+      [
+       -5.8,
+       3.5,
+       14.6
+      ]
+     ],
+     [
+      0.9,
+      [
+       -13.3,
+       36.9,
+       4.1
+      ]
+     ]
+    ]
+   },
+   "thinner_than_2.0": {
+    "percent": 5.3,
+    "largest_mm3_at": [
+     [
+      77.0,
+      [
+       -6.2,
+       23.0,
+       17.1
+      ]
+     ],
+     [
+      76.1,
+      [
+       5.0,
+       22.1,
+       15.6
+      ]
+     ],
+     [
+      65.4,
+      [
+       -1.5,
+       42.8,
+       10.1
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "score": {
+  "MEAN": {
+   "shells": [
+    96.87,
+    91.61
+   ],
+   "with_lower_frame": [
+    96.87,
+    91.53
+   ],
+   "with_both_frames": [
+    96.88,
+    91.57
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.08
+   ]
+  },
+  "full_R": {
+   "shells": [
+    98.46,
+    94.2
+   ],
+   "with_lower_frame": [
+    98.46,
+    94.17
+   ],
+   "with_both_frames": [
+    98.46,
+    94.17
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.025
+   ]
+  },
+  "full_L": {
+   "shells": [
+    95.98,
+    91.94
+   ],
+   "with_lower_frame": [
+    95.98,
+    91.87
+   ],
+   "with_both_frames": [
+    95.98,
+    91.9
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.075
+   ]
+  },
+  "side2": {
+   "shells": [
+    96.23,
+    91.08
+   ],
+   "with_lower_frame": [
+    96.23,
+    91.03
+   ],
+   "with_both_frames": [
+    96.24,
+    91.03
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.049
+   ]
+  },
+  "side2_far": {
+   "shells": [
+    89.06,
+    75.5
+   ],
+   "with_lower_frame": [
+    89.06,
+    75.26
+   ],
+   "with_both_frames": [
+    89.06,
+    75.26
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.244
+   ]
+  },
+  "back_L": {
+   "shells": [
+    96.87,
+    90.33
+   ],
+   "with_lower_frame": [
+    96.87,
+    90.21
+   ],
+   "with_both_frames": [
+    96.87,
+    90.26
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.126
+   ]
+  },
+  "back_R": {
+   "shells": [
+    96.83,
+    90.51
+   ],
+   "with_lower_frame": [
+    96.83,
+    90.38
+   ],
+   "with_both_frames": [
+    96.83,
+    90.49
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.133
+   ]
+  },
+  "zone thigh": {
+   "shells": [
+    95.98,
+    91.83
+   ],
+   "with_lower_frame": [
+    95.98,
+    91.83
+   ],
+   "with_both_frames": [
+    95.98,
+    91.83
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    0.0
+   ]
+  },
+  "zone knee": {
+   "shells": [
+    97.05,
+    85.77
+   ],
+   "with_lower_frame": [
+    97.05,
+    85.77
+   ],
+   "with_both_frames": [
+    97.07,
+    86.08
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    0.0
+   ]
+  },
+  "zone shin": {
+   "shells": [
+    98.37,
+    94.87
+   ],
+   "with_lower_frame": [
+    98.37,
+    94.72
+   ],
+   "with_both_frames": [
+    98.37,
+    94.72
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.15
+   ]
+  },
+  "zone foot": {
+   "shells": [
+    96.62,
+    89.04
+   ],
+   "with_lower_frame": [
+    96.62,
+    88.86
+   ],
+   "with_both_frames": [
+    96.62,
+    88.86
+   ],
+   "change_by_lower_frame": [
+    0.0,
+    -0.18
+   ]
+  }
+ },
+ "score_note": "[outline IoU %, colour %]; whole leg, all four zones; from the second column on the shells carry the studs and holes of frame_lower.studs()",
+ "visible_frame_mm2": {
+  "ankle_servo_upper": {
+   "full_R": 0.12,
+   "back_L": 1.05,
+   "back_R": 1.18
+  },
+  "ankle_horn_upper": {
+   "full_R": 0.23
+  },
+  "servo_clamp_mid": {
+   "full_R": 0.23
+  },
+  "screw_clamp_1": {
+   "full_R": 0.12
+  },
+  "set_screw_1": {
+   "full_R": 1.39,
+   "side2": 1.03
+  },
+  "set_screw_2": {
+   "full_R": 1.27,
+   "side2": 1.14
+  },
+  "set_screw_4": {
+   "full_R": 0.12,
+   "full_L": 1.17,
+   "side2_far": 0.13
+  },
+  "foot_riser": {
+   "full_R": 0.46,
+   "side2": 3.54,
+   "side2_far": 11.25
+  },
+  "foot_base": {
+   "full_R": 2.08,
+   "full_L": 8.8,
+   "side2": 2.51,
+   "back_L": 1.17,
+   "back_R": 0.47
+  },
+  "ankle_servo_lower": {
+   "full_L": 0.13,
+   "back_L": 8.32,
+   "back_R": 7.8
+  },
+  "set_screw_3": {
+   "full_L": 1.55,
+   "side2_far": 0.4
+  },
+  "ankle_rod_upper": {
+   "side2": 1.26,
+   "side2_far": 1.07
+  },
+  "ball_stud_lo": {
+   "side2": 0.69
+  },
+  "ankle_rod_lower": {
+   "side2_far": 3.21
+  },
+  "shin_bone": {
+   "back_L": 15.46,
+   "back_R": 16.31
+  }
+ }
+}

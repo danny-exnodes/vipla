@@ -198,14 +198,58 @@ def erode(m, d, pitch=0.25):
     return out if out.status() == m3.Error.NoError else m3.Manifold()
 
 
+def dilate(m, d, pitch=0.3):
+    """Khối m nở ra d mm (khoảng cách thật, mép tròn), dựng mặt bằng marching cubes."""
+    import scipy.ndimage as nd
+    from skimage import measure
+    M, lo, pitch = voxels(m, pitch)
+    k = int(math.ceil(d / pitch)) + 2
+    M = np.pad(M, k); lo = lo - k * pitch
+    D = nd.distance_transform_edt(~M) * pitch <= d
+    v, f, _, _ = measure.marching_cubes(np.pad(D, 1).astype(np.float32), 0.5)
+    v = (v - 1) * pitch + lo + pitch / 2
+    tm = trimesh.Trimesh(v, f[:, ::-1], process=True)
+    trimesh.smoothing.filter_taubin(tm, lamb=0.5, nu=-0.53, iterations=8)
+    out = to_man(tm)
+    return out if out.status() == m3.Error.NoError else m3.Manifold()
+
+
+CONCEPT = None       # khối concept cả thân (setup nạp), cho cover_bulge
+
+
+def cover_bulge(outer, env, wall, gap):
+    """Phần bao khâu (khung) không nằm gọn dưới vỏ dày `wall` + khe `gap` của concept cả thân (lộ ra ngoài hoặc sát mặt):
+    trả về khối nở bọc nó (dày wall + gap), để vỏ phồng lên che khung thay vì để lộ (mục tiêu che phủ khung, 2026-12-21).
+    Phần khung nằm dưới đoạn concept của khâu khác thì giáp khâu đó che ở tư thế đứng: không phồng."""
+    b = np.array(env.bounding_box()); pad = wall + gap + 6.0
+    local = (CONCEPT if CONCEPT is not None else outer) ^ box(b[:3] - pad, b[3:] + pad)
+    room = erode(local, wall + gap, pitch=0.3)
+    out_part = env - room
+    out_part = m3.Manifold.batch_boolean([c for c in out_part.decompose() if c.volume() > 2.0] or [m3.Manifold()], m3.OpType.Add)
+    if out_part.is_empty() or out_part.volume() < 2.0:
+        return m3.Manifold(), 0.0
+    bulge = dilate(out_part, wall + gap + 0.15)
+    return bulge, out_part.volume()
+
+
 def build_link(link, st, H, env_m, envtm, keep, usable, pins_out, base_dir="."):
     lo, hi = core_box(link, st, H, envtm)
     wall = st.get("wall", 1.6)
     if st.get("outer_mesh"):                                      # mặt ngoài lấy từ khối concept đã nắn lên khung
         path = os.path.join(base_dir, st["outer_mesh"].format(link=link))
-        if not os.path.exists(path):
+        if os.path.exists(path):
+            outer = to_man(trimesh.load(path, force="mesh"))
+        elif st.get("cover_frame"):                               # khâu không có đoạn concept (vd. cổ chân): vỏ chỉ là phần bọc
+            outer = m3.Manifold()
+        else:
             return [], (lo, hi)
-        outer = to_man(trimesh.load(path, force="mesh"))
+        if st.get("cover_frame"):                                 # vỏ phồng lên bọc chỗ khung lộ ra ngoài concept
+            bulge, vout = cover_bulge(outer, env_m[link], wall, st.get("gap", 0.6))
+            if vout > 0:
+                outer = outer + bulge
+            if outer.is_empty() or outer.volume() < 1:
+                return [], (lo, hi)
+                print(f"   {link}: bọc khung lộ {vout:.0f} mm³ → vỏ phồng thêm {(outer.volume()):.0f} mm³ tổng", flush=True)
         inner = erode(outer, wall)
         outer_b = erode(outer, 0.25)
     else:
@@ -615,6 +659,8 @@ def main():
     ap.add_argument("--keepout", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--no-cross", action="store_true", help="bỏ bước khoét giáp theo vùng quét của giáp khâu khác")
     ap.add_argument("--jobs", type=int, default=1, help="số tiến trình chạy song song theo khâu (mỗi tiến trình nạp riêng dữ liệu khung)")
+    ap.add_argument("--cross-jobs", type=int, default=0, help="số tiến trình cho bước khoét chéo (mặc định = --jobs); bước này tốn RAM nhất")
+    ap.add_argument("--mem-free", type=float, default=MEM_FREE_GB, help="chỉ giao thêm việc khoét chéo khi RAM trống trên mức này (GB)")
     a = ap.parse_args()
     t0 = time.time()
     global CTX
@@ -637,6 +683,7 @@ def main():
         built[link] = dict(unpack(res)); pins_out.update(pins)
         for s_ in log:
             print(s_ + f"   (tổng {time.time() - t0:6.1f} s)", flush=True)
+    ex.shutdown()                                                 # giải phóng bộ nhớ của các tiến trình dựng vỏ
     parts = []                                                    # giữ đúng thứ tự như khi chạy tuần tự
     for key, st in style["links"].items():
         base = st.get("link", key)
@@ -675,16 +722,23 @@ def main():
                     p = (np.linalg.inv(T[L]) @ T[K] @ ck.T).T[:, :3]
                     if not ((p.min(0) > hi).any() or (p.max(0) < lo).any()):
                         deps[L].append(K); break
+        # khoét chéo cần ít dữ liệu (chỉ khung động học), nhưng mỗi việc có thể tốn hàng chục GB khi hợp vùng quét:
+        # tiến trình con nạp nhẹ, và chỉ giao thêm việc khi RAM trống còn trên MEM_FREE_GB
+        import psutil
+        cj = a.cross_jobs or a.jobs
+        ex = cf.ProcessPoolExecutor(cj, initializer=_init_light, initargs=(a,)) if cj > 1 else SyncExecutor()
         done, pend, run = {}, list(order), {}
         while pend or run:
             for L in list(pend):
-                if len(run) >= max(a.jobs, 1):
+                if len(run) >= max(cj, 1):
+                    break
+                if run and psutil.virtual_memory().available / 1e9 < a.mem_free:
                     break
                 if all(K in done for K in deps[L]):
                     higher = [(K, done[K]) for K in deps[L]]
                     run[ex.submit(cross_link, L, pack(by_link[L]), pack(higher))] = L
                     pend.remove(L)
-            fin, _ = cf.wait(list(run), return_when=cf.FIRST_COMPLETED)
+            fin, _ = cf.wait(list(run), timeout=20, return_when=cf.FIRST_COMPLETED)
             for fu in fin:
                 L = run.pop(fu)
                 ps_new, dn, log = fu.result()
@@ -721,6 +775,9 @@ def setup(a):
         PIN[k]["name"] = f"Chốt Ø3 × {str(PIN[k]['length']).replace('.', ',')}"
     rig, H, envtm, poses = load_frame(os.path.abspath(a.frame))
     env_m = {k: to_man(v) for k, v in envtm.items()}
+    global CONCEPT
+    cp = os.path.join(os.path.abspath(a.frame), "concept.stl")
+    CONCEPT = to_man(trimesh.load(cp, force="mesh")) if os.path.exists(cp) else None
     # vùng cấm đối xứng: khâu bên phải dùng hợp của vùng cấm phải và ảnh gương vùng cấm trái (và ngược lại)
     ko = {}
     for f in os.listdir(a.keepout):
@@ -748,11 +805,18 @@ def setup(a):
 
 
 CTX = None
+MEM_FREE_GB = 60.0   # chỉ giao thêm việc khoét chéo khi RAM trống còn trên mức này (lần chạy 21/12 với 45 GB: đỉnh 109 GB)
 
 
 def _init(a):
     global CTX
     CTX = setup(a)
+
+
+def _init_light(a):
+    global CTX
+    rig, H, envtm, poses = load_frame(os.path.abspath(a.frame))
+    CTX = dict(rig=rig, poses=poses)
 
 
 class SyncExecutor:

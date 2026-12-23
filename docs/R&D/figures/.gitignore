@@ -1,0 +1,9 @@
+# Kho git đang để công khai. Ảnh của bên thứ ba và ảnh riêng của Danny không đưa lên cho tới khi Danny quyết.
+# Ghi chú (.md), mã (.py), số liệu (.json) và hình tự vẽ trong vpii-frame-study/ vẫn được đưa lên.
+frames-bandai/**/*.jpg
+frames-bandai/**/*.png
+frames-other/**/*.jpg
+frames-other/**/*.png
+servo-drive/**/*.jpg
+servo-drive/**/*.png
+owner-kit/*.jpg

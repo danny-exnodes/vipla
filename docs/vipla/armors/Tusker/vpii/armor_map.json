@@ -10,10 +10,10 @@
  "neck_py.stl": "neck",
  "neck_ny.stl": "neck",
  "shyoke_R_py.stl": "shyoke_R",
- "shyoke_R_ny.stl": "shyoke_R",
  "shyoke_L_py.stl": "shyoke_L",
- "shyoke_L_ny.stl": "shyoke_L",
+ "uarm_R_py.stl": "uarm_R",
  "uarm_R_ny.stl": "uarm_R",
+ "uarm_L_py.stl": "uarm_L",
  "uarm_L_ny.stl": "uarm_L",
  "uarm2_R_py.stl": "uarm2_R",
  "uarm2_R_ny.stl": "uarm2_R",
@@ -39,6 +39,6 @@
  "foot_L_pz.stl": "foot_L",
  "kneecap_L.stl": "kneecap_L",
  "kneecap_R.stl": "kneecap_R",
- "farm_R_px_Ngà.stl": "farm_R",
- "farm_L_nx_Ngà.stl": "farm_L"
+ "farm_R_px_Ng\u00e0.stl": "farm_R",
+ "farm_L_nx_Ng\u00e0.stl": "farm_L"
 }

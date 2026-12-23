@@ -1,0 +1,341 @@
+{
+ "zone": "thigh",
+ "stance": "view",
+ "triangles": 2523532,
+ "mean": {
+  "sil": 0.9614,
+  "colour": 0.9216,
+  "dark": 0.9297,
+  "outline": [
+   1.304,
+   10.0
+  ],
+  "border": [
+   0.539,
+   1.763
+  ],
+  "seam": [
+   3.238,
+   4.827
+  ],
+  "class_iou": {
+   "white": 0.919,
+   "carbon": 0.889,
+   "black": 0.772,
+   "gunmetal": 0.815,
+   "gold": 0.85,
+   "mesh": 0.705
+  },
+  "class_mm2": {
+   "white": 18669.7,
+   "carbon": 9401.0,
+   "mesh": 410.4,
+   "black": 3554.3,
+   "gunmetal": 1256.4,
+   "gold": 638.4
+  },
+  "part_iou": {
+   "thigh_shell_outer": 0.894,
+   "thigh_carbon_front": 0.847,
+   "thigh_carbon_rear": 0.943,
+   "hip_shell_u": 0.63,
+   "thigh_inner_black": 0.92,
+   "thigh_shell_inner": 0.899,
+   "hip_disc": 0.845,
+   "thigh_gold": 0.85,
+   "thigh_slot": 0.329,
+   "thigh_slot_insert": 0.826,
+   "hip_strut": 0.838,
+   "hip_well": 0.543,
+   "thigh_gap": 0.711
+  },
+  "part_mm2": {
+   "thigh_carbon_front": 5794.7,
+   "hip_shell_u": 3377.0,
+   "thigh_shell_outer": 14122.2,
+   "thigh_shell_inner": 1874.2,
+   "thigh_gold": 638.1,
+   "thigh_slot": 350.8,
+   "thigh_slot_insert": 350.5,
+   "hip_well": 293.9,
+   "hip_disc": 912.5,
+   "thigh_inner_black": 2618.7,
+   "hip_strut": 301.6,
+   "thigh_gap": 70.7,
+   "thigh_carbon_rear": 3624.1
+  }
+ },
+ "views": {
+  "full_R": {
+   "px_per_mm": 2.937,
+   "area_mm2": 5282.1,
+   "sil": 0.9870334331882885,
+   "colour": 0.9486585179192268,
+   "dark": 0.9538845035313669,
+   "outline": [
+    1.633,
+    10.0
+   ],
+   "border": [
+    0.4,
+    1.077
+   ],
+   "seam": [
+    0.852,
+    2.153
+   ]
+  },
+  "full_L": {
+   "px_per_mm": 2.807,
+   "area_mm2": 4513.8,
+   "sil": 0.9294120744582818,
+   "colour": 0.8873120770911772,
+   "dark": 0.8961059477106974,
+   "outline": [
+    2.432,
+    10.0
+   ],
+   "border": [
+    0.485,
+    2.152
+   ],
+   "seam": [
+    7.599,
+    10.0
+   ]
+  },
+  "side2": {
+   "px_per_mm": 2.945,
+   "area_mm2": 4180.1,
+   "sil": 0.9439285714285715,
+   "colour": 0.8992857142857142,
+   "dark": 0.9083516483516484,
+   "outline": [
+    1.912,
+    10.0
+   ],
+   "border": [
+    0.69,
+    1.828
+   ],
+   "seam": [
+    1.141,
+    7.948
+   ]
+  },
+  "side2_far": {
+   "px_per_mm": 2.758,
+   "area_mm2": 584.3,
+   "sil": 0.9276708692767087,
+   "colour": 0.5560716655607166,
+   "dark": 0.5560716655607166,
+   "outline": [
+    0.817,
+    3.784
+   ],
+   "border": [
+    5.639,
+    10.0
+   ],
+   "seam": null
+  },
+  "back_L": {
+   "px_per_mm": 2.906,
+   "area_mm2": 4204.5,
+   "sil": 0.9708780988867605,
+   "colour": 0.9290413925210294,
+   "dark": 0.9385080925015963,
+   "outline": [
+    0.551,
+    1.34
+   ],
+   "border": [
+    0.606,
+    2.064
+   ],
+   "seam": [
+    1.995,
+    5.243
+   ]
+  },
+  "back_R": {
+   "px_per_mm": 2.895,
+   "area_mm2": 4006.0,
+   "sil": 0.9752679066779572,
+   "colour": 0.9349724063421614,
+   "dark": 0.9449586825123368,
+   "outline": [
+    0.533,
+    2.252
+   ],
+   "border": [
+    0.817,
+    2.942
+   ],
+   "seam": [
+    2.077,
+    6.233
+   ]
+  },
+  "close_R": {
+   "px_per_mm": 4.68,
+   "area_mm2": 5173.6,
+   "sil": 0.9921019644281595,
+   "colour": 0.9582657631991865,
+   "dark": 0.9636129348959931,
+   "outline": [
+    0.622,
+    1.151
+   ],
+   "border": [
+    0.303,
+    0.968
+   ],
+   "seam": [
+    1.009,
+    2.389
+   ]
+  },
+  "close_L": {
+   "px_per_mm": 4.485,
+   "area_mm2": 4455.2,
+   "sil": 0.9315094241111053,
+   "colour": 0.8938234219182374,
+   "dark": 0.902782853861014,
+   "outline": [
+    1.446,
+    10.0
+   ],
+   "border": [
+    0.474,
+    2.413
+   ],
+   "seam": [
+    7.992,
+    10.0
+   ]
+  }
+ },
+ "spots": [
+  {
+   "view": "side2_far",
+   "px": [
+    469.3,
+    814.8
+   ],
+   "mm2": 212.3,
+   "want": "thigh_carbon_front",
+   "got": "thigh_shell_outer"
+  },
+  {
+   "view": "side2",
+   "px": [
+    492.2,
+    717.8
+   ],
+   "mm2": 117.9,
+   "want": "thigh_shell_outer",
+   "got": "nothing"
+  },
+  {
+   "view": "close_L",
+   "px": [
+    839.9,
+    1008.3
+   ],
+   "mm2": 87.3,
+   "want": "background",
+   "got": "thigh_carbon_front"
+  },
+  {
+   "view": "full_L",
+   "px": [
+    733.1,
+    658.0
+   ],
+   "mm2": 84.0,
+   "want": "background",
+   "got": "thigh_carbon_front"
+  },
+  {
+   "view": "close_L",
+   "px": [
+    866.7,
+    1060.7
+   ],
+   "mm2": 70.0,
+   "want": "background",
+   "got": "thigh_shell_outer"
+  },
+  {
+   "view": "full_L",
+   "px": [
+    749.5,
+    690.8
+   ],
+   "mm2": 67.1,
+   "want": "background",
+   "got": "thigh_shell_outer"
+  },
+  {
+   "view": "close_L",
+   "px": [
+    798.1,
+    944.5
+   ],
+   "mm2": 66.5,
+   "want": "background",
+   "got": "thigh_carbon_front"
+  },
+  {
+   "view": "full_L",
+   "px": [
+    707.6,
+    618.4
+   ],
+   "mm2": 65.7,
+   "want": "background",
+   "got": "thigh_carbon_front"
+  }
+ ],
+ "seconds": 1.58,
+ "pitch": 0.25,
+ "check": {
+  "problems": [],
+  "clashes_mm3": [
+   [
+    0.05,
+    "thigh_carbon_front",
+    "thigh_inner_black"
+   ]
+  ]
+ },
+ "sits_on": {
+  "thigh_shell_outer": "thigh_carbon_front (rim and tucked edge), thigh_carbon_rear (tucked edge), frame",
+  "thigh_shell_inner": "thigh_carbon_rear (tucked edge), thigh_shell_outer (tongue at the rear seam), frame",
+  "thigh_gold": "thigh_shell_inner, thigh_carbon_front",
+  "thigh_carbon_rear": "thigh_inner_black, frame",
+  "thigh_carbon_front": "frame, thigh_inner_black",
+  "thigh_inner_black": "frame",
+  "thigh_gap": "thigh_carbon_rear, thigh_carbon_front (glued behind the joint)",
+  "hip_well": "thigh_shell_outer (collar in the hip hole from inside, flange behind the wall)",
+  "hip_disc": "hip_well",
+  "thigh_slot": "thigh_shell_outer (from inside)",
+  "thigh_slot_insert": "thigh_slot",
+  "hip_strut": "hip pivot of the frame (eye), thigh_carbon_front (foot)"
+ },
+ "volume_cm3": {
+  "thigh_shell_outer": 10.27,
+  "thigh_shell_inner": 1.73,
+  "thigh_gold": 0.42,
+  "thigh_carbon_rear": 2.76,
+  "thigh_carbon_front": 3.65,
+  "thigh_inner_black": 2.39,
+  "thigh_gap": 0.13,
+  "hip_well": 1.69,
+  "hip_disc": 1.91,
+  "thigh_slot": 0.69,
+  "thigh_slot_insert": 0.62,
+  "hip_strut": 0.51
+ }
+}

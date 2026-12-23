@@ -1,0 +1,38 @@
+{
+ "đứng": {
+  "exposed_pct": 1.43,
+  "by_link": {
+   "thigh_L": 0.71,
+   "shin_L": 0.62,
+   "ankle_L": 0.1,
+   "foot_L": 0.0
+  }
+ },
+ "knee_L=45": {
+  "exposed_pct": 1.14,
+  "by_link": {
+   "thigh_L": 0.7,
+   "shin_L": 0.41,
+   "ankle_L": 0.03,
+   "foot_L": 0.01
+  }
+ },
+ "knee_L=90": {
+  "exposed_pct": 0.52,
+  "by_link": {
+   "thigh_L": 0.41,
+   "shin_L": 0.05,
+   "ankle_L": 0.06,
+   "foot_L": 0.01
+  }
+ },
+ "hip_pitch_L=-60,knee_L=90,ankle_pitch_L=-45": {
+  "exposed_pct": 1.23,
+  "by_link": {
+   "thigh_L": 0.64,
+   "shin_L": 0.33,
+   "ankle_L": 0.25,
+   "foot_L": 0.01
+  }
+ }
+}

@@ -42,14 +42,15 @@
   "pelvis",
   "abdomen",
   "thigh",
+  "shyoke",
   "uarm",
   "uarm2",
-  "shyoke",
   "neck",
   "foot",
   "shin",
   "hand",
-  "farm"
+  "farm",
+  "ankle"
  ],
  "links": {
   "head": {
@@ -59,7 +60,8 @@
    "split": "x",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "chest": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -68,7 +70,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "abdomen": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -77,7 +80,8 @@
    "split": "y",
    "gap": 0.3,
    "clamshell": true,
-   "seam_pins": true
+   "seam_pins": true,
+   "cover_frame": true
   },
   "pelvis": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -86,7 +90,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "neck": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -95,7 +100,8 @@
    "split": "y",
    "gap": 0.3,
    "clamshell": true,
-   "seam_pins": true
+   "seam_pins": true,
+   "cover_frame": true
   },
   "shyoke": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -104,7 +110,8 @@
    "split": "y",
    "gap": 0.3,
    "clamshell": true,
-   "seam_pins": true
+   "seam_pins": true,
+   "cover_frame": true
   },
   "uarm": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -113,7 +120,8 @@
    "split": "y",
    "gap": 0.3,
    "clamshell": true,
-   "seam_pins": true
+   "seam_pins": true,
+   "cover_frame": true
   },
   "uarm2": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -122,7 +130,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "blade": {
    "kind": "blade",
@@ -139,7 +148,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "hand": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -148,7 +158,8 @@
    "split": "y",
    "gap": 0.3,
    "clamshell": true,
-   "seam_pins": true
+   "seam_pins": true,
+   "cover_frame": true
   },
   "thigh": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -157,7 +168,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "shin": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -166,7 +178,8 @@
    "split": "y",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
   },
   "foot": {
    "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
@@ -175,7 +188,16 @@
    "split": "up",
    "seam_pins": true,
    "gap": 0.3,
-   "clamshell": true
+   "clamshell": true,
+   "cover_frame": true
+  },
+  "ankle": {
+   "outer_mesh": "../../../frames/VPII/segments_ja/{link}.stl",
+   "cover_frame": true,
+   "wall": 1.4,
+   "color": "C",
+   "split": "out",
+   "gap": 0.3
   }
  },
  "pins": {

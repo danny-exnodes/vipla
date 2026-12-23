@@ -62,9 +62,9 @@ def load(path):
     if path not in _cache: _cache[path] = Image.open(path).convert("RGBA")
     return _cache[path]
 
-def keyed(path, maxh=1400, up=1):
+def keyed(path, maxh=1400, up=1, crop=False):
     """Ảnh render nền phẳng sáng -> RGBA nền trong (so với màu góc ảnh)."""
-    k = ("key", path, maxh, up)
+    k = ("key", path, maxh, up, crop)
     if k not in _cache:
         im = Image.open(path).convert("RGB")
         if up > 1: im = im.resize((im.width * up, im.height * up), Image.LANCZOS)
@@ -73,16 +73,20 @@ def keyed(path, maxh=1400, up=1):
         dist = np.abs(arr - arr[2, 2]).max(axis=2).astype(np.float32)
         alpha = np.clip((dist - 2) * 255 / 7, 0, 255).astype(np.uint8)
         out = np.dstack([arr.astype(np.uint8), alpha])
-        _cache[k] = Image.fromarray(out, "RGBA")
+        im = Image.fromarray(out, "RGBA")
+        if crop:                                            # cắt sát hình (chừa lề 12 px) để fit() đo đúng robot
+            x0, y0, x1, y1 = im.getbbox()
+            im = im.crop((max(x0 - 12, 0), max(y0 - 12, 0), min(x1 + 12, im.width), min(y1 + 12, im.height)))
+        _cache[k] = im
     return _cache[k]
 
-def feathered(path, px=90):
+def feathered(path, px=40, py=10):
     """Ảnh concept nền tối: làm mờ mép để tan vào nền video."""
-    k = ("fea", path, px)
+    k = ("fea", path, px, py)
     if k not in _cache:
         im = Image.open(path).convert("RGB"); w, h = im.size
         ax = np.minimum(np.arange(w), np.arange(w)[::-1]) / px
-        ay = np.minimum(np.arange(h), np.arange(h)[::-1]) / px
+        ay = np.minimum(np.arange(h), np.arange(h)[::-1]) / py
         a = np.clip(np.minimum.outer(ay, ax), 0, 1); a = a * a * (3 - 2 * a)
         im.putalpha(Image.fromarray((a * 255).astype(np.uint8)))
         _cache[k] = im
@@ -100,6 +104,7 @@ def blueprint(path, line=(170, 205, 235)):
     return _cache[k]
 
 _rs = {}
+CUT, NOW = set(), [0]          # kiểm: ảnh nào bị cắt, ở cảnh nào
 def blit(cv, im, cx, cy, h, a=1.0, static=False):
     """Dán ảnh RGBA, tâm (cx, cy), cao h. static=True thì nhớ bản đã thu nhỏ."""
     if a <= 0 or h < 2: return
@@ -113,7 +118,14 @@ def blit(cv, im, cx, cy, h, a=1.0, static=False):
             _rs[k] = r
     m = r.getchannel("A")
     if a < 1: m = m.point(lambda v, a=a: int(v * a))
-    cv.paste(r, (round(cx - w / 2), round(cy - h / 2)), m)
+    x, y = round(cx - w / 2), round(cy - h / 2)
+    if a > 0.3 and (x < 0 or y < BAR or x + w > W or y + h > H - BAR):      # ảnh bị cắt bởi mép hình hoặc dải đen
+        CUT.add((NOW[0], x, y, w, h))
+    cv.paste(r, (x, y), m)
+
+def fit(cv, im, cx, cy, maxw, maxh, a=1.0, static=True):
+    """Dán ảnh nằm TRỌN trong khung maxw x maxh, tâm (cx, cy): không bao giờ cắt ảnh."""
+    blit(cv, im, cx, cy, min(maxh, maxw * im.height / im.width), a, static)
 
 def zoom(cv, im, fx, fy, scale, sx=W / 2, sy=H / 2, a=1.0, box=None):
     """Máy quay ảo: điểm (fx, fy) của ảnh (0..1) nằm ở (sx, sy) trong box, phóng `scale` lần."""
@@ -182,18 +194,14 @@ class Reel:
 
     # 1 ---------------------------------------------------------------- Khởi đầu
     def s1(self, cv, d, t, T):
-        full = load(self.C + "_full.png")
-        shots = [(0.54, 0.09, 2.6), (0.27, 0.36, 2.2), (0.52, 0.29, 2.0), (0.44, 0.66, 2.8),
-                 (0.33, 0.57, 2.8), (0.50, 0.46, 2.3), (0.45, 0.93, 2.4), (0.60, 0.20, 1.7)]
+        shots = ["", "_side", "_back", "_side2", "_full", "_side", "_back", "_full"]
         cut = BEAT / 2; n = len(shots)
         if t < n * cut:
             i = int(t / cut); p = (t - i * cut) / cut
-            fx, fy, z = shots[i]
-            zoom(cv, full, fx, fy, z * (1 + 0.10 * p))
+            fit(cv, feathered(self.C + shots[i] + ".png"), 960, 540, 1800, lerp(890, 930, eo(p)), static=False)
             return {"flash": 0.55 * (1 - p) ** 3}
         u = t - n * cut
-        z = lerp(0.74, 0.80, eio(u / (T - n * cut)))
-        zoom(cv, self.hero, 0.5, 0.5, z, sx=1330, sy=540, a=eo(u / 0.5))
+        fit(cv, self.hero, lerp(960, 1330, eo(u / 0.6)), 540, 900, 930)
         a = eo(ramp(u, 0.25, 0.9)); sl = (1 - a) * 60
         text(d, 150 - sl, 388, "VIPLA", 190, WHITE, a, track=22)
         bar(d, 156, 606, 156 + 640 * eo(ramp(u, 0.5, 1.3)), 610, GOLD)
@@ -207,39 +215,36 @@ class Reel:
         tC = BEAT + self.vo["VO2"] * 0.71
         C0 = self.T + "/concept/tusker_%s_s1001_v01.png"
         if t < tA:
-            a_im = load(C0 % "a")
-            if t < 1.5:
-                for i, k in enumerate("abc"):
-                    p = eo(ramp(t, 0.1 + 0.18 * i, 0.6 + 0.18 * i))
-                    blit(cv, load(C0 % k), 620 + 440 * i, 548 + (1 - p) * 120, 780, p, static=p >= 1)
-                text(d, 150, 92, "v01", 90, GOLD, eo(t / 0.4))
-            else:
-                p = eio(ramp(t, 1.5, tA - 0.3))
-                zoom(cv, a_im, 0.5, lerp(0.5, 0.33, p), lerp(0.56, 2.08, p), a=1)
-                bar(d, 0, 0, W, H, (0, 0, 0), 0.12)
-                a = eo(ramp(t, 2.3, 2.8))
-                bar(d, 1050, 800, 1790, 902, (0, 0, 0), 0.72 * a)
-                text(d, 1080, 814, "v01", 34, GOLD, a)
-                text(d, 1080, 854, "THE AI DREW A REAL ELEPHANT HEAD", 34, WHITE, a, track=2)
-            return {"flash": 0.5 * (1 - clamp(abs(t - 1.5) / 0.2)) if t >= 1.5 else 0}
+            q = eio(ramp(t, 1.5, 2.2))                      # ảnh a lớn dần, b và c lùi sang phải
+            for i, k in enumerate("abc"):
+                p = eo(ramp(t, 0.1 + 0.18 * i, 0.6 + 0.18 * i))
+                if i == 0:
+                    fit(cv, load(C0 % k), lerp(620, 520, q), 540 + (1 - p) * 120, 900, lerp(780, 930, q), p, static=False)
+                else:
+                    fit(cv, load(C0 % k), lerp(620 + 440 * i, 1230 + 330 * (i - 1), q), lerp(548, 330, q) + (1 - p) * 120, 900, lerp(780, 500, q), p * lerp(1, 0.45, q), static=False)
+            text(d, 110, 92, "v01", 90, GOLD, eo(t / 0.4))
+            a = eo(ramp(t, 2.3, 2.8))
+            text(d, 1070, 700, "THE AI DREW", 54, WHITE, a, track=3)
+            text(d, 1070, 768, "REAL ELEPHANT HEADS", 54, GOLD, a, track=3)
+            bar(d, 1072, 846, 1072 + 600 * eo(ramp(t, 2.4, 3.2)), 849, GOLD)
+            text(d, 1072, 870, "ROUND 1  ·  THREE DIRECTIONS", 24, GREY, eo(ramp(t, 2.8, 3.3)), bold=False, track=4)
+            return {"flash": 0.4 * (1 - clamp(abs(t - 1.5) / 0.2)) if t >= 1.5 else 0}
         if t < tC:
             L = self.concepts; n = len(L)
             p = ramp(t, tA, tC); q = p ** 0.85 * (n - 1)
-            i = int(q); fr = q - i
-            off = -eio(fr) * 560 if fr > 0.55 else 0
-            for j, al, hh in ((-2, 0.16, 640), (2, 0.16, 640), (-1, 0.42, 760), (1, 0.42, 760), (0, 1.0, 900)):
+            i = int(q)
+            for j, al, bw, bh in ((-1, 0.40, 470, 640), (1, 0.40, 470, 640), (0, 1.0, 640, 850)):
                 if 0 <= i + j < n:
-                    blit(cv, load(L[i + j]), 960 + j * 560 + off * 0.25, 540, hh, al, static=True)
+                    fit(cv, load(L[i + j]), 960 + j * 600, 505, bw, bh, al)
             v = re.search(r"_v(\d+)", L[i]).group(1)
-            bar(d, 0, BAR, 520, 250, (0, 0, 0), 0.55)
-            text(d, 150, 92, "v" + v, 90, GOLD)
-            text(d, 154, 200, f"CONCEPT {i + 1:02d}", 28, WHITE, track=4)
+            text(d, 940, 952, "v" + v, 44, GOLD, anchor="r")
+            text(d, 980, 962, f"CONCEPT {i + 1:02d}", 28, WHITE, track=4)
             return {"flash": 0.6 * (1 - clamp((t - tA) / 0.2))}
         u = t - tC
-        zoom(cv, self.hero, 0.5, 0.5, lerp(0.70, 0.74, eio(u / (T - tC))), sx=470, sy=540)
+        fit(cv, self.hero, 470, 540, 800, lerp(900, 930, eio(u / (T - tC))), static=False)
         for i, sfx in enumerate(("_side", "_back", "_side2")):
             p = eo(ramp(u, 0.5 + 0.35 * i, 0.9 + 0.35 * i))
-            blit(cv, feathered(self.C + sfx + ".png", 50), 1040 + 320 * i, 420 + (1 - p) * 40, 440, p, static=p >= 1)
+            blit(cv, feathered(self.C + sfx + ".png"), 1040 + 320 * i, 420 + (1 - p) * 40, 440, p, static=p >= 1)
         a = eo(ramp(u, 0.1, 0.5))
         d.rounded_rectangle((880, 110, 1150, 172), 6, outline=GOLD + (int(255 * a),), width=3)
         text(d, 1015, 124, "SELECTED", 32, GOLD, a, anchor="m", track=6)
@@ -252,44 +257,40 @@ class Reel:
     # 3 ---------------------------------------------------------------- Vấn đề đầu tiên
     def s3(self, cv, d, t, T):
         v = self.vo["VO3"]; t10 = BEAT + v * 0.33; t47 = BEAT + v * 0.80
-        zoom(cv, self.hero, 0.5, 0.5, lerp(0.72, 0.76, eio(t / T)), sx=480, sy=545, box=(0, 0, 960, H))
+        fit(cv, self.hero, 350, 585, 660, 850)
         p = eo(ramp(t, BEAT, BEAT + 0.5))
         m = eio(ramp(t, t47 - 0.25, t47 + 0.25))
-        spot(cv, 1440, 540, 520)
-        blit(cv, keyed(self.T + "/shell/renders/dung_yen_000.png"), 1440 + (1 - p) * 160, 560, 900, p * (1 - 0.88 * m), static=p >= 1)
+        spot(cv, 1570, 585, 460)
+        fit(cv, keyed(self.T + "/shell/renders/dung_yen_000.png", crop=True), 1570 + (1 - p) * 120, 590, 600, 830, p * (1 - m), static=p >= 1)
         if m > 0:
-            blit(cv, keyed(self.maps[0], up=3), 1440, 560, 1280, m, static=True)
-        bar(d, 958, BAR + (1 - eo(t / 0.6)) * 900, 962, H - BAR, GOLD)
-        bar(d, 0, BAR, W, 150, (0, 0, 0), 0.55)
-        text(d, 480, 90, "CONCEPT", 30, WHITE, eo(t / 0.5), anchor="m", track=8)
-        text(d, 1440, 90, "FIRST ARMOR  ·  VPI FRAME", 30, WHITE, p, anchor="m", track=8)
-        a = eo(ramp(t, t10, t10 + 0.4)) * (1 - 0.6 * m)
+            fit(cv, keyed(self.maps[0], up=3, crop=True), 1570, 590, 600, 830, m)
+        text(d, 350, 96, "CONCEPT", 30, WHITE, eo(t / 0.5), anchor="m", track=8)
+        text(d, 1570, 96, "FIRST ARMOR  ·  VPI FRAME", 30, WHITE, p, anchor="m", track=8)
+        bar(d, 700, 200, 703, 200 + 700 * eo(t / 0.7), GOLD, 0.7); bar(d, 1217, 200, 1220, 200 + 700 * eo(t / 0.7), GOLD, 0.7)
+        a = eo(ramp(t, t10, t10 + 0.4))
         if a > 0:
-            text(d, 1010, 880, "10/10", 64, GOLD, a)
-            text(d, 1200, 902, "TECHNICAL CRITERIA", 30, WHITE, a, track=4)
+            text(d, 960, 250, "10/10", 110, GOLD, a, anchor="m")
+            text(d, 960, 380, "TECHNICAL CRITERIA", 28, WHITE, a, anchor="m", track=5)
             for i in range(10):
                 q = eo(ramp(t, t10 + 0.08 * i, t10 + 0.08 * i + 0.2))
-                bar(d, 1012 + i * 34, 962, 1012 + i * 34 + 24 * q, 972, GOLD, a)
+                bar(d, 795 + i * 34, 430, 795 + i * 34 + 24 * q, 440, GOLD, a)
         if t >= t47 - 0.1:
             q = ramp(t, t47 - 0.1, t47 + 0.9)
-            bar(d, 660, 520, 1260, 840, (0, 0, 0), 0.78 * eo(q * 3))
-            text(d, 960, 532, countup(47, q) + "%", 230, RED, eo(q * 3), anchor="m")
-            text(d, 960, 772, "MATCH TO CONCEPT", 34, WHITE, eo(q * 2), anchor="m", track=8)
+            text(d, 960, 520, countup(47, q) + "%", 200, RED, eo(q * 3), anchor="m")
+            text(d, 960, 740, "MATCH TO CONCEPT", 28, WHITE, eo(q * 2), anchor="m", track=6)
+            text(d, 960, 790, "GREEN = MATCH  ·  RED = MISMATCH", 20, GREY, eo(q * 2), anchor="m", bold=False, track=3)
         return {"flash": 0.7 * (1 - clamp(abs(t - t47) / 0.18)) if t >= t47 else 0}
 
     # 4 ---------------------------------------------------------------- Đụng giới hạn
     def s4(self, cv, d, t, T):
         v = self.vo["VO4"]; tB = BEAT + v * 0.60
         if t < tB:
-            foc = [(0.5, 0.40, 1.05), (0.42, 0.45, 1.3), (0.58, 0.45, 1.3), (0.5, 0.62, 1.25)]
-            seg = tB / len(foc); i = min(int(t / seg), len(foc) - 1); p = (t - i * seg) / seg
-            fx, fy, z = foc[i]
-            mp = keyed(self.maps[0], up=3)
-            zoom(cv, mp, fx, fy, z * (1 + 0.08 * p), sx=520, sy=540, box=(0, 0, 1040, H))
-            pulse = 0.10 * (1 - ((t / BEAT) % 1))
+            nm = len(self.maps); i = int(t / (2 * BEAT)) % nm
+            spot(cv, 520, 590, 480, 20)
+            fit(cv, keyed(self.maps[i], up=3, crop=True), 520, 600, 900, 800)
+            pulse = 0.06 * (1 - ((t / BEAT) % 1))
             bar(d, 0, BAR, 1040, H - BAR, RED, pulse)
-            bar(d, 0, BAR, 1040, 180, (0, 0, 0), 0.6)
-            text(d, 80, 96, ("FRONT", "LEFT ARM", "RIGHT ARM", "LEGS AND FEET")[i], 30, WHITE, 1, track=8)
+            text(d, 80, 96, f"ACCURACY MAP  ·  VIEW {i * 360 // nm:03d}°", 30, WHITE, 1, track=6)
             text(d, 80, 138, "RED = DOES NOT MATCH THE CONCEPT", 22, GREY, 1, bold=False, track=3)
             # thanh đo: thử nhiều lần, đụng trần 81
             tries = [47, 61, 70, 76, 79, 81, 81, 81]
@@ -311,7 +312,7 @@ class Reel:
                     "glitch": 1.0 if hit and q < 0.12 else 0}
         u = t - tB
         spot(cv, 520, 540, 560)
-        blit(cv, keyed(self.F + "/VPI/images/frame_front.png"), 520, 545, lerp(880, 930, eio(u / (T - tB))), eo(u / 0.4))
+        fit(cv, keyed(self.F + "/VPI/images/frame_front.png", crop=True), 520, 540, 900, 900, eo(u / 0.4), static=False)
         text(d, 1010, 250, "THE ARMOR", 76, WHITE, eo(ramp(u, 0.2, 0.6)), track=4)
         text(d, 1010, 340, "WASN'T THE PROBLEM.", 76, WHITE, eo(ramp(u, 0.2, 0.6)), track=4)
         text(d, 1010, 470, "THE FRAME WAS.", 110, GOLD, eo(ramp(u, 1.7, 2.1)), track=4)
@@ -330,7 +331,7 @@ class Reel:
         tB = self.s5b - 0.15
         if t < tB:
             S, F = self.T + "/sculpt", self.F + "/VPII"
-            cards = [("01", "CONCEPT", feathered(self.C + "_full.png", 60)),
+            cards = [("01", "CONCEPT", feathered(self.C + "_full.png")),
                      ("02", "3D VOLUME", keyed(S + "/prev_mesh_concept_hy_s7_000.png")),
                      ("03", "SKELETON", keyed(F + "/skeleton_180.png")),
                      ("04", "JOINT MODULES", keyed(F + "/modules_225.png")),
@@ -355,7 +356,7 @@ class Reel:
         ang = ["frame_180.png", "frame_225.png", "frame_270.png", "frame_225.png"]
         i = int(u / BEAT) % len(ang)
         spot(cv, 540, 540, 600, 30)
-        blit(cv, keyed(self.F + "/VPII/" + ang[i]), 540, 548, 930, 1.0, static=True)
+        fit(cv, keyed(self.F + "/VPII/" + ang[i]), 540, 540, 900, 930)
         items = [(22, "SERVOS", 0.15), (33, "GEARS", 0.15 + self.vo["VO5b"] * 0.20), (267, "MOUNTING HOLES", 0.15 + self.vo["VO5b"] * 0.40)]
         for k, (n, nm, t0) in enumerate(items):
             q = ramp(u, t0, t0 + 0.8); a = eo(q * 3); y = 200 + k * 215
@@ -370,19 +371,19 @@ class Reel:
         sp = 0.75 + 0.45 * (0.5 - 0.5 * math.cos(2 * math.pi * t / (4 * BEAT)))       # tua nhanh/chậm theo ô nhịp
         ph = t * 26 * 0.95 + 4.5 * math.sin(2 * math.pi * t / (4 * BEAT))
         n = len(self.dance); m = len(self.demo)
-        for x, off, al in ((330, 0, 0.5), (1590, m // 2, 0.5)):
-            spot(cv, x, 560, 330, 18)
-            blit(cv, keyed(self.demo[(int(t * 22) + off) % m]), x, 570, 640, al * eo(ramp(t, 0.4, 0.9)))
+        for x, off, al in ((310, 0, 0.55), (1610, m // 2, 0.55)):
+            spot(cv, x, 440, 300, 18)
+            blit(cv, keyed(self.demo[(int(t * 22) + off) % m]), x, 440, 600, al * eo(ramp(t, 0.4, 0.9)))
         spot(cv, 960, 540, 600, 34)
-        blit(cv, keyed(self.dance[int(ph) % n]), 960, 548, 960, eo(t / 0.3))
+        blit(cv, keyed(self.dance[int(ph) % n]), 960, 540, 930, eo(t / 0.3))
         q = ramp(t, 0.3, T * 0.62)
         text(d, 150, 96, "MOTION SIMULATION  ·  BEFORE PRINTING", 28, WHITE, eo(t / 0.5), track=6)
-        text(d, 150, 800, f"{int(290 * q):03d}", 150, WHITE, eo(t / 0.5))
-        text(d, 154, 950, "POSES", 30, GREY, eo(t / 0.5), track=10)
+        text(d, 150, 780, f"{int(290 * q):03d}", 150, WHITE, eo(t / 0.5))
+        text(d, 154, 930, "POSES", 30, GREY, eo(t / 0.5), track=10)
         t0 = BEAT + self.vo["VO6"] * 0.78
         a = eo(ramp(t, t0, t0 + 0.3))
-        text(d, 1770, 800, "0", 150, GOLD, a, anchor="r")
-        text(d, 1770, 950, "COLLISIONS", 30, GOLD, a, anchor="r", track=10)
+        text(d, 1770, 780, "0", 150, GOLD, a, anchor="r")
+        text(d, 1770, 930, "COLLISIONS", 30, GOLD, a, anchor="r", track=10)
         return {"flash": max(0.8 * (1 - clamp(t / 0.25)) ** 2, 0.6 * (1 - clamp(abs(t - t0) / 0.15)) if t >= t0 else 0)}
 
     # 7 ---------------------------------------------------------------- Hoàn thiện thiết kế
@@ -392,7 +393,7 @@ class Reel:
         if t < tB:
             i = (4 + int(t / (BEAT / 2))) % len(self.views)
             spot(cv, 500, 540, 600, 30)
-            blit(cv, keyed(self.views[i]), 500, 548, 940, eo(t / 0.3), static=True)
+            fit(cv, keyed(self.views[i]), 500, 540, 900, 930, eo(t / 0.3))
             x0, x1, yb, yt = 1040, 1780, 860, 330
             Y = lambda pc: yb - (pc - 40) / 60 * (yb - yt)
             text(d, 1040, 96, "SIX ARMOR ITERATIONS", 28, WHITE, eo(t / 0.5), track=6)
@@ -438,9 +439,9 @@ class Reel:
         v = self.vo["VO8a"]; tB, tC = self.s8b - 0.2, self.s8c
         front = keyed(self.views[4 % len(self.views)])      # dung_yen_180 = nhìn từ trước
         if t < tB:
-            zoom(cv, self.hero, 0.5, 0.5, lerp(0.62, 0.66, eio(t / tB)), sx=470, sy=470, box=(0, 0, 960, H))
+            fit(cv, self.hero, 480, 470, 800, 680)
             spot(cv, 1440, 480, 520, 30)
-            blit(cv, front, 1440, 478, lerp(770, 810, eio(t / tB)), eo(t / 0.4))
+            fit(cv, front, 1440, 470, 800, 690, eo(t / 0.4), static=False)
             bar(d, 958, BAR + 30, 962, 800, GOLD, 0.8)
             bar(d, 0, BAR, W, 118, (0, 0, 0), 0.55)
             text(d, 480, 76, "CONCEPT", 28, WHITE, 1, anchor="m", track=8)
@@ -472,8 +473,8 @@ class Reel:
                 if a <= 0: continue
                 p = ramp(u, k * seg - 0.25, (k + 1) * seg + 0.3)
                 if k: spot(cv, 960, 500, 600, int(30 * a))
-                blit(cv, im, 960, 490, lerp(800, 860, p), a)
-                text(d, 960, 936, cap, 34, GOLD if k == 2 else WHITE, a, anchor="m", track=10)
+                fit(cv, im, 960, 490, 1700, lerp(780, 820, p), a, static=False)
+                text(d, 960, 936, cap, 34, GOLD if k == 2 else WHITE, a ** 4, anchor="m", track=10)
             return {"flash": 0.5 * (1 - clamp(u / 0.2))}
         u = t - tC
         logo = load(self.V + "/brand/logo/vipla-logo_a_s1001_v01.png")
@@ -486,6 +487,10 @@ class Reel:
     def frame(self, tg):
         si = max(i for i in range(8) if tg >= self.starts[i] - 1e-9)
         t = tg - self.starts[si]; T = self.durs[si]
+        if NOW[0] != si + 1:                               # sang cảnh mới: bỏ ảnh đã nhớ của cảnh trước
+            _rs.clear()
+            for k in [k for k in _cache if k != self.C + "_full.png" and k[0] != "spot"]: del _cache[k]
+        NOW[0] = si + 1
         cv = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(cv, "RGBA")
         fx = self.scenes[si](cv, d, t, T) or {}
         hud = 1 - fx.get("nohud", 0)
@@ -561,6 +566,7 @@ def main():
     ff.stdin.close()
     if ff.wait(): sys.exit("ffmpeg lỗi")
     print("xong:", mp4)
+    print("ảnh bị cắt:", len(CUT), sorted({c[0] for c in CUT}) if CUT else "không có")
 
 
 if __name__ == "__main__":

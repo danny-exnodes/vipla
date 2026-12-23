@@ -12,6 +12,8 @@ from mathutils import Matrix
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "runner-kit"))
 import render as R
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "frame"))
+from kin_common import joint_matrix  # noqa: E402
 
 COL = {"T": (1.0, 1.0, 0.97), "C": (0.12, 0.13, 0.15), "V": (0.9, 0.68, 0.18), "frame": (0.22, 0.23, 0.26)}
 
@@ -33,9 +35,7 @@ def world(J, ang):
     T = {"base": np.eye(4), "pelvis": np.eye(4)}
     for g in order[2:]:
         j = by_child[g]
-        Rm = rmat(j["axis"], ang.get(j["name"], ang.get(j["follow"], 0.0) * j.get("ratio", 0.0) if j.get("follow") else 0.0)); c = np.asarray(j["pivot"], float)
-        M = np.eye(4); M[:3, :3] = Rm; M[:3, 3] = c - Rm @ c
-        T[g] = T[parent[g]] @ M
+        T[g] = T[parent[g]] @ joint_matrix(j, ang)                   # quay, theo (follow) hoặc trượt (slide)
     return T
 
 

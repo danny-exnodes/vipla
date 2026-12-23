@@ -1,0 +1,111 @@
+﻿ma,ten,khoi,chan,nhom,nhua,hoan_thien,rong_mm,sau_mm,cao_mm,the_tich_cm3,trang_thai,ghi_chu,mat_ngoai_quay_xuong,ban_in
+G2,Vỏ đùi ngoài,thigh_shell_outer,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",34.1,62.6,115.6,10.91,CHƯA IN: chờ đổi keo sang chốt,,1 %,ban-tam-giu-trang-01
+G1,Vỏ đùi ngoài,thigh_shell_outer,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",34.1,62.6,115.6,10.91,CHƯA IN: chờ đổi keo sang chốt,,1 %,ban-tam-giu-trang-01
+G4,Vỏ đùi trong,thigh_shell_inner,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",26.7,37.8,42.0,1.76,CHƯA IN: chờ đổi keo sang chốt,,0 %,ban-tam-giu-trang-01
+G3,Vỏ đùi trong,thigh_shell_inner,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",26.7,37.8,42.0,1.76,CHƯA IN: chờ đổi keo sang chốt,,0 %,ban-tam-giu-trang-01
+G6,Tấm vàng đùi,thigh_gold,trái,giáp trắng,trắng,Nhựa trắng: sơn vàng mờ ánh kim,15.5,9.5,31.1,0.43,in được,,0 %,ban-trang-01
+G5,Tấm vàng đùi,thigh_gold,phải,giáp trắng,trắng,Nhựa trắng: sơn vàng mờ ánh kim,15.5,9.5,31.1,0.43,in được,,0 %,ban-trang-01
+H2,Mảng carbon sau đùi,thigh_carbon_rear,trái,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",40.5,46.5,54.4,2.85,CHƯA IN: chờ đổi keo sang chốt,,1 %,ban-tam-giu-den-01
+H1,Mảng carbon sau đùi,thigh_carbon_rear,phải,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",40.5,46.5,54.4,2.85,CHƯA IN: chờ đổi keo sang chốt,,1 %,ban-tam-giu-den-01
+H4,Mảng carbon trước đùi,thigh_carbon_front,trái,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",44.7,54.8,125.0,3.54,CHƯA IN: chờ đổi keo sang chốt,,2 %,ban-tam-giu-den-01
+H3,Mảng carbon trước đùi,thigh_carbon_front,phải,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",44.7,54.8,125.0,3.54,CHƯA IN: chờ đổi keo sang chốt,,2 %,ban-tam-giu-den-02
+H6,Lớp lót đen đùi,thigh_inner_black,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,42.6,44.1,54.0,2.65,CHƯA IN: chờ thiết kế hông,,2 %,ban-tam-giu-den-02
+H5,Lớp lót đen đùi,thigh_inner_black,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,42.6,44.1,54.0,2.65,CHƯA IN: chờ thiết kế hông,,2 %,ban-tam-giu-den-02
+H8,Nẹp khe carbon,thigh_gap,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,10.5,5.8,23.8,0.15,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,7 %,ban-tam-giu-den-02
+H7,Nẹp khe carbon,thigh_gap,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,10.5,5.8,23.8,0.15,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,7 %,ban-tam-giu-den-02
+H10,Hốc đĩa hông,hip_well,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,12.7,33.0,32.8,1.65,CHƯA IN: chờ thiết kế hông,,11 %,ban-tam-giu-den-02
+H9,Hốc đĩa hông,hip_well,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,12.7,33.0,32.8,1.65,CHƯA IN: chờ thiết kế hông,,11 %,ban-tam-giu-den-02
+H12,Đĩa hông,hip_disc,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,13.6,25.6,25.5,1.72,CHƯA IN: chờ thiết kế hông,,8 %,ban-tam-giu-den-02
+H11,Đĩa hông,hip_disc,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,13.6,25.6,25.5,1.72,CHƯA IN: chờ thiết kế hông,,8 %,ban-tam-giu-den-02
+H14,Khe lưới đùi,thigh_slot,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.3,15.3,34.4,1.44,in được,,1 %,ban-den-02
+H13,Khe lưới đùi,thigh_slot,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.3,15.3,34.4,1.44,in được,,1 %,ban-den-02
+H16,Thanh chống hông,hip_strut,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.7,11.1,21.6,0.53,CHƯA IN: chờ thiết kế hông,,0 %,ban-tam-giu-den-02
+H15,Thanh chống hông,hip_strut,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.7,11.1,21.6,0.53,CHƯA IN: chờ thiết kế hông,,0 %,ban-tam-giu-den-02
+G8,Chụp gối,knee_cap,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",26.8,18.0,37.5,1.73,in được,,1 %,ban-trang-01
+G7,Chụp gối,knee_cap,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",26.8,18.0,37.5,1.73,in được,,1 %,ban-trang-01
+H18,Viền đen quanh gối,knee_skirt,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),32.8,26.9,47.0,3.08,in được,,1 %,ban-den-01
+H17,Viền đen quanh gối,knee_skirt,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),32.8,26.9,47.0,3.08,in được,,1 %,ban-den-02
+H20,Đĩa gối ngoài,knee_disc_out,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,9.8,25.0,25.2,0.89,in được,,5 %,ban-den-02
+H19,Đĩa gối ngoài,knee_disc_out,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,9.8,25.0,25.2,0.89,in được,,5 %,ban-den-02
+H22,Đĩa gối trong,knee_disc_in,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.0,24.6,24.7,0.86,in được,,6 %,ban-den-02
+H21,Đĩa gối trong,knee_disc_in,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.0,24.6,24.7,0.86,in được,,6 %,ban-den-02
+H24,Moay-ơ gối ngoài,knee_hub_out,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.1,26.2,28.2,0.41,in được,,6 %,ban-den-02
+H23,Moay-ơ gối ngoài,knee_hub_out,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.1,26.2,28.2,0.41,in được,,6 %,ban-den-02
+H26,Moay-ơ gối trong,knee_hub_in,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.5,25.8,26.2,0.21,in được,,4 %,ban-den-02
+H25,Moay-ơ gối trong,knee_hub_in,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.5,25.8,26.2,0.21,in được,,4 %,ban-den-02
+H28,"Ống tròn sau gối, ngoài",knee_drum_out,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,6.8,6.0,17.6,0.07,in được,,1 %,ban-den-03
+H27,"Ống tròn sau gối, ngoài",knee_drum_out,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,6.8,6.0,17.6,0.07,in được,,1 %,ban-den-03
+H30,"Ống tròn sau gối, trong",knee_drum_in,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,5.6,7.7,16.7,0.07,in được,,0 %,ban-den-02
+H29,"Ống tròn sau gối, trong",knee_drum_in,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,5.6,7.7,16.7,0.07,in được,,0 %,ban-den-02
+H32,Trống sau gối,knee_barrel,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,16.4,10.0,13.2,0.25,in được,,0 %,ban-den-02
+H31,Trống sau gối,knee_barrel,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,16.4,10.0,13.2,0.25,in được,,0 %,ban-den-02
+H34,Thanh ngang sau gối,knee_link_bar,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.6,5.6,4.3,0.04,in được,,4 %,ban-den-03
+H33,Thanh ngang sau gối,knee_link_bar,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.6,5.6,4.3,0.04,in được,,4 %,ban-den-03
+H36,Đế trống sau gối,knee_barrel_gap,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,17.6,4.7,17.7,0.16,in được,,3 %,ban-den-03
+H35,Đế trống sau gối,knee_barrel_gap,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,17.6,4.7,17.7,0.16,in được,,3 %,ban-den-03
+H38,Khung cột sau gối,knee_post_frame,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,15.6,16.9,18.6,0.36,in được,,0 %,ban-den-03
+H37,Khung cột sau gối,knee_post_frame,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,15.6,16.9,18.6,0.36,in được,,0 %,ban-den-03
+H40,Lõi cột sau gối,knee_post_insert,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn kim loại sáng,6.9,17.4,14.5,0.13,in được,,0 %,ban-den-03
+H39,Lõi cột sau gối,knee_post_insert,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn kim loại sáng,6.9,17.4,14.5,0.13,in được,,0 %,ban-den-03
+H42,"Lót miệng ống chân, ngoài",cup_liner_out,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.8,24.5,18.2,0.58,in được,,1 %,ban-den-02
+H41,"Lót miệng ống chân, ngoài",cup_liner_out,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,13.8,24.5,18.2,0.58,in được,,1 %,ban-den-02
+H44,"Lót miệng ống chân, trong",cup_liner_inn,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.2,23.3,18.4,0.54,in được,,1 %,ban-den-02
+H43,"Lót miệng ống chân, trong",cup_liner_inn,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.2,23.3,18.4,0.54,in được,,1 %,ban-den-02
+G10,Vỏ ống chân,shin_shell,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",46.3,49.3,102.2,12.29,in được,,1 %,ban-trang-01
+G9,Vỏ ống chân,shin_shell,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",46.3,49.3,102.2,12.29,in được,,1 %,ban-trang-01
+H46,Dải carbon bắp chân,calf_strip,trái,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",17.1,11.3,63.8,0.71,in được,,0 %,ban-den-02
+H45,Dải carbon bắp chân,calf_strip,phải,giáp đen/chi tiết,đen,"Nhựa đen: đen bóng, decal carbon, phủ bán bóng",17.1,11.3,63.8,0.71,in được,,0 %,ban-den-02
+G12,Mũi giày,toe_cap,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",36.2,38.2,15.6,1.82,in được,,0 %,ban-trang-01
+G11,Mũi giày,toe_cap,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",36.2,38.2,15.6,1.82,in được,,0 %,ban-trang-01
+G14,Mu bàn chân,instep_plate,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",32.4,35.4,27.8,1.78,in được,,2 %,ban-trang-01
+G13,Mu bàn chân,instep_plate,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",32.4,35.4,27.8,1.78,in được,,2 %,ban-trang-01
+G16,Gót,heel_shell,trái,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",27.8,30.8,26.4,1.37,in được,,1 %,ban-trang-01
+G15,Gót,heel_shell,phải,giáp trắng,trắng,"Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần",27.8,30.8,26.4,1.37,in được,,1 %,ban-trang-01
+H48,Nẹp gót,heel_tab,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.9,9.4,10.6,0.19,in được,,2 %,ban-den-02
+H47,Nẹp gót,heel_tab,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,9.9,9.4,10.6,0.19,in được,,2 %,ban-den-02
+H50,"Đĩa nhỏ bàn chân, ngoài",foot_disc_out,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,6.5,8.3,8.0,0.13,in được,,2 %,ban-den-03
+H49,"Đĩa nhỏ bàn chân, ngoài",foot_disc_out,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,6.5,8.3,8.0,0.13,in được,,2 %,ban-den-03
+H52,"Đĩa nhỏ bàn chân, trong",foot_disc_in,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,8.4,8.1,7.8,0.12,in được,,1 %,ban-den-02
+H51,"Đĩa nhỏ bàn chân, trong",foot_disc_in,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,8.4,8.1,7.8,0.12,in được,,1 %,ban-den-02
+H54,Dải đen bàn chân,foot_strap,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),31.5,19.6,17.6,0.5,in được,,0 %,ban-den-02
+H53,Dải đen bàn chân,foot_strap,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),31.5,19.6,17.6,0.5,in được,,0 %,ban-den-02
+H56,Lõi bàn chân,foot_core,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),34.8,75.7,31.2,4.47,in được,,4 %,ban-den-01
+H55,Lõi bàn chân,foot_core,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),34.8,75.7,31.2,4.47,in được,,4 %,ban-den-01
+H58,Viền đế,sole_welt,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,39.3,80.7,5.8,2.2,in được,,7 %,ban-den-03
+H57,Viền đế,sole_welt,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,39.3,80.7,5.8,2.2,in được,,7 %,ban-den-03
+H60,Đế,sole_outsole,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,39.2,80.6,6.5,6.92,in được,,8 %,ban-den-03
+H59,Đế,sole_outsole,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,39.2,80.6,6.5,6.92,in được,,8 %,ban-den-03
+H62,Đĩa cổ chân ngoài,ankle_disc_out,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,8.9,22.4,22.8,0.94,in được,,1 %,ban-den-02
+H61,Đĩa cổ chân ngoài,ankle_disc_out,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,8.9,22.4,22.8,0.94,in được,,1 %,ban-den-02
+H64,Đĩa cổ chân trong,ankle_disc_in,trái,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,9.5,22.6,22.5,1.25,in được,,8 %,ban-den-02
+H63,Đĩa cổ chân trong,ankle_disc_in,phải,giáp đen/chi tiết,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,9.5,22.6,22.5,1.25,in được,,8 %,ban-den-02
+H66,Vòng đen cổ chân,ankle_core,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),28.5,35.7,32.6,2.82,in được,,3 %,ban-den-01
+H65,Vòng đen cổ chân,ankle_core,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),28.5,35.7,32.6,2.82,in được,,3 %,ban-den-01
+H68,Trụ che cổ chân,ankle_column,trái,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),21.3,23.5,32.0,2.24,in được,,3 %,ban-den-02
+H67,Trụ che cổ chân,ankle_column,phải,giáp đen/chi tiết,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),21.3,23.5,32.0,2.24,in được,,3 %,ban-den-02
+A2,Xương đùi,thigh_bone,trái,khung,đen,Nhựa đen: để trần hoặc phủ mờ,43.2,47.0,113.3,19.37,CHƯA IN: chờ thiết kế hông,,0 %,ban-tam-giu-den-01
+A1,Xương đùi,thigh_bone,phải,khung,đen,Nhựa đen: để trần hoặc phủ mờ,43.2,47.0,113.3,19.37,CHƯA IN: chờ thiết kế hông,,0 %,ban-tam-giu-den-01
+A4,Khối gối hai trục,knee_block,trái,khung,đen,Nhựa đen: để trần hoặc phủ mờ,27.8,34.3,26.9,4.89,in được,,0 %,ban-den-01
+A3,Khối gối hai trục,knee_block,phải,khung,đen,Nhựa đen: để trần hoặc phủ mờ,27.8,34.3,26.9,4.89,in được,,0 %,ban-den-01
+A6,Vành giữ đĩa gối ngoài,carrier_out,trái,khung,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.7,20.1,20.2,1.1,in được,,0 %,ban-den-02
+A5,Vành giữ đĩa gối ngoài,carrier_out,phải,khung,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.7,20.1,20.2,1.1,in được,,0 %,ban-den-02
+A8,Vành giữ đĩa gối trong,carrier_in,trái,khung,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.6,19.9,20.5,1.05,in được,,0 %,ban-den-02
+A7,Vành giữ đĩa gối trong,carrier_in,phải,khung,đen,Nhựa đen: đen bóng rồi sơn kim loại tối,10.6,19.9,20.5,1.05,in được,,0 %,ban-den-02
+A10,Xương ống chân,shin_bone,trái,khung,đen,Nhựa đen: để trần hoặc phủ mờ,31.2,41.1,117.5,13.29,in được,,0 %,ban-den-01
+A9,Xương ống chân,shin_bone,phải,khung,đen,Nhựa đen: để trần hoặc phủ mờ,31.2,41.1,117.5,13.29,in được,,0 %,ban-den-01
+A12,Kẹp servo trên,servo_clamp_top,trái,khung,đen,Nhựa đen: để trần hoặc phủ mờ,14.1,11.0,5.5,0.24,in được,,0 %,ban-den-03
+A11,Kẹp servo trên,servo_clamp_top,phải,khung,đen,Nhựa đen: để trần hoặc phủ mờ,14.1,11.0,5.5,0.24,in được,,0 %,ban-den-03
+A14,Kẹp servo giữa,servo_clamp_mid,trái,khung,đen,Nhựa đen: để trần hoặc phủ mờ,25.9,19.4,12.5,1.04,in được,,0 %,ban-den-02
+A13,Kẹp servo giữa,servo_clamp_mid,phải,khung,đen,Nhựa đen: để trần hoặc phủ mờ,25.9,19.4,12.5,1.04,in được,,0 %,ban-den-02
+A16,Chữ thập cổ chân,ankle_cross,trái,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),14.3,12.6,14.4,0.74,in được,,0 %,ban-den-02
+A15,Chữ thập cổ chân,ankle_cross,phải,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),14.3,12.6,14.4,0.74,in được,,0 %,ban-den-02
+A18,Trụ bàn chân,foot_riser,trái,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),14.6,22.3,23.4,1.88,CHƯA IN: chờ đổi keo sang chốt,,0 %,ban-tam-giu-den-02
+A17,Trụ bàn chân,foot_riser,phải,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),14.6,22.3,23.4,1.88,CHƯA IN: chờ đổi keo sang chốt,,0 %,ban-tam-giu-den-02
+A20,Khung bàn chân,foot_base,trái,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),29.1,70.3,24.1,6.8,in được,,0 %,ban-den-01
+A19,Khung bàn chân,foot_base,phải,khung,đen,Nhựa đen: sơn hạt đen mịn (giả lưới),29.1,70.3,24.1,6.8,in được,,0 %,ban-den-01
+H70,Tấm trượt trước đùi,front_plate,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,22.9,13.7,35.4,0.74,in được,,1 %,ban-den-02
+H69,Tấm trượt trước đùi,front_plate,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,22.9,13.7,35.4,0.74,in được,,1 %,ban-den-02
+H72,"Vòm sau gối, nửa trong",arch_side_in,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,16.6,43.7,29.6,1.03,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,1 %,ban-tam-giu-den-02
+H71,"Vòm sau gối, nửa trong",arch_side_in,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,16.6,43.7,29.6,1.03,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,1 %,ban-tam-giu-den-02
+H74,"Vòm sau gối, nửa ngoài",arch_side_out,trái,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,23.8,29.9,24.8,0.44,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,2 %,ban-tam-giu-den-02
+H73,"Vòm sau gối, nửa ngoài",arch_side_out,phải,giáp đen/chi tiết,đen,Nhựa đen: để trần hoặc phủ mờ,23.8,29.9,24.8,0.44,CHƯA IN: chờ đổi keo sang chốt,thiết kế ghi dán keo: cần đổi sang chốt,2 %,ban-tam-giu-den-02

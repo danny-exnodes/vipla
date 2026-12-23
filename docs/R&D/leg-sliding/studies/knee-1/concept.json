@@ -1,0 +1,946 @@
+{
+ "frame": "knee frame F_knee of build/kit.py: x outer, y front, z up; upper axis (y -8, z 6), lower axis (y -8, z -6)",
+ "unit": "mm, deg",
+ "strict": {
+  "folder": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-knee-1/strict",
+  "usable_bend_with_gaps": 82,
+  "first_contact_bend": 83.52,
+  "first_contact_past_straight": -6.28,
+  "blockers_bend": [
+   {
+    "angle": 83.52,
+    "a": "shin_shell",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 82.6
+   },
+   {
+    "angle": 87.3,
+    "a": "shin_shell",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 86.66
+   },
+   {
+    "angle": 88.69,
+    "a": "knee_disc_in",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 82.66
+   },
+   {
+    "angle": 91.66,
+    "a": "knee_arch",
+    "b": "knee_post_frame",
+    "gap_lost_at": 91.07
+   },
+   {
+    "angle": 91.69,
+    "a": "knee_arch",
+    "b": "knee_post_insert",
+    "gap_lost_at": 91.01
+   },
+   {
+    "angle": 91.69,
+    "a": "knee_arch",
+    "b": "shin_shell",
+    "gap_lost_at": 91.05
+   },
+   {
+    "angle": 92.0,
+    "a": "knee_disc_out",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 86.16
+   },
+   {
+    "angle": 92.03,
+    "a": "knee_post_frame",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 91.33
+   },
+   {
+    "angle": 92.04,
+    "a": "cup_liner_out",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 91.11
+   },
+   {
+    "angle": 92.41,
+    "a": "knee_post_insert",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 91.65
+   },
+   {
+    "angle": 92.51,
+    "a": "cup_liner_out",
+    "b": "knee_arch",
+    "gap_lost_at": 91.21
+   },
+   {
+    "angle": 92.74,
+    "a": "cup_liner_inn",
+    "b": "knee_arch",
+    "gap_lost_at": 91.37
+   },
+   {
+    "angle": 92.81,
+    "a": "knee_arch_rear",
+    "b": "thigh_bone",
+    "gap_lost_at": 90.69
+   },
+   {
+    "angle": 93.16,
+    "a": "knee_arch",
+    "b": "knee_arch_rear",
+    "gap_lost_at": 91.16
+   },
+   {
+    "angle": 93.62,
+    "a": "knee_arch_rear",
+    "b": "shin_shell",
+    "gap_lost_at": 91.84
+   },
+   {
+    "angle": 93.69,
+    "a": "front_plate",
+    "b": "thigh_bone",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 93.78,
+    "a": "knee_post_frame",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 92.91
+   },
+   {
+    "angle": 94.34,
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap_lost_at": 91.69
+   },
+   {
+    "angle": 94.88,
+    "a": "cup_liner_inn",
+    "b": "knee_barrel",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 95.07,
+    "a": "ankle_servo_upper",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 94.51
+   },
+   {
+    "angle": 96.06,
+    "a": "knee_arch",
+    "b": "knee_barrel",
+    "gap_lost_at": 91.97
+   },
+   {
+    "angle": 96.12,
+    "a": "knee_drum_out",
+    "b": "shin_bone",
+    "gap_lost_at": 91.31
+   },
+   {
+    "angle": 96.88,
+    "a": "front_plate",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": 92.91
+   },
+   {
+    "angle": 96.94,
+    "a": "knee_barrel_gap",
+    "b": "thigh_bone",
+    "gap_lost_at": 90.72
+   },
+   {
+    "angle": 96.97,
+    "a": "knee_arch",
+    "b": "knee_link_bar",
+    "gap_lost_at": 91.88
+   },
+   {
+    "angle": 97.0,
+    "a": "knee_arch",
+    "b": "knee_disc_out",
+    "gap_lost_at": 90.62
+   },
+   {
+    "angle": 97.03,
+    "a": "knee_arch",
+    "b": "knee_disc_in",
+    "gap_lost_at": 90.91
+   },
+   {
+    "angle": 97.22,
+    "a": "knee_arch",
+    "b": "knee_barrel_gap",
+    "gap_lost_at": 91.97
+   },
+   {
+    "angle": 97.53,
+    "a": "knee_drum_out",
+    "b": "thigh_bone",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 97.57,
+    "a": "ankle_servo_upper",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 96.97
+   },
+   {
+    "angle": 97.84,
+    "a": "knee_arch",
+    "b": "knee_hub_out",
+    "gap_lost_at": 91.66
+   },
+   {
+    "angle": 97.91,
+    "a": "carrier_out",
+    "b": "cup_liner_out",
+    "gap_lost_at": 91.19
+   },
+   {
+    "angle": 97.91,
+    "a": "knee_drum_out",
+    "b": "knee_post_frame",
+    "gap_lost_at": 91.66
+   },
+   {
+    "angle": 98.5,
+    "a": "knee_arch",
+    "b": "knee_drum_out",
+    "gap_lost_at": 91.91
+   },
+   {
+    "angle": 98.78,
+    "a": "cup_liner_inn",
+    "b": "knee_barrel_gap",
+    "gap_lost_at": 91.56
+   },
+   {
+    "angle": 99.42,
+    "a": "ankle_servo_upper",
+    "b": "knee_arch",
+    "gap_lost_at": 98.66
+   },
+   {
+    "angle": 99.94,
+    "a": "knee_barrel",
+    "b": "knee_post_insert",
+    "gap_lost_at": 92.47
+   }
+  ],
+  "blockers_past_straight": [
+   {
+    "angle": -6.28,
+    "a": "knee_skirt",
+    "b": "shin_front_wall",
+    "gap_lost_at": -5.09
+   },
+   {
+    "angle": -7.03,
+    "a": "knee_skirt",
+    "b": "shin_shell",
+    "gap_lost_at": -5.06
+   },
+   {
+    "angle": -7.41,
+    "a": "front_plate",
+    "b": "knee_cap",
+    "gap_lost_at": -5.56
+   },
+   {
+    "angle": -7.5,
+    "a": "knee_skirt",
+    "b": "thigh_bone",
+    "gap_lost_at": -5.44
+   },
+   {
+    "angle": -7.53,
+    "a": "front_plate",
+    "b": "knee_skirt",
+    "gap_lost_at": -5.16
+   },
+   {
+    "angle": -7.62,
+    "a": "knee_block",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.19
+   },
+   {
+    "angle": -8.28,
+    "a": "front_plate",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.12
+   },
+   {
+    "angle": -8.47,
+    "a": "knee_skirt",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.78
+   },
+   {
+    "angle": -8.66,
+    "a": "knee_skirt",
+    "b": "screw_clamp_1",
+    "gap_lost_at": -5.12
+   },
+   {
+    "angle": -9.12,
+    "a": "cup_liner_inn",
+    "b": "knee_hub_in",
+    "gap_lost_at": -5.34
+   },
+   {
+    "angle": -9.28,
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap_lost_at": -5.75
+   },
+   {
+    "angle": -9.31,
+    "a": "front_plate",
+    "b": "thigh_bone",
+    "gap_lost_at": -5.78
+   },
+   {
+    "angle": -9.34,
+    "a": "knee_skirt",
+    "b": "slide_rod_1",
+    "gap_lost_at": -6.06
+   },
+   {
+    "angle": -9.34,
+    "a": "knee_skirt",
+    "b": "slide_rod_2",
+    "gap_lost_at": -6.06
+   },
+   {
+    "angle": -10.03,
+    "a": "cup_liner_inn",
+    "b": "knee_skirt",
+    "gap_lost_at": -5.31
+   }
+  ],
+  "score_change_points": {
+   "full_R": [
+    -0.0,
+    -0.032
+   ],
+   "full_L": [
+    0.047,
+    0.006
+   ],
+   "side2": [
+    -0.014,
+    0.002
+   ],
+   "side2_far": [
+    0.0,
+    0.004
+   ],
+   "back_L": [
+    -0.023,
+    -0.077
+   ],
+   "back_R": [
+    -0.014,
+    -0.047
+   ],
+   "mean": [
+    0.0,
+    -0.03
+   ]
+  },
+  "plate_travel_down": {
+   "-5": -0.49,
+   "0": -0.0,
+   "5": 0.52,
+   "10": 1.08,
+   "15": 1.65,
+   "20": 2.25,
+   "25": 2.88,
+   "30": 3.51,
+   "35": 4.17,
+   "40": 4.84,
+   "45": 5.52,
+   "50": 6.2,
+   "55": 6.9,
+   "60": 7.6,
+   "65": 8.31,
+   "70": 9.02,
+   "75": 9.74,
+   "80": 10.46,
+   "85": 11.18,
+   "90": 11.9,
+   "95": 12.63,
+   "100": 13.35
+  }
+ },
+ "deep": {
+  "folder": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-knee-1/deep",
+  "usable_bend_with_gaps": 90,
+  "first_contact_bend": 91.1,
+  "first_contact_past_straight": -6.28,
+  "blockers_bend": [
+   {
+    "angle": 91.1,
+    "a": "shin_shell",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 90.55
+   },
+   {
+    "angle": 91.11,
+    "a": "shin_shell",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 90.57
+   },
+   {
+    "angle": 91.66,
+    "a": "knee_arch",
+    "b": "knee_post_frame",
+    "gap_lost_at": 91.07
+   },
+   {
+    "angle": 91.69,
+    "a": "knee_arch",
+    "b": "knee_post_insert",
+    "gap_lost_at": 91.01
+   },
+   {
+    "angle": 91.69,
+    "a": "knee_arch",
+    "b": "shin_shell",
+    "gap_lost_at": 91.05
+   },
+   {
+    "angle": 92.03,
+    "a": "knee_post_frame",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 91.33
+   },
+   {
+    "angle": 92.41,
+    "a": "knee_post_insert",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 91.65
+   },
+   {
+    "angle": 92.51,
+    "a": "cup_liner_out",
+    "b": "knee_arch",
+    "gap_lost_at": 91.21
+   },
+   {
+    "angle": 92.55,
+    "a": "cup_liner_out",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 90.97
+   },
+   {
+    "angle": 92.74,
+    "a": "cup_liner_inn",
+    "b": "knee_arch",
+    "gap_lost_at": 91.37
+   },
+   {
+    "angle": 92.81,
+    "a": "knee_arch_rear",
+    "b": "thigh_bone",
+    "gap_lost_at": 90.69
+   },
+   {
+    "angle": 93.16,
+    "a": "knee_arch",
+    "b": "knee_arch_rear",
+    "gap_lost_at": 91.16
+   },
+   {
+    "angle": 93.62,
+    "a": "knee_arch_rear",
+    "b": "shin_shell",
+    "gap_lost_at": 91.84
+   },
+   {
+    "angle": 93.69,
+    "a": "front_plate",
+    "b": "thigh_bone",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 93.85,
+    "a": "knee_post_frame",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 93.1
+   },
+   {
+    "angle": 94.34,
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap_lost_at": 91.69
+   },
+   {
+    "angle": 94.88,
+    "a": "cup_liner_inn",
+    "b": "knee_barrel",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 96.06,
+    "a": "knee_arch",
+    "b": "knee_barrel",
+    "gap_lost_at": 91.97
+   },
+   {
+    "angle": 96.12,
+    "a": "knee_drum_out",
+    "b": "shin_bone",
+    "gap_lost_at": 91.31
+   },
+   {
+    "angle": 96.22,
+    "a": "knee_disc_out",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 90.72
+   },
+   {
+    "angle": 96.58,
+    "a": "ankle_servo_upper",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 95.9
+   },
+   {
+    "angle": 96.69,
+    "a": "knee_disc_in",
+    "b": "thigh_shell_inner",
+    "gap_lost_at": 90.72
+   },
+   {
+    "angle": 96.88,
+    "a": "front_plate",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": 92.91
+   },
+   {
+    "angle": 96.94,
+    "a": "knee_barrel_gap",
+    "b": "thigh_bone",
+    "gap_lost_at": 90.72
+   },
+   {
+    "angle": 96.97,
+    "a": "knee_arch",
+    "b": "knee_link_bar",
+    "gap_lost_at": 91.88
+   },
+   {
+    "angle": 97.0,
+    "a": "knee_arch",
+    "b": "knee_disc_out",
+    "gap_lost_at": 90.62
+   },
+   {
+    "angle": 97.03,
+    "a": "knee_arch",
+    "b": "knee_disc_in",
+    "gap_lost_at": 90.91
+   },
+   {
+    "angle": 97.22,
+    "a": "knee_arch",
+    "b": "knee_barrel_gap",
+    "gap_lost_at": 91.97
+   },
+   {
+    "angle": 97.53,
+    "a": "knee_drum_out",
+    "b": "thigh_bone",
+    "gap_lost_at": 91.38
+   },
+   {
+    "angle": 97.84,
+    "a": "knee_arch",
+    "b": "knee_hub_out",
+    "gap_lost_at": 91.66
+   },
+   {
+    "angle": 97.91,
+    "a": "carrier_out",
+    "b": "cup_liner_out",
+    "gap_lost_at": 91.19
+   },
+   {
+    "angle": 97.91,
+    "a": "knee_drum_out",
+    "b": "knee_post_frame",
+    "gap_lost_at": 91.66
+   },
+   {
+    "angle": 98.42,
+    "a": "ankle_servo_upper",
+    "b": "thigh_shell_outer",
+    "gap_lost_at": 97.86
+   },
+   {
+    "angle": 98.5,
+    "a": "knee_arch",
+    "b": "knee_drum_out",
+    "gap_lost_at": 91.91
+   },
+   {
+    "angle": 98.78,
+    "a": "cup_liner_inn",
+    "b": "knee_barrel_gap",
+    "gap_lost_at": 91.56
+   },
+   {
+    "angle": 99.42,
+    "a": "ankle_servo_upper",
+    "b": "knee_arch",
+    "gap_lost_at": 98.66
+   },
+   {
+    "angle": 99.94,
+    "a": "knee_barrel",
+    "b": "knee_post_insert",
+    "gap_lost_at": 92.47
+   }
+  ],
+  "blockers_past_straight": [
+   {
+    "angle": -6.28,
+    "a": "knee_skirt",
+    "b": "shin_front_wall",
+    "gap_lost_at": -5.09
+   },
+   {
+    "angle": -7.03,
+    "a": "knee_skirt",
+    "b": "shin_shell",
+    "gap_lost_at": -5.06
+   },
+   {
+    "angle": -7.41,
+    "a": "front_plate",
+    "b": "knee_cap",
+    "gap_lost_at": -5.56
+   },
+   {
+    "angle": -7.5,
+    "a": "knee_skirt",
+    "b": "thigh_bone",
+    "gap_lost_at": -5.44
+   },
+   {
+    "angle": -7.53,
+    "a": "front_plate",
+    "b": "knee_skirt",
+    "gap_lost_at": -5.16
+   },
+   {
+    "angle": -7.62,
+    "a": "knee_block",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.19
+   },
+   {
+    "angle": -8.28,
+    "a": "front_plate",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.12
+   },
+   {
+    "angle": -8.47,
+    "a": "knee_skirt",
+    "b": "thigh_carbon_front",
+    "gap_lost_at": -5.78
+   },
+   {
+    "angle": -8.66,
+    "a": "knee_skirt",
+    "b": "screw_clamp_1",
+    "gap_lost_at": -5.12
+   },
+   {
+    "angle": -9.12,
+    "a": "cup_liner_inn",
+    "b": "knee_hub_in",
+    "gap_lost_at": -5.34
+   },
+   {
+    "angle": -9.28,
+    "a": "cup_liner_out",
+    "b": "knee_hub_out",
+    "gap_lost_at": -5.75
+   },
+   {
+    "angle": -9.31,
+    "a": "front_plate",
+    "b": "thigh_bone",
+    "gap_lost_at": -5.78
+   },
+   {
+    "angle": -9.34,
+    "a": "knee_skirt",
+    "b": "slide_rod_1",
+    "gap_lost_at": -6.06
+   },
+   {
+    "angle": -9.34,
+    "a": "knee_skirt",
+    "b": "slide_rod_2",
+    "gap_lost_at": -6.06
+   },
+   {
+    "angle": -10.03,
+    "a": "cup_liner_inn",
+    "b": "knee_skirt",
+    "gap_lost_at": -5.31
+   }
+  ],
+  "score_change_points": {
+   "full_R": [
+    -0.005,
+    -0.05
+   ],
+   "full_L": [
+    0.047,
+    0.009
+   ],
+   "side2": [
+    -0.043,
+    -0.02
+   ],
+   "side2_far": [
+    0.0,
+    0.004
+   ],
+   "back_L": [
+    -0.024,
+    -0.421
+   ],
+   "back_R": [
+    -0.015,
+    -0.39
+   ],
+   "mean": [
+    -0.01,
+    -0.18
+   ]
+  },
+  "plate_travel_down": {
+   "-5": -0.49,
+   "0": -0.0,
+   "5": 0.52,
+   "10": 1.08,
+   "15": 1.65,
+   "20": 2.25,
+   "25": 2.88,
+   "30": 3.51,
+   "35": 4.17,
+   "40": 4.84,
+   "45": 5.52,
+   "50": 6.2,
+   "55": 6.9,
+   "60": 7.6,
+   "65": 8.31,
+   "70": 9.02,
+   "75": 9.74,
+   "80": 10.46,
+   "85": 11.18,
+   "90": 11.9,
+   "95": 12.63,
+   "100": 13.35
+  }
+ },
+ "choice": "strict keeps the straight pose within 0.1 points in every view; deep trims 0.4 points of white rear edge in the back views to gain 8 deg",
+ "parts": {
+  "count_before": 112,
+  "count_after": 117,
+  "removed": [
+   "knee_cap_slot (becomes front_plate)"
+  ],
+  "added": [
+   {
+    "name": "front_plate",
+    "body": "front_slide",
+    "what": "old knee_cap_slot + hidden black apron x -10.5..2.5, z up to 34, 0.9 thick, 2 lugs for the rods, 1 eye for the wire",
+    "volume": 629.2
+   },
+   {
+    "name": "slide_rod_1/2",
+    "body": "front_slide",
+    "what": "steel rod 1.5 x 25.7, at x -3.4 and 0.4, y 12.2, z 8.3..34, pressed into both lugs of the plate"
+   },
+   {
+    "name": "slide_link",
+    "body": "slide_link",
+    "what": "steel wire 1.0 bent to a U, plane x 5.2, legs to x 2.7"
+   },
+   {
+    "name": "knee_arch_rear",
+    "body": "knee_block",
+    "what": "lower rear band of the arch, cut off at z 14 between -50 and +33 deg from the rear; one arm at x -14.3..-10.8 seated on knee_hub_in, knee_drum_in, carrier_in",
+    "volume": 444.8
+   },
+   {
+    "name": "shin_front_wall",
+    "body": "shin",
+    "what": "0.9 black skin 0.4 behind the way of the skirt, glued behind the mouth of the shin shell",
+    "volume": 559.2
+   }
+  ],
+  "changed": {
+   "thigh_shell_outer": [
+    10985.3,
+    10982.0
+   ],
+   "thigh_shell_inner": [
+    1821.0,
+    1818.2
+   ],
+   "thigh_carbon_front": [
+    3542.1,
+    3541.7
+   ],
+   "knee_arch": [
+    2820.8,
+    2590.5
+   ],
+   "thigh_bone": [
+    19799.3,
+    19393.9
+   ],
+   "knee_skirt": [
+    3112.7,
+    3294.9
+   ],
+   "knee_hub_out": [
+    412.8,
+    377.9
+   ],
+   "knee_hub_in": [
+    209.7,
+    209.6
+   ],
+   "knee_drum_out": [
+    94.3,
+    77.9
+   ],
+   "knee_drum_in": [
+    70.7,
+    70.6
+   ],
+   "knee_barrel": [
+    257.0,
+    196.1
+   ],
+   "knee_barrel_gap": [
+    213.6,
+    206.9
+   ],
+   "knee_block": [
+    4855.0,
+    4887.0
+   ],
+   "knee_post_frame": [
+    428.4,
+    341.3
+   ],
+   "knee_post_insert": [
+    132.2,
+    128.6
+   ],
+   "cup_liner_out": [
+    607.2,
+    603.3
+   ],
+   "cup_liner_inn": [
+    548.5,
+    548.4
+   ]
+  },
+  "frame_changes": {
+   "thigh_bone": "the two rear arms that only carried the arch removed (545 mm3); guide block x -5.05..2.05, y 10.55..13.85, z 11..18.5 with two 1.7 bores added at the old socket nose",
+   "knee_block": "eye for the wire, 32 mm3"
+  },
+  "paint": "gunmetal field on knee_barrel_gap and knee_block where the shortened post ends; black rear field on carrier_out"
+ },
+ "mechanism": {
+  "type": "slider-crank, passive, both directions, no spring",
+  "pin_on_block": [
+   3.5,
+   6.256,
+   13.264
+  ],
+  "pin_on_plate": [
+   3.5,
+   11.0,
+   26.4
+  ],
+  "wire_length": 13.966,
+  "crank": 16.0,
+  "crank_start_deg": 27.0,
+  "direction": [
+   0,
+   0,
+   1
+  ],
+  "guide": {
+   "rods": 2,
+   "rod_d": 1.5,
+   "bore_d": 1.7,
+   "length_in_bore": 7.5,
+   "constant_over_travel": true
+  },
+  "law": "a = knee/2; pin z = 6 + 16 sin(27 deg - a), y = -8 + 16 cos(27 deg - a); plate travel = change of (pin z + sqrt(L^2 - (11 - pin y)^2))",
+  "covers": {
+   "knee block (half the knee angle)": [
+    "knee_cap",
+    "knee_skirt",
+    "knee_arch_rear",
+    "discs, hubs, drums, barrel"
+   ],
+   "shin (full angle)": [
+    "shin_shell",
+    "cup liners",
+    "post",
+    "shin_front_wall"
+   ],
+   "thigh (fixed)": [
+    "knee_arch",
+    "thigh shells and panels"
+   ]
+  }
+ },
+ "loads": {
+  "mass_added_g": {
+   "total": 1.6,
+   "thigh_fixed": -1.1,
+   "front_slide": 1.43,
+   "wire": 0.12,
+   "knee_block": 0.62,
+   "shin": 0.53
+  },
+  "knee_moment_added_gmm": 21.6,
+  "slide_drag_allowed_g": "about 74 (own estimate: keeps the knee servo factor at 1.2 at 6 V, from 1.18 kg cm and factor 1.28, crank 16, servo 6:10); real friction not measured"
+ },
+ "checks": {
+  "overlap": "0 in 42679 (strict, -5..82) and 47064 (deep, -5..90) pose-pairs, exact solids, 1 deg steps",
+  "smallest_gaps": {
+   "front_plate x thigh_carbon_front": 0.266,
+   "knee_skirt x shin_shell": "0.259 at 12 deg, same as in the start state",
+   "rods in bores": 0.1,
+   "wire in eyes": 0.047
+  }
+ },
+ "weaknesses": [
+  "100 deg is not reached: beyond 82-90 deg the calf shell enters the white thigh shells. A trial cut to 100 (older build) cost 2.9 points of colour in the back views",
+  "rear of the knee in the straight pose is a dark recess instead of the smooth arch surface; the scorer sees colour, not depth. The arm of the rear apron shows as a small black nub at the inner disc",
+  "front, from about 40 deg: opening of some mm between plate and kneecap and at its sides, dark inside, not a finished surface",
+  "swept cuts leave stepped edges on the arch, post, barrel and wall; they need clean redrawing. Local thin spots under 0.6 (0.6 % of arch, 1.7 % of plate, 1.2 % of shin wall)",
+  "rear apron hangs on one arm at the inner side; knee_arch lost its two mounting studs and is only glued to the shells; seats of the shin wall not designed",
+  "crank-slider of a kit patent (JP4641326B2, listed in R&D 01 as valid to 2029) is a related principle: legal check open",
+  "assembly order, cables, friction, tolerances, strength, right leg, hip and cover range of the ankle not tested"
+ ]
+}

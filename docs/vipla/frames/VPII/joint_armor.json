@@ -83,5 +83,45 @@
    ]
   ],
   "near_mm": 25.4
+ },
+ "waist_yaw": {
+  "kind": "axial",
+  "collar_R_mm": 28.6,
+  "collar_u_mm": [
+   -8.0,
+   2.0
+  ]
+ },
+ "neck_yaw": {
+  "kind": "axial",
+  "collar_R_mm": 11.8,
+  "collar_u_mm": [
+   -8.0,
+   2.0
+  ]
+ },
+ "ua_yaw": {
+  "kind": "axial",
+  "collar_R_mm": 9.5,
+  "collar_u_mm": [
+   -8.0,
+   2.0
+  ]
+ },
+ "wrist": {
+  "kind": "axial",
+  "collar_R_mm": 7.6,
+  "collar_u_mm": [
+   -8.0,
+   2.0
+  ]
+ },
+ "sh_pitch": {
+  "kind": "axial",
+  "collar_R_mm": 20.7,
+  "collar_u_mm": [
+   -8.0,
+   2.0
+  ]
  }
 }

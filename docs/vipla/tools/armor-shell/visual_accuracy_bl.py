@@ -30,6 +30,7 @@ def main():
     ap.add_argument("--tol", type=float, default=2.0); ap.add_argument("--res", type=float, default=1.0)
     ap.add_argument("--views", type=int, default=8); ap.add_argument("--elev", type=float, default=15.0)
     ap.add_argument("--map", default="")
+    ap.add_argument("--bad", default="", help="ghi điểm chạm concept của các tia sai (x, y, z, 1 = lồi ra / 0 = thiếu) ra file .npy")
     a = ap.parse_args(argv)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     real = open(a.real[1:]).read().split() if a.real.startswith("@") else a.real.split(",")
@@ -37,6 +38,7 @@ def main():
     vs = np.array([v.co[:] for v in tbm.verts]); lo, hi = vs.min(0), vs.max(0)
     ctr = (lo + hi) / 2; R = np.linalg.norm(hi - lo) * 0.6
     per, tot, ok_all = [], 0, 0
+    bad = []
     for k in range(a.views):
         yaw = 2 * math.pi * k / a.views; el = math.radians(a.elev)
         d = -np.array([math.sin(yaw) * math.cos(el), -math.cos(yaw) * math.cos(el), math.sin(el)])
@@ -56,6 +58,7 @@ def main():
                 good = pr is not None and abs(dr - dt) <= a.tol
                 ok += good
                 if not good:
+                    bad.append((*pt[:], 1.0 if (pr is not None and dr < dt - a.tol) else 0.0))
                     if pr is not None and dr < dt - a.tol:
                         early += 1                                  # thứ gì đó lồi ra trước mặt concept (khung lộ ra, giáp dày)
                     else:
@@ -69,6 +72,8 @@ def main():
             np.save(f"{a.map}_{int(math.degrees(yaw)):03d}.npy", img)
     res = dict(tol_mm=a.tol, res_mm=a.res, elev_deg=a.elev, views=per, accuracy_pct=round(ok_all / tot * 100, 1))
     json.dump(res, open(a.out, "w"), indent=1)
+    if a.bad:
+        np.save(a.bad, np.array(bad, np.float32).reshape(-1, 4))
     print("ACCURACY", res["accuracy_pct"])
 
 

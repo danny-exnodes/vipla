@@ -1,0 +1,541 @@
+{
+ "frame": "world mm, left leg, mean concept stance; z up, y front, x to the robot's right; right leg = mirror image",
+ "zero": "all angles are 0 in the saved straight pose",
+ "sign": "right-hand rule about 'axis' in world coordinates",
+ "joints": {
+  "hip_pitch": {
+   "parent": "pelvis",
+   "child": "thigh",
+   "point": [
+    -57.5411,
+    6.6683,
+    245.7998
+   ],
+   "axis": [
+    -0.9753,
+    -0.1356,
+    0.1744
+   ],
+   "status": "ASSUMED: servo STS3032 in the pelvis, not designed. Point = outer face of the hip disc; horn face 9.7 further in",
+   "servo_case_direction": "case hangs along -Y of the hip frame as in ghosts() of frame_upper.py; the notch in thigh_inner_black fits the straight pose only",
+   "positive_turn_moves": "ankle to the rear -y"
+  },
+  "knee_upper": {
+   "parent": "thigh",
+   "child": "knee_block",
+   "point": [
+    -46.7626,
+    3.8905,
+    150.4796
+   ],
+   "axis": [
+    -0.9526,
+    -0.2306,
+    0.1982
+   ],
+   "positive_turn_moves": "ankle to the rear -y"
+  },
+  "knee_lower": {
+   "parent": "knee_block",
+   "child": "shin",
+   "point": [
+    -49.1321,
+    3.5703,
+    138.7202
+   ],
+   "axis": [
+    -0.9526,
+    -0.2306,
+    0.1982
+   ],
+   "coupling": "gear 12:12, module 1, on thigh and shin: angle(knee_lower) = angle(knee_upper), knee flexion = sum",
+   "positive_turn_moves": "ankle to the rear -y"
+  },
+  "ankle_pitch": {
+   "parent": "shin",
+   "child": "ankle_cross",
+   "point": [
+    -61.8446,
+    -6.7242,
+    33.0721
+   ],
+   "axis": [
+    -0.9564,
+    -0.292,
+    -0.0023
+   ],
+   "positive_turn_moves": "toe tip to down -z"
+  },
+  "ankle_roll": {
+   "parent": "ankle_cross",
+   "child": "foot",
+   "point": [
+    -62.5752,
+    -6.9472,
+    26.1203
+   ],
+   "axis": [
+    -0.292,
+    0.9564,
+    0.0
+   ],
+   "positive_turn_moves": "outer edge of the sole to the left -x"
+  },
+  "knee_servo_shaft": {
+   "parent": "thigh",
+   "child": "horn_knee",
+   "point": [
+    -29.4881,
+    10.841,
+    185.5872
+   ],
+   "axis": [
+    -0.9526,
+    -0.2306,
+    0.1982
+   ]
+  },
+  "ankle_servo_upper_shaft": {
+   "parent": "shin",
+   "child": "horn_ankle_upper",
+   "point": [
+    -52.161,
+    0.1713,
+    118.169
+   ],
+   "axis": [
+    -0.2296,
+    0.964,
+    0.1344
+   ]
+  },
+  "ankle_servo_lower_shaft": {
+   "parent": "shin",
+   "child": "horn_ankle_lower",
+   "point": [
+    -56.9987,
+    -3.1145,
+    94.3306
+   ],
+   "axis": [
+    -0.1879,
+    0.9214,
+    0.3402
+   ]
+  }
+ },
+ "rods": {
+  "knee_link": {
+   "body": "rod_knee",
+   "drives": "knee_upper",
+   "on_horn": [
+    -29.8835,
+    15.5982,
+    189.2221
+   ],
+   "on_block": [
+    -38.2042,
+    16.1199,
+    149.8424
+   ],
+   "length": 40.253,
+   "crank_radius": 6.0,
+   "lever_on_block": 10.0,
+   "note": "planar four-bar in the plane square to the knee axes; both pins parallel to them"
+  },
+  "ankle_rod_upper": {
+   "body": "rod_ankle_upper",
+   "ball_on_horn": [
+    -61.3096,
+    -1.9576,
+    117.8077
+   ],
+   "ball_on_foot": [
+    -70.1202,
+    1.9496,
+    32.6
+   ],
+   "length": 85.751,
+   "crank_radius": 9.4,
+   "ball": 3.0
+  },
+  "ankle_rod_lower": {
+   "body": "rod_ankle_lower",
+   "ball_on_horn": [
+    -48.2849,
+    -0.4743,
+    91.9943
+   ],
+   "ball_on_foot": [
+    -61.1701,
+    5.2108,
+    30.6
+   ],
+   "length": 62.989,
+   "crank_radius": 9.4,
+   "ball": 3.0
+  }
+ },
+ "bodies": {
+  "thigh": {
+   "what": "thigh",
+   "parts": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap_slot",
+    "knee_arch",
+    "thigh_bone",
+    "screw_ear_1",
+    "screw_ear_2",
+    "screw_ear_3",
+    "screw_ear_4",
+    "screw_hip_1",
+    "screw_hip_2",
+    "screw_hip_3",
+    "screw_hip_4"
+   ]
+  },
+  "knee_block": {
+   "what": "between the two knee axes, turns half the knee angle",
+   "parts": [
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_pin_upper",
+    "screw_carrier_upper_out",
+    "screw_carrier_upper_in",
+    "knee_pin_lower",
+    "screw_carrier_lower_out",
+    "screw_carrier_lower_in",
+    "link_dowel"
+   ]
+  },
+  "shin": {
+   "what": "shin",
+   "parts": [
+    "knee_post_frame",
+    "knee_post_insert",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_shell",
+    "calf_strip",
+    "ankle_core",
+    "screw_cup_out",
+    "screw_cup_in",
+    "shin_bone",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "screw_clamp_1",
+    "screw_clamp_2",
+    "screw_clamp_3",
+    "screw_clamp_4",
+    "screw_clamp_5",
+    "screw_clamp_6",
+    "screw_ear",
+    "set_screw_1",
+    "set_plug_1",
+    "set_screw_2",
+    "set_plug_2",
+    "set_screw_3",
+    "set_plug_3",
+    "set_screw_4",
+    "set_plug_4"
+   ]
+  },
+  "ankle_cross": {
+   "what": "turns about the pitch axis",
+   "parts": [
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "ankle_rear_plate",
+    "ankle_cross",
+    "ankle_hub_out",
+    "screw_hub_out",
+    "ankle_hub_in",
+    "screw_hub_in",
+    "ankle_pin_pitch"
+   ]
+  },
+  "foot": {
+   "what": "turns about the roll axis on the cross",
+   "parts": [
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "screw_sole_1",
+    "screw_sole_2",
+    "screw_sole_3"
+   ]
+  },
+  "servo_knee": {
+   "what": "fixed to the thigh",
+   "parts": [
+    "knee_servo"
+   ]
+  },
+  "horn_knee": {
+   "what": "turns about the knee servo shaft",
+   "parts": [
+    "knee_horn",
+    "link_sleeve",
+    "screw_link",
+    "screw_horn"
+   ]
+  },
+  "rod_knee": {
+   "what": "link between horn and block",
+   "parts": [
+    "knee_link"
+   ]
+  },
+  "servo_ankle_upper": {
+   "what": "fixed to the shin",
+   "parts": [
+    "ankle_servo_upper"
+   ]
+  },
+  "servo_ankle_lower": {
+   "what": "fixed to the shin",
+   "parts": [
+    "ankle_servo_lower"
+   ]
+  },
+  "horn_ankle_upper": {
+   "what": "turns about its shaft",
+   "parts": [
+    "ankle_horn_upper",
+    "screw_horn_upper"
+   ]
+  },
+  "horn_ankle_lower": {
+   "what": "turns about its shaft",
+   "parts": [
+    "ankle_horn_lower",
+    "screw_horn_lower"
+   ]
+  },
+  "rod_ankle_upper": {
+   "what": "ball to ball",
+   "parts": [
+    "ankle_rod_upper"
+   ]
+  },
+  "rod_ankle_lower": {
+   "what": "ball to ball",
+   "parts": [
+    "ankle_rod_lower"
+   ]
+  }
+ },
+ "knee_drive": {
+  "horn_deg_to_block_deg": {
+   "-150": -55.57,
+   "-140": -60.17,
+   "-130": -62.67,
+   "-120": -62.86,
+   "-110": -60.96,
+   "-100": -57.44,
+   "-90": -52.78,
+   "-80": -47.38,
+   "-70": -41.5,
+   "-60": -35.37,
+   "-50": -29.11,
+   "-40": -22.87,
+   "-30": -16.74,
+   "-20": -10.81,
+   "-10": -5.2,
+   "0": -0.0,
+   "10": 4.68,
+   "20": 8.74,
+   "30": 12.06,
+   "40": 14.56,
+   "50": 16.17,
+   "60": 16.86,
+   "70": 16.62,
+   "80": 15.48,
+   "90": 13.49,
+   "100": 10.68,
+   "110": 7.12,
+   "120": 2.85,
+   "130": -2.09,
+   "140": -7.67,
+   "150": -13.83
+  },
+  "note": "geometry of the four-bar only, knee flexion = 2 x block angle; angles counted in the y-z plane of the knee frame from front towards up; bending the knee (foot to the rear) = NEGATIVE angles, at most -63.1 for the block = 126.1 deg of knee flexion before the four-bar reaches its dead point. No collision was tested"
+ },
+ "knee_axis_distance": 12.0,
+ "frames": {
+  "knee": [
+   [
+    -0.95263,
+    -0.23131,
+    0.19745,
+    -49.79785
+   ],
+   [
+    -0.23065,
+    0.97267,
+    0.02668,
+    11.51181
+   ],
+   [
+    0.19823,
+    0.02012,
+    0.97995,
+    144.76089
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "ankle": [
+   [
+    -0.95643,
+    -0.29196,
+    -0.00222,
+    -61.84457
+   ],
+   [
+    -0.29196,
+    0.95643,
+    -0.00068,
+    -6.72421
+   ],
+   [
+    -0.00232,
+    0.0,
+    1.0,
+    33.07207
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "foot": [
+   [
+    -0.96219,
+    -0.27239,
+    0.0,
+    -61.84457
+   ],
+   [
+    -0.27239,
+    0.96219,
+    0.0,
+    -6.72421
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "leg": [
+   [
+    -0.95817,
+    -0.24748,
+    0.14377,
+    -49.92724
+   ],
+   [
+    -0.24813,
+    0.96863,
+    0.01372,
+    11.47948
+   ],
+   [
+    0.14265,
+    0.02253,
+    0.98952,
+    144.78013
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hip": [
+   [
+    -0.97529,
+    -0.13668,
+    0.17358,
+    -57.54108
+   ],
+   [
+    -0.13564,
+    0.9906,
+    0.01786,
+    6.66834
+   ],
+   [
+    0.17439,
+    0.00613,
+    0.98466,
+    245.79985
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "local X outer, Y front, Z up; determinant -1"
+ },
+ "flexible": [
+  "servo cables (centre lines in CABLE of frame_upper.py and frame_lower.py)"
+ ],
+ "open": [
+  "hip servo, hip roll and hip yaw are not defined",
+  "the shells were fitted for the straight pose only and will collide in motion",
+  "print tolerances and gear play are not modelled"
+ ]
+}

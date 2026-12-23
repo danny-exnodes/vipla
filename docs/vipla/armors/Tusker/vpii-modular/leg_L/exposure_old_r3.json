@@ -1,0 +1,20 @@
+{
+ "đứng": {
+  "exposed_pct": 8.03,
+  "by_link": {
+   "thigh_L": 6.88,
+   "shin_L": 0.75,
+   "ankle_L": 0.32,
+   "foot_L": 0.07
+  }
+ },
+ "knee_L=90": {
+  "exposed_pct": 10.94,
+  "by_link": {
+   "thigh_L": 7.77,
+   "shin_L": 0.2,
+   "ankle_L": 0.28,
+   "foot_L": 2.7
+  }
+ }
+}

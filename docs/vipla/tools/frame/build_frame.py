@@ -30,6 +30,7 @@ import manifold3d as m3
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import modules as M  # noqa: E402
+import kin_common as KCOM  # noqa: E402
 
 BEAM_R = 5.0
 BEAM_R_TORSO = 6.0
@@ -48,6 +49,10 @@ CORE_CLEAR = 0.3
 INSIDE = None           # concept co vào CLIP (manifold), đặt trong main
 DEPTH = None            # hàm độ sâu trong concept (mm), đặt trong main
 EXIT_ROTATE = False     # xoay thanh ra của hộp servo để không lộ ngoài concept (thử nghiệm: làm hỏng vai, tắt)
+PARENT_BACK = {"sh_roll", "ankle_roll"}   # khâu cha bắt vào lưng hộp servo, không có thanh ra phía đối diện giá chữ U: thanh đó chĩa lên
+                            # khỏi đỉnh vai 19 mm ở mọi hướng giá (gờ vai, 2026-12-21)
+OUT_W = 30.0            # phạt phần giá chữ U lộ ra ngoài concept (mm³), so với chạm (mm³·tư thế). 3 → 30 ngày 2026-12-21:
+                        # mục tiêu che phủ toàn bộ khung (giá chữ U vai chĩa lên khỏi vai, càng cổ chân chĩa ra ngoài)
 CLIP = 1.8              # thanh/cột của khung nằm trong concept co vào 1,8 mm (giáp 1,4 + khe 0,3 + 0,1)
 
 
@@ -231,7 +236,7 @@ def joint_parts(j, target, u_off=None):
             out["notes"].append("càng phía ổ đỡ in rời, bắt vào thanh bằng 2 chốt Ø2 (?)")
         # thanh khâu cha: đi ngang trục ra ngoài vòng quay rồi mới tới đích
         pc = np.array([(x0 + x1) / 2, 0.0, -C / 2])
-        if axial_c:
+        if axial_c or j["name"].rstrip("_RL") in PARENT_BACK:
             out["attach"][P].append(tpt(Mx, [pc[0], 0, -C - W]))
         else:
             up = -u                                   # thanh khâu cha ra phía đối diện thanh bắc của giá chữ U
@@ -338,10 +343,21 @@ def world(J, ang):
     T = {"base": np.eye(4), "pelvis": np.eye(4)}
     for g in order[2:]:
         j = by_child[g]
-        R = rmat(j["axis"], ang.get(j["name"], ang.get(j["follow"], 0.0) * j.get("ratio", 0.0) if j.get("follow") else 0.0)); c = np.asarray(j["pivot"], float)
-        Mx = np.eye(4); Mx[:3, :3] = R; Mx[:3, 3] = c - R @ c
-        T[g] = T[parent[g]] @ Mx
+        T[g] = T[parent[g]] @ KCOM.joint_matrix(j, ang)            # quay, theo (follow) hoặc trượt (slide)
     return T
+
+
+def patch_kin_check(kc):
+    """Bản kin_check của VPII: biến đổi khớp lấy từ tools/frame/kin_common.py (hiểu khớp theo và khớp trượt)."""
+    old = ('R = rmat(j["axis"], ang.get(j["name"], 0.0)); c = np.asarray(j["pivot"], float)\n'
+           '            M = np.eye(4); M[:3, :3] = R; M[:3, 3] = c - R @ c\n')
+    assert old in kc, "kin_check của VPI đã đổi: sửa patch_kin_check"
+    kc = kc.replace(old, "M = joint_matrix(j, ang)\n")
+    tools = str(pathlib.Path(__file__).resolve().parent).replace("\\", "/")   # bản sao kin_check ở thư mục khác vẫn tìm được
+    hdr = ("import sys as _sys\n_sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools', 'frame'))\n"
+           f"_sys.path.append({tools!r})\n"
+           "from kin_common import joint_matrix  # noqa: E402\n")
+    return kc.replace("\nclass Rig:", "\n" + hdr + "\n\nclass Rig:", 1)
 
 
 def reconnect(fixed, rods, rb, min_vol=1500.0):
@@ -480,7 +496,11 @@ def carve(links, prot, carv, J, poses, tol=0.3, clear=0.6, rounds=3, log=None, d
                     carv[l] = cand
                 carv[l[:-2] + "_L"] = carv[l].mirror(MXv)
             elif not l.endswith("_L"):
+                # khâu giữa: phần thanh giữ đối xứng, nhưng cột bắt giáp giữ nguyên dù không có cột gương (trước đây bị xoá
+                # hết: hông/bụng/đầu mất gần hết lỗ, 2026-12-21)
                 cand = carv[l] ^ carv[l].mirror(MXv)
+                if l in carv_keep:
+                    cand = cand + (carv[l] ^ carv_keep[l])
                 if nbody(prot[l] + cand - lm) <= nbody(prot[l] + carv[l] - lm):
                     carv[l] = cand
         if log:
@@ -531,7 +551,7 @@ def choose_bracket_dirs(J, target, poses, offs=(0, 30, -30, 60, -60, 90, -90, 12
                     for q in pairs:
                         for ps in rs[q["name"]]["parts"].values():
                             for m_ in ps:
-                                score += 3.0 * (m_ - INSIDE).volume()
+                                score += OUT_W * (m_ - INSIDE).volume()
                 if best is None or score < best[0] - 1.0:
                     best = (score, o, rs)
                 if score < 1.0:
@@ -749,6 +769,7 @@ def main():
     # lỗ bắt giáp
     H = []
     EXT = {}
+    KEEP_POSTS = {}
     seg_hp = {p.stem: trimesh.load(p) for p in (vp / "segments_ja").glob("*.stl")} if (vp / "segments_ja").exists() else {}
     refl = np.diag([-1.0, 1, 1, 1])
     for l in links:                                # bên phải + giữa thân; bên trái là gương (giáp trái/phải đối xứng)
@@ -763,6 +784,11 @@ def main():
             base = base - pk
         hs, posts, exts = hardpoints(l, base, seg_hp.get(l, seg_tm[l]), env[l], others)
         H += hs
+        print(f"   lỗ đề xuất {l}: {len(hs)}", flush=True)
+        if not l.endswith("_R"):                   # khâu giữa thân: cột bắt giáp không phải đối xứng (xem carve)
+            kp = [q for q in posts if q is not None] + list(exts)
+            if kp:
+                KEEP_POSTS[l] = m3.Manifold.batch_boolean(kp, m3.OpType.Add)
         pp = [q for q in posts if q is not None]
         if pp:
             env[l] = env[l] + m3.Manifold.batch_boolean(pp, m3.OpType.Add)
@@ -790,7 +816,7 @@ def main():
     carv_all = {l: env[l] - prot[l] for l in links}
     for cn, cm in capm.items():                  # mảnh nửa góc: vật cản cố định khi khoét (không khoét chúng)
         prot[cn] = cm; carv_all[cn] = m3.Manifold()
-    carv_all, hard = carve(links + list(capm), prot, carv_all, J + FJ, dense_poses(poses), log=print, loose_m=loose_m, rounds=1 if a.skip_carve else 3, dry=a.skip_carve)
+    carv_all, hard = carve(links + list(capm), prot, carv_all, J + FJ, dense_poses(poses), log=print, loose_m=loose_m, rounds=1 if a.skip_carve else 3, dry=a.skip_carve, carv_keep=KEEP_POSTS)
     # vùng trụ đỡ của giáp (phần kéo dài trên đầu cột) bị khoét theo tư thế → lỗ đó sẽ bị quét: bỏ lỗ
     lost = []
     for h in list(H):
@@ -804,7 +830,8 @@ def main():
         es = [EXT[h] for h in EXT if h.split(".")[0] == l]
         if es:
             carv_all[l] = carv_all[l] - m3.Manifold.batch_boolean(es, m3.OpType.Add)
-    print(f"lỗ bỏ vì vùng trụ đỡ bị quét: {len(lost)}; còn {len(H)}", flush=True)
+    import collections as _co
+    print(f"lỗ bỏ vì vùng trụ đỡ bị quét: {len(lost)}; còn {len(H)}; theo khâu {dict(_co.Counter(x.split('.')[0] for x in lost))}", flush=True)
     for l in links:                                # giữ đối xứng: bên phải chỉ giữ phần còn lại ở cả hai bên
         if l.endswith("_R") and l[:-2] + "_L" in carv_all:
             lm = loose_m.get(l, m3.Manifold())
@@ -819,17 +846,30 @@ def main():
     for l in links:
         lm = loose_m.get(l, m3.Manifold())
         cand = carv_all[l] ^ inside
-        if nbody(prot[l] + cand - lm) <= nbody(prot[l] + carv_all[l] - lm):
+        n0 = nbody(prot[l] + carv_all[l] - lm)
+        if nbody(prot[l] + cand - lm) <= n0:
             if (carv_all[l] - cand).volume() > 1.0:
                 clipped.append(l)
             carv_all[l] = cand
+        else:
+            # cắt cả khâu làm đứt khâu (thường do một thanh chạy sát mặt ở chỗ hẹp): cắt từng mẩu lộ ra một,
+            # mẩu nào cắt mà không làm đứt khâu thì cắt (2026-12-21: thanh cụt lộ trên vai, cạnh cổ chân, dưới đế)
+            cur = carv_all[l]
+            for c in sorted((carv_all[l] - inside).decompose(), key=lambda q: -q.volume()):
+                if c.volume() < 1.0:
+                    continue
+                if nbody(prot[l] + (cur - c) - lm) <= n0:
+                    cur = cur - c
+            if (carv_all[l] - cur).volume() > 1.0:
+                clipped.append(l + " (từng mẩu)")
+            carv_all[l] = cur
     print("cắt phần thanh lộ ra ngoài:", clipped, flush=True)
     for l in links:                                # bên trái = gương bên phải, rồi khoét lại một vòng (thanh nối mới)
         if l.endswith("_L") and l[:-2] + "_R" in carv_all:
             carv_all[l] = carv_all[l[:-2] + "_R"].mirror((1.0, 0.0, 0.0))
     if not a.skip_carve:
         carv_all, hard2 = carve(links + list(capm), prot, carv_all, J + FJ, dense_poses(poses), log=print,
-                                loose_m=loose_m, rounds=2)
+                                loose_m=loose_m, rounds=2, carv_keep=KEEP_POSTS)
         hard.update(hard2)
     for l in links:
         if l.endswith("_L") and l[:-2] + "_R" in carv_all:
@@ -862,7 +902,9 @@ def main():
                 rep.setdefault("dropped", {})[l] = [round(q.volume(), 1) for q in tiny]
             prts[l] = prt
     # lỗ nằm trên cột đã bị bỏ thì bỏ luôn
+    H0 = H
     H = [h for h in H if (m3.Manifold.sphere(2.5, 12).translate(tuple(h["pos"])) ^ prts[h["link"]]).volume() > 1.0]
+    print("lỗ bỏ vì cột đã bị bỏ:", dict(_co.Counter(h["link"] for h in H0 if h not in H)), flush=True)
     for d in ("envelopes", "links", "parts"):
         pd = vp / d
         if pd.exists():
@@ -890,7 +932,7 @@ def main():
     JJ["joints"] = J + FJ
     (vp / "joints.json").write_text(json.dumps(JJ, indent=1, ensure_ascii=False), encoding="utf-8")
     kc = (vpi / "kin_check.py").read_text(encoding="utf-8")     # bản VPII: hiểu khớp "theo" (follow, mảnh nửa góc)
-    kc = kc.replace('ang.get(j["name"], 0.0)', 'ang.get(j["name"], ang.get(j["follow"], 0.0) * j.get("ratio", 0.0) if j.get("follow") else 0.0)')
+    kc = patch_kin_check(kc)
     (vp / "kin_check.py").write_text(kc, encoding="utf-8")
     shutil.copy(vpi / "poses.json", vp / "poses_vpi.json")     # bộ tư thế gốc của VPI (khoét khung theo bộ này)
     if not (vp / "poses.json").exists():                       # poses.json của VPII = bản thu tầm (frame_check --clamp-out)

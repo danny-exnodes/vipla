@@ -1,0 +1,508 @@
+{
+ "as_built": {
+  "zone": "shin",
+  "stance": "view",
+  "triangles": 961524,
+  "mean": {
+   "sil": 0.9725,
+   "colour": 0.9511,
+   "dark": 0.9523,
+   "outline": [
+    1.419,
+    10.0
+   ],
+   "border": [
+    0.656,
+    2.894
+   ],
+   "seam": [
+    0.992,
+    2.262
+   ],
+   "class_iou": {
+    "white": 0.948,
+    "carbon": 0.891,
+    "mesh": 0.0,
+    "black": 0.0,
+    "gunmetal": 0.0
+   },
+   "class_mm2": {
+    "white": 13741.9,
+    "mesh": 149.5,
+    "black": 23.9,
+    "carbon": 1329.1,
+    "gunmetal": 22.4
+   },
+   "part_iou": {
+    "shin_shell": 0.948,
+    "calf_strip": 0.891
+   },
+   "part_mm2": {
+    "shin_shell": 13741.9,
+    "calf_strip": 1329.1
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.923,
+    "area_mm2": 2737.6,
+    "sil": 0.9911051439120584,
+    "colour": 0.9755811026265,
+    "dark": 0.9755811026265,
+    "outline": [
+     0.408,
+     1.209
+    ],
+    "border": [
+     0.411,
+     1.451
+    ],
+    "seam": [
+     0.954,
+     2.35
+    ],
+    "part_iou": {
+     "shin_shell": 0.976
+    }
+   },
+   "full_L": {
+    "px_per_mm": 2.745,
+    "area_mm2": 2882.0,
+    "sil": 0.9926731591881315,
+    "colour": 0.9819331937744608,
+    "dark": 0.9819331937744608,
+    "outline": [
+     0.881,
+     10.0
+    ],
+    "border": [
+     0.336,
+     1.288
+    ],
+    "seam": [
+     1.03,
+     1.785
+    ],
+    "part_iou": {
+     "shin_shell": 0.982
+    }
+   },
+   "side2": {
+    "px_per_mm": 2.965,
+    "area_mm2": 3088.1,
+    "sil": 0.9840379008746356,
+    "colour": 0.9769314868804665,
+    "dark": 0.9769314868804665,
+    "outline": [
+     1.974,
+     10.0
+    ],
+    "border": [
+     0.783,
+     4.456
+    ],
+    "seam": null,
+    "part_iou": {
+     "shin_shell": 0.977
+    }
+   },
+   "side2_far": {
+    "px_per_mm": 2.712,
+    "area_mm2": 967.1,
+    "sil": 0.7835558678847505,
+    "colour": 0.7834153197470134,
+    "dark": 0.7834153197470134,
+    "outline": [
+     3.419,
+     10.0
+    ],
+    "border": [
+     3.46,
+     9.987
+    ],
+    "seam": null,
+    "part_iou": {
+     "shin_shell": 0.783
+    }
+   },
+   "back_L": {
+    "px_per_mm": 2.949,
+    "area_mm2": 2997.3,
+    "sil": 0.946841495760021,
+    "colour": 0.9113526840748627,
+    "dark": 0.9142665022974336,
+    "outline": [
+     2.034,
+     10.0
+    ],
+    "border": [
+     1.035,
+     5.511
+    ],
+    "seam": null,
+    "part_iou": {
+     "calf_strip": 0.899,
+     "shin_shell": 0.893
+    }
+   },
+   "back_R": {
+    "px_per_mm": 2.935,
+    "area_mm2": 2953.6,
+    "sil": 0.9479715791886317,
+    "colour": 0.9098861639544655,
+    "dark": 0.9127129650851861,
+    "outline": [
+     1.8,
+     10.0
+    ],
+    "border": [
+     0.714,
+     2.491
+    ],
+    "seam": null,
+    "part_iou": {
+     "calf_strip": 0.884,
+     "shin_shell": 0.891
+    }
+   }
+  },
+  "spots": [
+   {
+    "view": "side2_far",
+    "px": [
+     529.5,
+     1137.6
+    ],
+    "mm2": 191.7,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     395.2,
+     1005.5
+    ],
+    "mm2": 53.5,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     735.3,
+     1001.5
+    ],
+    "mm2": 49.2,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     427.1,
+     1180.4
+    ],
+    "mm2": 23.9,
+    "want": "calf_strip",
+    "got": "shin_shell"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     492.3,
+     1064.4
+    ],
+    "mm2": 18.5,
+    "want": "knee_skirt",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     374.3,
+     1256.0
+    ],
+    "mm2": 14.4,
+    "want": "ankle_core",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     705.3,
+     1124.4
+    ],
+    "mm2": 12.0,
+    "want": "shin_shell",
+    "got": "calf_strip"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     345.1,
+     1275.3
+    ],
+    "mm2": 11.3,
+    "want": "background",
+    "got": "shin_shell"
+   }
+  ],
+  "seconds": 1.26
+ },
+ "with_dark_filler": {
+  "zone": "shin",
+  "stance": "view",
+  "triangles": 1101620,
+  "mean": {
+   "sil": 0.9754,
+   "colour": 0.9476,
+   "dark": 0.9499,
+   "outline": [
+    0.667,
+    4.0
+   ],
+   "border": [
+    0.5,
+    1.987
+   ],
+   "seam": [
+    5.67,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.945,
+    "carbon": 0.891,
+    "black": 0.0,
+    "mesh": 0.0,
+    "gunmetal": 0.0
+   },
+   "class_mm2": {
+    "white": 13724.0,
+    "mesh": 138.9,
+    "black": 155.0,
+    "carbon": 1329.1,
+    "gunmetal": 22.4
+   },
+   "part_iou": {
+    "shin_shell": 0.945,
+    "calf_strip": 0.891
+   },
+   "part_mm2": {
+    "shin_shell": 13724.0,
+    "calf_strip": 1329.1
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.923,
+    "area_mm2": 2737.6,
+    "sil": 0.9920701518838634,
+    "colour": 0.9729797767894605,
+    "dark": 0.9729797767894605,
+    "outline": [
+     0.14,
+     0.684
+    ],
+    "border": [
+     0.401,
+     1.451
+    ],
+    "seam": [
+     5.979,
+     10.0
+    ],
+    "part_iou": {
+     "shin_shell": 0.973
+    }
+   },
+   "full_L": {
+    "px_per_mm": 2.745,
+    "area_mm2": 2882.0,
+    "sil": 0.9931824379601855,
+    "colour": 0.9786837560221798,
+    "dark": 0.9786837560221798,
+    "outline": [
+     0.184,
+     0.985
+    ],
+    "border": [
+     0.301,
+     1.152
+    ],
+    "seam": [
+     1.03,
+     1.785
+    ],
+    "part_iou": {
+     "shin_shell": 0.98
+    }
+   },
+   "side2": {
+    "px_per_mm": 2.965,
+    "area_mm2": 3088.1,
+    "sil": 0.989471766848816,
+    "colour": 0.9727140255009108,
+    "dark": 0.9727140255009108,
+    "outline": [
+     0.263,
+     0.954
+    ],
+    "border": [
+     0.308,
+     1.012
+    ],
+    "seam": [
+     10.0,
+     10.0
+    ],
+    "part_iou": {
+     "shin_shell": 0.973
+    }
+   },
+   "side2_far": {
+    "px_per_mm": 2.712,
+    "area_mm2": 967.1,
+    "sil": 0.796767392832045,
+    "colour": 0.7820098383696416,
+    "dark": 0.7820098383696416,
+    "outline": [
+     2.922,
+     7.058
+    ],
+    "border": [
+     0.748,
+     5.519
+    ],
+    "seam": null,
+    "part_iou": {
+     "shin_shell": 0.782
+    }
+   },
+   "back_L": {
+    "px_per_mm": 2.949,
+    "area_mm2": 2997.3,
+    "sil": 0.9518099293959431,
+    "colour": 0.9076543763308305,
+    "dark": 0.9138929358586425,
+    "outline": [
+     1.464,
+     8.647
+    ],
+    "border": [
+     0.839,
+     3.591
+    ],
+    "seam": null,
+    "part_iou": {
+     "calf_strip": 0.899,
+     "shin_shell": 0.892
+    }
+   },
+   "back_R": {
+    "px_per_mm": 2.935,
+    "area_mm2": 2953.6,
+    "sil": 0.9506455802582321,
+    "colour": 0.905989762395905,
+    "dark": 0.9113377645351058,
+    "outline": [
+     1.284,
+     7.754
+    ],
+    "border": [
+     0.654,
+     2.394
+    ],
+    "seam": null,
+    "part_iou": {
+     "calf_strip": 0.884,
+     "shin_shell": 0.889
+    }
+   }
+  },
+  "spots": [
+   {
+    "view": "side2_far",
+    "px": [
+     529.5,
+     1137.6
+    ],
+    "mm2": 191.7,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     735.0,
+     1000.9
+    ],
+    "mm2": 47.5,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     397.1,
+     1003.0
+    ],
+    "mm2": 46.7,
+    "want": "shin_shell",
+    "got": "nothing"
+   },
+   {
+    "view": "full_R",
+    "px": [
+     492.3,
+     1064.4
+    ],
+    "mm2": 18.5,
+    "want": "knee_skirt",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     427.5,
+     1180.8
+    ],
+    "mm2": 17.3,
+    "want": "calf_strip",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     374.3,
+     1256.0
+    ],
+    "mm2": 14.4,
+    "want": "ankle_core",
+    "got": "shin_shell"
+   },
+   {
+    "view": "back_R",
+    "px": [
+     705.3,
+     1124.4
+    ],
+    "mm2": 12.0,
+    "want": "shin_shell",
+    "got": "calf_strip"
+   },
+   {
+    "view": "back_L",
+    "px": [
+     345.1,
+     1275.3
+    ],
+    "mm2": 11.3,
+    "want": "background",
+    "got": "shin_shell"
+   }
+  ],
+  "seconds": 0.16
+ },
+ "note": "with_dark_filler: same parts plus a dark test body behind the edges (filler() in zone_shin.py), see there"
+}

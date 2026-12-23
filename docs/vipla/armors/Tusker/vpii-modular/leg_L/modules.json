@@ -1,0 +1,447 @@
+{
+ "info": {
+  "posts_removed": [
+   "shin_L.-Y.0",
+   "shin_L.-Y.2",
+   "shin_L.-Y.5"
+  ],
+  "slides": [
+   {
+    "name": "thigh_front_L_slide",
+    "parent": "thigh_L",
+    "child": "thigh_front_L",
+    "kind": "S",
+    "axis": [
+     0.0,
+     0.1,
+     -0.995
+    ],
+    "pivot": [
+     -46.97,
+     15.19,
+     144.5
+    ],
+    "slide": {
+     "driver": "knee_L",
+     "deg0": 0.0,
+     "mm_per_deg": 0.1,
+     "max_mm": 9.0
+    }
+   }
+  ],
+  "thigh_grow_max": 7.6,
+  "thigh_short": 0.04,
+  "shin_grow_max": 7.0,
+  "shin_short": 0.04
+ },
+ "modules": {
+  "thigh_liner_front": {
+   "link": "thigh_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 10.2,
+   "size": [
+    53.1,
+    37.3,
+    81.1
+   ]
+  },
+  "thigh_liner_back": {
+   "link": "thigh_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 12.4,
+   "size": [
+    53.1,
+    41.2,
+    81.5
+   ]
+  },
+  "thigh_outer": {
+   "link": "thigh_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 2.25,
+   "size": [
+    9.2,
+    31.2,
+    77.1
+   ]
+  },
+  "thigh_rear": {
+   "link": "thigh_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 5.94,
+   "size": [
+    50.1,
+    37.4,
+    83.3
+   ]
+  },
+  "thigh_front": {
+   "link": "thigh_front_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 3.56,
+   "size": [
+    42.9,
+    22.0,
+    55.7
+   ]
+  },
+  "thigh_inner": {
+   "link": "thigh_L",
+   "color": "T",
+   "bodies": 2,
+   "watertight": true,
+   "volume_cm3": 0.53,
+   "size": [
+    14.9,
+    29.9,
+    26.7
+   ]
+  },
+  "thigh_wedge": {
+   "link": "thigh_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.48,
+   "size": [
+    11.0,
+    11.8,
+    34.5
+   ]
+  },
+  "thigh_slot": {
+   "link": "thigh_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.29,
+   "size": [
+    3.5,
+    10.5,
+    36.6
+   ]
+  },
+  "knee_drum_front": {
+   "link": "thigh_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 4.0,
+   "size": [
+    41.8,
+    19.6,
+    40.1
+   ]
+  },
+  "knee_drum_back": {
+   "link": "thigh_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 2.39,
+   "size": [
+    41.8,
+    19.6,
+    40.1
+   ]
+  },
+  "knee_side_out": {
+   "link": "kneecap_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 1.72,
+   "size": [
+    10.4,
+    37.8,
+    34.3
+   ]
+  },
+  "knee_ring_out": {
+   "link": "kneecap_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.2,
+   "size": [
+    3.7,
+    23.8,
+    23.6
+   ]
+  },
+  "knee_side_in": {
+   "link": "kneecap_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 1.72,
+   "size": [
+    10.0,
+    37.8,
+    34.3
+   ]
+  },
+  "knee_ring_in": {
+   "link": "kneecap_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.2,
+   "size": [
+    3.7,
+    23.8,
+    23.6
+   ]
+  },
+  "knee_guard": {
+   "link": "kneecap_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 2.29,
+   "size": [
+    37.1,
+    14.1,
+    34.7
+   ]
+  },
+  "shin_liner_front": {
+   "link": "shin_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 7.85,
+   "size": [
+    43.0,
+    39.7,
+    81.7
+   ]
+  },
+  "shin_liner_back": {
+   "link": "shin_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 5.59,
+   "size": [
+    42.3,
+    33.6,
+    76.3
+   ]
+  },
+  "shin_front_upper": {
+   "link": "shin_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 4.52,
+   "size": [
+    45.2,
+    40.1,
+    42.6
+   ]
+  },
+  "shin_front_lower": {
+   "link": "shin_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 3.14,
+   "size": [
+    42.5,
+    25.5,
+    40.3
+   ]
+  },
+  "shin_calf": {
+   "link": "shin_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 6.56,
+   "size": [
+    45.8,
+    34.2,
+    77.4
+   ]
+  },
+  "shin_bar": {
+   "link": "shin_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.18,
+   "size": [
+    7.0,
+    5.8,
+    21.8
+   ]
+  },
+  "ankle_drum_front": {
+   "link": "shin_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 2.01,
+   "size": [
+    34.9,
+    15.7,
+    33.6
+   ]
+  },
+  "ankle_drum_back": {
+   "link": "shin_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 1.93,
+   "size": [
+    34.9,
+    15.7,
+    33.6
+   ]
+  },
+  "ankle_tongue": {
+   "link": "ankle_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.68,
+   "size": [
+    24.0,
+    26.7,
+    16.2
+   ]
+  },
+  "ankle_ring_out": {
+   "link": "shin_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.19,
+   "size": [
+    3.4,
+    22.3,
+    22.2
+   ]
+  },
+  "ankle_ring_in": {
+   "link": "shin_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.19,
+   "size": [
+    3.4,
+    22.3,
+    22.2
+   ]
+  },
+  "foot_sole": {
+   "link": "foot_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 14.38,
+   "size": [
+    50.2,
+    104.1,
+    12.4
+   ]
+  },
+  "foot_liner_front": {
+   "link": "foot_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 3.96,
+   "size": [
+    38.3,
+    43.5,
+    29.3
+   ]
+  },
+  "foot_liner_back": {
+   "link": "foot_L",
+   "color": "C",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 6.76,
+   "size": [
+    41.8,
+    55.7,
+    36.3
+   ]
+  },
+  "foot_toe": {
+   "link": "foot_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 1.84,
+   "size": [
+    32.9,
+    20.4,
+    16.6
+   ]
+  },
+  "foot_instep": {
+   "link": "foot_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 2.35,
+   "size": [
+    41.7,
+    24.9,
+    28.5
+   ]
+  },
+  "foot_heel": {
+   "link": "foot_L",
+   "color": "T",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 6.11,
+   "size": [
+    44.9,
+    56.5,
+    34.8
+   ]
+  },
+  "foot_strap": {
+   "link": "foot_L",
+   "color": "V",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 0.13,
+   "size": [
+    33.4,
+    4.1,
+    16.9
+   ]
+  },
+  "hip_drum": {
+   "link": "hipyoke_L",
+   "color": "M",
+   "bodies": 1,
+   "watertight": true,
+   "volume_cm3": 1.95,
+   "size": [
+    31.4,
+    42.0,
+    17.1
+   ]
+  }
+ }
+}

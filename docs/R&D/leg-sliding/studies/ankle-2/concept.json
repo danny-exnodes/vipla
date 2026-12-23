@@ -1,0 +1,2079 @@
+{
+ "name": "Ankle direction 2: floating ring at half angle + sinking instep plate",
+ "status": "computer study, 23 Dec 2026. Nothing printed, loaded or moved. Rough solids, not a finished design",
+ "frame": "All positions: F_ankle of build/kit.py (x outer, y front, z up, mm, origin on the pitch axis). STL files: build world",
+ "F_foot_in_F_ankle": [
+  [
+   0.9998,
+   -0.0204,
+   -0.0023,
+   0.0768
+  ],
+  [
+   0.0204,
+   0.9998,
+   0.0,
+   -0.0001
+  ],
+  [
+   0.0023,
+   -0.0,
+   1.0,
+   -33.0719
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "principle": [
+  "The ring turns with exactly half the ankle pitch, driven by one pin in three slots. No spring, no servo.",
+  "The instep plate is hinged low in the shoe. A slot on the ring pulls its upper edge down when the toe rises, so it slips under the shin hem.",
+  "Collar and neck stay on the shin, screen and shoe core on the foot. The ring closes the front between them."
+ ],
+ "why_a_floating_part_is_needed": "At toe up 20 the sunk plate and the foot riser leave no room for a cover fixed to the shin at the front below z 7. A band at half angle fits there.",
+ "parts": [
+  {
+   "name": "instep_plate",
+   "moves_with": "plate",
+   "colour": "white",
+   "what": "CUT inside only: fixing studs off, tail thinned from inside over the small discs, pocket for the fin; ADDED two hinge lugs and one pin lug",
+   "volume_mm3": 1674.5,
+   "mass_g": 1.98,
+   "box_min": [
+    -19.56,
+    1.82,
+    -24.4
+   ],
+   "box_max": [
+    14.25,
+    34.03,
+    4.24
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/instep_plate.stl"
+  },
+  {
+   "name": "cam_pin",
+   "moves_with": "plate",
+   "colour": "black",
+   "what": "NEW steel pin 1.0, about 5.8 long",
+   "volume_mm3": 4.5,
+   "mass_g": 0.04,
+   "box_min": [
+    -1.5,
+    16.6,
+    0.75
+   ],
+   "box_max": [
+    4.25,
+    17.6,
+    1.75
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/cam_pin.stl"
+  },
+  {
+   "name": "foot_disc_out",
+   "moves_with": "foot",
+   "colour": "gunmetal",
+   "what": "sunk 0.9 mm, back trimmed",
+   "volume_mm3": 114.0,
+   "mass_g": 0.13,
+   "box_min": [
+    5.67,
+    -1.0,
+    -22.35
+   ],
+   "box_max": [
+    11.23,
+    7.04,
+    -14.34
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_disc_out.stl"
+  },
+  {
+   "name": "foot_disc_in",
+   "moves_with": "foot",
+   "colour": "gunmetal",
+   "what": "sunk 0.9 mm, back trimmed",
+   "volume_mm3": 117.9,
+   "mass_g": 0.14,
+   "box_min": [
+    -12.09,
+    -1.56,
+    -22.39
+   ],
+   "box_max": [
+    -5.16,
+    6.24,
+    -14.59
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_disc_in.stl"
+  },
+  {
+   "name": "ankle_ring",
+   "moves_with": "float",
+   "colour": "mesh",
+   "what": "NEW floating ring: U-shaped front band (0.9 mm) with two side arms; turns on the pitch axis by half the ankle pitch. Carries the drive slot and the cam fin",
+   "volume_mm3": 626.0,
+   "mass_g": 0.74,
+   "box_min": [
+    -13.49,
+    -5.6,
+    -7.44
+   ],
+   "box_max": [
+    10.55,
+    19.17,
+    16.41
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_ring.stl"
+  },
+  {
+   "name": "ankle_collar",
+   "moves_with": "shin",
+   "colour": "mesh",
+   "what": "CUT from ankle_core, stays in the shin shell: everything in front and below 47 deg about the pitch axis removed",
+   "volume_mm3": 2275.3,
+   "mass_g": 2.68,
+   "box_min": [
+    -14.3,
+    -17.46,
+    9.21
+   ],
+   "box_max": [
+    11.79,
+    15.91,
+    29.99
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_collar.stl"
+  },
+  {
+   "name": "ankle_neck",
+   "moves_with": "shin",
+   "colour": "mesh",
+   "what": "CUT from ankle_column and moved from the ankle cross to the shin bone; front wall below z 13 removed, socket on the bone at z 14.5-18.5, spiral slot tab, two dark back screens added",
+   "volume_mm3": 1978.0,
+   "mass_g": 2.33,
+   "box_min": [
+    -12.85,
+    -10.53,
+    -11.97
+   ],
+   "box_max": [
+    9.31,
+    17.1,
+    19.94
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_neck.stl"
+  },
+  {
+   "name": "ankle_rear_plate",
+   "moves_with": "shin",
+   "colour": "gunmetal",
+   "what": "unchanged shape, now fixed to the shin (on the neck)",
+   "volume_mm3": 155.9,
+   "mass_g": 0.18,
+   "box_min": [
+    -3.97,
+    -8.03,
+    0.39
+   ],
+   "box_max": [
+    4.27,
+    -4.86,
+    13.54
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_rear_plate.stl"
+  },
+  {
+   "name": "ankle_disc_out",
+   "moves_with": "cross",
+   "colour": "gunmetal",
+   "what": "spiral groove 0.9 deep in the hidden back",
+   "volume_mm3": 931.8,
+   "mass_g": 1.1,
+   "box_min": [
+    9.51,
+    -12.38,
+    -10.79
+   ],
+   "box_max": [
+    12.92,
+    10.5,
+    11.97
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_disc_out.stl"
+  },
+  {
+   "name": "ankle_disc_in",
+   "moves_with": "cross",
+   "colour": "gunmetal",
+   "what": "unchanged",
+   "volume_mm3": 1249.6,
+   "mass_g": 1.47,
+   "box_min": [
+    -12.13,
+    -12.23,
+    -10.64
+   ],
+   "box_max": [
+    -7.84,
+    10.5,
+    11.82
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ankle_disc_in.stl"
+  },
+  {
+   "name": "ring_bush_out",
+   "moves_with": "cross",
+   "colour": "gunmetal",
+   "what": "NEW bearing bush dia 7.4 on the hexagon hub (takes the place of the column)",
+   "volume_mm3": 44.0,
+   "mass_g": 0.05,
+   "box_min": [
+    7.3,
+    -3.7,
+    -3.7
+   ],
+   "box_max": [
+    9.45,
+    3.7,
+    3.7
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ring_bush_out.stl"
+  },
+  {
+   "name": "ring_bush_in",
+   "moves_with": "cross",
+   "colour": "gunmetal",
+   "what": "NEW, as outer",
+   "volume_mm3": 41.9,
+   "mass_g": 0.05,
+   "box_min": [
+    -7.75,
+    -3.7,
+    -3.7
+   ],
+   "box_max": [
+    -5.7,
+    3.7,
+    3.7
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/ring_bush_in.stl"
+  },
+  {
+   "name": "drive_pin",
+   "moves_with": "pin",
+   "colour": "light",
+   "what": "NEW steel pin 1.0 x 2.95",
+   "volume_mm3": 2.3,
+   "mass_g": 0.02,
+   "box_min": [
+    7.35,
+    -1.21,
+    7.57
+   ],
+   "box_max": [
+    10.3,
+    -0.21,
+    8.57
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/drive_pin.stl"
+  },
+  {
+   "name": "foot_core",
+   "moves_with": "foot",
+   "colour": "mesh",
+   "what": "CUT: front under the instep plate removed, room for ring and discs",
+   "volume_mm3": 3807.5,
+   "mass_g": 4.49,
+   "box_min": [
+    -17.26,
+    -21.8,
+    -30.32
+   ],
+   "box_max": [
+    14.81,
+    55.44,
+    0.95
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_core.stl"
+  },
+  {
+   "name": "foot_strap",
+   "moves_with": "foot",
+   "colour": "mesh",
+   "what": "rear edge trimmed",
+   "volume_mm3": 470.3,
+   "mass_g": 0.55,
+   "box_min": [
+    -18.1,
+    22.48,
+    -30.06
+   ],
+   "box_max": [
+    15.32,
+    37.13,
+    -12.39
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_strap.stl"
+  },
+  {
+   "name": "foot_screen",
+   "moves_with": "foot",
+   "colour": "mesh",
+   "what": "NEW dark screen glued to the front of the foot riser, fills the gaps beside the ring",
+   "volume_mm3": 356.3,
+   "mass_g": 0.42,
+   "box_min": [
+    -9.12,
+    4.0,
+    -12.34
+   ],
+   "box_max": [
+    9.4,
+    13.96,
+    4.99
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_screen.stl"
+  },
+  {
+   "name": "foot_base",
+   "moves_with": "foot",
+   "colour": "black",
+   "what": "FRAME, small change: two hinge ears added (57 mm3), nothing cut",
+   "volume_mm3": 6861.5,
+   "mass_g": 8.1,
+   "box_min": [
+    -14.11,
+    -19.23,
+    -30.19
+   ],
+   "box_max": [
+    10.67,
+    52.18,
+    -6.03
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/foot_base.stl"
+  },
+  {
+   "name": "hinge_pin_out",
+   "moves_with": "foot",
+   "colour": "black",
+   "what": "NEW steel pin 1.0 x 2.8",
+   "volume_mm3": 2.2,
+   "mass_g": 0.02,
+   "box_min": [
+    4.9,
+    27.5,
+    -20.5
+   ],
+   "box_max": [
+    7.7,
+    28.5,
+    -19.5
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/hinge_pin_out.stl"
+  },
+  {
+   "name": "hinge_pin_in",
+   "moves_with": "foot",
+   "colour": "light",
+   "what": "NEW steel pin 1.0 x 2.8",
+   "volume_mm3": 2.2,
+   "mass_g": 0.02,
+   "box_min": [
+    -7.3,
+    27.5,
+    -20.5
+   ],
+   "box_max": [
+    -4.5,
+    28.5,
+    -19.5
+   ],
+   "stl": "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/out/stl/hinge_pin_in.stl"
+  }
+ ],
+ "removed": [
+  "ankle_core (becomes ankle_collar)",
+  "ankle_column (becomes ankle_neck)"
+ ],
+ "paint": [
+  "ankle rods, ball studs: blackened",
+  "foot riser front: dark, same colour as the shoe core. Both show through slits; without this the side view loses more colour score"
+ ],
+ "guides": {
+  "ring_bearing": {
+   "axis": "pitch axis, x",
+   "bush_diameter": 7.4,
+   "bore": 7.6,
+   "arm_x": [
+    [
+     8.5,
+     9.3
+    ],
+    [
+     -7.6,
+     -6.8
+    ]
+   ],
+   "side_gap_to_neck_and_disc_mm": 0.2
+  },
+  "ring_drive": {
+   "pin_diameter": 1.0,
+   "pin_x": [
+    7.35,
+    10.3
+   ],
+   "pin_straight_y_z": [
+    -0.71,
+    8.07
+   ],
+   "law": "radius = 8.1 + 0.12 * pitch/2 (mm, deg)",
+   "slot_in_ring": "radial at 95 deg",
+   "slot_in_neck_y_z": [
+    [
+     0.68,
+     6.78
+    ],
+    [
+     0.34,
+     7.16
+    ],
+    [
+     -0.03,
+     7.53
+    ],
+    [
+     -0.45,
+     7.88
+    ],
+    [
+     -0.9,
+     8.2
+    ],
+    [
+     -1.38,
+     8.5
+    ],
+    [
+     -1.9,
+     8.77
+    ],
+    [
+     -2.45,
+     9.0
+    ]
+   ],
+   "slot_in_outer_disc_back_y_z": [
+    [
+     -1.85,
+     6.55
+    ],
+    [
+     -1.58,
+     6.99
+    ],
+    [
+     -1.28,
+     7.42
+    ],
+    [
+     -0.93,
+     7.84
+    ],
+    [
+     -0.54,
+     8.23
+    ],
+    [
+     -0.11,
+     8.61
+    ],
+    [
+     0.35,
+     8.96
+    ],
+    [
+     0.85,
+     9.29
+    ]
+   ],
+   "slot_width": 1.1,
+   "slope_deg": "about 40; friction not calculated",
+   "slot_ends_deg": 21.5
+  },
+  "plate_hinge": {
+   "axis_y_z": [
+    28.0,
+    -20.0
+   ],
+   "pin_diameter": 1.0,
+   "lugs_x": [
+    [
+     5.0,
+     6.2
+    ],
+    [
+     -7.2,
+     -6.0
+    ]
+   ],
+   "ears_x": [
+    [
+     6.4,
+     7.6
+    ],
+    [
+     -5.8,
+     -4.6
+    ]
+   ]
+  },
+  "plate_cam": {
+   "pin_diameter": 1.0,
+   "pin_on_plate_straight_y_z": [
+    17.1,
+    1.25
+   ],
+   "pin_x": [
+    -1.5,
+    4.25
+   ],
+   "fin_on_ring_x": [
+    0.3,
+    1.3
+   ],
+   "slot_on_ring_y_z": [
+    [
+     17.04,
+     -1.89
+    ],
+    [
+     17.12,
+     -0.99
+    ],
+    [
+     17.15,
+     -0.1
+    ],
+    [
+     17.13,
+     0.8
+    ],
+    [
+     16.79,
+     1.55
+    ],
+    [
+     15.92,
+     1.91
+    ],
+    [
+     15.07,
+     2.16
+    ],
+    [
+     14.27,
+     2.31
+    ]
+   ],
+   "slot_width": 1.36,
+   "sideways_travel_of_pin_at_roll_10_mm": 1.5
+  }
+ },
+ "motion_law": {
+  "signs": "pitch + toe up, roll + sole outward",
+  "ring": "pitch/2 about the pitch axis, no roll",
+  "neck_collar_rear_plate": "fixed to shin",
+  "discs_bushes": "with the ankle cross",
+  "instep_plate": "foot motion, then turned about the hinge by 0.37 * max(0, pitch - 1) deg: 3.3 at 10, 7.0 at 20 (upper edge down about 3 mm); 0 for toe down",
+  "drive_pin": "with the ring, slides 0.06 mm per deg of pitch along its slot",
+  "table": [
+   {
+    "pitch": -20,
+    "ring": -10.0,
+    "plate": 0.0,
+    "drive_pin_radius": 6.9
+   },
+   {
+    "pitch": -10,
+    "ring": -5.0,
+    "plate": 0.0,
+    "drive_pin_radius": 7.5
+   },
+   {
+    "pitch": 0,
+    "ring": 0.0,
+    "plate": 0.0,
+    "drive_pin_radius": 8.1
+   },
+   {
+    "pitch": 10,
+    "ring": 5.0,
+    "plate": 3.33,
+    "drive_pin_radius": 8.7
+   },
+   {
+    "pitch": 20,
+    "ring": 10.0,
+    "plate": 7.03,
+    "drive_pin_radius": 9.3
+   }
+  ]
+ },
+ "swept_volumes": {
+  "what": "present dark covers against bones, rods, white shells and discs, limit 0.3 mm, on a 0.25 mm grid; dark covers against each other are not in it. 100% = pitch 20, roll 10",
+  "data": {
+   "ankle_core": {
+    "volume_mm3": 3314,
+    "visible_mm2": 762.5,
+    "toe_up": {
+     "10%": {
+      "give_way_mm3": 5.2,
+      "surface_mm2": 51,
+      "of_that_visible_straight_mm2": 20.1
+     },
+     "25%": {
+      "give_way_mm3": 30.8,
+      "surface_mm2": 92,
+      "of_that_visible_straight_mm2": 55.1
+     },
+     "50%": {
+      "give_way_mm3": 79.7,
+      "surface_mm2": 135,
+      "of_that_visible_straight_mm2": 93.7
+     },
+     "75%": {
+      "give_way_mm3": 131.0,
+      "surface_mm2": 214,
+      "of_that_visible_straight_mm2": 116.2
+     },
+     "100%": {
+      "give_way_mm3": 195.6,
+      "surface_mm2": 348,
+      "of_that_visible_straight_mm2": 130.1
+     }
+    },
+    "toe_down": {
+     "10%": {
+      "give_way_mm3": 1.7,
+      "surface_mm2": 34,
+      "of_that_visible_straight_mm2": 3.2
+     },
+     "25%": {
+      "give_way_mm3": 3.4,
+      "surface_mm2": 38,
+      "of_that_visible_straight_mm2": 3.9
+     },
+     "50%": {
+      "give_way_mm3": 4.9,
+      "surface_mm2": 46,
+      "of_that_visible_straight_mm2": 4.5
+     },
+     "75%": {
+      "give_way_mm3": 6.4,
+      "surface_mm2": 52,
+      "of_that_visible_straight_mm2": 7.2
+     },
+     "100%": {
+      "give_way_mm3": 7.6,
+      "surface_mm2": 63,
+      "of_that_visible_straight_mm2": 9.5
+     }
+    },
+    "roll": {
+     "10%": {
+      "give_way_mm3": 1.6,
+      "surface_mm2": 33,
+      "of_that_visible_straight_mm2": 5.7
+     },
+     "25%": {
+      "give_way_mm3": 2.9,
+      "surface_mm2": 40,
+      "of_that_visible_straight_mm2": 8.4
+     },
+     "50%": {
+      "give_way_mm3": 6.3,
+      "surface_mm2": 56,
+      "of_that_visible_straight_mm2": 14.1
+     },
+     "75%": {
+      "give_way_mm3": 11.3,
+      "surface_mm2": 75,
+      "of_that_visible_straight_mm2": 17.7
+     },
+     "100%": {
+      "give_way_mm3": 17.9,
+      "surface_mm2": 98,
+      "of_that_visible_straight_mm2": 21.8
+     }
+    },
+    "box": {
+     "10%": {
+      "give_way_mm3": 6.8,
+      "surface_mm2": 62,
+      "of_that_visible_straight_mm2": 23.9
+     },
+     "25%": {
+      "give_way_mm3": 42.3,
+      "surface_mm2": 119,
+      "of_that_visible_straight_mm2": 63.1
+     },
+     "50%": {
+      "give_way_mm3": 114.8,
+      "surface_mm2": 208,
+      "of_that_visible_straight_mm2": 110.8
+     },
+     "75%": {
+      "give_way_mm3": 201.8,
+      "surface_mm2": 361,
+      "of_that_visible_straight_mm2": 142.3
+     },
+     "100%": {
+      "give_way_mm3": 311.9,
+      "surface_mm2": 553,
+      "of_that_visible_straight_mm2": 161.5
+     }
+    }
+   },
+   "ankle_column": {
+    "volume_mm3": 2630,
+    "visible_mm2": 281.3,
+    "toe_up": {
+     "10%": {
+      "give_way_mm3": 16.0,
+      "surface_mm2": 59,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 65.4,
+      "surface_mm2": 84,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 95.4,
+      "surface_mm2": 147,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 108.0,
+      "surface_mm2": 168,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "100%": {
+      "give_way_mm3": 127.1,
+      "surface_mm2": 198,
+      "of_that_visible_straight_mm2": 0.0
+     }
+    },
+    "toe_down": {
+     "10%": {
+      "give_way_mm3": 22.9,
+      "surface_mm2": 60,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 69.0,
+      "surface_mm2": 98,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 124.5,
+      "surface_mm2": 201,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 181.1,
+      "surface_mm2": 269,
+      "of_that_visible_straight_mm2": 2.0
+     },
+     "100%": {
+      "give_way_mm3": 218.8,
+      "surface_mm2": 325,
+      "of_that_visible_straight_mm2": 5.1
+     }
+    },
+    "roll": {
+     "10%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 7,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 0.6,
+      "surface_mm2": 12,
+      "of_that_visible_straight_mm2": 0.5
+     },
+     "50%": {
+      "give_way_mm3": 1.8,
+      "surface_mm2": 17,
+      "of_that_visible_straight_mm2": 0.5
+     },
+     "75%": {
+      "give_way_mm3": 3.5,
+      "surface_mm2": 21,
+      "of_that_visible_straight_mm2": 0.7
+     },
+     "100%": {
+      "give_way_mm3": 5.6,
+      "surface_mm2": 26,
+      "of_that_visible_straight_mm2": 0.8
+     }
+    },
+    "box": {
+     "10%": {
+      "give_way_mm3": 39.0,
+      "surface_mm2": 118,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 136.9,
+      "surface_mm2": 192,
+      "of_that_visible_straight_mm2": 0.5
+     },
+     "50%": {
+      "give_way_mm3": 231.6,
+      "surface_mm2": 373,
+      "of_that_visible_straight_mm2": 0.6
+     },
+     "75%": {
+      "give_way_mm3": 313.2,
+      "surface_mm2": 482,
+      "of_that_visible_straight_mm2": 6.0
+     },
+     "100%": {
+      "give_way_mm3": 390.7,
+      "surface_mm2": 592,
+      "of_that_visible_straight_mm2": 8.5
+     }
+    }
+   },
+   "foot_core": {
+    "volume_mm3": 4532,
+    "visible_mm2": 660.6,
+    "toe_up": {
+     "10%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "25%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "50%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "75%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "100%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     }
+    },
+    "toe_down": {
+     "10%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "25%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "50%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "75%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     },
+     "100%": {
+      "give_way_mm3": 0.1,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.2
+     }
+    },
+    "roll": {
+     "10%": {
+      "give_way_mm3": 0.2,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.7
+     },
+     "25%": {
+      "give_way_mm3": 0.4,
+      "surface_mm2": 3,
+      "of_that_visible_straight_mm2": 2.4
+     },
+     "50%": {
+      "give_way_mm3": 1.0,
+      "surface_mm2": 5,
+      "of_that_visible_straight_mm2": 3.9
+     },
+     "75%": {
+      "give_way_mm3": 2.3,
+      "surface_mm2": 15,
+      "of_that_visible_straight_mm2": 12.7
+     },
+     "100%": {
+      "give_way_mm3": 9.9,
+      "surface_mm2": 37,
+      "of_that_visible_straight_mm2": 31.0
+     }
+    },
+    "box": {
+     "10%": {
+      "give_way_mm3": 0.2,
+      "surface_mm2": 2,
+      "of_that_visible_straight_mm2": 1.7
+     },
+     "25%": {
+      "give_way_mm3": 0.4,
+      "surface_mm2": 3,
+      "of_that_visible_straight_mm2": 2.4
+     },
+     "50%": {
+      "give_way_mm3": 1.0,
+      "surface_mm2": 5,
+      "of_that_visible_straight_mm2": 3.9
+     },
+     "75%": {
+      "give_way_mm3": 2.3,
+      "surface_mm2": 15,
+      "of_that_visible_straight_mm2": 12.7
+     },
+     "100%": {
+      "give_way_mm3": 9.9,
+      "surface_mm2": 37,
+      "of_that_visible_straight_mm2": 31.0
+     }
+    }
+   },
+   "ankle_rear_plate": {
+    "volume_mm3": 156,
+    "visible_mm2": 106.2,
+    "toe_up": {
+     "10%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "100%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     }
+    },
+    "toe_down": {
+     "10%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 0.3,
+      "surface_mm2": 3,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 14.1,
+      "surface_mm2": 37,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 44.8,
+      "surface_mm2": 84,
+      "of_that_visible_straight_mm2": 5.2
+     },
+     "100%": {
+      "give_way_mm3": 70.6,
+      "surface_mm2": 117,
+      "of_that_visible_straight_mm2": 24.9
+     }
+    },
+    "roll": {
+     "10%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "100%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     }
+    },
+    "box": {
+     "10%": {
+      "give_way_mm3": 0.0,
+      "surface_mm2": 0,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "25%": {
+      "give_way_mm3": 0.3,
+      "surface_mm2": 3,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "50%": {
+      "give_way_mm3": 14.1,
+      "surface_mm2": 37,
+      "of_that_visible_straight_mm2": 0.0
+     },
+     "75%": {
+      "give_way_mm3": 44.8,
+      "surface_mm2": 84,
+      "of_that_visible_straight_mm2": 5.2
+     },
+     "100%": {
+      "give_way_mm3": 70.6,
+      "surface_mm2": 117,
+      "of_that_visible_straight_mm2": 24.9
+     }
+    }
+   }
+  },
+  "white_parts": "instep plate x shin shell: below 0.3 mm from 10 deg, contact between 10 and 12.5 deg toe up, 38 mm3 at toe up 20 with roll inward 10. It is the only heavy conflict among white, metal and frame parts. ankle_disc_out x instep plate comes to 0.17 mm at roll outward 10"
+ },
+ "reached": {
+  "box": "pitch -20..+20 with roll -10..+10: 231 poses, exact solids, no contact in any pose",
+  "before": "0.4 toe up, 0.7 toe down, 2.0 outward, 2.9 inward",
+  "beyond_the_box_one_joint_at_a_time_step_0_5": {
+   "toe_up": {
+    "first_contact": [
+     [
+      22.0,
+      "ankle_disc_out",
+      "drive_pin"
+     ],
+     [
+      22.0,
+      "ankle_neck",
+      "drive_pin"
+     ],
+     [
+      22.0,
+      "cam_pin",
+      "foot_riser"
+     ],
+     [
+      22.5,
+      "ankle_ring",
+      "drive_pin"
+     ],
+     [
+      23.0,
+      "foot_disc_out",
+      "instep_plate"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "ankle_ring"
+     ],
+     [
+      23.5,
+      "ankle_ring",
+      "set_screw_1"
+     ],
+     [
+      23.5,
+      "foot_screen",
+      "instep_plate"
+     ],
+     [
+      24.0,
+      "ankle_collar",
+      "ankle_ring"
+     ],
+     [
+      24.0,
+      "ankle_neck",
+      "foot_riser"
+     ]
+    ],
+    "gap_lost": [
+     [
+      20.0,
+      "cam_pin",
+      "foot_riser"
+     ],
+     [
+      20.5,
+      "ankle_ring",
+      "instep_plate"
+     ],
+     [
+      20.5,
+      "ankle_ring",
+      "set_screw_1"
+     ],
+     [
+      20.5,
+      "ankle_rod_upper",
+      "instep_plate"
+     ],
+     [
+      21.0,
+      "ankle_collar",
+      "ankle_ring"
+     ],
+     [
+      21.0,
+      "foot_disc_out",
+      "instep_plate"
+     ],
+     [
+      21.0,
+      "foot_riser",
+      "instep_plate"
+     ],
+     [
+      21.0,
+      "foot_screen",
+      "instep_plate"
+     ],
+     [
+      21.5,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      21.5,
+      "ankle_ring",
+      "cam_pin"
+     ]
+    ]
+   },
+   "toe_down": {
+    "first_contact": [
+     [
+      22.5,
+      "ankle_disc_out",
+      "drive_pin"
+     ],
+     [
+      22.5,
+      "ankle_ring",
+      "cam_pin"
+     ],
+     [
+      22.5,
+      "ankle_ring",
+      "drive_pin"
+     ],
+     [
+      23.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "drive_pin"
+     ],
+     [
+      24.0,
+      "ankle_cross",
+      "ankle_neck"
+     ],
+     [
+      24.5,
+      "ankle_neck",
+      "foot_riser"
+     ],
+     [
+      27.0,
+      "ankle_horn_lower",
+      "ankle_rod_upper"
+     ],
+     [
+      27.0,
+      "ankle_neck",
+      "ankle_ring"
+     ],
+     [
+      27.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ]
+    ],
+    "gap_lost": [
+     [
+      21.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      21.5,
+      "ankle_cross",
+      "ankle_neck"
+     ],
+     [
+      21.5,
+      "ankle_neck",
+      "foot_riser"
+     ],
+     [
+      21.5,
+      "ankle_ring",
+      "cam_pin"
+     ],
+     [
+      23.0,
+      "ankle_collar",
+      "ankle_disc_out"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "ankle_ring"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "foot_core"
+     ],
+     [
+      24.5,
+      "ankle_horn_lower",
+      "ankle_rod_upper"
+     ],
+     [
+      25.0,
+      "ankle_neck",
+      "ankle_pin_roll"
+     ]
+    ]
+   },
+   "roll_outward": {
+    "first_contact": [
+     [
+      12.5,
+      "ankle_disc_out",
+      "foot_core"
+     ],
+     [
+      12.5,
+      "ankle_ring",
+      "instep_plate"
+     ],
+     [
+      13.0,
+      "ankle_disc_out",
+      "instep_plate"
+     ],
+     [
+      13.5,
+      "ankle_ring",
+      "cam_pin"
+     ],
+     [
+      14.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      16.0,
+      "ankle_cross",
+      "foot_screen"
+     ],
+     [
+      16.0,
+      "ankle_ring",
+      "foot_screen"
+     ],
+     [
+      16.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ],
+     [
+      17.0,
+      "ankle_ring",
+      "ankle_rod_upper"
+     ],
+     [
+      18.0,
+      "ankle_ring",
+      "ankle_rod_lower"
+     ]
+    ],
+    "gap_lost": [
+     [
+      8.0,
+      "ankle_ring",
+      "cam_pin"
+     ],
+     [
+      10.0,
+      "ankle_ring",
+      "instep_plate"
+     ],
+     [
+      11.0,
+      "ankle_disc_out",
+      "foot_core"
+     ],
+     [
+      11.0,
+      "ankle_disc_out",
+      "instep_plate"
+     ],
+     [
+      12.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      12.0,
+      "ankle_ring",
+      "foot_screen"
+     ],
+     [
+      12.5,
+      "ankle_cross",
+      "foot_screen"
+     ],
+     [
+      13.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ],
+     [
+      13.5,
+      "ankle_ring",
+      "ankle_rod_lower"
+     ],
+     [
+      13.5,
+      "ankle_ring",
+      "ankle_rod_upper"
+     ]
+    ]
+   },
+   "roll_inward": {
+    "first_contact": [
+     [
+      12.5,
+      "ankle_disc_in",
+      "foot_core"
+     ],
+     [
+      14.0,
+      "ankle_cross",
+      "foot_screen"
+     ],
+     [
+      14.0,
+      "ankle_disc_in",
+      "foot_screen"
+     ],
+     [
+      14.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      16.5,
+      "ankle_ring",
+      "ball_stud_up"
+     ],
+     [
+      18.0,
+      "ankle_ring",
+      "ankle_rod_upper"
+     ],
+     [
+      19.5,
+      "ankle_ring",
+      "foot_screen"
+     ],
+     [
+      22.5,
+      "ankle_ring",
+      "instep_plate"
+     ],
+     [
+      23.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ],
+     [
+      24.0,
+      "ankle_rod_upper",
+      "ball_stud_up"
+     ]
+    ],
+    "gap_lost": [
+     [
+      8.0,
+      "ankle_ring",
+      "cam_pin"
+     ],
+     [
+      11.0,
+      "ankle_disc_in",
+      "foot_core"
+     ],
+     [
+      11.5,
+      "ankle_cross",
+      "foot_screen"
+     ],
+     [
+      12.0,
+      "ankle_disc_in",
+      "foot_screen"
+     ],
+     [
+      12.0,
+      "ankle_neck",
+      "foot_screen"
+     ],
+     [
+      13.0,
+      "ankle_ring",
+      "ball_stud_up"
+     ],
+     [
+      13.5,
+      "ankle_ring",
+      "ankle_rod_upper"
+     ],
+     [
+      16.0,
+      "ankle_ring",
+      "foot_screen"
+     ],
+     [
+      17.5,
+      "ankle_neck",
+      "ankle_rod_upper"
+     ],
+     [
+      18.5,
+      "ankle_rod_upper",
+      "foot_riser"
+     ]
+    ]
+   }
+  },
+  "limit_note": "first_contact and gap_lost are [angle, part, part] in order. The slot ends of ring and cam lie at 21-21.5 deg, so the motion laws are only valid to there; larger angles show which pairs come next"
+ },
+ "gaps_below_0_3_in_the_box": [
+  {
+   "pair": [
+    "ankle_cross",
+    "ankle_pin_roll"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.029,
+   "at_pitch_roll": [
+    -20.0,
+    -2.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_cross",
+    "foot_riser"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.23,
+   "at_pitch_roll": [
+    -20.0,
+    8.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_cross",
+    "shin_bone"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.291,
+   "at_pitch_roll": [
+    14.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_disc_in",
+    "ankle_ring"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.227,
+   "at_pitch_roll": [
+    6.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_disc_out",
+    "ankle_ring"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.19,
+   "at_pitch_roll": [
+    -20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_disc_out",
+    "drive_pin"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.048,
+   "at_pitch_roll": [
+    -8.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_horn_lower",
+    "ankle_rod_lower"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.029,
+   "at_pitch_roll": [
+    -12.0,
+    10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_horn_lower",
+    "ankle_servo_lower"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.012,
+   "at_pitch_roll": [
+    4.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_neck",
+    "ankle_ring"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.2,
+   "at_pitch_roll": [
+    -20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_neck",
+    "drive_pin"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.047,
+   "at_pitch_roll": [
+    10.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_pin_pitch",
+    "shin_bone"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.025,
+   "at_pitch_roll": [
+    -18.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_ring",
+    "cam_pin"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.0,
+   "at_pitch_roll": [
+    2.0,
+    10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_ring",
+    "drive_pin"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.048,
+   "at_pitch_roll": [
+    -20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_ring",
+    "ring_bush_in"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.095,
+   "at_pitch_roll": [
+    -16.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_ring",
+    "ring_bush_out"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.095,
+   "at_pitch_roll": [
+    -16.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_rod_lower",
+    "ball_stud_lo"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.027,
+   "at_pitch_roll": [
+    20.0,
+    -4.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_rod_upper",
+    "ball_stud_up"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.025,
+   "at_pitch_roll": [
+    -12.0,
+    4.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_servo_lower",
+    "screw_horn_lower"
+   ],
+   "kind": "unchanged pair of the leg",
+   "smallest_gap_mm": 0.024,
+   "at_pitch_roll": [
+    -12.0,
+    -8.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "foot_base",
+    "instep_plate"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.2,
+   "at_pitch_roll": [
+    -20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "foot_core",
+    "instep_plate"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.258,
+   "at_pitch_roll": [
+    -20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "hinge_pin_out",
+    "instep_plate"
+   ],
+   "kind": "pin, slot or bearing of the concept",
+   "smallest_gap_mm": 0.049,
+   "at_pitch_roll": [
+    6.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_ring",
+    "instep_plate"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.213,
+   "at_pitch_roll": [
+    20.0,
+    10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "cam_pin",
+    "foot_riser"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.229,
+   "at_pitch_roll": [
+    20.0,
+    -10.0
+   ],
+   "overlap_mm3": 0.0
+  },
+  {
+   "pair": [
+    "ankle_rod_upper",
+    "instep_plate"
+   ],
+   "kind": "new or changed part",
+   "smallest_gap_mm": 0.267,
+   "at_pitch_roll": [
+    20.0,
+    10.0
+   ],
+   "overlap_mm3": 0.0
+  }
+ ],
+ "straight_pose_score": {
+  "before_leg_v3": {
+   "full_R": {
+    "outline_pct": 98.343,
+    "colour_pct": 94.056
+   },
+   "full_L": {
+    "outline_pct": 94.098,
+    "colour_pct": 89.857
+   },
+   "side2": {
+    "outline_pct": 97.609,
+    "colour_pct": 92.706
+   },
+   "side2_far": {
+    "outline_pct": 87.899,
+    "colour_pct": 73.732
+   },
+   "back_L": {
+    "outline_pct": 96.949,
+    "colour_pct": 90.153
+   },
+   "back_R": {
+    "outline_pct": 96.905,
+    "colour_pct": 90.571
+   },
+   "MEAN": {
+    "outline_pct": 96.78,
+    "colour_pct": 91.47
+   },
+   "foot_zone_colour_pct": 88.88,
+   "foot_zone_outline_pct": 96.66
+  },
+  "now": {
+   "full_R": {
+    "outline_pct": 98.342,
+    "colour_pct": 94.027
+   },
+   "full_L": {
+    "outline_pct": 94.101,
+    "colour_pct": 89.799
+   },
+   "side2": {
+    "outline_pct": 97.605,
+    "colour_pct": 92.679
+   },
+   "side2_far": {
+    "outline_pct": 87.899,
+    "colour_pct": 73.865
+   },
+   "back_L": {
+    "outline_pct": 96.947,
+    "colour_pct": 90.084
+   },
+   "back_R": {
+    "outline_pct": 96.905,
+    "colour_pct": 90.535
+   },
+   "MEAN": {
+    "outline_pct": 96.78,
+    "colour_pct": 91.42
+   },
+   "foot_zone_colour_pct": 88.63,
+   "foot_zone_outline_pct": 96.66
+  }
+ },
+ "mass": {
+  "new_parts_g": {
+   "instep_plate": 1.98,
+   "cam_pin": 0.04,
+   "foot_disc_out": 0.13,
+   "foot_disc_in": 0.14,
+   "ankle_ring": 0.74,
+   "ankle_collar": 2.68,
+   "ankle_neck": 2.33,
+   "ankle_rear_plate": 0.18,
+   "ankle_disc_out": 1.1,
+   "ankle_disc_in": 1.47,
+   "ring_bush_out": 0.05,
+   "ring_bush_in": 0.05,
+   "drive_pin": 0.02,
+   "foot_core": 4.49,
+   "foot_strap": 0.55,
+   "foot_screen": 0.42,
+   "foot_base": 8.1,
+   "hinge_pin_out": 0.02,
+   "hinge_pin_in": 0.02
+  },
+  "new_total_g": 24.52,
+  "replaced_total_g": 26.15,
+  "difference_g": -1.63
+ },
+ "part_count": {
+  "solids_before": 112,
+  "solids_now": 120,
+  "added_resin": [
+   "ankle_ring",
+   "ring_bush_out",
+   "ring_bush_in",
+   "foot_screen"
+  ],
+  "added_steel_pins": 4
+ },
+ "play": {
+  "what": "smallest gap when ring or plate is turned by hand out of its law, five pitch x three roll poses; negative = overlap in mm3; then partner, pitch, roll",
+  "data": {
+   "ankle_ring -2 deg": [
+    -0.465,
+    "instep_plate",
+    20.0,
+    -10.0
+   ],
+   "ankle_ring -1 deg": [
+    0.06,
+    "instep_plate",
+    20.0,
+    -10.0
+   ],
+   "ankle_ring +1 deg": [
+    0.032,
+    "instep_plate",
+    20.0,
+    10.0
+   ],
+   "ankle_ring +2 deg": [
+    -0.494,
+    "instep_plate",
+    20.0,
+    10.0
+   ],
+   "instep_plate -1 deg": [
+    0.066,
+    "shin_shell",
+    20.0,
+    -10.0
+   ],
+   "instep_plate -0.5 deg": [
+    0.2,
+    "foot_base",
+    -20.0,
+    -10.0
+   ],
+   "instep_plate +0.5 deg": [
+    0.169,
+    "foot_disc_out",
+    20.0,
+    10.0
+   ],
+   "instep_plate +1 deg": [
+    -0.001,
+    "foot_disc_out",
+    20.0,
+    -10.0
+   ]
+  }
+ },
+ "walls": {
+  "what": "ray thickness at 5000 points per part",
+  "data": {
+   "ankle_ring": {
+    "area_mm2": 1630,
+    "pct_below_0_8": 21.5,
+    "pct_below_0_6": 3.9,
+    "pct_below_0_4": 1.7,
+    "median": 0.89
+   },
+   "ankle_collar": {
+    "area_mm2": 3539,
+    "pct_below_0_8": 3.3,
+    "pct_below_0_6": 1.1,
+    "pct_below_0_4": 0.7,
+    "median": 1.3
+   },
+   "ankle_neck": {
+    "area_mm2": 3166,
+    "pct_below_0_8": 7.1,
+    "pct_below_0_6": 4.3,
+    "pct_below_0_4": 2.2,
+    "median": 1.6
+   },
+   "instep_plate": {
+    "area_mm2": 2585,
+    "pct_below_0_8": 2.9,
+    "pct_below_0_6": 1.5,
+    "pct_below_0_4": 0.6,
+    "median": 1.48
+   },
+   "foot_core": {
+    "area_mm2": 6423,
+    "pct_below_0_8": 5.1,
+    "pct_below_0_6": 2.1,
+    "pct_below_0_4": 1.5,
+    "median": 1.35
+   },
+   "foot_screen": {
+    "area_mm2": 771,
+    "pct_below_0_8": 4.8,
+    "pct_below_0_6": 2.6,
+    "pct_below_0_4": 0.9,
+    "median": 1.09
+   },
+   "ankle_disc_out": {
+    "area_mm2": 1159,
+    "pct_below_0_8": 15.4,
+    "pct_below_0_6": 6.0,
+    "pct_below_0_4": 0.0,
+    "median": 2.5
+   }
+  }
+ },
+ "assembly": {
+  "tested": "neck slides 33 mm straight up onto the bone from below with shin shell, collar and calf strip in place: free. The two ankle rods touch it by 2.1 and 4.2 mm3 and must be swung aside",
+  "not_tested": "everything else",
+  "proposed": [
+   "frame into the shell, as now",
+   "neck from below, rods through its openings",
+   "ring in front of the cross, bushes through the arms from outside, drive pin, then discs",
+   "instep plate last: hook the cam pin into the fin, then the two hinge pins from the side"
+  ]
+ },
+ "flexible_alternative": {
+  "idea": "soft skirt (silicone or TPU, about 0.4 mm, bead texture) glued to the lower lip of the ring, lying loose behind the instep plate",
+  "use": "would hide the open window beside the fin at toe down",
+  "status": "idea only: not modelled, no collision or force test. A full soft sleeve instead of ring and screens was not studied"
+ },
+ "weaknesses": [
+  "Small parts: one 1 mm pin works in slots of three parts, each 0.8-1.0 mm deep. That is below the 2 mm engagement rule for guides.",
+  "Little margin for play: ring 1 deg off leaves 0.03 mm, 2 deg off collides with the instep plate; plate 1 deg off touches the outer foot disc.",
+  "Several gaps in the box are below 0.3 mm, see gaps_below_0_3_in_the_box. Not deliberate slides: cam pin x riser 0.23, instep plate x ring 0.21, plate x foot core 0.26, plate x upper rod 0.27.",
+  "At toe down more than about 10 deg a window about 4 mm wide opens above the instep plate; fin, pin lug and dark rod eye are visible. It needs styling or the soft skirt.",
+  "The ring is thin and uneven: 22 % of its surface has walls below 0.8 mm, 4 % below 0.6 mm. Its shape comes from swept volumes and needs clean redrawing.",
+  "The hollow under the front hem is deeper than in the present leg and the small foot discs are sunk 0.9 mm. The score does not see depth.",
+  "At toe up the front edge of the instep plate lifts off the strap and its tails cover part of the small discs.",
+  "The plate is no longer clipped to the shoe. It hangs on two 1 mm pins and one cam pin and will rattle if the holes are loose.",
+  "The upper plate edge passes the shin hem with 0.3 mm: print error there scratches white paint.",
+  "The collar x disc, neck x cross and neck x screen pairs lose their gap at 21-23 deg toe down: no reserve beyond 20."
+ ],
+ "not_tested": [
+  "printed parts, tolerance, friction and force of the two slots",
+  "ankle servo load with the drive (the ankle had factor 9.0 at 6 V before)",
+  "knee moved together with these covers",
+  "strength of ring, pins and hinge",
+  "assembly apart from the neck",
+  "cables",
+  "right leg"
+ ],
+ "pictures": [
+  "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/poses-ankle.png",
+  "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/poses-leg.png",
+  "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/close.png",
+  "C:/Users/ADMIN/AppData/Local/Temp/claude/s/507631055265/scratchpad/slide-ankle-2/p2.png"
+ ]
+}

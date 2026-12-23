@@ -1,0 +1,92 @@
+{
+ "res_mm": 1.0,
+ "elev_deg": 15.0,
+ "views": 8,
+ "rest_pose": "dung_yen",
+ "rest_exposed_pct": 5.4,
+ "worst_pose": "dung_yen",
+ "worst_exposed_pct": 5.4,
+ "mean_exposed_pct": 5.4,
+ "poses": [
+  {
+   "pose": "dung_yen",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 56414,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 55598,
+     "exposed_pct": 4.3
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 35744,
+     "exposed_pct": 4.12
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 57369,
+     "exposed_pct": 6.12
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 57755,
+     "exposed_pct": 6.51
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 57276,
+     "exposed_pct": 6.12
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 35749,
+     "exposed_pct": 4.14
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 55639,
+     "exposed_pct": 4.52
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.31
+    ],
+    [
+     "chest",
+     0.3
+    ]
+   ]
+  }
+ ]
+}

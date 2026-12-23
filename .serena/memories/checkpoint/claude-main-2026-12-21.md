@@ -1,18 +1,21 @@
 # Checkpoint: claude-main — 2026-12-21
 
 ## What was done
-- Danny: chỉ dùng chốt (không keo), tạm bỏ servo ua_yaw, cho làm giáp trượt (spec docs/superpowers/specs/2026-12-20-sliding-armor-design.md).
-- joint_armor.py: gối = vành tròn xoay lồng nhau + mảnh nửa góc (follow 0,5) + đĩa che hai bên; khuỷu = chỉ vành. kin_check/render/build_frame hiểu "follow".
-- place_modules ZONE_MIN/ZONE_KEEP; build_frame --caps, lỗ chỉ khi gốc cột trong khối giáp, EXT bị quét thì bỏ lỗ.
-- pin_fix.py + blade_fix.py. Bỏ 2 mảnh uarm_*_py (không đặt được chốt).
-- Kết quả: verify 8/8 ĐẠT; khung 0 va chạm 290 tư thế; chính xác 83,2 % (không ngà) / 81,9 % có ngà.
-- Đã báo cáo Danny. Danny DUYỆT (21/12): song song hoá make_shell theo khâu (3–4 tiến trình) rồi làm giáp vai.
-- Kiểm tra ổ C (còn 26 GB trống): pagefile.sys 37 GB (PeakUsage 38 GB) — do tiến trình của ta đỉnh 80–97 GB RAM, Windows tự nới pagefile; khởi động lại máy sẽ thu lại. Temp của Claude ~1 GB. Còn lại không phải do dự án: Comfy-Desktop 189 GB (mô hình ComfyUI, không đổi 7 ngày), Docker 52 GB, Zalo 37 GB, uv cache C 9,5 GB (dự án dùng env/uv-cache trên D).
+- Danny chốt lộ khung ≤ 2 %; duyệt: dời servo/sửa khung vai–cổ chân theo đề xuất, làm giáp hiện tại liền lạc hơn, kiểm các gờ lồi có cần cho khung không.
+- Vòng r2 (sao lưu scratchpad/backup_r2): verify 8/8, lộ 5,35 %, chính xác 84,1 %.
+- Khung (build_frame/place_modules), phát hiện + sửa:
+  - Gờ vai KHÔNG phải giá chữ U vai gập mà là thanh khâu cha của sh_roll chĩa lên. PARENT_BACK = {sh_roll, ankle_roll}: khâu cha bắt vào lưng hộp servo → hết lồi ở vai và cổ chân.
+  - Vai gập (sh_pitch): bảng khớp axial=True (khâu con dọc trục, horn bắt thẳng). Thử remote 3 kiểu (nách, giữa ngực, sau bả vai) đều chặn bắp tay → bỏ (FORCE_REMOTE chỉ elbow; REMOTE_DIRS/SHAFT_IN để trống/không dùng).
+  - Lỗi cũ: khâu giữa (hông/bụng/đầu) bị xoá gần hết cột bắt giáp do bước giữ đối xứng → carve(carv_keep=KEEP_POSTS).
+  - Kết quả khung: 0 tư thế bị thu tầm (trước 19, sh_roll bị giới hạn −102°), 256 lỗ (trước 182; đầu 31, bụng 20, hông 28), khung lồi ngoài concept ~10,0 → 4,3 cm³ (còn bàn chân: thanh giá chữ U xoay ngang cổ chân).
+  - joint_armor AXIAL thêm waist_yaw, neck_yaw (R 24), sh_pitch_R (R 40).
+- r3 (bản hiện tại trong dự án, sao lưu scratchpad/backup_r3): verify 8/8, lộ 5,8 %, chính xác 82,4 % (bỏ 2 mảnh sau vai: khung vai không có lỗ −Y). r4 thử chia vai theo X: tệ hơn (6,14 %, 81,0 %) → đã khôi phục r3.
+- make_shell --cross-jobs (khoét chéo 2 tiến trình, --mem-free 90): 2 lần trước bị Claude Code dừng vì thiếu RAM.
+- Chờ Danny: giáp vai bản lề tự nâng theo sh_roll (đề xuất) hay giảm tầm giơ tay ~100°.
 
-## Next
-- make_shell song song theo khâu, giới hạn RAM tổng (tránh nới pagefile), TMP trỏ về en-gunpla/env/tmp.
-- Giáp vai trượt kiểu Motor Nuclear; che thanh gót/vai; dải cổ, mặt sau gối, eo. Sau đó GIF, PDF bản vẽ, plates, báo cáo.
+## Next steps
+- Đọc r3 (verify, accuracy_r3, exposure_r3). Làm "liền lạc": làm mượt mép khoét/lỗ vụn (đóng hình thái vùng bị khoét), bỏ mảnh vụn.
+- Báo Danny: gờ vai/cổ chân không cần → đã bỏ; gờ bàn chân còn cần (giá chữ U servo SCS0009).
 
-## Risks
-- make_shell ~70 phút, đỉnh RAM ~80 GB/tiến trình đơn → song song phải tách theo khâu nhỏ. pin_fix/blade_fix sửa file sau make_shell: chạy lại make_shell phải chạy lại cả hai.
-- Ổ C chỉ còn 26 GB, ổ D 18 GB: theo dõi dung lượng khi xuất render.
+## Blockers / Risks
+- RAM: make_shell --jobs 3 --mem-free 80.

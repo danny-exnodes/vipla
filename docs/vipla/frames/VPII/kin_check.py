@@ -30,6 +30,12 @@ def rmat(a, deg):
     return np.eye(3) + np.sin(t) * K + (1 - np.cos(t)) * K @ K
 
 
+import sys as _sys
+_sys.path.insert(0, os.path.join(HERE, '..', '..', 'tools', 'frame'))
+_sys.path.append('D:/Projects/Danny/en-gunpla/docs/vipla/tools/frame')
+from kin_common import joint_matrix  # noqa: E402
+
+
 class Rig:
     def __init__(self):
         J = json.load(open(os.path.join(HERE, "joints.json")))["joints"]
@@ -46,8 +52,7 @@ class Rig:
         T = {"base": np.eye(4), "pelvis": np.eye(4)}
         for g in self.order[2:]:
             j = self.by_child[g]
-            R = rmat(j["axis"], ang.get(j["name"], ang.get(j["follow"], 0.0) * j.get("ratio", 0.0) if j.get("follow") else 0.0)); c = np.asarray(j["pivot"], float)
-            M = np.eye(4); M[:3, :3] = R; M[:3, 3] = c - R @ c
+            M = joint_matrix(j, ang)
             T[g] = T[self.parent[g]] @ M
         return T
 

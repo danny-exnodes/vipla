@@ -1,0 +1,10732 @@
+{
+ "res_mm": 2.0,
+ "elev_deg": 15.0,
+ "views": 8,
+ "rest_pose": "dung_yen",
+ "rest_exposed_pct": 5.35,
+ "worst_pose": "cui_tay_truoc",
+ "worst_exposed_pct": 6.23,
+ "mean_exposed_pct": 5.44,
+ "poses": [
+  {
+   "pose": "dung_yen",
+   "exposed_pct": 5.35,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14179,
+     "exposed_pct": 6.45
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13925,
+     "exposed_pct": 4.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8933,
+     "exposed_pct": 4.09
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14360,
+     "exposed_pct": 5.99
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14434,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14349,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8963,
+     "exposed_pct": 3.84
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13937,
+     "exposed_pct": 4.56
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "tay_ngang_truoc",
+   "exposed_pct": 6.0,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12862,
+     "exposed_pct": 6.83
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13296,
+     "exposed_pct": 4.77
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 11296,
+     "exposed_pct": 5.48
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13030,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 12142,
+     "exposed_pct": 8.12
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 12994,
+     "exposed_pct": 6.59
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 11294,
+     "exposed_pct": 4.75
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13316,
+     "exposed_pct": 4.64
+    }
+   ],
+   "top_links": [
+    [
+     "uarm_R",
+     0.49
+    ],
+    [
+     "farm_R",
+     0.48
+    ],
+    [
+     "uarm_L",
+     0.48
+    ],
+    [
+     "shyoke_R",
+     0.38
+    ],
+    [
+     "shyoke_L",
+     0.37
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "farm_L",
+     0.36
+    ]
+   ]
+  },
+  {
+   "pose": "tay_dang_ngang",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14338,
+     "exposed_pct": 6.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13991,
+     "exposed_pct": 4.48
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9218,
+     "exposed_pct": 2.82
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14135,
+     "exposed_pct": 5.82
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14644,
+     "exposed_pct": 7.29
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14134,
+     "exposed_pct": 6.34
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9212,
+     "exposed_pct": 2.71
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14001,
+     "exposed_pct": 4.93
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_L",
+     0.42
+    ],
+    [
+     "uarm_R",
+     0.41
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "tay_gio_cao_vay",
+   "exposed_pct": 5.56,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13870,
+     "exposed_pct": 6.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12896,
+     "exposed_pct": 3.75
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10105,
+     "exposed_pct": 3.61
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14701,
+     "exposed_pct": 5.9
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14002,
+     "exposed_pct": 7.78
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13085,
+     "exposed_pct": 6.71
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9851,
+     "exposed_pct": 3.54
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14620,
+     "exposed_pct": 5.05
+    }
+   ],
+   "top_links": [
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_L",
+     0.43
+    ],
+    [
+     "farm_R",
+     0.42
+    ],
+    [
+     "uarm2_R",
+     0.41
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "cui_nguoi",
+   "exposed_pct": 6.07,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13056,
+     "exposed_pct": 6.89
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13248,
+     "exposed_pct": 5.21
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10724,
+     "exposed_pct": 4.61
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13066,
+     "exposed_pct": 7.08
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13698,
+     "exposed_pct": 8.28
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13073,
+     "exposed_pct": 6.85
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10733,
+     "exposed_pct": 4.02
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13274,
+     "exposed_pct": 4.91
+    }
+   ],
+   "top_links": [
+    [
+     "chest",
+     0.56
+    ],
+    [
+     "farm_R",
+     0.51
+    ],
+    [
+     "uarm_R",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.45
+    ],
+    [
+     "abdomen",
+     0.42
+    ],
+    [
+     "shyoke_R",
+     0.36
+    ],
+    [
+     "shyoke_L",
+     0.36
+    ],
+    [
+     "farm_L",
+     0.36
+    ]
+   ]
+  },
+  {
+   "pose": "cui_tay_truoc",
+   "exposed_pct": 6.23,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12394,
+     "exposed_pct": 7.21
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13051,
+     "exposed_pct": 5.49
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 11320,
+     "exposed_pct": 4.98
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13052,
+     "exposed_pct": 6.6
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 12606,
+     "exposed_pct": 9.19
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13048,
+     "exposed_pct": 6.61
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 11307,
+     "exposed_pct": 4.68
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13068,
+     "exposed_pct": 4.9
+    }
+   ],
+   "top_links": [
+    [
+     "chest",
+     0.56
+    ],
+    [
+     "uarm_R",
+     0.47
+    ],
+    [
+     "farm_R",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.46
+    ],
+    [
+     "abdomen",
+     0.42
+    ],
+    [
+     "shyoke_R",
+     0.39
+    ],
+    [
+     "shyoke_L",
+     0.38
+    ],
+    [
+     "ankle_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "nga_sau",
+   "exposed_pct": 5.66,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12625,
+     "exposed_pct": 5.7
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12762,
+     "exposed_pct": 3.83
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9757,
+     "exposed_pct": 4.49
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13860,
+     "exposed_pct": 7.04
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14028,
+     "exposed_pct": 7.89
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13878,
+     "exposed_pct": 6.79
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9754,
+     "exposed_pct": 4.53
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 12795,
+     "exposed_pct": 4.01
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "chest",
+     0.46
+    ],
+    [
+     "abdomen",
+     0.46
+    ],
+    [
+     "farm_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "da_chan_truoc",
+   "exposed_pct": 5.16,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13594,
+     "exposed_pct": 6.12
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13376,
+     "exposed_pct": 4.31
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10324,
+     "exposed_pct": 4.36
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13117,
+     "exposed_pct": 5.69
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14165,
+     "exposed_pct": 5.99
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14254,
+     "exposed_pct": 5.85
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10663,
+     "exposed_pct": 4.44
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 12609,
+     "exposed_pct": 4.02
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "chest",
+     0.29
+    ]
+   ]
+  },
+  {
+   "pose": "nhac_goi",
+   "exposed_pct": 5.31,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13509,
+     "exposed_pct": 6.45
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13339,
+     "exposed_pct": 4.57
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9138,
+     "exposed_pct": 4.75
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13573,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13752,
+     "exposed_pct": 5.85
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14011,
+     "exposed_pct": 5.87
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9631,
+     "exposed_pct": 3.68
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13116,
+     "exposed_pct": 4.82
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "ankle_R",
+     0.41
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "ankle_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "dang_chan",
+   "exposed_pct": 5.45,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14734,
+     "exposed_pct": 7.87
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14097,
+     "exposed_pct": 4.14
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8735,
+     "exposed_pct": 3.85
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14537,
+     "exposed_pct": 5.96
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14852,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14521,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8741,
+     "exposed_pct": 3.35
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14109,
+     "exposed_pct": 4.42
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "thigh_R",
+     0.31
+    ],
+    [
+     "ankle_R",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "nghieng_dau",
+   "exposed_pct": 5.33,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14186,
+     "exposed_pct": 6.82
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13890,
+     "exposed_pct": 4.69
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8886,
+     "exposed_pct": 4.27
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14314,
+     "exposed_pct": 5.65
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14399,
+     "exposed_pct": 6.17
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14305,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8903,
+     "exposed_pct": 3.31
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13913,
+     "exposed_pct": 4.85
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f024",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14186,
+     "exposed_pct": 6.52
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14035,
+     "exposed_pct": 4.39
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8933,
+     "exposed_pct": 4.57
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14189,
+     "exposed_pct": 6.05
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14456,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14485,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8976,
+     "exposed_pct": 3.71
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13783,
+     "exposed_pct": 4.55
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "shin_R",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f028",
+   "exposed_pct": 5.44,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14272,
+     "exposed_pct": 6.61
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14352,
+     "exposed_pct": 4.58
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8977,
+     "exposed_pct": 3.66
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13749,
+     "exposed_pct": 6.01
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14539,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14750,
+     "exposed_pct": 5.98
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9222,
+     "exposed_pct": 3.96
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13270,
+     "exposed_pct": 4.76
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.61
+    ],
+    [
+     "farm_L",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f032",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14283,
+     "exposed_pct": 6.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14513,
+     "exposed_pct": 4.59
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9071,
+     "exposed_pct": 3.57
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13420,
+     "exposed_pct": 5.84
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14546,
+     "exposed_pct": 6.59
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14894,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9368,
+     "exposed_pct": 3.8
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13000,
+     "exposed_pct": 4.85
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.6
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "shyoke_R",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f036",
+   "exposed_pct": 5.46,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14282,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14615,
+     "exposed_pct": 4.64
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9165,
+     "exposed_pct": 3.47
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13227,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14575,
+     "exposed_pct": 6.82
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14996,
+     "exposed_pct": 6.07
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9459,
+     "exposed_pct": 4.22
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 12814,
+     "exposed_pct": 4.82
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.62
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.33
+    ],
+    [
+     "shyoke_R",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f040",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14290,
+     "exposed_pct": 6.59
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14635,
+     "exposed_pct": 4.66
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9198,
+     "exposed_pct": 3.57
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13167,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14568,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15011,
+     "exposed_pct": 6.14
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9489,
+     "exposed_pct": 3.75
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 12777,
+     "exposed_pct": 4.73
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.61
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f044",
+   "exposed_pct": 5.43,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14274,
+     "exposed_pct": 6.54
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14580,
+     "exposed_pct": 4.75
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9140,
+     "exposed_pct": 3.86
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13261,
+     "exposed_pct": 5.85
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14569,
+     "exposed_pct": 6.71
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14960,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9424,
+     "exposed_pct": 3.62
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 12840,
+     "exposed_pct": 4.84
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.61
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.33
+    ],
+    [
+     "uarm_L",
+     0.33
+    ],
+    [
+     "shyoke_R",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f048",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14255,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14446,
+     "exposed_pct": 4.69
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9036,
+     "exposed_pct": 3.91
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13489,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14532,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14845,
+     "exposed_pct": 5.91
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9324,
+     "exposed_pct": 3.81
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13074,
+     "exposed_pct": 4.64
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.6
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f052",
+   "exposed_pct": 5.33,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14245,
+     "exposed_pct": 6.7
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14283,
+     "exposed_pct": 4.61
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8958,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13793,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14522,
+     "exposed_pct": 6.29
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14693,
+     "exposed_pct": 5.91
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9149,
+     "exposed_pct": 3.71
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13363,
+     "exposed_pct": 4.61
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.6
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f056",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14162,
+     "exposed_pct": 6.68
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14069,
+     "exposed_pct": 4.58
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8925,
+     "exposed_pct": 3.94
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14102,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14461,
+     "exposed_pct": 6.13
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14498,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8965,
+     "exposed_pct": 4.37
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13714,
+     "exposed_pct": 4.67
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f060",
+   "exposed_pct": 5.31,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14166,
+     "exposed_pct": 6.75
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13815,
+     "exposed_pct": 4.63
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8956,
+     "exposed_pct": 4.19
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14426,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14432,
+     "exposed_pct": 6.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14211,
+     "exposed_pct": 5.78
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8910,
+     "exposed_pct": 3.41
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14023,
+     "exposed_pct": 4.74
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f064",
+   "exposed_pct": 5.31,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14216,
+     "exposed_pct": 6.81
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13443,
+     "exposed_pct": 4.46
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9085,
+     "exposed_pct": 4.14
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14655,
+     "exposed_pct": 5.72
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14501,
+     "exposed_pct": 6.18
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13858,
+     "exposed_pct": 5.56
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8919,
+     "exposed_pct": 3.88
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14250,
+     "exposed_pct": 4.72
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f068",
+   "exposed_pct": 5.32,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14272,
+     "exposed_pct": 6.72
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13114,
+     "exposed_pct": 4.59
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9270,
+     "exposed_pct": 4.1
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14803,
+     "exposed_pct": 5.71
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14536,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13536,
+     "exposed_pct": 5.64
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9019,
+     "exposed_pct": 3.46
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14443,
+     "exposed_pct": 4.72
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f072",
+   "exposed_pct": 5.39,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14292,
+     "exposed_pct": 6.6
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12869,
+     "exposed_pct": 4.58
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9420,
+     "exposed_pct": 4.18
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14936,
+     "exposed_pct": 5.7
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14558,
+     "exposed_pct": 6.48
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13288,
+     "exposed_pct": 5.7
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9091,
+     "exposed_pct": 3.94
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14569,
+     "exposed_pct": 4.92
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f076",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14293,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12744,
+     "exposed_pct": 4.61
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9475,
+     "exposed_pct": 4.23
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 15020,
+     "exposed_pct": 5.73
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14569,
+     "exposed_pct": 6.6
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13153,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9162,
+     "exposed_pct": 3.43
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14648,
+     "exposed_pct": 4.77
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f080",
+   "exposed_pct": 5.47,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14313,
+     "exposed_pct": 6.56
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12765,
+     "exposed_pct": 4.8
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9463,
+     "exposed_pct": 4.74
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 15001,
+     "exposed_pct": 5.87
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14589,
+     "exposed_pct": 6.66
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13180,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9172,
+     "exposed_pct": 3.6
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14656,
+     "exposed_pct": 4.7
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "shin_R",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f084",
+   "exposed_pct": 5.46,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14296,
+     "exposed_pct": 6.6
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 12911,
+     "exposed_pct": 4.78
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9401,
+     "exposed_pct": 4.36
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14926,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14598,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13328,
+     "exposed_pct": 5.73
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9103,
+     "exposed_pct": 3.68
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14554,
+     "exposed_pct": 4.71
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f088",
+   "exposed_pct": 5.42,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14275,
+     "exposed_pct": 6.68
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13163,
+     "exposed_pct": 4.69
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9277,
+     "exposed_pct": 4.71
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14813,
+     "exposed_pct": 5.96
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14564,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13621,
+     "exposed_pct": 5.74
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9009,
+     "exposed_pct": 3.15
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14433,
+     "exposed_pct": 4.5
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f092",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14199,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13597,
+     "exposed_pct": 4.53
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9050,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14597,
+     "exposed_pct": 5.9
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14465,
+     "exposed_pct": 6.42
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14045,
+     "exposed_pct": 5.99
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8895,
+     "exposed_pct": 3.43
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14194,
+     "exposed_pct": 4.49
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shyoke_L",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f096",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14180,
+     "exposed_pct": 6.47
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13921,
+     "exposed_pct": 4.48
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8931,
+     "exposed_pct": 4.41
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14363,
+     "exposed_pct": 6.01
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14431,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14343,
+     "exposed_pct": 5.98
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8962,
+     "exposed_pct": 3.87
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13940,
+     "exposed_pct": 4.57
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f100",
+   "exposed_pct": 5.27,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14189,
+     "exposed_pct": 6.6
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14089,
+     "exposed_pct": 4.29
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8947,
+     "exposed_pct": 4.36
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14457,
+     "exposed_pct": 5.75
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14521,
+     "exposed_pct": 6.18
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14431,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8923,
+     "exposed_pct": 3.58
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13995,
+     "exposed_pct": 4.54
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f104",
+   "exposed_pct": 5.3,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14197,
+     "exposed_pct": 6.51
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14375,
+     "exposed_pct": 4.16
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8906,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14482,
+     "exposed_pct": 5.63
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14610,
+     "exposed_pct": 6.43
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14612,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8957,
+     "exposed_pct": 4.25
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13824,
+     "exposed_pct": 4.28
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "shin_R",
+     0.33
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f108",
+   "exposed_pct": 5.25,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14148,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14465,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9047,
+     "exposed_pct": 2.71
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14136,
+     "exposed_pct": 5.55
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14572,
+     "exposed_pct": 6.68
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14746,
+     "exposed_pct": 5.92
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9252,
+     "exposed_pct": 4.22
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13274,
+     "exposed_pct": 4.38
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.49
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f112",
+   "exposed_pct": 5.29,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14092,
+     "exposed_pct": 6.91
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14471,
+     "exposed_pct": 5.02
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9206,
+     "exposed_pct": 3.02
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13425,
+     "exposed_pct": 5.09
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14319,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15003,
+     "exposed_pct": 6.31
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9622,
+     "exposed_pct": 3.37
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13293,
+     "exposed_pct": 4.3
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.51
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "chest",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f116",
+   "exposed_pct": 5.34,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14010,
+     "exposed_pct": 6.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14513,
+     "exposed_pct": 5.36
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9356,
+     "exposed_pct": 4.12
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13236,
+     "exposed_pct": 4.99
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14173,
+     "exposed_pct": 6.58
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15040,
+     "exposed_pct": 6.27
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9891,
+     "exposed_pct": 3.54
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13451,
+     "exposed_pct": 4.11
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.44
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f120",
+   "exposed_pct": 5.39,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13935,
+     "exposed_pct": 6.72
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14520,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9394,
+     "exposed_pct": 4.27
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13238,
+     "exposed_pct": 4.8
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14201,
+     "exposed_pct": 6.67
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15033,
+     "exposed_pct": 6.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9895,
+     "exposed_pct": 3.79
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13484,
+     "exposed_pct": 4.22
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f124",
+   "exposed_pct": 5.37,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13748,
+     "exposed_pct": 6.78
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14478,
+     "exposed_pct": 5.53
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9500,
+     "exposed_pct": 4.45
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13235,
+     "exposed_pct": 5.01
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14065,
+     "exposed_pct": 6.52
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15025,
+     "exposed_pct": 6.18
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9917,
+     "exposed_pct": 3.31
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13546,
+     "exposed_pct": 4.18
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f128",
+   "exposed_pct": 5.55,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13305,
+     "exposed_pct": 7.06
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14233,
+     "exposed_pct": 5.87
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9589,
+     "exposed_pct": 4.93
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13251,
+     "exposed_pct": 5.36
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14032,
+     "exposed_pct": 6.49
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14912,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9992,
+     "exposed_pct": 3.28
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13593,
+     "exposed_pct": 4.34
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "uarm_R",
+     0.45
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.31
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f132",
+   "exposed_pct": 5.45,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13743,
+     "exposed_pct": 6.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14451,
+     "exposed_pct": 5.57
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9498,
+     "exposed_pct": 4.56
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13245,
+     "exposed_pct": 5.16
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14094,
+     "exposed_pct": 6.47
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15029,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9933,
+     "exposed_pct": 3.8
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13564,
+     "exposed_pct": 4.33
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f136",
+   "exposed_pct": 5.45,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14198,
+     "exposed_pct": 6.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14531,
+     "exposed_pct": 5.26
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9093,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13259,
+     "exposed_pct": 5.3
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14427,
+     "exposed_pct": 7.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15016,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9729,
+     "exposed_pct": 3.35
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13540,
+     "exposed_pct": 4.15
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "uarm_R",
+     0.48
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f140",
+   "exposed_pct": 5.47,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14239,
+     "exposed_pct": 6.76
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14530,
+     "exposed_pct": 5.25
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9119,
+     "exposed_pct": 3.98
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13241,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14328,
+     "exposed_pct": 6.7
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15024,
+     "exposed_pct": 6.56
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9740,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13523,
+     "exposed_pct": 4.17
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "uarm_R",
+     0.49
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f144",
+   "exposed_pct": 5.58,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13673,
+     "exposed_pct": 6.95
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14425,
+     "exposed_pct": 5.57
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9544,
+     "exposed_pct": 5.26
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13247,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14012,
+     "exposed_pct": 6.68
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15023,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9983,
+     "exposed_pct": 3.42
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13568,
+     "exposed_pct": 4.46
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "uarm_R",
+     0.45
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "shin_R",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f148",
+   "exposed_pct": 5.55,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13307,
+     "exposed_pct": 7.06
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14244,
+     "exposed_pct": 5.91
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9592,
+     "exposed_pct": 4.96
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13251,
+     "exposed_pct": 5.29
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14037,
+     "exposed_pct": 6.5
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14914,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9993,
+     "exposed_pct": 3.28
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13598,
+     "exposed_pct": 4.33
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "uarm_R",
+     0.45
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f152",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13901,
+     "exposed_pct": 6.62
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14479,
+     "exposed_pct": 5.54
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9457,
+     "exposed_pct": 4.46
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13233,
+     "exposed_pct": 5.0
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14092,
+     "exposed_pct": 6.61
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15034,
+     "exposed_pct": 6.38
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9888,
+     "exposed_pct": 3.28
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13509,
+     "exposed_pct": 4.21
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f156",
+   "exposed_pct": 5.48,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14243,
+     "exposed_pct": 6.65
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14521,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9032,
+     "exposed_pct": 3.81
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13306,
+     "exposed_pct": 5.42
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14400,
+     "exposed_pct": 6.97
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14993,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9707,
+     "exposed_pct": 3.59
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13565,
+     "exposed_pct": 4.15
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "uarm_R",
+     0.49
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f160",
+   "exposed_pct": 5.47,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14166,
+     "exposed_pct": 6.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14547,
+     "exposed_pct": 5.19
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9203,
+     "exposed_pct": 4.52
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13213,
+     "exposed_pct": 5.13
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14255,
+     "exposed_pct": 6.97
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15028,
+     "exposed_pct": 6.37
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9812,
+     "exposed_pct": 3.53
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13467,
+     "exposed_pct": 4.08
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.51
+    ],
+    [
+     "uarm_R",
+     0.48
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "shin_R",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f164",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13558,
+     "exposed_pct": 6.96
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14363,
+     "exposed_pct": 5.65
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9580,
+     "exposed_pct": 4.82
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13251,
+     "exposed_pct": 5.37
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14031,
+     "exposed_pct": 6.71
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14972,
+     "exposed_pct": 6.11
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9991,
+     "exposed_pct": 3.38
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13561,
+     "exposed_pct": 4.35
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "uarm_R",
+     0.45
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f168",
+   "exposed_pct": 5.63,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13344,
+     "exposed_pct": 7.16
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14285,
+     "exposed_pct": 5.78
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9603,
+     "exposed_pct": 5.05
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13249,
+     "exposed_pct": 5.34
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14041,
+     "exposed_pct": 6.52
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14944,
+     "exposed_pct": 6.26
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10005,
+     "exposed_pct": 3.79
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13575,
+     "exposed_pct": 4.4
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "uarm_R",
+     0.46
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f172",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14009,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14533,
+     "exposed_pct": 5.42
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9350,
+     "exposed_pct": 4.07
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13238,
+     "exposed_pct": 4.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14178,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15029,
+     "exposed_pct": 6.43
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9887,
+     "exposed_pct": 3.67
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13468,
+     "exposed_pct": 4.23
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.44
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f176",
+   "exposed_pct": 5.55,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14341,
+     "exposed_pct": 6.67
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14518,
+     "exposed_pct": 5.36
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9003,
+     "exposed_pct": 3.85
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13331,
+     "exposed_pct": 5.55
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14497,
+     "exposed_pct": 7.03
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14984,
+     "exposed_pct": 6.55
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9671,
+     "exposed_pct": 3.79
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13595,
+     "exposed_pct": 4.25
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "uarm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f180",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14068,
+     "exposed_pct": 6.7
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14533,
+     "exposed_pct": 5.34
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9292,
+     "exposed_pct": 4.18
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13220,
+     "exposed_pct": 5.17
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14301,
+     "exposed_pct": 6.73
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15038,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9840,
+     "exposed_pct": 3.32
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13462,
+     "exposed_pct": 4.17
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "uarm_R",
+     0.46
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f184",
+   "exposed_pct": 5.34,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13933,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14510,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9398,
+     "exposed_pct": 4.19
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13229,
+     "exposed_pct": 4.87
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14206,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15027,
+     "exposed_pct": 6.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9895,
+     "exposed_pct": 3.29
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13492,
+     "exposed_pct": 4.25
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.41
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f188",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14000,
+     "exposed_pct": 6.7
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14526,
+     "exposed_pct": 5.36
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9357,
+     "exposed_pct": 4.14
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13224,
+     "exposed_pct": 5.0
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14245,
+     "exposed_pct": 6.58
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15061,
+     "exposed_pct": 6.43
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9896,
+     "exposed_pct": 3.61
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13458,
+     "exposed_pct": 4.11
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f192",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14019,
+     "exposed_pct": 6.66
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14482,
+     "exposed_pct": 5.14
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9215,
+     "exposed_pct": 3.34
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13350,
+     "exposed_pct": 5.21
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14314,
+     "exposed_pct": 6.75
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 15013,
+     "exposed_pct": 6.41
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9702,
+     "exposed_pct": 3.89
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13338,
+     "exposed_pct": 4.3
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f196",
+   "exposed_pct": 5.15,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14163,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14462,
+     "exposed_pct": 4.47
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9045,
+     "exposed_pct": 2.49
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14068,
+     "exposed_pct": 5.52
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14633,
+     "exposed_pct": 6.76
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14779,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9240,
+     "exposed_pct": 3.38
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13211,
+     "exposed_pct": 4.37
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "abdomen",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f200",
+   "exposed_pct": 5.25,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14118,
+     "exposed_pct": 6.74
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14389,
+     "exposed_pct": 4.12
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8903,
+     "exposed_pct": 3.71
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14465,
+     "exposed_pct": 5.7
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14535,
+     "exposed_pct": 6.49
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14626,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9002,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13775,
+     "exposed_pct": 4.33
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f204",
+   "exposed_pct": 5.34,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14126,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14119,
+     "exposed_pct": 4.32
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8948,
+     "exposed_pct": 4.02
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14483,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14445,
+     "exposed_pct": 6.38
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14453,
+     "exposed_pct": 6.02
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8954,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14002,
+     "exposed_pct": 4.54
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.31
+    ],
+    [
+     "ankle_L",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f208",
+   "exposed_pct": 5.35,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14179,
+     "exposed_pct": 6.42
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13929,
+     "exposed_pct": 4.47
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8929,
+     "exposed_pct": 4.1
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14363,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14433,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14345,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8964,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13935,
+     "exposed_pct": 4.56
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f212",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14196,
+     "exposed_pct": 6.74
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13966,
+     "exposed_pct": 4.54
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8959,
+     "exposed_pct": 4.19
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14370,
+     "exposed_pct": 5.99
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14417,
+     "exposed_pct": 6.27
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14346,
+     "exposed_pct": 5.9
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8925,
+     "exposed_pct": 3.5
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13994,
+     "exposed_pct": 4.59
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f216",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14237,
+     "exposed_pct": 6.88
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14065,
+     "exposed_pct": 4.63
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8934,
+     "exposed_pct": 4.03
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14320,
+     "exposed_pct": 5.71
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14403,
+     "exposed_pct": 6.35
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14277,
+     "exposed_pct": 5.73
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8891,
+     "exposed_pct": 4.16
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14056,
+     "exposed_pct": 4.81
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f220",
+   "exposed_pct": 5.52,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14292,
+     "exposed_pct": 7.49
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14145,
+     "exposed_pct": 4.88
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8891,
+     "exposed_pct": 4.53
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14217,
+     "exposed_pct": 5.65
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14320,
+     "exposed_pct": 6.42
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14196,
+     "exposed_pct": 5.55
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8892,
+     "exposed_pct": 3.68
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14176,
+     "exposed_pct": 4.86
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "shin_R",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f224",
+   "exposed_pct": 5.46,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14390,
+     "exposed_pct": 7.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14270,
+     "exposed_pct": 5.16
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8872,
+     "exposed_pct": 3.98
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14129,
+     "exposed_pct": 5.58
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14276,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14099,
+     "exposed_pct": 5.6
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8876,
+     "exposed_pct": 3.48
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14284,
+     "exposed_pct": 5.03
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f228",
+   "exposed_pct": 5.57,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14418,
+     "exposed_pct": 7.89
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14304,
+     "exposed_pct": 5.35
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8817,
+     "exposed_pct": 4.05
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14011,
+     "exposed_pct": 5.42
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14138,
+     "exposed_pct": 6.23
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13966,
+     "exposed_pct": 5.46
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8799,
+     "exposed_pct": 3.4
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14296,
+     "exposed_pct": 5.36
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "abdomen",
+     0.4
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.39
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f232",
+   "exposed_pct": 5.51,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14466,
+     "exposed_pct": 7.69
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14342,
+     "exposed_pct": 5.5
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8785,
+     "exposed_pct": 3.93
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13915,
+     "exposed_pct": 5.38
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14043,
+     "exposed_pct": 6.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13892,
+     "exposed_pct": 5.36
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8788,
+     "exposed_pct": 3.27
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14335,
+     "exposed_pct": 5.36
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f236",
+   "exposed_pct": 5.52,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13869,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f240",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f244",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f248",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f252",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f256",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f260",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f264",
+   "exposed_pct": 5.53,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14482,
+     "exposed_pct": 7.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14334,
+     "exposed_pct": 5.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13870,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14006,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13890,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8757,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14373,
+     "exposed_pct": 5.32
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f268",
+   "exposed_pct": 5.49,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14480,
+     "exposed_pct": 7.72
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14337,
+     "exposed_pct": 5.43
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8778,
+     "exposed_pct": 3.93
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13884,
+     "exposed_pct": 5.32
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14036,
+     "exposed_pct": 6.16
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13880,
+     "exposed_pct": 5.24
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8774,
+     "exposed_pct": 3.25
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14343,
+     "exposed_pct": 5.36
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.6
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f272",
+   "exposed_pct": 5.55,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14424,
+     "exposed_pct": 7.67
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14315,
+     "exposed_pct": 5.31
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8794,
+     "exposed_pct": 3.76
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13964,
+     "exposed_pct": 5.41
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14104,
+     "exposed_pct": 6.13
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13954,
+     "exposed_pct": 5.42
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8802,
+     "exposed_pct": 4.06
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14318,
+     "exposed_pct": 5.33
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.39
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f276",
+   "exposed_pct": 5.52,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14389,
+     "exposed_pct": 7.66
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14261,
+     "exposed_pct": 5.33
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8855,
+     "exposed_pct": 4.05
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14068,
+     "exposed_pct": 5.53
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14224,
+     "exposed_pct": 6.02
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14049,
+     "exposed_pct": 5.58
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8850,
+     "exposed_pct": 3.44
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14274,
+     "exposed_pct": 5.21
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "abdomen",
+     0.4
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f280",
+   "exposed_pct": 5.5,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14358,
+     "exposed_pct": 7.49
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14188,
+     "exposed_pct": 4.97
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8871,
+     "exposed_pct": 3.9
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14192,
+     "exposed_pct": 5.55
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14319,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14157,
+     "exposed_pct": 5.69
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8889,
+     "exposed_pct": 4.02
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14196,
+     "exposed_pct": 4.99
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f284",
+   "exposed_pct": 5.44,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14255,
+     "exposed_pct": 7.03
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14069,
+     "exposed_pct": 4.77
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8914,
+     "exposed_pct": 4.17
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14263,
+     "exposed_pct": 5.73
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14389,
+     "exposed_pct": 6.23
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14272,
+     "exposed_pct": 5.75
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8899,
+     "exposed_pct": 4.16
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14101,
+     "exposed_pct": 4.7
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shyoke_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f288",
+   "exposed_pct": 5.32,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14196,
+     "exposed_pct": 6.69
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14002,
+     "exposed_pct": 4.54
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8940,
+     "exposed_pct": 4.13
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14349,
+     "exposed_pct": 5.83
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14435,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14324,
+     "exposed_pct": 5.93
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8936,
+     "exposed_pct": 3.54
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14004,
+     "exposed_pct": 4.6
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "chest",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f292",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14187,
+     "exposed_pct": 6.44
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13929,
+     "exposed_pct": 4.51
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8936,
+     "exposed_pct": 4.49
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14358,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14425,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14336,
+     "exposed_pct": 5.93
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8961,
+     "exposed_pct": 3.68
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13938,
+     "exposed_pct": 4.57
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shyoke_L",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f296",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14157,
+     "exposed_pct": 6.53
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13908,
+     "exposed_pct": 4.37
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8960,
+     "exposed_pct": 4.63
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14364,
+     "exposed_pct": 5.88
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14413,
+     "exposed_pct": 6.31
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14349,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8952,
+     "exposed_pct": 3.98
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13943,
+     "exposed_pct": 4.65
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "shin_R",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f300",
+   "exposed_pct": 5.29,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14094,
+     "exposed_pct": 6.55
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13529,
+     "exposed_pct": 4.47
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9136,
+     "exposed_pct": 4.26
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14300,
+     "exposed_pct": 5.78
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14343,
+     "exposed_pct": 6.07
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14170,
+     "exposed_pct": 5.84
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9087,
+     "exposed_pct": 3.63
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13999,
+     "exposed_pct": 4.68
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "ankle_R",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f304",
+   "exposed_pct": 5.35,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13876,
+     "exposed_pct": 6.71
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13133,
+     "exposed_pct": 4.54
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9780,
+     "exposed_pct": 4.05
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13848,
+     "exposed_pct": 5.89
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14143,
+     "exposed_pct": 6.25
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13791,
+     "exposed_pct": 5.72
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9485,
+     "exposed_pct": 3.81
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13807,
+     "exposed_pct": 4.91
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.6
+    ],
+    [
+     "farm_L",
+     0.41
+    ],
+    [
+     "ankle_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "shyoke_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "chest",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f308",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13747,
+     "exposed_pct": 6.58
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13034,
+     "exposed_pct": 4.65
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9887,
+     "exposed_pct": 4.06
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13743,
+     "exposed_pct": 5.92
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14060,
+     "exposed_pct": 6.29
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13693,
+     "exposed_pct": 5.56
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9697,
+     "exposed_pct": 4.49
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13726,
+     "exposed_pct": 5.01
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "ankle_R",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.4
+    ],
+    [
+     "shyoke_L",
+     0.38
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f312",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13830,
+     "exposed_pct": 6.62
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13100,
+     "exposed_pct": 4.67
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9841,
+     "exposed_pct": 4.03
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13808,
+     "exposed_pct": 5.92
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14134,
+     "exposed_pct": 6.4
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13727,
+     "exposed_pct": 5.53
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9561,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13773,
+     "exposed_pct": 4.92
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "uarm_L",
+     0.4
+    ],
+    [
+     "ankle_R",
+     0.39
+    ],
+    [
+     "shyoke_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "chest",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f316",
+   "exposed_pct": 5.32,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13974,
+     "exposed_pct": 6.58
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13218,
+     "exposed_pct": 4.55
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9578,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14053,
+     "exposed_pct": 5.84
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14265,
+     "exposed_pct": 6.17
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13914,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9279,
+     "exposed_pct": 4.03
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13897,
+     "exposed_pct": 4.79
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.41
+    ],
+    [
+     "uarm_L",
+     0.39
+    ],
+    [
+     "ankle_R",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f320",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14152,
+     "exposed_pct": 6.42
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13592,
+     "exposed_pct": 4.36
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9075,
+     "exposed_pct": 4.3
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14343,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14371,
+     "exposed_pct": 6.26
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14220,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9063,
+     "exposed_pct": 4.09
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14013,
+     "exposed_pct": 4.64
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "ankle_R",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.33
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f324",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14119,
+     "exposed_pct": 6.81
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13988,
+     "exposed_pct": 4.58
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8998,
+     "exposed_pct": 4.27
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14309,
+     "exposed_pct": 5.91
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14414,
+     "exposed_pct": 6.21
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14353,
+     "exposed_pct": 5.88
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9005,
+     "exposed_pct": 3.82
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13770,
+     "exposed_pct": 4.54
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f328",
+   "exposed_pct": 5.35,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13995,
+     "exposed_pct": 6.7
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13915,
+     "exposed_pct": 4.82
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9189,
+     "exposed_pct": 4.34
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13996,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14277,
+     "exposed_pct": 6.23
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14127,
+     "exposed_pct": 5.66
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9449,
+     "exposed_pct": 3.47
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13325,
+     "exposed_pct": 4.72
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "ankle_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shyoke_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f332",
+   "exposed_pct": 5.46,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13865,
+     "exposed_pct": 6.76
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13764,
+     "exposed_pct": 5.16
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9468,
+     "exposed_pct": 4.78
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13761,
+     "exposed_pct": 5.57
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14122,
+     "exposed_pct": 6.34
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13872,
+     "exposed_pct": 5.81
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9773,
+     "exposed_pct": 3.53
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13129,
+     "exposed_pct": 4.92
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "ankle_L",
+     0.37
+    ],
+    [
+     "shyoke_R",
+     0.36
+    ],
+    [
+     "chest",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f336",
+   "exposed_pct": 5.49,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13763,
+     "exposed_pct": 6.86
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13712,
+     "exposed_pct": 5.17
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9662,
+     "exposed_pct": 4.64
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13689,
+     "exposed_pct": 5.72
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14055,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13767,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9860,
+     "exposed_pct": 3.66
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13072,
+     "exposed_pct": 5.07
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "ankle_L",
+     0.37
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "shyoke_R",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f340",
+   "exposed_pct": 5.5,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13791,
+     "exposed_pct": 6.69
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13754,
+     "exposed_pct": 5.34
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9587,
+     "exposed_pct": 4.91
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13720,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14088,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13791,
+     "exposed_pct": 5.82
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9836,
+     "exposed_pct": 3.53
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13083,
+     "exposed_pct": 4.81
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "ankle_L",
+     0.37
+    ],
+    [
+     "shyoke_R",
+     0.37
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f344",
+   "exposed_pct": 5.37,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13940,
+     "exposed_pct": 6.59
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13830,
+     "exposed_pct": 4.88
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9311,
+     "exposed_pct": 4.34
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13883,
+     "exposed_pct": 5.72
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14227,
+     "exposed_pct": 6.14
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13992,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9634,
+     "exposed_pct": 3.66
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13221,
+     "exposed_pct": 4.96
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "ankle_L",
+     0.35
+    ],
+    [
+     "shyoke_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "uarm_L",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f348",
+   "exposed_pct": 5.34,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14115,
+     "exposed_pct": 6.72
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13969,
+     "exposed_pct": 4.68
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9082,
+     "exposed_pct": 4.07
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14154,
+     "exposed_pct": 5.74
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14406,
+     "exposed_pct": 6.16
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14257,
+     "exposed_pct": 5.76
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9158,
+     "exposed_pct": 3.94
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13512,
+     "exposed_pct": 4.66
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.33
+    ],
+    [
+     "chest",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f352",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14136,
+     "exposed_pct": 6.81
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13834,
+     "exposed_pct": 4.45
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8970,
+     "exposed_pct": 4.21
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14370,
+     "exposed_pct": 5.91
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14401,
+     "exposed_pct": 6.45
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14334,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8946,
+     "exposed_pct": 3.76
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13956,
+     "exposed_pct": 4.58
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f356",
+   "exposed_pct": 5.29,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14045,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13360,
+     "exposed_pct": 4.41
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9360,
+     "exposed_pct": 4.23
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14209,
+     "exposed_pct": 5.75
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14355,
+     "exposed_pct": 6.14
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14039,
+     "exposed_pct": 5.76
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9188,
+     "exposed_pct": 3.83
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13955,
+     "exposed_pct": 4.7
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "ankle_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f360",
+   "exposed_pct": 5.4,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13862,
+     "exposed_pct": 6.56
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13150,
+     "exposed_pct": 4.57
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9730,
+     "exposed_pct": 4.09
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13900,
+     "exposed_pct": 5.84
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14182,
+     "exposed_pct": 6.3
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13818,
+     "exposed_pct": 5.65
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9451,
+     "exposed_pct": 4.47
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13826,
+     "exposed_pct": 4.94
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "ankle_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "shyoke_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f364",
+   "exposed_pct": 5.33,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13762,
+     "exposed_pct": 6.58
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13056,
+     "exposed_pct": 4.6
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9865,
+     "exposed_pct": 3.97
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13748,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14069,
+     "exposed_pct": 6.27
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13698,
+     "exposed_pct": 5.53
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9672,
+     "exposed_pct": 3.98
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13759,
+     "exposed_pct": 4.93
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "ankle_R",
+     0.4
+    ],
+    [
+     "farm_L",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.39
+    ],
+    [
+     "shyoke_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f368",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13778,
+     "exposed_pct": 6.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13070,
+     "exposed_pct": 4.61
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9876,
+     "exposed_pct": 4.12
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13771,
+     "exposed_pct": 5.96
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14079,
+     "exposed_pct": 6.18
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13706,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9644,
+     "exposed_pct": 4.01
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13775,
+     "exposed_pct": 4.99
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.41
+    ],
+    [
+     "ankle_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "shyoke_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f372",
+   "exposed_pct": 5.27,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13871,
+     "exposed_pct": 6.47
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13162,
+     "exposed_pct": 4.51
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9734,
+     "exposed_pct": 4.01
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13944,
+     "exposed_pct": 5.86
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14209,
+     "exposed_pct": 6.18
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13833,
+     "exposed_pct": 5.57
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9401,
+     "exposed_pct": 3.78
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13849,
+     "exposed_pct": 4.83
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "ankle_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "shyoke_L",
+     0.36
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f376",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14081,
+     "exposed_pct": 6.65
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13415,
+     "exposed_pct": 4.41
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9313,
+     "exposed_pct": 4.38
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14236,
+     "exposed_pct": 5.86
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14386,
+     "exposed_pct": 6.29
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14077,
+     "exposed_pct": 5.69
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9146,
+     "exposed_pct": 4.02
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13980,
+     "exposed_pct": 4.71
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "ankle_R",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f380",
+   "exposed_pct": 5.38,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14156,
+     "exposed_pct": 6.52
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13905,
+     "exposed_pct": 4.35
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8953,
+     "exposed_pct": 4.39
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14370,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14409,
+     "exposed_pct": 6.35
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14346,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8954,
+     "exposed_pct": 4.03
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13946,
+     "exposed_pct": 4.62
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f384",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14102,
+     "exposed_pct": 6.76
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13987,
+     "exposed_pct": 4.64
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9116,
+     "exposed_pct": 4.29
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14110,
+     "exposed_pct": 5.81
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14355,
+     "exposed_pct": 6.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14252,
+     "exposed_pct": 5.75
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9206,
+     "exposed_pct": 3.86
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13464,
+     "exposed_pct": 4.68
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.55
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "ankle_L",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.32
+    ],
+    [
+     "abdomen",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f388",
+   "exposed_pct": 5.43,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13919,
+     "exposed_pct": 6.67
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13829,
+     "exposed_pct": 5.0
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9337,
+     "exposed_pct": 4.4
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13845,
+     "exposed_pct": 5.85
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14175,
+     "exposed_pct": 6.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13964,
+     "exposed_pct": 5.82
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9676,
+     "exposed_pct": 3.72
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13209,
+     "exposed_pct": 4.95
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "ankle_L",
+     0.36
+    ],
+    [
+     "shyoke_R",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f392",
+   "exposed_pct": 5.44,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13765,
+     "exposed_pct": 6.82
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13739,
+     "exposed_pct": 5.28
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9616,
+     "exposed_pct": 4.5
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13692,
+     "exposed_pct": 5.63
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14069,
+     "exposed_pct": 6.37
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13789,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9842,
+     "exposed_pct": 3.5
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13093,
+     "exposed_pct": 4.78
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "shyoke_R",
+     0.37
+    ],
+    [
+     "ankle_L",
+     0.36
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f396",
+   "exposed_pct": 5.44,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13750,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13709,
+     "exposed_pct": 5.24
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9663,
+     "exposed_pct": 4.53
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13686,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14057,
+     "exposed_pct": 6.16
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13776,
+     "exposed_pct": 5.71
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9862,
+     "exposed_pct": 3.58
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13069,
+     "exposed_pct": 5.01
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.52
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.42
+    ],
+    [
+     "shyoke_R",
+     0.37
+    ],
+    [
+     "chest",
+     0.36
+    ],
+    [
+     "ankle_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f400",
+   "exposed_pct": 5.44,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13845,
+     "exposed_pct": 6.75
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13796,
+     "exposed_pct": 5.12
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9422,
+     "exposed_pct": 4.43
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13788,
+     "exposed_pct": 5.71
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14165,
+     "exposed_pct": 6.26
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13894,
+     "exposed_pct": 5.77
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9770,
+     "exposed_pct": 3.59
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13139,
+     "exposed_pct": 4.99
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.4
+    ],
+    [
+     "shyoke_R",
+     0.37
+    ],
+    [
+     "ankle_L",
+     0.36
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f404",
+   "exposed_pct": 5.41,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14010,
+     "exposed_pct": 6.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13922,
+     "exposed_pct": 4.81
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9168,
+     "exposed_pct": 4.21
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14009,
+     "exposed_pct": 5.8
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14314,
+     "exposed_pct": 6.17
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14178,
+     "exposed_pct": 5.85
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9390,
+     "exposed_pct": 3.77
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13357,
+     "exposed_pct": 4.77
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "ankle_L",
+     0.34
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f408",
+   "exposed_pct": 5.37,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14144,
+     "exposed_pct": 6.67
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13966,
+     "exposed_pct": 4.49
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8952,
+     "exposed_pct": 4.21
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14342,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14477,
+     "exposed_pct": 6.28
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14368,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8993,
+     "exposed_pct": 3.61
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13828,
+     "exposed_pct": 4.72
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "chest",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f412",
+   "exposed_pct": 5.32,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14100,
+     "exposed_pct": 6.53
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13706,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9034,
+     "exposed_pct": 4.18
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14361,
+     "exposed_pct": 5.97
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14442,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14272,
+     "exposed_pct": 5.79
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8994,
+     "exposed_pct": 3.8
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14001,
+     "exposed_pct": 4.66
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f416",
+   "exposed_pct": 5.37,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14113,
+     "exposed_pct": 6.76
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13835,
+     "exposed_pct": 4.34
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8972,
+     "exposed_pct": 4.26
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14382,
+     "exposed_pct": 5.81
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14401,
+     "exposed_pct": 6.46
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14330,
+     "exposed_pct": 5.95
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8945,
+     "exposed_pct": 3.69
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13976,
+     "exposed_pct": 4.59
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "shyoke_L",
+     0.32
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f420",
+   "exposed_pct": 5.36,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14144,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13949,
+     "exposed_pct": 4.33
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8967,
+     "exposed_pct": 4.0
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14398,
+     "exposed_pct": 5.9
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14434,
+     "exposed_pct": 6.39
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14385,
+     "exposed_pct": 5.98
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8931,
+     "exposed_pct": 4.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14005,
+     "exposed_pct": 4.53
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "chest",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f424",
+   "exposed_pct": 5.15,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14018,
+     "exposed_pct": 6.66
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14186,
+     "exposed_pct": 4.05
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9122,
+     "exposed_pct": 4.6
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14622,
+     "exposed_pct": 5.64
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14593,
+     "exposed_pct": 6.08
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14618,
+     "exposed_pct": 5.58
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9112,
+     "exposed_pct": 3.48
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14203,
+     "exposed_pct": 4.29
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.41
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "shin_R",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f428",
+   "exposed_pct": 4.94,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13666,
+     "exposed_pct": 6.69
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13873,
+     "exposed_pct": 4.35
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9718,
+     "exposed_pct": 2.96
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14563,
+     "exposed_pct": 5.39
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14547,
+     "exposed_pct": 6.24
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14548,
+     "exposed_pct": 5.49
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9700,
+     "exposed_pct": 2.78
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13904,
+     "exposed_pct": 4.27
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.48
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "farm_L",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f432",
+   "exposed_pct": 5.14,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13087,
+     "exposed_pct": 7.63
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13470,
+     "exposed_pct": 4.87
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10069,
+     "exposed_pct": 3.11
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14207,
+     "exposed_pct": 5.08
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14023,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14165,
+     "exposed_pct": 5.48
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10073,
+     "exposed_pct": 3.05
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13515,
+     "exposed_pct": 4.91
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.48
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f436",
+   "exposed_pct": 5.19,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12685,
+     "exposed_pct": 8.09
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13654,
+     "exposed_pct": 5.0
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10377,
+     "exposed_pct": 3.6
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13771,
+     "exposed_pct": 4.46
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13726,
+     "exposed_pct": 6.21
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13749,
+     "exposed_pct": 4.66
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10405,
+     "exposed_pct": 3.33
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13675,
+     "exposed_pct": 5.54
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.31
+    ],
+    [
+     "uarm_L",
+     0.31
+    ],
+    [
+     "uarm_R",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f440",
+   "exposed_pct": 5.21,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12698,
+     "exposed_pct": 8.06
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13673,
+     "exposed_pct": 5.09
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10519,
+     "exposed_pct": 3.47
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13629,
+     "exposed_pct": 4.27
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13657,
+     "exposed_pct": 6.5
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13653,
+     "exposed_pct": 4.83
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10527,
+     "exposed_pct": 3.35
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13693,
+     "exposed_pct": 5.5
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "ankle_R",
+     0.32
+    ],
+    [
+     "abdomen",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.31
+    ],
+    [
+     "ankle_L",
+     0.3
+    ],
+    [
+     "uarm_L",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f444",
+   "exposed_pct": 5.76,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13704,
+     "exposed_pct": 7.92
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14033,
+     "exposed_pct": 5.49
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10308,
+     "exposed_pct": 3.7
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13343,
+     "exposed_pct": 5.7
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 12665,
+     "exposed_pct": 6.56
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13334,
+     "exposed_pct": 5.78
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10302,
+     "exposed_pct": 4.13
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14045,
+     "exposed_pct": 5.97
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "uarm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "farm_L",
+     0.41
+    ],
+    [
+     "abdomen",
+     0.4
+    ],
+    [
+     "chest",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f448",
+   "exposed_pct": 5.89,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14478,
+     "exposed_pct": 8.01
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14517,
+     "exposed_pct": 5.52
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10154,
+     "exposed_pct": 3.7
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13682,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13555,
+     "exposed_pct": 6.75
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13688,
+     "exposed_pct": 6.34
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10116,
+     "exposed_pct": 3.23
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14534,
+     "exposed_pct": 6.04
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "uarm2_R",
+     0.39
+    ],
+    [
+     "uarm2_L",
+     0.39
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "chest",
+     0.36
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f452",
+   "exposed_pct": 5.92,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14722,
+     "exposed_pct": 7.92
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14634,
+     "exposed_pct": 5.47
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10025,
+     "exposed_pct": 3.67
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14240,
+     "exposed_pct": 5.98
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13888,
+     "exposed_pct": 7.03
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14244,
+     "exposed_pct": 6.26
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10002,
+     "exposed_pct": 3.54
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14638,
+     "exposed_pct": 6.1
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.59
+    ],
+    [
+     "farm_L",
+     0.45
+    ],
+    [
+     "uarm2_R",
+     0.44
+    ],
+    [
+     "uarm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "uarm2_L",
+     0.43
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.36
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f456",
+   "exposed_pct": 5.95,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14696,
+     "exposed_pct": 7.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14603,
+     "exposed_pct": 5.68
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10063,
+     "exposed_pct": 3.69
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14132,
+     "exposed_pct": 6.17
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13829,
+     "exposed_pct": 7.04
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14168,
+     "exposed_pct": 6.2
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10036,
+     "exposed_pct": 3.33
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14624,
+     "exposed_pct": 6.11
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.46
+    ],
+    [
+     "uarm_L",
+     0.43
+    ],
+    [
+     "uarm2_R",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "uarm2_L",
+     0.42
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.37
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f460",
+   "exposed_pct": 5.86,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14306,
+     "exposed_pct": 8.19
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14460,
+     "exposed_pct": 5.6
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10190,
+     "exposed_pct": 3.35
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13539,
+     "exposed_pct": 6.0
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13357,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13560,
+     "exposed_pct": 6.17
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10173,
+     "exposed_pct": 3.48
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14481,
+     "exposed_pct": 6.1
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.57
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm_L",
+     0.44
+    ],
+    [
+     "uarm_R",
+     0.43
+    ],
+    [
+     "abdomen",
+     0.39
+    ],
+    [
+     "chest",
+     0.37
+    ],
+    [
+     "uarm2_L",
+     0.36
+    ],
+    [
+     "uarm2_R",
+     0.36
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f464",
+   "exposed_pct": 5.57,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13357,
+     "exposed_pct": 8.04
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13809,
+     "exposed_pct": 5.37
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10394,
+     "exposed_pct": 3.69
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13424,
+     "exposed_pct": 5.16
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 12699,
+     "exposed_pct": 6.05
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13407,
+     "exposed_pct": 5.26
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10390,
+     "exposed_pct": 4.26
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13827,
+     "exposed_pct": 6.02
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.54
+    ],
+    [
+     "abdomen",
+     0.4
+    ],
+    [
+     "farm_L",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "uarm_R",
+     0.38
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.32
+    ],
+    [
+     "chest",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f468",
+   "exposed_pct": 5.24,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12827,
+     "exposed_pct": 7.92
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13581,
+     "exposed_pct": 5.02
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10513,
+     "exposed_pct": 3.31
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13830,
+     "exposed_pct": 4.76
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14069,
+     "exposed_pct": 6.57
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13846,
+     "exposed_pct": 4.91
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10526,
+     "exposed_pct": 3.19
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13604,
+     "exposed_pct": 5.43
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.5
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.32
+    ],
+    [
+     "uarm_R",
+     0.31
+    ],
+    [
+     "uarm_L",
+     0.31
+    ],
+    [
+     "ankle_L",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f472",
+   "exposed_pct": 5.85,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13920,
+     "exposed_pct": 8.01
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13694,
+     "exposed_pct": 5.42
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10233,
+     "exposed_pct": 3.47
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14522,
+     "exposed_pct": 5.67
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14716,
+     "exposed_pct": 7.14
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14494,
+     "exposed_pct": 6.21
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10225,
+     "exposed_pct": 4.02
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13718,
+     "exposed_pct": 5.66
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.58
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm2_L",
+     0.37
+    ],
+    [
+     "uarm2_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "uarm_R",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f476",
+   "exposed_pct": 6.07,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14449,
+     "exposed_pct": 8.59
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14263,
+     "exposed_pct": 5.55
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9399,
+     "exposed_pct": 3.62
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14897,
+     "exposed_pct": 6.01
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14841,
+     "exposed_pct": 7.28
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14884,
+     "exposed_pct": 6.45
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9369,
+     "exposed_pct": 3.37
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14305,
+     "exposed_pct": 5.86
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.63
+    ],
+    [
+     "farm_L",
+     0.48
+    ],
+    [
+     "uarm2_R",
+     0.48
+    ],
+    [
+     "uarm2_L",
+     0.47
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.38
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "chest",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f480",
+   "exposed_pct": 6.14,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14539,
+     "exposed_pct": 8.59
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14441,
+     "exposed_pct": 5.64
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9052,
+     "exposed_pct": 3.67
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14895,
+     "exposed_pct": 6.19
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14854,
+     "exposed_pct": 7.17
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14898,
+     "exposed_pct": 6.69
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9023,
+     "exposed_pct": 3.46
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14442,
+     "exposed_pct": 5.73
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.62
+    ],
+    [
+     "uarm2_L",
+     0.52
+    ],
+    [
+     "uarm2_R",
+     0.52
+    ],
+    [
+     "farm_L",
+     0.48
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.39
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "abdomen",
+     0.32
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f484",
+   "exposed_pct": 6.07,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14421,
+     "exposed_pct": 8.54
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14238,
+     "exposed_pct": 5.38
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9458,
+     "exposed_pct": 4.17
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14904,
+     "exposed_pct": 5.94
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14835,
+     "exposed_pct": 7.3
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14883,
+     "exposed_pct": 6.48
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9471,
+     "exposed_pct": 3.45
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14234,
+     "exposed_pct": 5.72
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.62
+    ],
+    [
+     "uarm2_L",
+     0.47
+    ],
+    [
+     "uarm2_R",
+     0.47
+    ],
+    [
+     "farm_L",
+     0.47
+    ],
+    [
+     "uarm_R",
+     0.39
+    ],
+    [
+     "uarm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.34
+    ],
+    [
+     "chest",
+     0.33
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f488",
+   "exposed_pct": 5.71,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13824,
+     "exposed_pct": 7.93
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13627,
+     "exposed_pct": 5.37
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10275,
+     "exposed_pct": 3.42
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14443,
+     "exposed_pct": 5.59
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14693,
+     "exposed_pct": 7.1
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14435,
+     "exposed_pct": 5.99
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10294,
+     "exposed_pct": 3.44
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13646,
+     "exposed_pct": 5.58
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.44
+    ],
+    [
+     "uarm2_R",
+     0.37
+    ],
+    [
+     "uarm2_L",
+     0.36
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "chest",
+     0.35
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "uarm_R",
+     0.34
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f492",
+   "exposed_pct": 5.24,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12729,
+     "exposed_pct": 7.82
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13611,
+     "exposed_pct": 5.05
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10529,
+     "exposed_pct": 3.29
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13767,
+     "exposed_pct": 4.54
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13961,
+     "exposed_pct": 6.63
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13766,
+     "exposed_pct": 4.9
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10532,
+     "exposed_pct": 3.58
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13602,
+     "exposed_pct": 5.45
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.51
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "chest",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.32
+    ],
+    [
+     "shin_R",
+     0.31
+    ],
+    [
+     "uarm_L",
+     0.31
+    ],
+    [
+     "ankle_L",
+     0.3
+    ],
+    [
+     "abdomen",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f496",
+   "exposed_pct": 5.19,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12688,
+     "exposed_pct": 8.22
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13668,
+     "exposed_pct": 5.13
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10451,
+     "exposed_pct": 3.51
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 13706,
+     "exposed_pct": 4.27
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13670,
+     "exposed_pct": 6.33
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13701,
+     "exposed_pct": 4.61
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10449,
+     "exposed_pct": 3.41
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13685,
+     "exposed_pct": 5.46
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.53
+    ],
+    [
+     "farm_L",
+     0.42
+    ],
+    [
+     "chest",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "uarm_L",
+     0.31
+    ],
+    [
+     "shin_R",
+     0.3
+    ],
+    [
+     "uarm_R",
+     0.3
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f500",
+   "exposed_pct": 5.2,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 12924,
+     "exposed_pct": 7.64
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13531,
+     "exposed_pct": 5.0
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 10157,
+     "exposed_pct": 3.15
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14037,
+     "exposed_pct": 5.05
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 13879,
+     "exposed_pct": 6.02
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 13999,
+     "exposed_pct": 5.24
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 10146,
+     "exposed_pct": 3.31
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13565,
+     "exposed_pct": 5.31
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.49
+    ],
+    [
+     "farm_L",
+     0.4
+    ],
+    [
+     "abdomen",
+     0.37
+    ],
+    [
+     "uarm_R",
+     0.36
+    ],
+    [
+     "uarm_L",
+     0.35
+    ],
+    [
+     "chest",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f504",
+   "exposed_pct": 4.9,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13542,
+     "exposed_pct": 6.9
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 13639,
+     "exposed_pct": 4.42
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9861,
+     "exposed_pct": 2.8
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14473,
+     "exposed_pct": 5.1
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14434,
+     "exposed_pct": 6.03
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14440,
+     "exposed_pct": 5.33
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9849,
+     "exposed_pct": 2.95
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 13673,
+     "exposed_pct": 4.47
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.45
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "uarm_L",
+     0.36
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "abdomen",
+     0.33
+    ],
+    [
+     "chest",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f508",
+   "exposed_pct": 5.11,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 13950,
+     "exposed_pct": 6.77
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14120,
+     "exposed_pct": 4.11
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 9345,
+     "exposed_pct": 4.47
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14655,
+     "exposed_pct": 5.46
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14639,
+     "exposed_pct": 6.21
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14646,
+     "exposed_pct": 5.43
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 9361,
+     "exposed_pct": 3.24
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14150,
+     "exposed_pct": 4.27
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.51
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "farm_L",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "shin_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_R",
+     0.33
+    ],
+    [
+     "ankle_L",
+     0.31
+    ]
+   ]
+  },
+  {
+   "pose": "motion_f512",
+   "exposed_pct": 5.26,
+   "views": [
+    {
+     "yaw_deg": 0,
+     "rays": 14126,
+     "exposed_pct": 6.56
+    },
+    {
+     "yaw_deg": 45,
+     "rays": 14033,
+     "exposed_pct": 4.35
+    },
+    {
+     "yaw_deg": 90,
+     "rays": 8949,
+     "exposed_pct": 3.99
+    },
+    {
+     "yaw_deg": 135,
+     "rays": 14453,
+     "exposed_pct": 5.87
+    },
+    {
+     "yaw_deg": 180,
+     "rays": 14491,
+     "exposed_pct": 6.27
+    },
+    {
+     "yaw_deg": 225,
+     "rays": 14447,
+     "exposed_pct": 5.82
+    },
+    {
+     "yaw_deg": 270,
+     "rays": 8937,
+     "exposed_pct": 3.45
+    },
+    {
+     "yaw_deg": 315,
+     "rays": 14062,
+     "exposed_pct": 4.58
+    }
+   ],
+   "top_links": [
+    [
+     "farm_R",
+     0.56
+    ],
+    [
+     "farm_L",
+     0.43
+    ],
+    [
+     "uarm_R",
+     0.37
+    ],
+    [
+     "abdomen",
+     0.35
+    ],
+    [
+     "ankle_R",
+     0.34
+    ],
+    [
+     "uarm_L",
+     0.34
+    ],
+    [
+     "ankle_L",
+     0.31
+    ],
+    [
+     "chest",
+     0.3
+    ]
+   ]
+  }
+ ]
+}

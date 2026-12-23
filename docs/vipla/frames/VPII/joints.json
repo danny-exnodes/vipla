@@ -425,8 +425,7 @@
    "range_deg": [
     -15,
     60
-   ],
-   "bracket_off_deg": 15.0
+   ]
   },
   {
    "id": 6,
@@ -842,8 +841,7 @@
    "range_deg": [
     -60,
     15
-   ],
-   "bracket_off_deg": -15.0
+   ]
   },
   {
    "id": 11,
@@ -965,8 +963,7 @@
    "range_deg": [
     -95,
     50
-   ],
-   "bracket_off_deg": -45.0
+   ]
   },
   {
    "id": 13,
@@ -1193,7 +1190,7 @@
      1.0
     ]
    ],
-   "axial": false,
+   "axial": true,
    "fit_thin": 1.0,
    "pose_range": [
     -20.0,
@@ -1204,8 +1201,7 @@
    "range_deg": [
     -180,
     180
-   ],
-   "bracket_off_deg": -90.0
+   ]
   },
   {
    "id": 16,
@@ -1592,7 +1588,7 @@
      1.0
     ]
    ],
-   "axial": false,
+   "axial": true,
    "fit_thin": 1.0,
    "mirror_of": "sh_pitch_R",
    "pose_range": [
@@ -1604,8 +1600,7 @@
    "range_deg": [
     -180,
     180
-   ],
-   "bracket_off_deg": 90.0
+   ]
   },
   {
    "id": 21,

@@ -1,0 +1,1196 @@
+{
+ "pitch": 0.3,
+ "sound": "all frame parts watertight, one body each, volumes as expected",
+ "frame": "Fk of frame_upper.py = knee frame, x outer +, y front, z up, knee disc centre at y -8 z 0; mm",
+ "overlaps_mm3": [],
+ "clearance_to_shells_mm": {
+  "thigh_bone": {
+   "thigh_inner_black": 0.28,
+   "hip_well": 0.3,
+   "thigh_gap": 0.35,
+   "thigh_shell_outer": 0.37,
+   "thigh_carbon_front": 0.4,
+   "knee_arch": 0.47,
+   "knee_cap_slot": 0.48,
+   "hip_strut": 0.49,
+   "thigh_carbon_rear": 0.51,
+   "thigh_shell_inner": 0.52,
+   "knee_barrel_gap": 0.55,
+   "knee_drum_out": 0.65
+  },
+  "knee_block": {
+   "knee_skirt": 0.26,
+   "knee_barrel_gap": 0.4,
+   "knee_hub_out": 0.4,
+   "thigh_carbon_front": 0.47,
+   "knee_hub_in": 0.53,
+   "cup_liner_inn": 0.73,
+   "cup_liner_out": 0.75
+  },
+  "carrier_out": {
+   "knee_hub_out": 0.42,
+   "knee_disc_out": 0.5,
+   "cup_liner_out": 0.85,
+   "knee_arch": 0.89
+  },
+  "carrier_in": {
+   "knee_drum_in": 0.35,
+   "knee_disc_in": 0.4,
+   "knee_hub_in": 0.6,
+   "knee_barrel_gap": 0.63,
+   "cup_liner_inn": 0.85
+  },
+  "shin_head": {
+   "cup_liner_out": 0.45,
+   "cup_liner_inn": 0.48,
+   "knee_post_frame": 0.5,
+   "knee_barrel_gap": 0.59,
+   "knee_drum_out": 0.62
+  },
+  "knee_servo": {
+   "thigh_slot": 0.82
+  },
+  "knee_horn": {},
+  "knee_link": {
+   "knee_cap_slot": 0.87,
+   "knee_hub_in": 0.88
+  }
+ },
+ "screw_heads_to_shells_mm": [
+  [
+   0.02,
+   "screw_cup_out",
+   "cup_liner_out"
+  ],
+  [
+   0.04,
+   "screw_cup_in",
+   "cup_liner_inn"
+  ]
+ ],
+ "clearance_inside_mm": {
+  "thigh_bone - knee_block": 0.3,
+  "knee_block - shin_head": 0.3,
+  "thigh_bone - shin_head": 0.11,
+  "thigh_bone - knee_link": 0.66,
+  "knee_block - knee_link": 0.18,
+  "carrier_in - knee_link": 0.97,
+  "thigh_bone - knee_servo": 0.2,
+  "knee_servo - knee_link": 1.5,
+  "thigh_bone - knee_horn": 1.5,
+  "knee_link - screw_horn": 0.84,
+  "carrier_in - knee_block": 0.03,
+  "carrier_out - knee_block": 0.03
+ },
+ "link": {
+  "hole_distance_mm": 40.253,
+  "pin_distance_measured_mm": 40.253,
+  "closure_error_mm": 0.0,
+  "crank_mm": 6.0,
+  "arm_mm": 10.0,
+  "crank_deg": 37.0,
+  "arm_deg": 8.0,
+  "tilt_of_the_link_deg": 0.57,
+  "lever_at_servo_mm": 4.93,
+  "lever_at_block_mm": 9.95,
+  "pin_on_block_yz": [
+   1.903,
+   7.392
+  ],
+  "pin_on_horn_yz": [
+   0.263,
+   47.611
+  ],
+  "servo_shaft_yz": [
+   -4.529,
+   44.0
+  ]
+ },
+ "walls": {
+  "thigh_bone": {
+   "p1": 1.31,
+   "p5": 1.42,
+   "share_below_1_2": 0.0008
+  },
+  "knee_block": {
+   "p1": 1.3,
+   "p5": 1.48,
+   "share_below_1_2": 0.0052
+  },
+  "carrier_out": {
+   "p1": 1.28,
+   "p5": 2.04,
+   "share_below_1_2": 0.0
+  },
+  "carrier_in": {
+   "p1": 1.27,
+   "p5": 1.71,
+   "share_below_1_2": 0.005
+  },
+  "shin_head": {
+   "p1": 1.11,
+   "p5": 1.45,
+   "share_below_1_2": 0.014
+  }
+ },
+ "volume_cm3": {
+  "thigh_bone": 19.788,
+  "knee_block": 4.852,
+  "carrier_out": 1.104,
+  "carrier_in": 1.044,
+  "shin_head": 2.354,
+  "knee_servo": 7.802,
+  "knee_horn": 0.498,
+  "knee_link": 0.267,
+  "knee_pin_upper": 0.114,
+  "screw_carrier_upper_out": 0.033,
+  "screw_carrier_upper_in": 0.033,
+  "knee_pin_lower": 0.114,
+  "screw_carrier_lower_out": 0.033,
+  "screw_carrier_lower_in": 0.033,
+  "link_dowel": 0.049,
+  "link_sleeve": 0.006,
+  "screw_link": 0.026,
+  "screw_horn": 0.039,
+  "screw_ear_1": 0.031,
+  "screw_ear_2": 0.031,
+  "screw_ear_3": 0.031,
+  "screw_ear_4": 0.031,
+  "screw_hip_1": 0.029,
+  "screw_hip_2": 0.029,
+  "screw_hip_3": 0.029,
+  "screw_hip_4": 0.029,
+  "screw_cup_out": 0.025,
+  "screw_cup_in": 0.025
+ },
+ "cable_path": {
+  "diameter": 3.2,
+  "overlaps_mm3": {},
+  "smallest_gap_mm": 0.4
+ },
+ "hip_servo_as_assumed": {},
+ "overlaps_with_frame_lower_mm3": {},
+ "shin_bone_joined": {
+  "bodies": 1
+ },
+ "studs": {
+  "stud_carbon_front_hi": {
+   "host": "thigh_carbon_front",
+   "joined_mm3": 4.9
+  },
+  "stud_carbon_front_lo": {
+   "host": "thigh_carbon_front",
+   "joined_mm3": 5.25,
+   "host_bodies": 1
+  },
+  "stud_carbon_rear_hi": {
+   "host": "thigh_carbon_rear",
+   "joined_mm3": 4.56
+  },
+  "stud_carbon_rear_lo": {
+   "host": "thigh_carbon_rear",
+   "joined_mm3": 4.59,
+   "host_bodies": 1
+  },
+  "stud_suit": {
+   "host": "thigh_inner_black",
+   "joined_mm3": 5.7,
+   "host_bodies": 1
+  },
+  "stud_outer_rear_lo": {
+   "host": "thigh_shell_outer",
+   "joined_mm3": 4.22
+  },
+  "stud_outer_rear_hi": {
+   "host": "thigh_shell_outer",
+   "joined_mm3": 5.21
+  },
+  "stud_outer_front": {
+   "host": "thigh_shell_outer",
+   "joined_mm3": 4.05,
+   "host_bodies": 1
+  },
+  "stud_inner_rear": {
+   "host": "thigh_shell_inner",
+   "joined_mm3": 4.63
+  },
+  "stud_inner_mid": {
+   "host": "thigh_shell_inner",
+   "joined_mm3": 4.61,
+   "host_bodies": 1
+  },
+  "stud_gold": {
+   "host": "thigh_gold",
+   "joined_mm3": 3.12,
+   "host_bodies": 1
+  },
+  "stud_gap": {
+   "host": "thigh_gap",
+   "joined_mm3": 1.87,
+   "host_bodies": 1
+  },
+  "stud_strut": {
+   "host": "hip_strut",
+   "joined_mm3": 1.44,
+   "host_bodies": 1
+  },
+  "stud_arch_in": {
+   "host": "knee_arch",
+   "joined_mm3": 4.77
+  },
+  "stud_arch_out": {
+   "host": "knee_arch",
+   "joined_mm3": 4.63,
+   "host_bodies": 1
+  },
+  "stud_tray": {
+   "host": "knee_cap_slot",
+   "joined_mm3": 1.47,
+   "host_bodies": 1
+  },
+  "stud_hip_f": {
+   "host": "hip_disc",
+   "joined_mm3": 1.63
+  },
+  "stud_hip_r": {
+   "host": "hip_disc",
+   "joined_mm3": 1.63,
+   "host_bodies": 1
+  },
+  "stud_cap_out": {
+   "host": "knee_cap",
+   "joined_mm3": 7.67
+  },
+  "stud_cap_in": {
+   "host": "knee_cap",
+   "joined_mm3": 7.66,
+   "host_bodies": 1
+  },
+  "stud_barrel": {
+   "host": "knee_barrel",
+   "joined_mm3": 5.54,
+   "host_bodies": 1
+  },
+  "stud_bar": {
+   "host": "knee_link_bar",
+   "joined_mm3": 1.75,
+   "host_bodies": 1
+  },
+  "stud_drum_out": {
+   "host": "knee_drum_out",
+   "joined_mm3": 1.73,
+   "host_bodies": 1
+  },
+  "stud_hub_out": {
+   "host": "knee_hub_out",
+   "joined_mm3": 1.76,
+   "host_bodies": 1
+  },
+  "stud_hub_in": {
+   "host": "knee_hub_in",
+   "joined_mm3": 1.35,
+   "host_bodies": 1
+  },
+  "stud_drum_in": {
+   "host": "knee_drum_in",
+   "joined_mm3": 1.73,
+   "host_bodies": 1
+  },
+  "stud_disc_out": {
+   "host": "knee_disc_out",
+   "joined_mm3": 4.52,
+   "host_bodies": 1
+  },
+  "stud_disc_in": {
+   "host": "knee_disc_in",
+   "joined_mm3": 4.52,
+   "host_bodies": 1
+  },
+  "stud_post": {
+   "host": "knee_post_insert",
+   "joined_mm3": 4.49,
+   "host_bodies": 1
+  }
+ },
+ "stud_overlaps_with_frame_mm3": [],
+ "assembly": [
+  {
+   "step": "knee servo",
+   "parts": [
+    "knee_servo"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "4 ear screws",
+   "parts": [
+    "screw_ear_1",
+    "screw_ear_2",
+    "screw_ear_3",
+    "screw_ear_4"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_ear_1": 0.0,
+    "screw_ear_2": 0.0,
+    "screw_ear_3": 0.0,
+    "screw_ear_4": 0.0
+   }
+  },
+  {
+   "step": "horn with its screw",
+   "parts": [
+    "knee_horn",
+    "screw_horn"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "link with sleeve (hangs on the horn)",
+   "parts": [
+    "knee_link",
+    "link_sleeve"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "link screw",
+   "parts": [
+    "screw_link"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_link": 0.0
+   }
+  },
+  {
+   "step": "black arch",
+   "parts": [
+    "knee_arch"
+   ],
+   "way_out": [
+    0.0,
+    -0.77,
+    -0.64
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "black suit",
+   "parts": [
+    "thigh_inner_black"
+   ],
+   "way_out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "slot tray with bracket",
+   "parts": [
+    "knee_cap_slot",
+    "knee_cap_bracket"
+   ],
+   "way_out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "gap strip",
+   "parts": [
+    "thigh_gap"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "rear carbon",
+   "parts": [
+    "thigh_carbon_rear"
+   ],
+   "way_out": [
+    -0.35,
+    -0.93,
+    -0.1
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "front carbon",
+   "parts": [
+    "thigh_carbon_front"
+   ],
+   "way_out": [
+    0.55,
+    0.83,
+    0.05
+   ],
+   "worst_overlap_mm3": 0.07,
+   "at_mm": 2,
+   "ok": true,
+   "touching": {
+    "thigh_carbon_front > thigh_inner_black": 0.07
+   }
+  },
+  {
+   "step": "hip strut",
+   "parts": [
+    "hip_strut"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "white inner shell",
+   "parts": [
+    "thigh_shell_inner"
+   ],
+   "way_out": [
+    -0.83,
+    -0.55,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "gold panel",
+   "parts": [
+    "thigh_gold"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "white outer shell with hip well, slot tray and insert",
+   "parts": [
+    "thigh_shell_outer",
+    "hip_well",
+    "thigh_slot",
+    "thigh_slot_insert"
+   ],
+   "way_out": [
+    0.93,
+    0.35,
+    -0.05
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "knee module from below: shin head, block, lower pin, rear barrel, bar, outer sleeve",
+   "parts": [
+    "shin_head",
+    "knee_block",
+    "knee_pin_lower",
+    "knee_barrel_gap",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_drum_out"
+   ],
+   "way_out": [
+    0.0,
+    -0.2,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "upper pin",
+   "parts": [
+    "knee_pin_upper"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "link dowel",
+   "parts": [
+    "link_dowel"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "outer neck",
+   "parts": [
+    "knee_hub_out"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "inner neck",
+   "parts": [
+    "knee_hub_in"
+   ],
+   "way_out": [
+    -1.0,
+    -0.3,
+    -0.15
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "outer carrier",
+   "parts": [
+    "carrier_out"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "inner carrier with sleeve",
+   "parts": [
+    "carrier_in",
+    "knee_drum_in"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "carrier screws outer",
+   "parts": [
+    "screw_carrier_upper_out",
+    "screw_carrier_lower_out"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_carrier_upper_out": 0.0,
+    "screw_carrier_lower_out": 0.0
+   }
+  },
+  {
+   "step": "carrier screws inner",
+   "parts": [
+    "screw_carrier_upper_in",
+    "screw_carrier_lower_in"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_carrier_upper_in": 0.0,
+    "screw_carrier_lower_in": 0.0
+   }
+  },
+  {
+   "step": "outer disc",
+   "parts": [
+    "knee_disc_out"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "inner disc",
+   "parts": [
+    "knee_disc_in"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "skirt with gasket",
+   "parts": [
+    "knee_skirt",
+    "knee_cap_seat"
+   ],
+   "way_out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "cap",
+   "parts": [
+    "knee_cap"
+   ],
+   "way_out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "centre post",
+   "parts": [
+    "knee_post_frame"
+   ],
+   "way_out": [
+    0.0,
+    -0.75,
+    0.66
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "post inlay",
+   "parts": [
+    "knee_post_insert"
+   ],
+   "way_out": [
+    0.0,
+    -0.75,
+    0.66
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "shin shell with strip and cups, from below",
+   "parts": [
+    "shin_shell",
+    "calf_strip",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_rim_out",
+    "cup_rim_inn",
+    "cup_strut_out",
+    "cup_strut_inn"
+   ],
+   "way_out": [
+    0.04,
+    -0.5,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  },
+  {
+   "step": "cup screw outer",
+   "parts": [
+    "screw_cup_out"
+   ],
+   "way_out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_cup_out": 0.0
+   }
+  },
+  {
+   "step": "cup screw inner",
+   "parts": [
+    "screw_cup_in"
+   ],
+   "way_out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_cup_in": 0.0
+   }
+  },
+  {
+   "step": "leg on the hip servo: 4 screws",
+   "parts": [
+    "screw_hip_1",
+    "screw_hip_2",
+    "screw_hip_3",
+    "screw_hip_4"
+   ],
+   "way_out": [
+    0.99,
+    0.1,
+    -0.03
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {},
+   "driver_overlap_mm3": {
+    "screw_hip_1": 0.0,
+    "screw_hip_2": 0.0,
+    "screw_hip_3": 0.0,
+    "screw_hip_4": 0.0
+   }
+  },
+  {
+   "step": "hip disc",
+   "parts": [
+    "hip_disc"
+   ],
+   "way_out": [
+    0.99,
+    0.1,
+    -0.03
+   ],
+   "worst_overlap_mm3": 0.0,
+   "at_mm": null,
+   "ok": true,
+   "touching": {}
+  }
+ ],
+ "servo_service": {
+  "taken_off_first": [
+   "hip_disc",
+   "thigh_shell_outer",
+   "hip_well",
+   "thigh_slot",
+   "thigh_slot_insert",
+   "thigh_gold",
+   "thigh_shell_inner",
+   "thigh_carbon_rear"
+  ],
+  "steps": [
+   {
+    "parts": [
+     "hip_disc"
+    ],
+    "way_out": [
+     0.99,
+     0.1,
+     -0.03
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "thigh_shell_outer",
+     "hip_well",
+     "thigh_slot",
+     "thigh_slot_insert"
+    ],
+    "way_out": [
+     0.93,
+     0.35,
+     -0.05
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "thigh_gold"
+    ],
+    "way_out": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "thigh_shell_inner"
+    ],
+    "way_out": [
+     -0.83,
+     -0.55,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "thigh_carbon_rear"
+    ],
+    "way_out": [
+     -0.35,
+     -0.93,
+     -0.1
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "screw_link"
+    ],
+    "way_out": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "screw_horn"
+    ],
+    "way_out": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "screw_ear_1",
+     "screw_ear_2",
+     "screw_ear_3",
+     "screw_ear_4"
+    ],
+    "way_out": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   },
+   {
+    "parts": [
+     "knee_servo"
+    ],
+    "way_out": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "worst_overlap_mm3": 0.0,
+    "touching": {}
+   }
+  ]
+ },
+ "score_whole_leg": {
+  "sil": {
+   "shells": 0.9677,
+   "with_frame": 0.9678,
+   "change": 0.0001
+  },
+  "colour": {
+   "shells": 0.9155,
+   "with_frame": 0.9159,
+   "change": 0.0004
+  },
+  "dark": {
+   "shells": 0.9237,
+   "with_frame": 0.9244,
+   "change": 0.0007
+  }
+ },
+ "score_views": {
+  "full_R": {
+   "sil": [
+    0.9833,
+    0.9833
+   ],
+   "colour": [
+    0.9416,
+    0.9416
+   ]
+  },
+  "full_L": {
+   "sil": [
+    0.9408,
+    0.9408
+   ],
+   "colour": [
+    0.9,
+    0.9004
+   ]
+  },
+  "side2": {
+   "sil": [
+    0.976,
+    0.9761
+   ],
+   "colour": [
+    0.9275,
+    0.9275
+   ]
+  },
+  "side2_far": {
+   "sil": [
+    0.8785,
+    0.8785
+   ],
+   "colour": [
+    0.739,
+    0.739
+   ]
+  },
+  "back_L": {
+   "sil": [
+    0.9694,
+    0.9694
+   ],
+   "colour": [
+    0.9025,
+    0.9031
+   ]
+  },
+  "back_R": {
+   "sil": [
+    0.9692,
+    0.9692
+   ],
+   "colour": [
+    0.9058,
+    0.907
+   ]
+  }
+ },
+ "visible_frame_mm2": {
+  "full_R": {
+   "on_the_leg": 6.4,
+   "of_that_over_dark_parts": 3.7,
+   "over_background": 0.0,
+   "in_ignored_area": 0.0
+  },
+  "full_L": {
+   "on_the_leg": 66.2,
+   "of_that_over_dark_parts": 47.3,
+   "over_background": 10.1,
+   "in_ignored_area": 281.1
+  },
+  "side2": {
+   "on_the_leg": 36.1,
+   "of_that_over_dark_parts": 32.1,
+   "over_background": 0.0,
+   "in_ignored_area": 0.0
+  },
+  "side2_far": {
+   "on_the_leg": 0.0,
+   "of_that_over_dark_parts": 0.0,
+   "over_background": 0.0,
+   "in_ignored_area": 587.9
+  },
+  "back_L": {
+   "on_the_leg": 50.7,
+   "of_that_over_dark_parts": 19.3,
+   "over_background": 0.0,
+   "in_ignored_area": 0.0
+  },
+  "back_R": {
+   "on_the_leg": 50.0,
+   "of_that_over_dark_parts": 19.5,
+   "over_background": 0.0,
+   "in_ignored_area": 0.0
+  }
+ },
+ "hip": {
+  "axis_direction_world": [
+   -0.9753,
+   -0.1356,
+   0.1744
+  ],
+  "axis_direction_leg": [
+   0.993,
+   0.1139,
+   0.0305
+  ],
+  "disc_face": {
+   "leg": [
+    22.9,
+    -0.5,
+    98.8
+   ],
+   "world": [
+    -57.54,
+    6.67,
+    245.8
+   ]
+  },
+  "horn_outer_face": {
+   "leg": [
+    13.27,
+    -1.6,
+    98.5
+   ],
+   "world": [
+    -48.08,
+    7.98,
+    244.11
+   ]
+  },
+  "case_bottom": {
+   "leg": [
+    -19.6,
+    -5.38,
+    97.5
+   ],
+   "world": [
+    -15.8,
+    12.47,
+    238.34
+   ]
+  }
+ }
+}

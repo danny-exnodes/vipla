@@ -1,0 +1,622 @@
+{
+ "name": "Ankle, direction 1: reassign and nest",
+ "frame": "F_foot of build/kit.py: X outer, Y to the toe, Z up, floor 0, mm, straight pose. In that pose all bodies share it.",
+ "axes": {
+  "pitch": {
+   "point": [
+    0.0,
+    0.0,
+    33.07
+   ],
+   "direction": [
+    0.9998,
+    -0.0204,
+    -0.0023
+   ]
+  },
+  "roll": {
+   "point": [
+    0.76,
+    -0.02,
+    26.12
+   ],
+   "direction": [
+    0.0204,
+    0.9998,
+    0.0
+   ]
+  }
+ },
+ "shells": [
+  {
+   "layer": 1,
+   "part": "shin_shell",
+   "fixed_to": "shin",
+   "change": "none"
+  },
+  {
+   "layer": 2,
+   "part": "instep_plate",
+   "fixed_to": "foot, floating",
+   "change": "own body; inside thinned to 1.1 above z 26, lobes trimmed inside against small discs and strap; two steel pins; inside painted dark; outer face untouched except at edges near ankle discs"
+  },
+  {
+   "layer": 3,
+   "part": "ankle_core (collar + new apron)",
+   "fixed_to": "shin",
+   "change": "old front apron and the dark bulge under the shin hem removed; new apron 1.2 thick that follows the inner envelope of the moving instep at 0.41, from z 24 to 46.5; one solid with the collar"
+  },
+  {
+   "layer": 4,
+   "part": "ankle rods, foot riser, ball studs",
+   "fixed_to": "as before",
+   "change": "none; only finish: dark bead texture or dark paint"
+  },
+  {
+   "layer": 5,
+   "part": "ankle_column + ankle_rear_plate",
+   "fixed_to": "shin (was: cross)",
+   "change": "front wall below z 46.5 removed, lower end trimmed, round holes for the hexagon hubs, sleeve 0.08 around the shin bone at z 46.3-52.3"
+  },
+  {
+   "layer": 6,
+   "part": "ankle discs, hubs, cross",
+   "fixed_to": "cross, as before",
+   "change": "none"
+  },
+  {
+   "layer": 7,
+   "part": "foot_core",
+   "fixed_to": "foot",
+   "change": "pockets for discs and for the sinking instep; upper tongue behind the instep shortened"
+  }
+ ],
+ "parts": {
+  "split": [],
+  "reassigned": {
+   "ankle_column": "cross -> shin",
+   "ankle_rear_plate": "cross -> shin",
+   "instep_plate": "rigid on foot -> floating on foot"
+  },
+  "cut": [
+   "ankle_core",
+   "ankle_column",
+   "foot_core",
+   "foot_base",
+   "instep_plate"
+  ],
+  "add_metal": [
+   "2 steel pins 2.0 x 8.3",
+   "2 compression springs, outer diameter 2.0 max, in the blind holes below the pins",
+   "2 set screws M1.6 in slots of the pins as end stop (NOT modelled)",
+   "1 set screw M2 x 4 behind the rear plate, presses the column on the shin bone (NOT modelled)"
+  ],
+  "unchanged_outside": [
+   "shin_shell",
+   "calf_strip",
+   "toe_cap",
+   "heel_shell",
+   "discs",
+   "strap"
+  ],
+  "printed_parts_added": 0,
+  "small_metal_parts_added": 7
+ },
+ "guides": [
+  {
+   "name": "inner",
+   "axis_point": [
+    -6.2,
+    21.8,
+    18.4
+   ],
+   "axis_direction": [
+    0,
+    -0.7071,
+    -0.7071
+   ],
+   "pin": "2.0, fixed in the instep, s = -0.9 ... 7.4",
+   "hole": "2.2, s = 0 ... 12.0 in a post 4.4 of foot_base, post top at s about 2.9",
+   "engagement_straight_mm": "4.5, of which the last 2.0-2.4 fully closed and the rest closed on about 60 % of the circle",
+   "engagement_full_travel_mm": "about 6.9",
+   "travel_mm": 2.42
+  },
+  {
+   "name": "outer",
+   "axis_point": [
+    5.0,
+    21.3,
+    16.9
+   ],
+   "axis_direction": [
+    0,
+    -0.7071,
+    -0.7071
+   ],
+   "pin": "2.0, fixed in the instep, s = -0.9 ... 7.4",
+   "hole": "2.2, s = 0 ... 12.0 in a post 4.4 of foot_base, post top at s about 2.9",
+   "engagement_straight_mm": "4.5, of which the last 2.0-2.4 fully closed and the rest closed on about 60 % of the circle",
+   "engagement_full_travel_mm": "about 6.9",
+   "travel_mm": 2.42
+  }
+ ],
+ "drive": "The lower edge of the shin hem pushes the instep plate in; springs bring it back. No link, no servo. Low-friction rub pads on the inner hem edge are needed (NOT modelled).",
+ "motion_law": {
+  "instep_plate": "travel d along [0,-0.7071,-0.7071] in F_foot: d = 0 up to 9.7 deg toe up, then 0.235 mm per deg, 2.42 mm at 20 deg; roll changes the need by at most about 0.4 mm, the law covers the worst roll",
+  "ankle_core": "fixed to shin",
+  "ankle_column": "fixed to shin",
+  "ankle_rear_plate": "fixed to shin",
+  "ankle_disc_out": "turns with pitch",
+  "ankle_disc_in": "turns with pitch",
+  "foot_core": "pitch + roll"
+ },
+ "swept_findings": [
+  "Rigid nesting without the floating plate ends at about 10-12 deg toe up: the shin hem (radius 21.5 about the pitch axis) meets the sloping white instep, which would need a visible groove 1-2 mm deep.",
+  "Between the hidden movers (riser, studs, rods) and the instep there are 4-5 mm of room in the middle and inside, but only 2.5-3.5 mm measured along y at x = +5...+7 (outer stud and rod), less at z 36-38. There the apron has a gap in the outer front corner."
+ ],
+ "reached": {
+  "targets": "pitch +-20, roll +-10",
+  "box": {
+   "knee 0, 171 poses": {
+    "pairs": 252,
+    "pairs_that_touch": [],
+    "pairs_below_wanted_gap": [
+     [
+      "ankle_core",
+      "instep_plate",
+      0.279
+     ]
+    ]
+   },
+   "knee -5, 45 poses": {
+    "pairs": 263,
+    "pairs_that_touch": [],
+    "pairs_below_wanted_gap": [
+     [
+      "ankle_core",
+      "instep_plate",
+      0.279
+     ]
+    ]
+   },
+   "knee 60, 45 poses": {
+    "pairs": 267,
+    "pairs_that_touch": [],
+    "pairs_below_wanted_gap": [
+     [
+      "ankle_core",
+      "instep_plate",
+      0.279
+     ]
+    ]
+   },
+   "knee 100, 45 poses": {
+    "pairs": 276,
+    "pairs_that_touch": [],
+    "pairs_below_wanted_gap": [
+     [
+      "ankle_core",
+      "instep_plate",
+      0.279
+     ]
+    ]
+   }
+  },
+  "single_axis": {
+   "toe_up": {
+    "touch": [
+     [
+      21.78,
+      "foot_core",
+      "instep_plate"
+     ],
+     [
+      21.97,
+      "foot_base",
+      "instep_plate"
+     ],
+     [
+      22.09,
+      "ankle_core",
+      "foot_riser"
+     ],
+     [
+      22.22,
+      "foot_disc_out",
+      "instep_plate"
+     ],
+     [
+      22.25,
+      "foot_disc_in",
+      "instep_plate"
+     ],
+     [
+      22.52,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      24.66,
+      "foot_strap",
+      "instep_plate"
+     ],
+     [
+      25.94,
+      "ankle_column",
+      "foot_core"
+     ]
+    ],
+    "gap_lost": [
+     [
+      20.34,
+      "foot_core",
+      "instep_plate"
+     ],
+     [
+      20.88,
+      "foot_disc_out",
+      "instep_plate"
+     ],
+     [
+      20.91,
+      "foot_disc_in",
+      "instep_plate"
+     ],
+     [
+      20.92,
+      "ankle_core",
+      "foot_riser"
+     ],
+     [
+      20.94,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      21.28,
+      "foot_strap",
+      "instep_plate"
+     ]
+    ]
+   },
+   "toe_down": {
+    "touch": [
+     [
+      -22.26,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      -22.31,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      -22.94,
+      "ankle_column",
+      "ankle_cross"
+     ],
+     [
+      -23.47,
+      "ankle_column",
+      "foot_riser"
+     ],
+     [
+      -23.88,
+      "ankle_column",
+      "ankle_pin_roll"
+     ],
+     [
+      -26.91,
+      "ankle_horn_lower",
+      "ankle_rod_upper"
+     ],
+     [
+      -28.91,
+      "ankle_core",
+      "ankle_rod_upper"
+     ],
+     [
+      -29.41,
+      "ankle_rod_upper",
+      "servo_clamp_mid"
+     ]
+    ],
+    "gap_lost": [
+     [
+      20.84,
+      "ankle_column",
+      "ankle_cross"
+     ],
+     [
+      20.84,
+      "ankle_column",
+      "foot_riser"
+     ],
+     [
+      20.94,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      20.94,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      21.06,
+      "ankle_column",
+      "ankle_pin_roll"
+     ],
+     [
+      21.31,
+      "ankle_core",
+      "ankle_disc_out"
+     ]
+    ]
+   },
+   "outward": {
+    "touch": [
+     [
+      12.2,
+      "ankle_disc_out",
+      "foot_core"
+     ],
+     [
+      12.69,
+      "ankle_disc_out",
+      "instep_plate"
+     ],
+     [
+      13.47,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      13.53,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      16.66,
+      "ankle_core",
+      "ankle_rod_lower"
+     ],
+     [
+      24.66,
+      "ankle_rod_lower",
+      "foot_riser"
+     ]
+    ],
+    "gap_lost": [
+     [
+      10.41,
+      "ankle_disc_out",
+      "foot_core"
+     ],
+     [
+      10.44,
+      "ankle_disc_out",
+      "instep_plate"
+     ],
+     [
+      10.55,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      10.91,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      11.28,
+      "ankle_core",
+      "ankle_rod_lower"
+     ],
+     [
+      12.12,
+      "ankle_core",
+      "ankle_rod_upper"
+     ]
+    ]
+   },
+   "inward": {
+    "touch": [
+     [
+      -12.06,
+      "ankle_disc_in",
+      "foot_core"
+     ],
+     [
+      -13.38,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      -13.66,
+      "ankle_core",
+      "foot_riser"
+     ],
+     [
+      -14.12,
+      "ankle_core",
+      "ball_stud_up"
+     ],
+     [
+      -14.22,
+      "ankle_core",
+      "ankle_rod_upper"
+     ],
+     [
+      -15.05,
+      "ankle_core",
+      "instep_plate"
+     ],
+     [
+      -21.88,
+      "ankle_rod_upper",
+      "ball_stud_up"
+     ],
+     [
+      -23.62,
+      "ankle_rod_upper",
+      "foot_riser"
+     ]
+    ],
+    "gap_lost": [
+     [
+      10.44,
+      "ankle_disc_in",
+      "foot_core"
+     ],
+     [
+      10.72,
+      "ankle_core",
+      "foot_riser"
+     ],
+     [
+      10.88,
+      "ankle_column",
+      "foot_core"
+     ],
+     [
+      10.97,
+      "ankle_core",
+      "ball_stud_up"
+     ],
+     [
+      11.06,
+      "ankle_core",
+      "ankle_rod_upper"
+     ],
+     [
+      11.26,
+      "ankle_core",
+      "instep_plate"
+     ]
+    ]
+   }
+  },
+  "shin_hem_x_instep_gap_mm": "0.31-0.87 over 8-20 deg toe up with all rolls (built as a sliding pair, 0.2 allowed)",
+  "note": "knee runs test ankle parts only; the knee covers still block and are not part of this study. single_axis: angle, part, part; first entries of each list = ordered remaining blockers"
+ },
+ "straight_pose_score": {
+  "views": {
+   "full_R": {
+    "start": {
+     "sil": 98.34,
+     "colour": 94.06
+    },
+    "concept": {
+     "sil": 98.34,
+     "colour": 94.02
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 98.34,
+     "colour": 93.88
+    }
+   },
+   "full_L": {
+    "start": {
+     "sil": 94.1,
+     "colour": 89.86
+    },
+    "concept": {
+     "sil": 94.09,
+     "colour": 89.93
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 94.09,
+     "colour": 89.82
+    }
+   },
+   "side2": {
+    "start": {
+     "sil": 97.61,
+     "colour": 92.71
+    },
+    "concept": {
+     "sil": 97.6,
+     "colour": 92.69
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 97.6,
+     "colour": 92.47
+    }
+   },
+   "side2_far": {
+    "start": {
+     "sil": 87.9,
+     "colour": 73.73
+    },
+    "concept": {
+     "sil": 87.89,
+     "colour": 74.03
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 87.89,
+     "colour": 73.6
+    }
+   },
+   "back_L": {
+    "start": {
+     "sil": 96.95,
+     "colour": 90.15
+    },
+    "concept": {
+     "sil": 96.95,
+     "colour": 90.1
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 96.95,
+     "colour": 90.1
+    }
+   },
+   "back_R": {
+    "start": {
+     "sil": 96.91,
+     "colour": 90.57
+    },
+    "concept": {
+     "sil": 96.91,
+     "colour": 90.5
+    },
+    "concept_without_repainting_the_visible_frame": {
+     "sil": 96.91,
+     "colour": 90.5
+    }
+   }
+  },
+  "mean_start": {
+   "sil": 0.9678,
+   "colour": 0.9147
+  },
+  "mean_concept": {
+   "sil": 0.9678,
+   "colour": 0.9145
+  }
+ },
+ "mass": {
+  "resin_change_mm3": -1916.0,
+  "resin_g_at_1_15": -2.2,
+  "steel_pins_g": 0.41,
+  "springs_and_screws_g": "about 0.15, estimated",
+  "net_g": -1.6
+ },
+ "weaknesses": [
+  "The hem slides over the visible white instep between 10 and 20 deg toe up: risk of rub marks. Without pads it is plastic on paint.",
+  "Apron has an irregular open corner at the outer front (x +4...+9, z 30-40): rod and ball stud show, clearly at toe down. It needs a clean edge or a small boot on the outer stud.",
+  "Score stays within 0.1 only if riser, cross, rods and studs get the dark bead finish and the inside of the instep is dark. Otherwise front right loses 0.18 and side 0.24 points of colour.",
+  "At 20 deg toe up a dark notch opens in the lower rear of the column above the heel, and the foot shows a gap round the instep lobes where the plate has sunk 2.4 mm.",
+  "Almost no reserve beyond the box: gaps are lost at 20.3-20.9 deg pitch and 10.4 deg roll, first contact at 21.8 / 22.3 and 12.1-12.2 deg.",
+  "Walls below 0.8 mm: collar 6 mm3 beside the inner disc (z 32), and spots below 0.6 mm (largest 1.2 mm3).",
+  "Cut edges come from a 0.25 mm grid and are rough; they must be redrawn as clean faces.",
+  "The column no longer holds the roll pin; the pin needs its press fit plus glue or a clip.",
+  "Pins sit only 0.9 mm in an instep wall of 1.1-1.6 mm: bosses are needed.",
+  "Spring force, friction and jamming of the two short pins are not calculated or tested. foot_base x foot_riser overlap 0.6 mm3 where a new post meets the riser: trim.",
+  "Assembly order of the shin-fixed column (slide up the bone before the cross goes in) is a thought, not tested.",
+  "Cables, print tolerance, right leg: not tested."
+ ],
+ "solids": "geo8/stl (whole leg, changed parts replaced), geo8/kinematics.json (new body 'instep' and 'floats'), sim.py understands 'floats'"
+}

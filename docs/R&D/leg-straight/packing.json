@@ -1,0 +1,2187 @@
+{
+ "dim A": {
+  "shin_side": 103.7,
+  "shin_back": 99.3,
+  "ankle_yz": [
+   -17.5,
+   -103.3
+  ],
+  "ankle_height": 29.0,
+  "knee_disc": 21.6,
+  "ankle_disc": 18.3,
+  "hip_disc_above_knee": 90.4,
+  "hip_disc_forward": 8.5,
+  "knee_width": 35.9,
+  "ankle_width": 24.0
+ },
+ "shin A": [
+  [
+   -23,
+   10.4,
+   -31.6,
+   18.5,
+   16.7
+  ],
+  [
+   -30,
+   8.3,
+   -33.6,
+   18.8,
+   17.8
+  ],
+  [
+   -38,
+   5.5,
+   -34.8,
+   18.1,
+   18.8
+  ],
+  [
+   -45,
+   2.8,
+   -34.4,
+   17.0,
+   18.8
+  ],
+  [
+   -54,
+   1.2,
+   -32.2,
+   15.0,
+   17.0
+  ],
+  [
+   -63,
+   0.3,
+   -29.6,
+   13.4,
+   14.2
+  ],
+  [
+   -72,
+   0.5,
+   -28.0,
+   12.5,
+   12.6
+  ],
+  [
+   -78,
+   1.3,
+   -27.8,
+   12.2,
+   12.0
+  ],
+  [
+   -83,
+   2.4,
+   -28.2,
+   12.4,
+   11.5
+  ],
+  [
+   -88,
+   3.6,
+   -28.7,
+   12.6,
+   10.4
+  ]
+ ],
+ "thigh A": [
+  [
+   24,
+   26.0,
+   -21.5,
+   19.1,
+   21.8
+  ],
+  [
+   32,
+   27.6,
+   -22.4,
+   21.3,
+   22.9
+  ],
+  [
+   40,
+   28.9,
+   -22.6,
+   22.5,
+   24.2
+  ],
+  [
+   48,
+   30.0,
+   -22.1,
+   23.3,
+   25.9
+  ],
+  [
+   56,
+   30.6,
+   -21.5,
+   23.6,
+   26.7
+  ],
+  [
+   64,
+   30.7,
+   -22.2,
+   23.8,
+   26.9
+  ],
+  [
+   72,
+   30.2,
+   -24.3,
+   23.8,
+   27.3
+  ],
+  [
+   80,
+   28.9,
+   -25.4,
+   23.5,
+   27.0
+  ]
+ ],
+ "dim B": {
+  "shin_side": 114.7,
+  "shin_back": 112.2,
+  "ankle_yz": [
+   -18.5,
+   -114.2
+  ],
+  "ankle_height": 32.1,
+  "knee_disc": 23.8,
+  "ankle_disc": 20.2,
+  "hip_disc_above_knee": 100.0,
+  "hip_disc_forward": 9.4,
+  "knee_width": 40.6,
+  "ankle_width": 27.1
+ },
+ "shin B": [
+  [
+   -25,
+   12.3,
+   -34.0,
+   20.9,
+   18.8
+  ],
+  [
+   -33,
+   10.1,
+   -36.3,
+   21.2,
+   20.1
+  ],
+  [
+   -42,
+   6.9,
+   -37.7,
+   20.4,
+   21.2
+  ],
+  [
+   -50,
+   3.9,
+   -37.2,
+   19.1,
+   21.2
+  ],
+  [
+   -60,
+   2.2,
+   -34.7,
+   16.9,
+   19.1
+  ],
+  [
+   -70,
+   1.2,
+   -31.7,
+   15.0,
+   15.9
+  ],
+  [
+   -80,
+   1.4,
+   -30.1,
+   14.1,
+   14.1
+  ],
+  [
+   -86,
+   2.2,
+   -29.9,
+   13.8,
+   13.6
+  ],
+  [
+   -92,
+   3.5,
+   -30.4,
+   14.0,
+   12.9
+  ],
+  [
+   -98,
+   5.1,
+   -30.9,
+   14.2,
+   11.5
+  ]
+ ],
+ "thigh B": [
+  [
+   24,
+   29.1,
+   -22.6,
+   20.7,
+   24.2
+  ],
+  [
+   32,
+   30.7,
+   -23.7,
+   23.3,
+   25.6
+  ],
+  [
+   40,
+   32.2,
+   -24.1,
+   24.8,
+   26.5
+  ],
+  [
+   48,
+   33.4,
+   -23.9,
+   25.9,
+   28.2
+  ],
+  [
+   56,
+   34.4,
+   -23.3,
+   26.5,
+   29.7
+  ],
+  [
+   64,
+   34.8,
+   -22.8,
+   26.7,
+   30.3
+  ],
+  [
+   72,
+   34.8,
+   -24.0,
+   26.9,
+   30.5
+  ],
+  [
+   80,
+   34.2,
+   -26.1,
+   26.8,
+   30.8
+  ]
+ ],
+ "present": {
+  "A f_thigh": {
+   "min": -9.44,
+   "at": [
+    -18.3,
+    -26.9,
+    52.0
+   ],
+   "share_below_need": 0.391
+  },
+  "A f_kservo": {
+   "min": -7.17,
+   "at": [
+    -16.7,
+    -25.3,
+    50.2
+   ],
+   "share_below_need": 0.406
+  },
+  "A f_khorn": {
+   "min": 1.21,
+   "at": [
+    13.9,
+    -16.5,
+    45.2
+   ],
+   "share_below_need": 0.077
+  },
+  "A f_krod": {
+   "min": -2.99,
+   "at": [
+    16.4,
+    -16.1,
+    21.8
+   ],
+   "share_below_need": 0.625
+  },
+  "A f_rails": {
+   "min": 9.14,
+   "at": [
+    8.9,
+    7.7,
+    23.7
+   ],
+   "share_below_need": 0.0
+  },
+  "A f_carriage": {
+   "min": 2.3,
+   "at": [
+    4.4,
+    26.2,
+    39.9
+   ],
+   "share_below_need": 0.0
+  },
+  "A f_hipyoke": {
+   "min": 0.83,
+   "at": [
+    15.1,
+    -18.5,
+    73.7
+   ],
+   "share_below_need": 0.006
+  },
+  "A f_shin": {
+   "min": -2.93,
+   "at": [
+    11.8,
+    0.5,
+    -52.5
+   ],
+   "share_below_need": 0.374
+  },
+  "A f_aservo0": {
+   "min": 0.39,
+   "at": [
+    -13.8,
+    -0.5,
+    -37.4
+   ],
+   "share_below_need": 0.084
+  },
+  "A f_aservo1": {
+   "min": -3.38,
+   "at": [
+    13.7,
+    -1.0,
+    -53.5
+   ],
+   "share_below_need": 0.359
+  },
+  "A f_arod0": {
+   "min": -4.87,
+   "at": [
+    11.0,
+    -28.8,
+    -75.4
+   ],
+   "share_below_need": 0.914
+  },
+  "A f_arod1": {
+   "min": -5.46,
+   "at": [
+    -11.6,
+    -29.0,
+    -75.6
+   ],
+   "share_below_need": 0.969
+  },
+  "B f_thigh": {
+   "min": -7.62,
+   "at": [
+    -18.5,
+    -26.8,
+    37.7
+   ],
+   "share_below_need": 0.306
+  },
+  "B f_kservo": {
+   "min": -5.36,
+   "at": [
+    -16.8,
+    -25.3,
+    39.8
+   ],
+   "share_below_need": 0.377
+  },
+  "B f_khorn": {
+   "min": 3.17,
+   "at": [
+    13.9,
+    -16.5,
+    45.3
+   ],
+   "share_below_need": 0.0
+  },
+  "B f_krod": {
+   "min": -1.12,
+   "at": [
+    16.3,
+    -15.9,
+    23.9
+   ],
+   "share_below_need": 0.224
+  },
+  "B f_rails": {
+   "min": 11.15,
+   "at": [
+    8.9,
+    7.7,
+    23.9
+   ],
+   "share_below_need": 0.0
+  },
+  "B f_carriage": {
+   "min": 5.54,
+   "at": [
+    4.4,
+    26.2,
+    39.9
+   ],
+   "share_below_need": 0.0
+  },
+  "B f_hipyoke": {
+   "min": -0.16,
+   "at": [
+    2.9,
+    -26.2,
+    93.0
+   ],
+   "share_below_need": 0.01
+  },
+  "B f_shin": {
+   "min": -0.93,
+   "at": [
+    -11.0,
+    -21.2,
+    -102.1
+   ],
+   "share_below_need": 0.071
+  },
+  "B f_aservo0": {
+   "min": 2.59,
+   "at": [
+    -13.8,
+    -0.5,
+    -37.7
+   ],
+   "share_below_need": 0.0
+  },
+  "B f_aservo1": {
+   "min": -0.93,
+   "at": [
+    13.7,
+    -1.0,
+    -53.2
+   ],
+   "share_below_need": 0.086
+  },
+  "B f_arod0": {
+   "min": -2.57,
+   "at": [
+    10.5,
+    -28.8,
+    -84.2
+   ],
+   "share_below_need": 0.564
+  },
+  "B f_arod1": {
+   "min": -3.03,
+   "at": [
+    -11.0,
+    -29.0,
+    -83.3
+   ],
+   "share_below_need": 0.682
+  }
+ },
+ "shin_layouts": {
+  "A n2.0 stack rear (now) SCS0009": {
+   "clearance": -1.17,
+   "p": [
+    -12.855,
+    -30.047,
+    -16.392,
+    15.463,
+    6.546,
+    0.35,
+    -0.506,
+    -1.009
+   ],
+   "z_range": [
+    -55.2,
+    -20.4
+   ],
+   "body": -1.15,
+   "hub": 1.34,
+   "rod": -1.17,
+   "ears": 0.05,
+   "below_rim": 1.64,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 stack rear (now) SC-2304": {
+   "clearance": -0.29,
+   "p": [
+    -13.096,
+    -30.042,
+    -16.301,
+    12.044,
+    6.502,
+    0.4,
+    -1.161,
+    -0.62
+   ],
+   "z_range": [
+    -50.3,
+    -21.8
+   ],
+   "body": -0.22,
+   "hub": 2.91,
+   "rod": -0.29,
+   "ears": 1.79,
+   "below_rim": 3.54,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 stack front SCS0009": {
+   "clearance": -1.26,
+   "p": [
+    -12.971,
+    -30.017,
+    -16.349,
+    12.922,
+    6.506,
+    -0.342,
+    -0.489,
+    -0.84
+   ],
+   "z_range": [
+    -52.5,
+    -20.4
+   ],
+   "body": -1.26,
+   "hub": 1.28,
+   "rod": -1.26,
+   "ears": 0.55,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 stack front SC-2304": {
+   "clearance": -0.29,
+   "p": [
+    -13.157,
+    -30.016,
+    -16.347,
+    12.025,
+    6.5,
+    0.398,
+    -1.107,
+    -0.647
+   ],
+   "z_range": [
+    -50.3,
+    -21.8
+   ],
+   "body": -0.16,
+   "hub": 2.91,
+   "rod": -0.29,
+   "ears": 1.75,
+   "below_rim": 3.5,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 side by side SCS0009": {
+   "clearance": -1.59,
+   "p": [
+    -16.117,
+    -38.99,
+    6.5
+   ],
+   "z_range": [
+    -50.6,
+    -27.2
+   ],
+   "body": -1.57,
+   "hub": 2.31,
+   "rod": -1.59,
+   "ears": 1.76,
+   "below_rim": 5.47,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 side by side SC-2304": {
+   "clearance": 0.45,
+   "p": [
+    -17.986,
+    -39.283,
+    6.5
+   ],
+   "z_range": [
+    -51.0,
+    -27.5
+   ],
+   "body": 0.45,
+   "hub": 5.55,
+   "rod": 0.49,
+   "ears": 5.27,
+   "below_rim": 5.78,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 column SCS0009": {
+   "clearance": 0.5,
+   "p": [
+    -15.448,
+    -34.897,
+    -15.052,
+    25.185,
+    7.5,
+    -0.25,
+    7.606
+   ],
+   "z_range": [
+    -74.5,
+    -20.4
+   ],
+   "body": 0.5,
+   "hub": 1.29,
+   "rod": 0.51,
+   "ears": 3.67,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.19,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 column SC-2304": {
+   "clearance": 1.58,
+   "p": [
+    -13.566,
+    -34.082,
+    -15.83,
+    25.58,
+    6.5,
+    -0.189,
+    7.0
+   ],
+   "z_range": [
+    -73.4,
+    -20.3
+   ],
+   "body": 1.58,
+   "hub": 2.39,
+   "rod": 1.59,
+   "ears": 4.76,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.19,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 one in calf SCS0009": {
+   "clearance": 0.24,
+   "p": [
+    -14.633,
+    -34.269,
+    0.0,
+    0.919,
+    0.4
+   ],
+   "z_range": [
+    -44.4,
+    -24.2
+   ],
+   "body": 0.24,
+   "hub": 1.78,
+   "rod": 0.27,
+   "ears": 1.94,
+   "below_rim": 4.78,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.0 one in calf SC-2304": {
+   "clearance": 0.97,
+   "p": [
+    -15.03,
+    -32.342,
+    0.0,
+    0.977,
+    0.4
+   ],
+   "z_range": [
+    -40.6,
+    -24.1
+   ],
+   "body": 0.97,
+   "hub": 2.94,
+   "rod": 0.99,
+   "ears": 2.56,
+   "below_rim": 4.81,
+   "conflict": 0.0,
+   "shank": 1.04,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 stack rear (now) SCS0009": {
+   "clearance": -0.76,
+   "p": [
+    -13.235,
+    -30.026,
+    -16.683,
+    15.708,
+    6.526,
+    0.381,
+    -0.433,
+    -1.17
+   ],
+   "z_range": [
+    -55.7,
+    -20.1
+   ],
+   "body": -0.72,
+   "hub": 1.77,
+   "rod": -0.76,
+   "ears": -0.33,
+   "below_rim": 1.22,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 stack rear (now) SC-2304": {
+   "clearance": 0.35,
+   "p": [
+    -12.922,
+    -30.001,
+    -16.17,
+    12.005,
+    6.506,
+    0.399,
+    -1.329,
+    -0.383
+   ],
+   "z_range": [
+    -50.3,
+    -21.7
+   ],
+   "body": 0.35,
+   "hub": 3.52,
+   "rod": 0.4,
+   "ears": 2.33,
+   "below_rim": 3.6,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 stack front SCS0009": {
+   "clearance": -0.82,
+   "p": [
+    -13.012,
+    -30.047,
+    -16.388,
+    12.918,
+    6.503,
+    -0.343,
+    -0.474,
+    -0.751
+   ],
+   "z_range": [
+    -52.6,
+    -20.4
+   ],
+   "body": -0.82,
+   "hub": 1.83,
+   "rod": -0.8,
+   "ears": 0.74,
+   "below_rim": 0.54,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 stack front SC-2304": {
+   "clearance": 0.35,
+   "p": [
+    -12.822,
+    -30.052,
+    -16.174,
+    12.021,
+    6.502,
+    0.4,
+    -1.411,
+    -0.394
+   ],
+   "z_range": [
+    -50.3,
+    -21.8
+   ],
+   "body": 0.35,
+   "hub": 3.51,
+   "rod": 0.37,
+   "ears": 2.32,
+   "below_rim": 3.7,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 side by side SCS0009": {
+   "clearance": -1.08,
+   "p": [
+    -16.177,
+    -38.846,
+    6.5
+   ],
+   "z_range": [
+    -50.5,
+    -27.1
+   ],
+   "body": -1.06,
+   "hub": 2.97,
+   "rod": -1.08,
+   "ears": 2.02,
+   "below_rim": 5.32,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 side by side SC-2304": {
+   "clearance": 0.88,
+   "p": [
+    -18.049,
+    -39.225,
+    6.5
+   ],
+   "z_range": [
+    -51.0,
+    -27.5
+   ],
+   "body": 0.88,
+   "hub": 6.2,
+   "rod": 0.91,
+   "ears": 5.6,
+   "below_rim": 5.7,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 column SCS0009": {
+   "clearance": 0.87,
+   "p": [
+    -15.442,
+    -34.897,
+    -14.995,
+    25.172,
+    7.498,
+    -0.25,
+    7.607
+   ],
+   "z_range": [
+    -74.5,
+    -20.4
+   ],
+   "body": 0.87,
+   "hub": 1.24,
+   "rod": 0.91,
+   "ears": 4.05,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.46,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 column SC-2304": {
+   "clearance": 1.85,
+   "p": [
+    -13.838,
+    -34.082,
+    -15.733,
+    25.415,
+    6.525,
+    -0.174,
+    7.001
+   ],
+   "z_range": [
+    -73.1,
+    -20.5
+   ],
+   "body": 1.86,
+   "hub": 2.22,
+   "rod": 1.85,
+   "ears": 5.2,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.46,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 0 mm"
+   ]
+  },
+  "A n2.2 one in calf SCS0009": {
+   "clearance": 0.69,
+   "p": [
+    -14.651,
+    -34.269,
+    0.0,
+    0.878,
+    0.4
+   ],
+   "z_range": [
+    -44.4,
+    -24.2
+   ],
+   "body": 0.7,
+   "hub": 2.22,
+   "rod": 0.69,
+   "ears": 2.2,
+   "below_rim": 4.77,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "A n2.2 one in calf SC-2304": {
+   "clearance": 1.53,
+   "p": [
+    -15.046,
+    -32.342,
+    0.0,
+    0.941,
+    0.4
+   ],
+   "z_range": [
+    -40.6,
+    -24.1
+   ],
+   "body": 1.53,
+   "hub": 3.35,
+   "rod": 1.54,
+   "ears": 2.99,
+   "below_rim": 4.81,
+   "conflict": 0.0,
+   "shank": 1.28,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.0 stack rear (now) SCS0009": {
+   "clearance": 0.94,
+   "p": [
+    -13.923,
+    -31.998,
+    -18.028,
+    16.444,
+    6.501,
+    0.399,
+    -0.074,
+    -1.52
+   ],
+   "z_range": [
+    -58.5,
+    -21.9
+   ],
+   "body": 0.94,
+   "hub": 3.93,
+   "rod": 0.95,
+   "ears": 1.3,
+   "below_rim": 0.64,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.0 stack rear (now) SC-2304": {
+   "clearance": 1.81,
+   "p": [
+    -15.156,
+    -33.882,
+    -16.945,
+    12.033,
+    6.501,
+    0.4,
+    -0.594,
+    -0.192
+   ],
+   "z_range": [
+    -54.2,
+    -25.6
+   ],
+   "body": 1.81,
+   "hub": 5.63,
+   "rod": 1.86,
+   "ears": 4.24,
+   "below_rim": 4.18,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "stuck after 4 mm"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 2 mm"
+   ]
+  },
+  "B n2.0 stack front SCS0009": {
+   "clearance": 0.93,
+   "p": [
+    -13.775,
+    -32.164,
+    -17.912,
+    16.372,
+    6.509,
+    0.4,
+    -0.234,
+    -1.431
+   ],
+   "z_range": [
+    -58.6,
+    -22.1
+   ],
+   "body": 0.93,
+   "hub": 3.95,
+   "rod": 0.96,
+   "ears": 1.43,
+   "below_rim": 0.86,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.0 stack front SC-2304": {
+   "clearance": 1.81,
+   "p": [
+    -15.116,
+    -33.871,
+    -17.011,
+    12.02,
+    6.501,
+    0.399,
+    -0.621,
+    -0.248
+   ],
+   "z_range": [
+    -54.1,
+    -25.6
+   ],
+   "body": 1.81,
+   "hub": 5.62,
+   "rod": 1.86,
+   "ears": 4.16,
+   "below_rim": 4.19,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.0 side by side SCS0009": {
+   "clearance": 0.39,
+   "p": [
+    -17.362,
+    -43.128,
+    6.5
+   ],
+   "z_range": [
+    -54.8,
+    -31.4
+   ],
+   "body": 0.39,
+   "hub": 4.91,
+   "rod": 0.4,
+   "ears": 4.09,
+   "below_rim": 7.14,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.0 side by side SC-2304": {
+   "clearance": 2.28,
+   "p": [
+    -19.222,
+    -43.437,
+    6.5
+   ],
+   "z_range": [
+    -55.2,
+    -31.7
+   ],
+   "body": 2.28,
+   "hub": 8.07,
+   "rod": 2.37,
+   "ears": 7.62,
+   "below_rim": 7.46,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 2 mm"
+   ]
+  },
+  "B n2.0 column SCS0009": {
+   "clearance": 2.61,
+   "p": [
+    -16.003,
+    -37.31,
+    -16.12,
+    25.323,
+    7.494,
+    -0.25,
+    7.602
+   ],
+   "z_range": [
+    -77.0,
+    -22.8
+   ],
+   "body": 2.61,
+   "hub": 3.83,
+   "rod": 2.7,
+   "ears": 5.47,
+   "below_rim": 0.51,
+   "conflict": 0.0,
+   "shank": 1.74,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 4 mm"
+   ]
+  },
+  "B n2.0 column SC-2304": {
+   "clearance": 3.51,
+   "p": [
+    -14.296,
+    -36.491,
+    -16.863,
+    25.573,
+    6.578,
+    -0.18,
+    7.005
+   ],
+   "z_range": [
+    -75.7,
+    -22.8
+   ],
+   "body": 3.51,
+   "hub": 4.86,
+   "rod": 3.56,
+   "ears": 6.58,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 1.74,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 10 mm"
+   ]
+  },
+  "B n2.0 one in calf SCS0009": {
+   "clearance": 2.13,
+   "p": [
+    -15.427,
+    -37.791,
+    0.0,
+    0.798,
+    0.4
+   ],
+   "z_range": [
+    -47.9,
+    -27.7
+   ],
+   "body": 2.13,
+   "hub": 4.29,
+   "rod": 2.16,
+   "ears": 4.01,
+   "below_rim": 5.92,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    false,
+    "stuck after 6 mm"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 4 mm"
+   ]
+  },
+  "B n2.0 one in calf SC-2304": {
+   "clearance": 2.97,
+   "p": [
+    -15.829,
+    -35.864,
+    0.0,
+    0.839,
+    0.4
+   ],
+   "z_range": [
+    -44.1,
+    -27.6
+   ],
+   "body": 2.97,
+   "hub": 5.49,
+   "rod": 3.0,
+   "ears": 4.68,
+   "below_rim": 5.95,
+   "conflict": 0.0,
+   "shank": 1.79,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 12 mm"
+   ]
+  },
+  "B n2.2 stack rear (now) SCS0009": {
+   "clearance": 1.48,
+   "p": [
+    -13.533,
+    -31.902,
+    -17.787,
+    16.312,
+    6.514,
+    0.4,
+    -0.43,
+    -1.106
+   ],
+   "z_range": [
+    -58.3,
+    -21.8
+   ],
+   "body": 1.48,
+   "hub": 4.68,
+   "rod": 1.5,
+   "ears": 1.89,
+   "below_rim": 0.71,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.2 stack rear (now) SC-2304": {
+   "clearance": 2.37,
+   "p": [
+    -14.892,
+    -33.704,
+    -16.615,
+    12.014,
+    6.502,
+    0.4,
+    -0.855,
+    0.192
+   ],
+   "z_range": [
+    -54.0,
+    -25.4
+   ],
+   "body": 2.37,
+   "hub": 6.38,
+   "rod": 2.41,
+   "ears": 5.02,
+   "below_rim": 4.14,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    false,
+    "stuck after 6 mm"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 2 mm"
+   ]
+  },
+  "B n2.2 stack front SCS0009": {
+   "clearance": 1.46,
+   "p": [
+    -13.271,
+    -32.306,
+    -17.543,
+    16.244,
+    6.506,
+    0.398,
+    -0.72,
+    -0.942
+   ],
+   "z_range": [
+    -58.6,
+    -22.2
+   ],
+   "body": 1.46,
+   "hub": 4.68,
+   "rod": 1.52,
+   "ears": 2.11,
+   "below_rim": 1.26,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.2 stack front SC-2304": {
+   "clearance": 2.37,
+   "p": [
+    -15.001,
+    -33.642,
+    -16.719,
+    12.048,
+    6.502,
+    0.4,
+    -0.752,
+    0.118
+   ],
+   "z_range": [
+    -53.9,
+    -25.4
+   ],
+   "body": 2.37,
+   "hub": 6.36,
+   "rod": 2.41,
+   "ears": 4.9,
+   "below_rim": 4.02,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    false,
+    "stuck after 6 mm"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 4 mm"
+   ]
+  },
+  "B n2.2 side by side SCS0009": {
+   "clearance": 0.93,
+   "p": [
+    -17.469,
+    -42.992,
+    6.5
+   ],
+   "z_range": [
+    -54.6,
+    -31.2
+   ],
+   "body": 0.93,
+   "hub": 5.68,
+   "rod": 0.97,
+   "ears": 4.36,
+   "below_rim": 6.98,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    false,
+    "seated position itself touches the wall"
+   ],
+   "insert_bottom": [
+    false,
+    "seated position itself touches the wall"
+   ]
+  },
+  "B n2.2 side by side SC-2304": {
+   "clearance": 2.69,
+   "p": [
+    -18.886,
+    -42.037,
+    6.5
+   ],
+   "z_range": [
+    -53.8,
+    -30.3
+   ],
+   "body": 2.69,
+   "hub": 8.76,
+   "rod": 2.73,
+   "ears": 8.11,
+   "below_rim": 6.13,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 8 mm"
+   ]
+  },
+  "B n2.2 column SCS0009": {
+   "clearance": 2.98,
+   "p": [
+    -15.993,
+    -37.304,
+    -16.134,
+    25.325,
+    7.243,
+    -0.25,
+    7.831
+   ],
+   "z_range": [
+    -77.0,
+    -22.8
+   ],
+   "body": 2.98,
+   "hub": 3.84,
+   "rod": 3.02,
+   "ears": 5.95,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 2.02,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 6 mm"
+   ]
+  },
+  "B n2.2 column SC-2304": {
+   "clearance": 3.72,
+   "p": [
+    -14.189,
+    -36.486,
+    -16.916,
+    25.64,
+    6.545,
+    -0.185,
+    7.017
+   ],
+   "z_range": [
+    -75.8,
+    -22.8
+   ],
+   "body": 3.72,
+   "hub": 4.93,
+   "rod": 3.8,
+   "ears": 6.99,
+   "below_rim": 0.5,
+   "conflict": 0.0,
+   "shank": 2.02,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 14 mm"
+   ]
+  },
+  "B n2.2 one in calf SCS0009": {
+   "clearance": 2.76,
+   "p": [
+    -15.459,
+    -37.791,
+    0.0,
+    0.762,
+    0.4
+   ],
+   "z_range": [
+    -47.9,
+    -27.7
+   ],
+   "body": 2.76,
+   "hub": 4.77,
+   "rod": 2.78,
+   "ears": 4.26,
+   "below_rim": 5.91,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 10 mm"
+   ]
+  },
+  "B n2.2 one in calf SC-2304": {
+   "clearance": 3.56,
+   "p": [
+    -15.874,
+    -35.864,
+    0.0,
+    0.783,
+    0.4
+   ],
+   "z_range": [
+    -44.1,
+    -27.6
+   ],
+   "body": 3.56,
+   "hub": 5.97,
+   "rod": 3.6,
+   "ears": 5.1,
+   "below_rim": 5.94,
+   "conflict": 0.0,
+   "shank": 2.08,
+   "insert_top": [
+    true,
+    "out"
+   ],
+   "insert_bottom": [
+    false,
+    "stuck after 16 mm"
+   ]
+  }
+ },
+ "foot": {
+  "A": {
+   "SCS0009": [
+    1.74,
+    "shaft fore-aft, long sideways",
+    [
+     19.6,
+     -18.3,
+     0
+    ]
+   ],
+   "SC-2304": [
+    2.34,
+    "shaft sideways, long up",
+    [
+     21.6,
+     -15.0,
+     0
+    ]
+   ]
+  },
+  "B": {
+   "SCS0009": [
+    3.3,
+    "shaft fore-aft, long sideways",
+    [
+     22.0,
+     -20.7,
+     0
+    ]
+   ],
+   "SC-2304": [
+    3.84,
+    "shaft sideways, long up",
+    [
+     23.7,
+     -16.5,
+     0
+    ]
+   ]
+  }
+ },
+ "knee A": [
+  {
+   "p": 0,
+   "module": null,
+   "teeth": null,
+   "reach": 5.0,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 0.0,
+   "lewis_MPa_both": null,
+   "lewis_MPa_stall": null,
+   "wall_between_pins": null
+  },
+  {
+   "p": 10,
+   "module": 0.5,
+   "teeth": 20,
+   "reach": 8.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 19.6,
+   "lewis_MPa_both": 24.3,
+   "lewis_MPa_stall": 82.8,
+   "wall_between_pins": 7.0
+  },
+  {
+   "p": 12,
+   "module": 0.5,
+   "teeth": 24,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 19.4,
+   "lewis_MPa_stall": 65.9,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 12,
+   "module": 0.75,
+   "teeth": 16,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 14.8,
+   "lewis_MPa_stall": 50.2,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 12,
+   "module": 1.0,
+   "teeth": 12,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 13.3,
+   "lewis_MPa_stall": 45.3,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 13,
+   "module": 1.0,
+   "teeth": 13,
+   "reach": 9.9,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 15.1,
+   "lewis_MPa_both": 11.6,
+   "lewis_MPa_stall": 39.3,
+   "wall_between_pins": 10.0
+  },
+  {
+   "p": 16,
+   "module": 0.8,
+   "teeth": 20,
+   "reach": 11.4,
+   "hidden_by_disc": false,
+   "visible_mm2": 3.3,
+   "tooth_force_N": 12.2,
+   "lewis_MPa_both": 9.5,
+   "lewis_MPa_stall": 32.3,
+   "wall_between_pins": 13.0
+  },
+  {
+   "p": 16,
+   "module": 1.0,
+   "teeth": 16,
+   "reach": 11.4,
+   "hidden_by_disc": false,
+   "visible_mm2": 3.3,
+   "tooth_force_N": 12.2,
+   "lewis_MPa_both": 8.3,
+   "lewis_MPa_stall": 28.2,
+   "wall_between_pins": 13.0
+  },
+  {
+   "p": 26,
+   "module": 1.0,
+   "teeth": 26,
+   "reach": 16.4,
+   "hidden_by_disc": false,
+   "visible_mm2": 135.3,
+   "tooth_force_N": 7.5,
+   "lewis_MPa_both": 4.4,
+   "lewis_MPa_stall": 14.8,
+   "wall_between_pins": 23.0
+  }
+ ],
+ "knee B": [
+  {
+   "p": 0,
+   "module": null,
+   "teeth": null,
+   "reach": 5.0,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 0.0,
+   "lewis_MPa_both": null,
+   "lewis_MPa_stall": null,
+   "wall_between_pins": null
+  },
+  {
+   "p": 10,
+   "module": 0.5,
+   "teeth": 20,
+   "reach": 8.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 19.6,
+   "lewis_MPa_both": 24.3,
+   "lewis_MPa_stall": 82.8,
+   "wall_between_pins": 7.0
+  },
+  {
+   "p": 12,
+   "module": 0.5,
+   "teeth": 24,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 19.4,
+   "lewis_MPa_stall": 65.9,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 12,
+   "module": 0.75,
+   "teeth": 16,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 14.8,
+   "lewis_MPa_stall": 50.2,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 12,
+   "module": 1.0,
+   "teeth": 12,
+   "reach": 9.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 16.3,
+   "lewis_MPa_both": 13.3,
+   "lewis_MPa_stall": 45.3,
+   "wall_between_pins": 9.0
+  },
+  {
+   "p": 13,
+   "module": 1.0,
+   "teeth": 13,
+   "reach": 9.9,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 15.1,
+   "lewis_MPa_both": 11.6,
+   "lewis_MPa_stall": 39.3,
+   "wall_between_pins": 10.0
+  },
+  {
+   "p": 16,
+   "module": 0.8,
+   "teeth": 20,
+   "reach": 11.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 12.2,
+   "lewis_MPa_both": 9.5,
+   "lewis_MPa_stall": 32.3,
+   "wall_between_pins": 13.0
+  },
+  {
+   "p": 16,
+   "module": 1.0,
+   "teeth": 16,
+   "reach": 11.4,
+   "hidden_by_disc": true,
+   "visible_mm2": 0.0,
+   "tooth_force_N": 12.2,
+   "lewis_MPa_both": 8.3,
+   "lewis_MPa_stall": 28.2,
+   "wall_between_pins": 13.0
+  },
+  {
+   "p": 26,
+   "module": 1.0,
+   "teeth": 26,
+   "reach": 16.4,
+   "hidden_by_disc": false,
+   "visible_mm2": 76.8,
+   "tooth_force_N": 7.5,
+   "lewis_MPa_both": 4.4,
+   "lewis_MPa_stall": 14.8,
+   "wall_between_pins": 23.0
+  }
+ ],
+ "thigh servo A n2.0": {
+  "clear": 3.4,
+  "y": 3.2,
+  "w": -4.0,
+  "z": 46.0
+ },
+ "thigh servo A n2.2": {
+  "clear": 4.02,
+  "y": 3.1,
+  "w": -4.0,
+  "z": 46.0
+ },
+ "thigh servo B n2.0": {
+  "clear": 5.73,
+  "y": 4.0,
+  "w": -4.0,
+  "z": 46.0
+ },
+ "thigh servo B n2.2": {
+  "clear": 6.42,
+  "y": 4.0,
+  "w": -4.0,
+  "z": 46.0
+ },
+ "knee servo y A": {
+  "need 1.8": [
+   0.5,
+   5.75
+  ],
+  "need 3.0": [
+   2.75,
+   3.5
+  ]
+ },
+ "knee servo y B": {
+  "need 1.8": [
+   -2.5,
+   10.5
+  ],
+  "need 3.0": [
+   -0.75,
+   8.5
+  ]
+ },
+ "thigh insertion A": {
+  "out through the top": [
+   0.9,
+   "tightest at z 42"
+  ],
+  "out through the bottom": [
+   -1.4,
+   "tightest at z 22"
+  ]
+ },
+ "thigh insertion B": {
+  "out through the top": [
+   3.1,
+   "tightest at z 44"
+  ],
+  "out through the bottom": [
+   0.9,
+   "tightest at z 24"
+  ]
+ },
+ "by height B SCS0009": [
+  {
+   "z": -30,
+   "case": 1.1,
+   "rod": 6.9,
+   "plate": 7.9
+  },
+  {
+   "z": -38,
+   "case": 3.9,
+   "rod": 5.6,
+   "plate": 7.5
+  },
+  {
+   "z": -46,
+   "case": 5.2,
+   "rod": 3.7,
+   "plate": 5.8
+  },
+  {
+   "z": -54,
+   "case": 1.9,
+   "rod": 1.9,
+   "plate": 4.8
+  },
+  {
+   "z": -62,
+   "case": 1.4,
+   "rod": 1.3,
+   "plate": 3.9
+  },
+  {
+   "z": -70,
+   "case": 1.1,
+   "rod": 1.2,
+   "plate": 3.6
+  },
+  {
+   "z": -78,
+   "case": 1.4,
+   "rod": 1.3,
+   "plate": 3.1
+  },
+  {
+   "z": -86,
+   "rod": 1.6,
+   "plate": 1.9
+  }
+ ],
+ "by height B SC-2304": [
+  {
+   "z": -30,
+   "case": 4.1,
+   "rod": 6.3,
+   "plate": 7.9
+  },
+  {
+   "z": -38,
+   "case": 6.6,
+   "rod": 5.0,
+   "plate": 7.5
+  },
+  {
+   "z": -46,
+   "case": 3.8,
+   "rod": 3.2,
+   "plate": 5.8
+  },
+  {
+   "z": -54,
+   "case": 3.4,
+   "rod": 2.5,
+   "plate": 4.8
+  },
+  {
+   "z": -62,
+   "case": 2.7,
+   "rod": 2.0,
+   "plate": 3.9
+  },
+  {
+   "z": -70,
+   "case": 2.0,
+   "rod": 2.0,
+   "plate": 3.6
+  },
+  {
+   "z": -78,
+   "case": 2.0,
+   "rod": 2.2,
+   "plate": 3.1
+  },
+  {
+   "z": -86,
+   "rod": 2.6,
+   "plate": 1.9
+  }
+ ],
+ "by height A SC-2304": [
+  {
+   "z": -30,
+   "case": 3.2,
+   "rod": 3.4,
+   "plate": 5.8
+  },
+  {
+   "z": -38,
+   "case": 2.1,
+   "rod": 2.0,
+   "plate": 4.5
+  },
+  {
+   "z": -46,
+   "case": 1.1,
+   "rod": 0.9,
+   "plate": 3.3
+  },
+  {
+   "z": -54,
+   "case": 0.8,
+   "rod": 0.2,
+   "plate": 2.2
+  },
+  {
+   "z": -62,
+   "case": 0.0,
+   "rod": 0.1,
+   "plate": 1.9
+  },
+  {
+   "z": -70,
+   "case": 0.1,
+   "rod": 0.2,
+   "plate": 1.1
+  },
+  {
+   "z": -78,
+   "rod": 0.7,
+   "plate": 0.4
+  }
+ ]
+}

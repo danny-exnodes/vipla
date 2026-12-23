@@ -16,6 +16,14 @@
 ## Current state
 - Video xong, đã kiểm khung hình từ file mp4 và mức âm (đỉnh −3,4 dB). Chưa có nhạc.
 
+## Phiên 2 (cùng ngày)
+- Danny báo nhiều khung hình cắt mất robot/concept. Dựng lại: bỏ cắt cận và phóng to, mọi ảnh đặt trọn trong vùng nhìn (`fit()`), chữ dời sang cột riêng. Bộ đếm `CUT` trong script báo 0 ảnh bị cắt trên 3206 khung. File mp4 và bản nén đã ghi đè.
+- Lần dựng giữa chừng lỗi hết bộ nhớ ở giây 65; đã thêm xoá cache ảnh khi sang cảnh.
+
+## Phiên 3 (cùng ngày): tải lên Google Drive
+- Danny yêu cầu (2026-12-21) tải tư liệu và video lên Drive `VIPLA/showreel` (thư mục có sẵn, id `10uZ7knDjlLoC5sadp1EilBYnow5mgkIy`). Đã tải 51 file qua connector: kịch bản, vo-lines, timeline, script dựng, logo, và 46 file zip tư liệu (nhóm 01–08, chia phần < 7 MB).
+- Connector giới hạn ~7 MB mỗi file: video gốc 284 MB và bản nén 14 MB KHÔNG tải được; đã tải bản xem trước 720p (6 MB) và `vo_mix.m4a` thay cho wav. Danny cần tự kéo hai file mp4 lên.
+
 ## Next steps
 - Danny xem và góp ý; xác nhận logo là hướng a; đưa nhạc 128 BPM để chèn (mốc ở `out/timeline.json`).
 - Trước khi đăng công khai: cân nhắc bỏ ảnh `tusker_frame_a_s3001_v03*.png` khỏi đoạn lướt concept (đầu giống mecha của hãng khác).
