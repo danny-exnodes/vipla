@@ -1,0 +1,151 @@
+{
+ "zone": "arm",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 14943,
+   "sil": 0.8479333835764212,
+   "colour": 0.6420697196731244,
+   "dark": 0.6559678444237561,
+   "covers": 0.663452586780157,
+   "outline": [
+    2.27,
+    10.0
+   ],
+   "border": [
+    1.87,
+    6.27
+   ],
+   "seam": [
+    5.3,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 8495,
+   "sil": 0.9599515209631879,
+   "colour": 0.7804592190080443,
+   "dark": 0.782124021096372,
+   "covers": 0.7905013052048373,
+   "outline": [
+    3.53,
+    10.0
+   ],
+   "border": [
+    1.69,
+    5.15
+   ],
+   "seam": [
+    3.42,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 15391,
+   "sil": 0.8195744218130908,
+   "colour": 0.6694531096023542,
+   "dark": 0.6711317715660489,
+   "covers": 0.6964884022808054,
+   "outline": [
+    2.52,
+    10.0
+   ],
+   "border": [
+    2.72,
+    10.0
+   ],
+   "seam": [
+    5.94,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.8758,
+  "colour": 0.6973,
+  "dark": 0.7031,
+  "covers": 0.7168
+ },
+ "spots": [
+  {
+   "view": "back",
+   "px": [
+    813,
+    444
+   ],
+   "mm2": 913.8,
+   "want": "elbow_disc",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    798,
+    548
+   ],
+   "mm2": 818.0,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    469,
+    345
+   ],
+   "mm2": 632.0,
+   "want": "shoulder_joint",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    304,
+    459
+   ],
+   "mm2": 603.7,
+   "want": "elbow_disc",
+   "got": "a_elbow_ring_out"
+  },
+  {
+   "view": "side2",
+   "px": [
+    665,
+    478
+   ],
+   "mm2": 562.0,
+   "want": "elbow_disc",
+   "got": "a_forearm"
+  },
+  {
+   "view": "back",
+   "px": [
+    248,
+    623
+   ],
+   "mm2": 508.0,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    838,
+    681
+   ],
+   "mm2": 481.1,
+   "want": "blade",
+   "got": "forearm_shell"
+  },
+  {
+   "view": "back",
+   "px": [
+    304,
+    411
+   ],
+   "mm2": 449.9,
+   "want": "blade",
+   "got": "nothing"
+  }
+ ]
+}

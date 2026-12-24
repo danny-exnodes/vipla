@@ -1,0 +1,72 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_back",
+   "file": "t_back.stl",
+   "body": "chest",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; shell 1.1, three split pegs into posts of t_chest_core, ledges under collar and cheek",
+   "ref": "back_plate",
+   "paint": {
+    "t_back": [
+     "white",
+     "back_plate"
+    ],
+    "t_back_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "posts.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  },
+  {
+   "part": "t_drum",
+   "subtract": [
+    "drum_cut.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "back plate from behind onto three posts until it clicks",
+   "parts": [
+    "t_back"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "after": [
+    "t_lower"
+   ],
+   "snap": [
+    {
+     "part": "t_back",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_back",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

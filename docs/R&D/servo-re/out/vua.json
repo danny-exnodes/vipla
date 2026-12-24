@@ -1,0 +1,266 @@
+{
+ "knee_servo": {
+  "now": "STS3032",
+  "match": 0.866,
+  "new": {
+   "MG92B": {
+    "thigh_slot": 359.3,
+    "thigh_bone": 66.6,
+    "thigh_shell_outer": 51.2
+   },
+   "MG90S": {
+    "thigh_slot": 123.3,
+    "servo_lock": 32.8,
+    "thigh_bone": 3.9
+   },
+   "SG90": {
+    "thigh_bone": 27.9,
+    "servo_lock": 15.5,
+    "thigh_slot": 3.3
+   }
+  }
+ },
+ "ankle_servo_upper": {
+  "now": "SCS0009",
+  "match": 0.997,
+  "new": {
+   "SG90": {
+    "shin_bone": 188.7,
+    "ankle_servo_lower": 61.6,
+    "ankle_horn_upper": 11.0,
+    "calf_spear": 2.1,
+    "shin_half_inn": 1.2,
+    "shin_half_out": 1.1,
+    "servo_clamp_mid": 0.7
+   },
+   "MG90S": {
+    "shin_bone": 389.9,
+    "ankle_servo_lower": 62.5,
+    "shin_half_inn": 57.2,
+    "calf_spear": 13.1,
+    "ankle_horn_upper": 11.0,
+    "shin_half_out": 4.5,
+    "servo_clamp_mid": 0.6
+   }
+  }
+ },
+ "ankle_servo_lower": {
+  "now": "SCS0009",
+  "match": 0.89,
+  "new": {
+   "SG90": {
+    "shin_bone": 412.2,
+    "shin_half_inn": 63.4,
+    "ankle_horn_lower": 21.7,
+    "shin_half_out": 11.0,
+    "calf_strip": 3.3,
+    "ankle_servo_upper": 2.6
+   },
+   "MG90S": {
+    "shin_bone": 477.6,
+    "calf_strip": 210.2,
+    "shin_half_inn": 184.3,
+    "shin_half_out": 53.3,
+    "ankle_horn_lower": 21.7
+   }
+  }
+ },
+ "waist_servo": {
+  "now": "STS3032",
+  "match": 0.979,
+  "new": {
+   "MG92B": {
+    "pelvis_frame": 380.2,
+    "waist_horn": 2.7
+   },
+   "MG90S": {
+    "pelvis_frame": 567.0,
+    "waist_horn": 2.7
+   },
+   "SG90": {
+    "pelvis_frame": 268.9,
+    "waist_horn": 2.7,
+    "t_waist_wires": 1.3
+   }
+  }
+ },
+ "roll_servo": {
+  "now": "STS3032",
+  "match": 0.979,
+  "new": {
+   "MG92B": {
+    "pelvis_frame": 400.9,
+    "crotch_strut": 5.1,
+    "roll_horn": 2.7
+   },
+   "MG90S": {
+    "pelvis_frame": 378.9,
+    "roll_cover": 20.3,
+    "roll_horn": 2.7,
+    "belt_liner": 0.7
+   },
+   "SG90": {
+    "pelvis_frame": 153.8,
+    "roll_horn": 2.7,
+    "belt_liner": 0.6
+   }
+  }
+ },
+ "pitch_servo": {
+  "now": "STS3032",
+  "match": 0.979,
+  "new": {
+   "MG92B": {
+    "hip_yoke": 67.5,
+    "pelvis_frame": 9.4,
+    "pitch_horn": 2.7
+   },
+   "MG90S": {
+    "hip_yoke": 167.5,
+    "pitch_cover": 51.7,
+    "pitch_horn": 2.7
+   },
+   "SG90": {
+    "hip_yoke": 106.5,
+    "pitch_horn": 2.7
+   }
+  }
+ },
+ "t_crunch_servo": {
+  "now": "STS3032",
+  "match": 1.0,
+  "new": {
+   "MG92B": {
+    "t_abdomen_core": 170.7,
+    "t_crunch_pin": 15.5
+   },
+   "MG90S": {
+    "t_abdomen_core": 188.7,
+    "t_crunch_key": 65.6
+   },
+   "SG90": {
+    "t_abdomen_core": 100.6,
+    "t_crunch_key": 20.1,
+    "t_crunch_wires": 2.4
+   }
+  }
+ },
+ "t_shoulder_pitch_servo": {
+  "now": "STS3032",
+  "match": 1.0,
+  "new": {
+   "MG92B": {
+    "t_chest_core": 61.9
+   },
+   "MG90S": {
+    "t_chest_core": 208.2,
+    "t_shoulder_key": 65.6
+   },
+   "SG90": {
+    "t_chest_core": 112.3,
+    "t_shoulder_key": 20.1,
+    "t_shoulder_wires": 2.4
+   }
+  }
+ },
+ "t_neck_yaw_servo": {
+  "now": "SCS0009",
+  "match": 1.0,
+  "new": {
+   "SG90": {
+    "t_chest_core": 35.7,
+    "t_neck_key": 12.4,
+    "t_neck_flange": 10.9
+   },
+   "MG90S": {
+    "t_chest_core": 91.4,
+    "t_neck_key": 23.0,
+    "t_neck_flange": 10.9
+   }
+  }
+ },
+ "a_shoulder_roll_servo": {
+  "now": "STS3032",
+  "match": 1.0,
+  "new": {
+   "MG92B": {
+    "a_roll_key": 229.4,
+    "a_upper_rear": 126.2,
+    "a_yoke": 60.7
+   },
+   "MG90S": {
+    "a_yoke": 192.1,
+    "a_roll_key": 117.7
+   },
+   "SG90": {
+    "a_yoke": 103.4,
+    "a_roll_key": 20.1,
+    "a_roll_wires": 2.4
+   }
+  }
+ },
+ "a_elbow_servo": {
+  "now": "SCS0009",
+  "match": 0.953,
+  "new": {
+   "SG90": {
+    "a_elbow_key": 267.1,
+    "a_arm_lower": 206.1,
+    "a_elbow_cheek": 19.7,
+    "a_elbow_flange": 17.5
+   },
+   "MG90S": {
+    "a_elbow_key": 384.4,
+    "a_arm_lower": 260.2,
+    "a_elbow_cheek": 205.4,
+    "a_uarm_front": 53.6,
+    "a_elbow_flange": 17.5,
+    "a_elbow_ring_in": 7.1,
+    "a_elbow_back": 1.4
+   }
+  }
+ },
+ "a_wrist_servo": {
+  "now": "SCS0009",
+  "match": 1.0,
+  "new": {
+   "SG90": {
+    "a_forearm": 360.2,
+    "a_wrist_key": 56.0,
+    "a_fore_inner": 14.8,
+    "a_wrist_post": 10.9,
+    "a_elbow_cheek": 4.2
+   },
+   "MG90S": {
+    "a_forearm": 666.9,
+    "a_wrist_key": 94.2,
+    "a_fore_inner": 13.0,
+    "a_wrist_post": 10.9,
+    "a_elbow_cheek": 9.3,
+    "a_fore_strip": 1.9
+   }
+  }
+ },
+ "h_neck_pitch_servo": {
+  "now": "SCS0009",
+  "match": 0.996,
+  "new": {
+   "SG90": {
+    "h_skull": 199.1,
+    "h_neck_cheek": 77.1,
+    "h_pitch_flange": 10.8,
+    "h_side_panel_r": 5.9,
+    "h_ear_disc_r": 2.5,
+    "h_pitch_key": 1.7
+   },
+   "MG90S": {
+    "h_neck_cheek": 455.9,
+    "h_skull": 261.6,
+    "h_side_panel_r": 40.3,
+    "h_pitch_key": 30.9,
+    "h_pitch_flange": 10.8,
+    "h_ear_disc_r": 6.4
+   }
+  }
+ }
+}

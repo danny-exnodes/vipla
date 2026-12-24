@@ -1,0 +1,62 @@
+{
+ "about": "Pieces that are not in the robot, 24 Dec 2026, last round (integrator)",
+ "missing": [],
+ "replaced": [
+  {
+   "piece": "arm/pieces/a-upper-pad",
+   "parts": [
+    "a_pad_lip",
+    "a_shoulder_pad"
+   ],
+   "by": "arm/pieces/a-pad2",
+   "why": "old cap with dark slots; its folder must stay, a-pad2 uses its tk.py and cheek_chamfer.stl; a-pad2 itself is now replaced by a-pad3"
+  },
+  {
+   "piece": "arm/pieces/a-upper-cover",
+   "parts": [
+    "a_shoulder_cover"
+   ],
+   "by": "arm/pieces/a-cover2",
+   "why": "the swinging cap of a-pad2 met the wider cover by 6.5 mm3 from roll 60 on; same part name"
+  },
+  {
+   "piece": "arm/pieces/a-pad2",
+   "parts": [
+    "a_pad_top",
+    "a_pad_swing"
+   ],
+   "by": "arm/pieces/a-pad3",
+   "why": "new cap is a smoother dome; chosen by eye beside the concept"
+  },
+  {
+   "piece": "arm/pieces/a-pad3",
+   "parts": [
+    "a_pad_top",
+    "a_pad_swing"
+   ],
+   "by": "arm/pieces/a-pad5",
+   "why": "one dome without seam, turned by a groove and a roller"
+  },
+  {
+   "piece": "arm/pieces/a-fore-blade",
+   "parts": [
+    "a_blade"
+   ],
+   "by": "arm/pieces/a-blade2",
+   "why": "two parts, each about 100 mm; the tip can be replaced alone"
+  },
+  {
+   "piece": "torso/pieces/t-back-spine",
+   "parts": [
+    "t_spine_hose"
+   ],
+   "by": "torso/pieces/t-spine2",
+   "why": "dark cover and copper wires, no gap at the waist"
+  }
+ ],
+ "not_built": [
+  "weapon on the shoulder: the white barrel with a gold tip that shows below the chin in the concept; left out by the owner on 24 Dec. The two parts once built as a mouth barrel are kept in head/pieces/h-face-mouth (\"finished\": false)",
+  "carbon and hoses between neck cover and helmet, seen from behind (dark gap, servo and skull visible)",
+  "lower part of the right gold band of the helmet (h_rear_band_r): the bearing cheek of the neck stands there"
+ ]
+}

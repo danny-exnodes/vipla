@@ -1,0 +1,11 @@
+{
+ "on": [
+  "0. Ankle frame complete: ankle_cross, foot_riser, roll pin, ball studs, both hubs, pitch pin, rods on their balls. Shoe, shin armour and both ankle discs are off. Ankle pitch 0 to +18 (toes up); NOT toes down (-18): the lower rod and its cup then block the inner half.",
+  "1. ankle_ring_inn straight along the hub axis from the inner side (over the inner hub)",
+  "2. ankle_ring_out straight along the hub axis from the outer side; both tongues click",
+  "3. ankle_disc_out and ankle_disc_in snap on the hubs and shut both halves in",
+  "4. shoe from below, then collar and shin halves (as in ../PROPOSAL.md)"
+ ],
+ "off": "reverse. Discs off, then pull the halves apart along the hub axis; pry notch at the lower rim over the front and rear joint, reachable with the shoe off",
+ "service_with_shoe_on": "possible with shin armour, discs and instep_plate off: inner half at roll 0 or +9, outer half only at roll -9"
+}

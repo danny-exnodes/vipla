@@ -1,0 +1,613 @@
+{
+ "about": "Places where a boss with a peg hole can stand on the frame (world mm, left arm, direction = out of the frame). solid_behind_mm: material under the point; to_skin_mm: from the point to territory-arm.stl along the direction; free_post_mm: tallest post of 4.6 mm diameter there that keeps 1.2 mm to the skin and meets no other body of the arm in single joint moves (at least 1 mm is tried).",
+ "bosses": [
+  {
+   "armour": "shoulder_pad_front",
+   "name": "yoke_front_top",
+   "body": "shoulder",
+   "part": "a_yoke",
+   "point": [
+    -47.2,
+    4.25,
+    383.0
+   ],
+   "direction": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "solid_behind_mm": 26.05,
+   "to_skin_mm": 9.01,
+   "free_post_mm": 7.5
+  },
+  {
+   "armour": "shoulder_pad_front",
+   "name": "yoke_ridge_front",
+   "body": "shoulder",
+   "part": "a_yoke",
+   "point": [
+    -55.42,
+    -2.5,
+    387.18
+   ],
+   "direction": [
+    0.5135,
+    0.0,
+    0.8581
+   ],
+   "solid_behind_mm": 3.21,
+   "to_skin_mm": 12.01,
+   "free_post_mm": 8.0
+  },
+  {
+   "armour": "shoulder_pad_rear",
+   "name": "yoke_rear_top",
+   "body": "shoulder",
+   "part": "a_yoke",
+   "point": [
+    -47.2,
+    -29.6,
+    384.0
+   ],
+   "direction": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "solid_behind_mm": 25.0,
+   "to_skin_mm": 3.18,
+   "free_post_mm": 1.5
+  },
+  {
+   "armour": "shoulder_pad_rear",
+   "name": "yoke_ridge_rear",
+   "body": "shoulder",
+   "part": "a_yoke",
+   "point": [
+    -55.42,
+    -23.9,
+    387.18
+   ],
+   "direction": [
+    0.5135,
+    0.0,
+    0.8581
+   ],
+   "solid_behind_mm": 3.21,
+   "to_skin_mm": 10.85,
+   "free_post_mm": 8.0
+  },
+  {
+   "armour": "shoulder_pad_rear",
+   "name": "yoke_rear_low",
+   "body": "shoulder",
+   "part": "a_yoke",
+   "point": [
+    -47.2,
+    -29.6,
+    368.0
+   ],
+   "direction": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "solid_behind_mm": 3.48,
+   "to_skin_mm": 4.73,
+   "free_post_mm": 3.5
+  },
+  {
+   "armour": "upper_arm_white_front",
+   "name": "cradle_front_inner",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -75.26,
+    -12.83,
+    318.25
+   ],
+   "direction": [
+    -0.1284,
+    0.9898,
+    -0.0616
+   ],
+   "solid_behind_mm": 2.65,
+   "to_skin_mm": 8.67,
+   "free_post_mm": 7.0
+  },
+  {
+   "armour": "upper_arm_white_front",
+   "name": "collar_front",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -69.98,
+    -7.79,
+    336.82
+   ],
+   "direction": [
+    -0.0492,
+    0.9883,
+    -0.1441
+   ],
+   "solid_behind_mm": 9.03,
+   "to_skin_mm": 11.39,
+   "free_post_mm": 8.0
+  },
+  {
+   "armour": "upper_arm_white_front",
+   "name": "collar_inner",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -61.33,
+    -18.08,
+    335.54
+   ],
+   "direction": [
+    0.9465,
+    0.0,
+    -0.3228
+   ],
+   "solid_behind_mm": 8.15,
+   "to_skin_mm": 9.14,
+   "free_post_mm": 7.5
+  },
+  {
+   "armour": "upper_arm_white_rear",
+   "name": "deck_rear_inner",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -70.73,
+    -28.93,
+    323.65
+   ],
+   "direction": [
+    0.1284,
+    -0.9898,
+    0.0616
+   ],
+   "solid_behind_mm": 15.15,
+   "to_skin_mm": 12.36,
+   "free_post_mm": 8.0
+  },
+  {
+   "armour": "upper_arm_white_rear",
+   "name": "collar_rear",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -66.15,
+    -27.31,
+    338.69
+   ],
+   "direction": [
+    0.4225,
+    -0.9064,
+    0.0035
+   ],
+   "solid_behind_mm": 8.28,
+   "to_skin_mm": 8.89,
+   "free_post_mm": 2.5
+  },
+  {
+   "armour": "upper_arm_gold_front",
+   "name": "cradle_front_outer",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -83.79,
+    -13.77,
+    320.94
+   ],
+   "direction": [
+    -0.1284,
+    0.9898,
+    -0.0616
+   ],
+   "solid_behind_mm": 2.65,
+   "to_skin_mm": 10.55,
+   "free_post_mm": 8.0
+  },
+  {
+   "armour": "upper_arm_gold_front",
+   "name": "collar_outer_front",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -79.69,
+    -11.78,
+    340.78
+   ],
+   "direction": [
+    -0.7867,
+    0.593,
+    0.1718
+   ],
+   "solid_behind_mm": 8.15,
+   "to_skin_mm": 5.96,
+   "free_post_mm": 4.5
+  },
+  {
+   "armour": "upper_arm_gold_rear",
+   "name": "deck_rear_outer",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -87.32,
+    -30.75,
+    328.89
+   ],
+   "direction": [
+    0.1284,
+    -0.9898,
+    0.0616
+   ],
+   "solid_behind_mm": 15.15,
+   "to_skin_mm": 8.58,
+   "free_post_mm": 7.0
+  },
+  {
+   "armour": "upper_arm_gold_rear",
+   "name": "collar_outer_rear",
+   "body": "arm_lower",
+   "part": "a_arm_lower",
+   "point": [
+    -79.06,
+    -24.38,
+    342.62
+   ],
+   "direction": [
+    -0.7277,
+    -0.593,
+    0.3447
+   ],
+   "solid_behind_mm": 8.15,
+   "to_skin_mm": 9.38,
+   "free_post_mm": 2.0
+  },
+  {
+   "armour": "forearm_white_front",
+   "name": "wrist_cradle_front_high",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -89.35,
+    -8.68,
+    289.81
+   ],
+   "direction": [
+    0.4077,
+    0.864,
+    0.2955
+   ],
+   "solid_behind_mm": 2.45,
+   "to_skin_mm": 4.97,
+   "free_post_mm": 3.5
+  },
+  {
+   "armour": "forearm_white_front",
+   "name": "wrist_cradle_front_low",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -87.92,
+    -4.97,
+    276.99
+   ],
+   "direction": [
+    0.4077,
+    0.864,
+    0.2955
+   ],
+   "solid_behind_mm": 2.45,
+   "to_skin_mm": 3.99,
+   "free_post_mm": 2.5
+  },
+  {
+   "armour": "forearm_white_front",
+   "name": "wrist_cradle_inner",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -82.03,
+    -16.19,
+    272.6
+   ],
+   "direction": [
+    0.8588,
+    -0.2529,
+    -0.4456
+   ],
+   "solid_behind_mm": 1.8,
+   "to_skin_mm": 4.32,
+   "free_post_mm": 3.0
+  },
+  {
+   "armour": "forearm_white_rear",
+   "name": "rail_head_rear",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -104.41,
+    -15.81,
+    271.55
+   ],
+   "direction": [
+    -0.4077,
+    -0.864,
+    -0.2955
+   ],
+   "solid_behind_mm": 3.8,
+   "to_skin_mm": 6.19,
+   "free_post_mm": 4.5
+  },
+  {
+   "armour": "forearm_white_rear",
+   "name": "wall_inner_rear",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -80.99,
+    -20.53,
+    277.08
+   ],
+   "direction": [
+    0.8588,
+    -0.2529,
+    -0.4456
+   ],
+   "solid_behind_mm": 1.8,
+   "to_skin_mm": 3.94,
+   "free_post_mm": 2.5
+  },
+  {
+   "armour": "forearm_white_rear",
+   "name": "bar_end_rear",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -112.12,
+    1.84,
+    240.4
+   ],
+   "direction": [
+    -0.4077,
+    -0.864,
+    -0.2955
+   ],
+   "solid_behind_mm": 12.4,
+   "to_skin_mm": 2.12,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "forearm_gold_front",
+   "name": "rail_head_front",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -96.99,
+    -0.08,
+    276.93
+   ],
+   "direction": [
+    0.4077,
+    0.864,
+    0.2955
+   ],
+   "solid_behind_mm": 3.8,
+   "to_skin_mm": 4.97,
+   "free_post_mm": 3.5
+  },
+  {
+   "armour": "forearm_gold_front",
+   "name": "bar_end_front",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -107.07,
+    12.56,
+    244.06
+   ],
+   "direction": [
+    0.4077,
+    0.864,
+    0.2955
+   ],
+   "solid_behind_mm": 12.4,
+   "to_skin_mm": 1.54,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "forearm_gold_rear",
+   "name": "link_outer_high",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -108.31,
+    -12.19,
+    293.77
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 7.71,
+   "to_skin_mm": 0.6,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "forearm_gold_rear",
+   "name": "link_outer_low",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -106.89,
+    -11.24,
+    289.01
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 4.61,
+   "to_skin_mm": 3.33,
+   "free_post_mm": 2.0
+  },
+  {
+   "armour": "cuff",
+   "name": "bar_middle",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -110.97,
+    7.6,
+    242.94
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 3.9,
+   "to_skin_mm": 2.73,
+   "free_post_mm": 1.5
+  },
+  {
+   "armour": "cuff",
+   "name": "bar_corner",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -112.98,
+    2.79,
+    241.2
+   ],
+   "direction": [
+    -0.9317,
+    -0.3161,
+    0.1792
+   ],
+   "solid_behind_mm": 5.18,
+   "to_skin_mm": 0.14,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "blade",
+   "name": "through_the_cuff",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -112.19,
+    5.01,
+    242.06
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 4.47,
+   "to_skin_mm": 1.18,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "blade",
+   "name": "rail_head_corner",
+   "body": "forearm",
+   "part": "a_forearm",
+   "point": [
+    -105.75,
+    -14.52,
+    272.7
+   ],
+   "direction": [
+    -0.9417,
+    -0.019,
+    0.336
+   ],
+   "solid_behind_mm": 3.92,
+   "to_skin_mm": 5.96,
+   "free_post_mm": 4.5
+  },
+  {
+   "armour": "palm",
+   "name": "palm_high",
+   "body": "hand",
+   "part": "a_hand",
+   "point": [
+    -101.08,
+    11.44,
+    218.09
+   ],
+   "direction": [
+    0.8588,
+    -0.2529,
+    -0.4456
+   ],
+   "solid_behind_mm": 13.7,
+   "to_skin_mm": 1.32,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "palm",
+   "name": "palm_low",
+   "body": "hand",
+   "part": "a_hand",
+   "point": [
+    -101.06,
+    17.14,
+    211.56
+   ],
+   "direction": [
+    0.8588,
+    -0.2529,
+    -0.4456
+   ],
+   "solid_behind_mm": 12.25,
+   "to_skin_mm": 1.33,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "hand_back",
+   "name": "back_high",
+   "body": "hand",
+   "part": "a_hand",
+   "point": [
+    -112.84,
+    14.9,
+    224.2
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 13.7,
+   "to_skin_mm": 1.3,
+   "free_post_mm": 1.0
+  },
+  {
+   "armour": "hand_back",
+   "name": "back_low",
+   "body": "hand",
+   "part": "a_hand",
+   "point": [
+    -111.58,
+    20.23,
+    217.02
+   ],
+   "direction": [
+    -0.8588,
+    0.2529,
+    0.4456
+   ],
+   "solid_behind_mm": 12.25,
+   "to_skin_mm": 1.36,
+   "free_post_mm": 1.0
+  }
+ ]
+}

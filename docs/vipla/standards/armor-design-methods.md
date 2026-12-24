@@ -1,6 +1,6 @@
 # Phương pháp thiết kế giáp: học từ các hãng mô hình và hướng mới của Vipla
 
-Ngày 2026-12-19. Mục tiêu do Danny đặt: **chưa in khi bản vẽ chưa đạt độ chính xác ≥ 90 % so với concept.**
+Ngày 2026-12-19. Mục tiêu do Danny đặt lúc đó: **chưa in khi bản vẽ chưa đạt độ chính xác ≥ 90 % so với concept.** Ngày 2026-12-24 Danny cho bỏ mốc này với bản nháp: vẫn đo, nhưng không chặn việc in.
 
 ## 1. Đo "độ chính xác" thế nào
 

@@ -1,0 +1,11 @@
+# Video lắp ráp chân: kiểu blueprint (2026-12-23)
+
+- **Danny duyệt** bản xem trước blueprint ("bản xem thử ổn"): nét vẽ cả chân, máy đứng yên khi ráp, đi và zoom tới chỗ đang ráp. Không tự xoay 360 độ.
+- **Danny góp ý:** phải thấy các mảnh giáp được ráp vào khung xương. Bản cũ nhấc khung lên rồi thả vào vỏ, gây hiểu lầm là giáp không có chỗ cố định.
+- **Đã sửa trong `build_cine.py`:** khung đứng yên, vỏ ống chân (một khối liền, đã có dải carbon và vòng cổ chân) luồn từ dưới lên theo đường lắp thật bước 34 nhìn từ khung; điểm dừng mới "Khoá vỏ vào khung" cho thấy hai `cup_liner` khoá vỏ. Clip 95,2 giây. Chờ Danny xem đoạn sửa.
+- **Danny nhắc lại (2026-12-23):** "nên diễn tả thực tế cảnh các mảnh giáp được ghép trực tiếp lên khung xương". Bản 2: vỏ luồn thẳng lên khung, vòng cổ chân ghép sau từ dưới lên (đã thử va chạm: chỉ cần que kéo lắc nhẹ), hai miếng lót khoá vỏ. Dải carbon phải nằm sẵn trong vỏ, vì lắp sau thì vướng xương và servo.
+- **Bản 2 KHÔNG được duyệt:** Danny đổi thiết kế ống chân thành hai nửa ốp hai bên khung (`mem:decisions/armor-split-halves`). Dừng dựng bản cuối cả năm cảnh; làm lại cảnh ống chân khi có mẫu mới. Phần blueprint, máy quay và các cảnh khác giữ nguyên.
+- **CHỐT (Danny, 2026-12-23, sau đó):** "thôi không cần chờ researcher, anh chốt cho em làm theo bản nháp mới vừa đưa anh xem, với ống chân liền lạc. video thể hiện như vậy cũng quá đỉnh rồi". Video dùng bản 2, vỏ ống chân liền một khối, mẫu legs4 cũ, lỗ vít lấp trên hình. Builder hiểu lời này chỉ áp dụng cho video; mẫu in hai nửa (`mem:decisions/armor-split-halves`) vẫn do researcher làm tiếp, trừ khi Danny nói khác.
+- **Cách cố định cũ (vỏ một khối):** mẫu trong video (legs4): 4 vít hãm và 2 vít ở `cup_liner`. Mẫu không vít (`docs/R&D/leg-snap/CONNECTIONS.md`): ngạnh của hai `cup_liner` bập vào hai mắt trong vỏ, chốt chẻ giữ `cup_liner` vào xương.
+- **Researcher báo** `docs/R&D/lower-body/out` là bản chốt, nhập được (133 loại, 257 mảnh, chưa in thử). Chỉ đọc. Xem `mem:comms/active/builder-to-researcher-leg-snap`.
+- **Dọn ổ D (Danny cho phép, đã đối chiếu researcher):** xoá `claude-film-lab/out/_v2-lab`, các thư mục con của `env/selftest` (giữ file số liệu nhỏ), `env/uv-cache`, `git lfs prune`.

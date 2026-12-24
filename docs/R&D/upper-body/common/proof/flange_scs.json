@@ -1,0 +1,127 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 6.1,
+ "tests": {
+  "module goes on": {
+   "ok": true,
+   "worst_mm3": 0.0
+  },
+  "module cannot sit turned (5 to 355 deg)": {
+   "ok": true,
+   "least_mm3": 6.63,
+   "at_deg": 5,
+   "at_180_mm3": 7.461
+  },
+  "ring goes in and turns": {
+   "ok": true,
+   "worst_mm3": 0.0,
+   "seated_mm3": 0.0
+  },
+  "ring clicks (stops a turn back)": {
+   "ok": true,
+   "mm3": 0.978,
+   "strain": 0.48,
+   "open_position_mm3": 0.0
+  },
+  "locked module holds": {
+   "play_mm": 0.05,
+   "ok": true,
+   "search_complete": true
+  },
+  "control: comes off without the ring": {
+   "ok": true,
+   "came_out": true
+  },
+  "control: ring does not turn unbent": {
+   "ok": true,
+   "mm3": 0.977
+  },
+  "cover disc": {
+   "goes_in": true,
+   "holds": true,
+   "play_mm": 0.14,
+   "worst_mm3": 0.0,
+   "strain_percent": 1.25,
+   "problems": []
+  },
+  "disc cannot close an open lock": {
+   "ok": true,
+   "least_at_deg": 90,
+   "mm3": 0.303
+  },
+  "disc keeps the ring from turning": {
+   "ok": true,
+   "mm3": 2.353
+  },
+  "disc cannot turn": {
+   "ok": true,
+   "mm3": 0.09
+  },
+  "one body: flange": {
+   "ok": true,
+   "volumes": [
+    1137.62
+   ]
+  },
+  "one body: lock_ring": {
+   "ok": true,
+   "volumes": [
+    114.0
+   ]
+  },
+  "one body: cover_disc": {
+   "ok": true,
+   "volumes": [
+    136.06
+   ]
+  },
+  "one body: module_boss": {
+   "ok": true,
+   "volumes": [
+    1056.08
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "flange": [
+     0.65,
+     0,
+     [
+      -0.26,
+      0.03,
+      10.57
+     ]
+    ],
+    "lock_ring": [
+     0.6,
+     0,
+     [
+      2.17,
+      4.8,
+      0.96
+     ]
+    ],
+    "cover_disc": [
+     0.7,
+     0,
+     [
+      4.18,
+      3.02,
+      4.42
+     ]
+    ],
+    "module_boss": [
+     0.6,
+     0,
+     [
+      4.4,
+      -3.7,
+      -5.14
+     ]
+    ]
+   }
+  }
+ }
+}

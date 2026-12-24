@@ -1,0 +1,4471 @@
+{
+ "limit_mm3": 0.05,
+ "base": "pelvis_frame: lies on the bench, everything is mounted on it",
+ "right_side": "mirror image (x -> -x) of the left side, same steps",
+ "bought_or_joined_parts": "a part without a step of its own is listed under 'parts' of the step that brings it in",
+ "not_mounted_here": "stand_plug: closes the socket of the stand while the robot is off its stand",
+ "steps": 138,
+ "clear": 133,
+ "worst": 0.284,
+ "parts_not_placed": [
+  "stand_plug"
+ ],
+ "not_tested": "room for fingers and tools, force of the snaps, cables, bending of the parts",
+ "ankle_servo_service": [
+  {
+   "group": "service",
+   "step": "yoke with upper crank and rod off",
+   "parts": [
+    "servo_clamp_mid",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot"
+   ],
+   "way_out_world": [
+    -0.23,
+    0.964,
+    0.134
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_clamp_mid",
+     "hook": "leg of the yoke (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "shin_bone",
+     "hook": "ear hook of the lower servo (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 0.83
+    }
+   ]
+  },
+  {
+   "group": "service",
+   "step": "upper servo out, lower servo stays",
+   "parts": [
+    "ankle_servo_upper"
+   ],
+   "way_out_world": [
+    -0.23,
+    0.964,
+    0.134
+   ],
+   "worst_overlap_mm3": 0.005,
+   "between": [
+    "ankle_servo_upper",
+    "shin_bone"
+   ],
+   "at_mm": 31.2,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_clamp_mid",
+     "hook": "leg of the yoke (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "shin_bone",
+     "hook": "ear hook of the lower servo (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 0.83
+    }
+   ]
+  },
+  {
+   "group": "service",
+   "step": "lower servo out after that",
+   "parts": [
+    "ankle_servo_lower"
+   ],
+   "way_out_world": [
+    -0.188,
+    0.921,
+    0.34
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_clamp_mid",
+     "hook": "leg of the yoke (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "shin_bone",
+     "hook": "ear hook of the lower servo (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 0.83
+    }
+   ]
+  }
+ ],
+ "stand_plug_when_off_the_stand": [
+  {
+   "group": "stand plug",
+   "step": "trapezoid plug into the empty socket, from behind; out again with a finger nail in the groove at its lower edge",
+   "parts": [
+    "stand_plug"
+   ],
+   "way_out_world": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "worst_overlap_mm3": 2.404,
+   "between": [
+    "stand_plug",
+    "pelvis_frame"
+   ],
+   "at_mm": 2.8,
+   "ok": true,
+   "contacts": [
+    [
+     "stand_plug",
+     "pelvis_frame",
+     2.404
+    ]
+   ],
+   "snap": [
+    {
+     "part": "pelvis_frame",
+     "hook": "spring tongue under the stand socket",
+     "bend_mm": 0.55,
+     "strain_percent": 0.98,
+     "overlap_between": [
+      [
+       "stand_plug",
+       "pelvis_frame"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hooks_hold": [
+  {
+   "step": "lower ankle servo under the two hooks at its ear",
+   "hooks": [
+    "shin_bone"
+   ],
+   "stops": [
+    1.874,
+    "ankle_servo_lower",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "upper rod: horn cup clipped on the wire from the side (bench)",
+   "hooks": [
+    "ankle_cup_upper_horn"
+   ],
+   "stops": [
+    0.037,
+    "ankle_cup_upper_horn",
+    "ankle_rod_upper",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "upper rod: foot cup clipped on the wire from the side (bench)",
+   "hooks": [
+    "ankle_cup_upper_foot"
+   ],
+   "stops": [
+    0.037,
+    "ankle_cup_upper_foot",
+    "ankle_rod_upper",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "upper rod snapped on its crank, the yoke hangs on the rod (bench)",
+   "hooks": [
+    "ankle_cup_upper_horn"
+   ],
+   "stops": [
+    0.032,
+    "ankle_cup_upper_horn",
+    "ankle_ball_pin_upper",
+    0.4
+   ],
+   "ok": true
+  },
+  {
+   "step": "lower rod: horn cup clipped on the wire from the side (bench)",
+   "hooks": [
+    "ankle_cup_lower_horn"
+   ],
+   "stops": [
+    0.038,
+    "ankle_cup_lower_horn",
+    "ankle_rod_lower",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "lower rod: foot cup clipped on the wire from the side (bench)",
+   "hooks": [
+    "ankle_cup_lower_foot"
+   ],
+   "stops": [
+    0.036,
+    "ankle_cup_lower_foot",
+    "ankle_rod_lower",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "lower rod snapped on its crank (bench)",
+   "hooks": [
+    "ankle_cup_lower_horn"
+   ],
+   "stops": [
+    0.033,
+    "ankle_cup_lower_horn",
+    "ankle_ball_pin_lower",
+    0.4
+   ],
+   "ok": true
+  },
+  {
+   "step": "yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank",
+   "hooks": [
+    "servo_clamp_mid"
+   ],
+   "stops": [
+    2.347,
+    "servo_clamp_mid",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "top clamp: its two tongues snap into the plates, the bridle closes the upper crank",
+   "hooks": [
+    "servo_clamp_top"
+   ],
+   "stops": [
+    0.505,
+    "servo_clamp_top",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "push plug of the outer cup",
+   "hooks": [
+    "cup_plug_out"
+   ],
+   "stops": [
+    0.216,
+    "cup_plug_out",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "push plug of the inner cup",
+   "hooks": [
+    "cup_plug_in"
+   ],
+   "stops": [
+    0.178,
+    "cup_plug_in",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "post inlay: its stud passes the post and snaps into the bone",
+   "hooks": [
+    "knee_post_insert"
+   ],
+   "stops": [
+    0.078,
+    "knee_post_insert",
+    "knee_post_frame",
+    0.4
+   ],
+   "ok": true
+  },
+  {
+   "step": "upper rod: cup over its ball",
+   "hooks": [
+    "ankle_cup_upper_foot"
+   ],
+   "stops": [
+    0.037,
+    "ankle_cup_upper_foot",
+    "ball_stud_up",
+    0.6
+   ],
+   "ok": true
+  },
+  {
+   "step": "lower rod: cup over its ball",
+   "hooks": [
+    "ankle_cup_lower_foot"
+   ],
+   "stops": [
+    0.033,
+    "ankle_cup_lower_foot",
+    "ball_stud_lo",
+    0.4
+   ],
+   "ok": true
+  },
+  {
+   "step": "outer half of the ankle ring along the hub axis; both tongues click",
+   "hooks": [
+    "ankle_ring_inn"
+   ],
+   "stops": [
+    0.439,
+    "ankle_ring_out",
+    "ankle_ring_inn",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "ankle disc out: its split peg snaps into the hub and shuts the pitch pin in",
+   "hooks": [
+    "ankle_disc_out"
+   ],
+   "stops": [
+    0.167,
+    "ankle_disc_out",
+    "ankle_hub_out",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "ankle disc in: its split peg snaps into the hub and shuts the pitch pin in",
+   "hooks": [
+    "ankle_disc_in"
+   ],
+   "stops": [
+    0.169,
+    "ankle_disc_in",
+    "ankle_hub_in",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "foot_disc_out (bench)",
+   "hooks": [
+    "foot_disc_out"
+   ],
+   "stops": [
+    0.056,
+    "foot_disc_out",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "foot_disc_in (bench)",
+   "hooks": [
+    "foot_disc_in"
+   ],
+   "stops": [
+    0.099,
+    "foot_disc_in",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "foot_strap (bench)",
+   "hooks": [
+    "foot_strap"
+   ],
+   "stops": [
+    0.13,
+    "foot_strap",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "instep_plate (bench)",
+   "hooks": [
+    "instep_plate"
+   ],
+   "stops": [
+    0.147,
+    "instep_plate",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "heel_shell (bench)",
+   "hooks": [
+    "heel_shell"
+   ],
+   "stops": [
+    0.073,
+    "heel_shell",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "outsole: five split pegs through the welt into the base plate",
+   "hooks": [
+    "sole_outsole"
+   ],
+   "stops": [
+    0.769,
+    "sole_outsole",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "black suit: its slit stud snaps into the bone",
+   "hooks": [
+    "thigh_inner_black"
+   ],
+   "stops": [
+    0.073,
+    "thigh_inner_black",
+    "thigh_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "hip strut: its slit stud snaps into the bone",
+   "hooks": [
+    "hip_strut"
+   ],
+   "stops": [
+    0.128,
+    "hip_strut",
+    "thigh_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip)",
+   "hooks": [
+    "thigh_spear"
+   ],
+   "stops": [
+    0.121,
+    "thigh_spear",
+    "thigh_shell_inner",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "outer shin half with its collar half from the side; toe 18 deg down",
+   "hooks": [
+    "shin_half_out"
+   ],
+   "stops": [
+    0.226,
+    "shin_half_out",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "inner shin half with its collar half from the side; toe 18 deg down",
+   "hooks": [
+    "shin_half_inn"
+   ],
+   "stops": [
+    0.226,
+    "shin_half_inn",
+    "shin_bone",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "front plate from the front, over the front joint; toe 18 deg down",
+   "hooks": [
+    "shin_front_plate"
+   ],
+   "stops": [
+    0.085,
+    "shin_front_plate",
+    "shin_half_out",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "calf strip from behind, over the rear joint; toe 18 deg down",
+   "hooks": [
+    "calf_strip"
+   ],
+   "stops": [
+    0.062,
+    "calf_strip",
+    "collar_half_out",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "spear from behind, over the tongue of the strip; toe 18 deg down",
+   "hooks": [
+    "calf_spear"
+   ],
+   "stops": [
+    0.062,
+    "calf_spear",
+    "shin_half_out",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "Y crest from the front, over the upper edge of the plate; toe 18 deg down",
+   "hooks": [
+    "shin_crest"
+   ],
+   "stops": [
+    0.062,
+    "shin_crest",
+    "shin_half_out",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "toe_cap",
+   "hooks": [
+    "toe_cap"
+   ],
+   "stops": [
+    0.071,
+    "toe_cap",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "heel_tab",
+   "hooks": [
+    "heel_tab"
+   ],
+   "stops": [
+    0.128,
+    "heel_tab",
+    "foot_base",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "cover over the roll servo, from the front; its spring arm clicks behind the outer rail",
+   "hooks": [
+    "roll_cover"
+   ],
+   "stops": [
+    0.371,
+    "roll_cover",
+    "pelvis_frame",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "buttock carrier, lifted after its play to the rear is used up",
+   "hooks": [
+    "buttock_rim"
+   ],
+   "stops": [
+    0.953,
+    "buttock_rim",
+    "hip_yoke",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "buttock shell on its carrier, from behind",
+   "hooks": [
+    "buttock_shell"
+   ],
+   "stops": [
+    0.137,
+    "buttock_shell",
+    "buttock_rim",
+    0.6
+   ],
+   "ok": true
+  },
+  {
+   "step": "rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos",
+   "hooks": [
+    "rear_plate"
+   ],
+   "stops": [
+    4.001,
+    "rear_plate",
+    "pelvis_frame",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "crotch plate on the front cover",
+   "hooks": [
+    "crotch_plate"
+   ],
+   "stops": [
+    0.182,
+    "crotch_plate",
+    "front_cover",
+    0.6
+   ],
+   "ok": true
+  },
+  {
+   "step": "white belt on its carrier",
+   "hooks": [
+    "belt_white"
+   ],
+   "stops": [
+    0.083,
+    "belt_white",
+    "belt_liner",
+    0.6
+   ],
+   "ok": true
+  },
+  {
+   "step": "gold belt on its carrier",
+   "hooks": [
+    "belt_gold"
+   ],
+   "stops": [
+    0.071,
+    "belt_gold",
+    "belt_liner",
+    1.0
+   ],
+   "ok": true
+  },
+  {
+   "step": "hip disc: two split pegs snap into the hip plate; it seats only on a closed lock",
+   "hooks": [
+    "hip_disc"
+   ],
+   "stops": [
+    0.233,
+    "hip_disc",
+    "thigh_bone",
+    1.0
+   ],
+   "ok": true
+  }
+ ],
+ "order": [
+  {
+   "group": "T thigh",
+   "step": "knee servo",
+   "parts": [
+    "knee_servo"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "T thigh",
+   "step": "servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in",
+   "parts": [
+    "servo_lock"
+   ],
+   "positions": 100,
+   "worst_overlap_mm3": 0.002,
+   "between": [
+    "servo_lock",
+    "thigh_bone"
+   ],
+   "at_position": 70,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_lock",
+     "hook": "finger with barb",
+     "bend_mm": 0.62,
+     "strain_percent": 2.03
+    }
+   ]
+  },
+  {
+   "group": "T thigh",
+   "step": "servo horn",
+   "parts": [
+    "knee_horn"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "T thigh",
+   "step": "link",
+   "parts": [
+    "knee_link"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "T thigh",
+   "step": "link pin through the link into the horn",
+   "parts": [
+    "link_pin"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "T thigh",
+   "step": "horn cap over horn and link, both hooks bent out until they snap behind the rails",
+   "parts": [
+    "horn_cap"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "horn_cap",
+     "hook": "two hooks behind the rails",
+     "bend_mm": 0.77,
+     "strain_percent": 1.37
+    }
+   ]
+  },
+  {
+   "group": "T thigh",
+   "step": "front plate",
+   "parts": [
+    "front_plate"
+   ],
+   "way_out_world": [
+    -0.231,
+    0.973,
+    0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "T thigh",
+   "step": "steel rod 1 through lugs of the plate and bore of the thigh bone, from below",
+   "parts": [
+    "slide_rod_1"
+   ],
+   "way_out_world": [
+    -0.197,
+    -0.027,
+    -0.98
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "front_plate",
+     "slide_rod_1"
+    ]
+   ]
+  },
+  {
+   "group": "T thigh",
+   "step": "steel rod 2 through lugs of the plate and bore of the thigh bone, from below",
+   "parts": [
+    "slide_rod_2"
+   ],
+   "way_out_world": [
+    -0.197,
+    -0.027,
+    -0.98
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "front_plate",
+     "slide_rod_2"
+    ]
+   ]
+  },
+  {
+   "group": "T thigh",
+   "step": "clip under both rods, its two hooks spread until they snap over the lower lug of the plate",
+   "parts": [
+    "slide_stop"
+   ],
+   "way_out_world": [
+    -0.197,
+    -0.027,
+    -0.98
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "slide_stop",
+     "hook": "two hooks over the lower lug of front_plate",
+     "bend_mm": 0.45,
+     "strain_percent": 2.37
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "lower ankle servo under the two hooks at its ear (hooks bent)",
+   "parts": [
+    "ankle_servo_lower"
+   ],
+   "way_out_world": [
+    -0.188,
+    0.921,
+    0.34
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_bone",
+     "hook": "ear hook of the lower servo (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 0.83
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "upper ankle servo",
+   "parts": [
+    "ankle_servo_upper"
+   ],
+   "way_out_world": [
+    -0.23,
+    0.964,
+    0.134
+   ],
+   "worst_overlap_mm3": 0.005,
+   "between": [
+    "ankle_servo_upper",
+    "shin_bone"
+   ],
+   "at_mm": 31.2,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "ball pin pressed into the upper crank (bench)",
+   "parts": [
+    "ankle_ball_pin_upper"
+   ],
+   "way_out_world": [
+    0.23,
+    -0.964,
+    -0.134
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "ankle_ball_pin_upper",
+     "ankle_horn_upper"
+    ]
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "upper rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+   "parts": [
+    "ankle_cup_upper_horn"
+   ],
+   "way_out_world": [
+    0.237,
+    -0.969,
+    -0.069
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_upper_horn",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_upper_horn",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "upper rod through the yoke from above, its foot cup not yet clipped on (bench)",
+   "parts": [
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn"
+   ],
+   "way_out_world": [
+    0.103,
+    -0.046,
+    0.994
+   ],
+   "worst_overlap_mm3": 0.036,
+   "between": [
+    "ankle_rod_upper",
+    "servo_clamp_mid"
+   ],
+   "at_mm": 71.2,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "upper rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+   "parts": [
+    "ankle_cup_upper_foot"
+   ],
+   "way_out_world": [
+    -0.957,
+    -0.277,
+    0.086
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "upper rod snapped on its crank, the yoke hangs on the rod (bench) (hooks bent)",
+   "parts": [
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "servo_clamp_mid"
+   ],
+   "way_out_world": [
+    0.23,
+    -0.964,
+    -0.134
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_upper_horn",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_upper_horn",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "ball pin pressed into the lower crank (bench)",
+   "parts": [
+    "ankle_ball_pin_lower"
+   ],
+   "way_out_world": [
+    0.188,
+    -0.921,
+    -0.34
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "ankle_ball_pin_lower",
+     "ankle_horn_lower"
+    ]
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "lower rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+   "parts": [
+    "ankle_cup_lower_horn"
+   ],
+   "way_out_world": [
+    0.236,
+    -0.962,
+    -0.139
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_lower_horn",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_lower_horn",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "lower rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+   "parts": [
+    "ankle_cup_lower_foot"
+   ],
+   "way_out_world": [
+    0.941,
+    0.292,
+    -0.17
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "lower rod snapped on its crank (bench) (hooks bent)",
+   "parts": [
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot"
+   ],
+   "way_out_world": [
+    0.188,
+    -0.921,
+    -0.34
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_lower_horn",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_lower_horn",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "lower crank with its rod along the shaft, crank turned by -20 deg, then turned back",
+   "parts": [
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot"
+   ],
+   "positions": 141,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank (hooks bent)",
+   "parts": [
+    "servo_clamp_mid",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot"
+   ],
+   "way_out_world": [
+    -0.23,
+    0.964,
+    0.134
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_clamp_mid",
+     "hook": "leg of the yoke (2)",
+     "bend_mm": 0.5,
+     "strain_percent": 2.58
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "top clamp: its two tongues snap into the plates, the bridle closes the upper crank (hooks bent)",
+   "parts": [
+    "servo_clamp_top"
+   ],
+   "way_out_world": [
+    -0.247,
+    0.969,
+    0.023
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "servo_clamp_top",
+     "hook": "tongue of the top clamp (2)",
+     "bend_mm": 0.45,
+     "strain_percent": 2.04
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "outer cup on its rail (no snap: held by its plug, later its stub lies in the fork of the shin half)",
+   "parts": [
+    "cup_liner_out"
+   ],
+   "way_out_world": [
+    0.05,
+    0.523,
+    0.851
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "inner cup on its rail",
+   "parts": [
+    "cup_liner_inn"
+   ],
+   "way_out_world": [
+    0.05,
+    0.523,
+    0.851
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "push plug of the outer cup (hooks bent)",
+   "parts": [
+    "cup_plug_out"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "cup_plug_out",
+     "hook": "push plug of the out cup",
+     "bend_mm": 0.25,
+     "strain_percent": 1.78
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "push plug of the inner cup (hooks bent)",
+   "parts": [
+    "cup_plug_in"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "cup_plug_in",
+     "hook": "push plug of the in cup",
+     "bend_mm": 0.25,
+     "strain_percent": 1.78
+    }
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "centre post",
+   "parts": [
+    "knee_post_frame"
+   ],
+   "way_out_world": [
+    0.097,
+    0.386,
+    0.917
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "S shin",
+   "step": "post inlay: its stud passes the post and snaps into the bone (hooks bent)",
+   "parts": [
+    "knee_post_insert"
+   ],
+   "way_out_world": [
+    0.304,
+    -0.713,
+    0.632
+   ],
+   "worst_overlap_mm3": 0.078,
+   "between": [
+    "knee_post_insert",
+    "knee_post_frame"
+   ],
+   "at_mm": 0.4,
+   "ok": false,
+   "contacts": [
+    [
+     "knee_post_insert",
+     "knee_post_frame",
+     0.078
+    ]
+   ],
+   "snap": [
+    {
+     "part": "knee_post_insert",
+     "hook": "stud of knee_post_insert (post)",
+     "bend_mm": 0.16,
+     "strain_percent": 2.71
+    }
+   ]
+  },
+  {
+   "group": "K knee",
+   "step": "barrel carrier (bench)",
+   "parts": [
+    "knee_barrel_gap"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "K knee",
+   "step": "barrel (bench)",
+   "parts": [
+    "knee_barrel"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "knee_barrel",
+     "knee_block"
+    ]
+   ]
+  },
+  {
+   "group": "K knee",
+   "step": "link bar (bench)",
+   "parts": [
+    "knee_link_bar"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "knee_block",
+     "knee_link_bar"
+    ]
+   ]
+  },
+  {
+   "group": "K knee",
+   "step": "outer rear sleeve (bench)",
+   "parts": [
+    "knee_drum_out"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "knee_block",
+     "knee_drum_out"
+    ]
+   ]
+  },
+  {
+   "group": "K knee",
+   "step": "wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)",
+   "parts": [
+    "slide_wire"
+   ],
+   "positions": 114,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "K knee",
+   "step": "knee block into the shin fork, slanting: its rear sleeve passes behind the gear teeth",
+   "parts": [
+    "knee_block",
+    "knee_barrel_gap",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_drum_out",
+    "slide_wire"
+   ],
+   "way_out_world": [
+    0.239,
+    -0.165,
+    0.957
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "K knee",
+   "step": "lower knee pin",
+   "parts": [
+    "knee_pin_lower"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "K knee",
+   "step": "knee skirt",
+   "parts": [
+    "knee_skirt"
+   ],
+   "way_out_world": [
+    -0.024,
+    0.707,
+    0.707
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "riser on the cross (bench)",
+   "parts": [
+    "foot_riser"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "roll pin through riser and cross, light press in the riser (bench)",
+   "parts": [
+    "ankle_pin_roll"
+   ],
+   "way_out_world": [
+    0.292,
+    -0.956,
+    -0.0
+   ],
+   "worst_overlap_mm3": 0.002,
+   "between": [
+    "ankle_pin_roll",
+    "foot_riser"
+   ],
+   "at_mm": 0.1,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "ankle_pin_roll",
+     "foot_riser"
+    ]
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ball_stud_up pressed into the lever (bench)",
+   "parts": [
+    "ball_stud_up"
+   ],
+   "way_out_world": [
+    -0.962,
+    -0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "ball_stud_up",
+     "foot_riser"
+    ]
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ball_stud_lo pressed into the lever (bench)",
+   "parts": [
+    "ball_stud_lo"
+   ],
+   "way_out_world": [
+    0.962,
+    0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "ball_stud_lo",
+     "foot_riser"
+    ]
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "hub out from above between the arms, then outwards through the cross (bench)",
+   "parts": [
+    "ankle_hub_out"
+   ],
+   "positions": 194,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "hub in from above between the arms, then outwards through the cross (bench)",
+   "parts": [
+    "ankle_hub_in"
+   ],
+   "positions": 194,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods",
+   "parts": [
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower"
+   ],
+   "positions": 92,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": [],
+   "cranks_deg": {
+    "upper": -26.2,
+    "lower": 26.0
+   }
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "both rods 2.25 mm aside, unit further up to 4 mm under its place",
+   "parts": [
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower"
+   ],
+   "positions": 37,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "upper rod: cup over its ball (hooks bent)",
+   "parts": [
+    "ankle_cup_upper_foot"
+   ],
+   "way_out_world": [
+    -0.962,
+    -0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "upper rod pushed sideways onto its ball, against all other parts",
+   "parts": [
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower"
+   ],
+   "positions": 24,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_upper_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "lower rod: cup over its ball (hooks bent)",
+   "parts": [
+    "ankle_cup_lower_foot"
+   ],
+   "way_out_world": [
+    0.962,
+    0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "lower rod pushed sideways onto its ball, against all other parts",
+   "parts": [
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower"
+   ],
+   "positions": 24,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "mouth of a ball cup (4)",
+     "bend_mm": 0.05,
+     "strain_percent": 3.4
+    },
+    {
+     "part": "ankle_cup_lower_foot",
+     "hook": "neck of a cup round the wire (4)",
+     "bend_mm": 0.15,
+     "strain_percent": 2.0
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ankle unit lifted into its place, the cranks turn back",
+   "parts": [
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower"
+   ],
+   "positions": 56,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "pitch pin",
+   "parts": [
+    "ankle_pin_pitch"
+   ],
+   "way_out_world": [
+    -0.956,
+    -0.292,
+    -0.002
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "inner half of the ankle ring along the hub axis, over the inner hub",
+   "parts": [
+    "ankle_ring_inn"
+   ],
+   "way_out_world": [
+    0.956,
+    0.292,
+    0.002
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "outer half of the ankle ring along the hub axis; both tongues click (hooks bent)",
+   "parts": [
+    "ankle_ring_out"
+   ],
+   "way_out_world": [
+    -0.956,
+    -0.292,
+    -0.002
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_ring_inn",
+     "hook": "spring tongue of the ankle ring (2)",
+     "bend_mm": 0.24,
+     "strain_percent": 1.92
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ankle disc out: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+   "parts": [
+    "ankle_disc_out"
+   ],
+   "way_out_world": [
+    -0.956,
+    -0.292,
+    -0.002
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_disc_out",
+     "hook": "peg of ankle disc out",
+     "bend_mm": 0.19,
+     "strain_percent": 3.45
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "ankle disc in: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+   "parts": [
+    "ankle_disc_in"
+   ],
+   "way_out_world": [
+    0.956,
+    0.292,
+    0.002
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "ankle_disc_in",
+     "hook": "peg of ankle disc in",
+     "bend_mm": 0.19,
+     "strain_percent": 2.21
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "base plate under the foot core (bench)",
+   "parts": [
+    "foot_base"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.012,
+   "between": [
+    "foot_base",
+    "foot_core"
+   ],
+   "at_mm": 8.0,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "foot_disc_out (bench) (hooks bent)",
+   "parts": [
+    "foot_disc_out"
+   ],
+   "way_out_world": [
+    -0.962,
+    -0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "foot_disc_out",
+     "hook": "stud of foot_disc_out (disc_out)",
+     "bend_mm": 0.12,
+     "strain_percent": 3.88
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "foot_disc_in (bench) (hooks bent)",
+   "parts": [
+    "foot_disc_in"
+   ],
+   "way_out_world": [
+    0.962,
+    0.272,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "foot_disc_in",
+     "hook": "stud of foot_disc_in (disc_in)",
+     "bend_mm": 0.15,
+     "strain_percent": 3.63
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "foot_strap (bench) (hooks bent)",
+   "parts": [
+    "foot_strap"
+   ],
+   "way_out_world": [
+    -0.054,
+    0.192,
+    0.98
+   ],
+   "worst_overlap_mm3": 0.022,
+   "between": [
+    "foot_strap",
+    "foot_core"
+   ],
+   "at_mm": 2.8,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "foot_strap",
+     "hook": "stud of foot_strap (strap)",
+     "bend_mm": 0.19,
+     "strain_percent": 3.17
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "instep_plate (bench) (hooks bent)",
+   "parts": [
+    "instep_plate"
+   ],
+   "way_out_world": [
+    -0.136,
+    0.481,
+    0.866
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "instep_plate",
+     "hook": "stud of instep_plate (instep_in)",
+     "bend_mm": 0.16,
+     "strain_percent": 3.44
+    },
+    {
+     "part": "instep_plate",
+     "hook": "stud of instep_plate (instep_out)",
+     "bend_mm": 0.16,
+     "strain_percent": 3.44
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "heel_shell (bench) (hooks bent)",
+   "parts": [
+    "heel_shell"
+   ],
+   "way_out_world": [
+    0.272,
+    -0.962,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "heel_shell",
+     "hook": "stud of heel_shell (heel)",
+     "bend_mm": 0.16,
+     "strain_percent": 3.44
+    }
+   ]
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "foot frame with discs, strap, instep and heel from below, over the three posts of the riser",
+   "parts": [
+    "foot_core",
+    "foot_base",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "instep_plate",
+    "heel_shell"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "steel pin 1: into its groove from below, then slid through the post",
+   "parts": [
+    "sole_pin_1"
+   ],
+   "positions": 86,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "steel pin 2: into its groove from below, then slid through the post",
+   "parts": [
+    "sole_pin_2"
+   ],
+   "positions": 86,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "steel pin 3: into its groove from below, then slid through the post",
+   "parts": [
+    "sole_pin_3"
+   ],
+   "positions": 86,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "welt: its three ribs lock the pins",
+   "parts": [
+    "sole_welt"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "A ankle, foot",
+   "step": "outsole: five split pegs through the welt into the base plate (hooks bent)",
+   "parts": [
+    "sole_outsole"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "sole_outsole",
+     "hook": "peg 1 of the outsole",
+     "bend_mm": 0.15,
+     "strain_percent": 3.67
+    },
+    {
+     "part": "sole_outsole",
+     "hook": "peg 2 of the outsole",
+     "bend_mm": 0.15,
+     "strain_percent": 3.17
+    },
+    {
+     "part": "sole_outsole",
+     "hook": "peg 3 of the outsole",
+     "bend_mm": 0.19,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "sole_outsole",
+     "hook": "peg 4 of the outsole",
+     "bend_mm": 0.19,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "sole_outsole",
+     "hook": "peg 5 of the outsole",
+     "bend_mm": 0.19,
+     "strain_percent": 3.04
+    }
+   ]
+  },
+  {
+   "group": "E joining",
+   "step": "whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm; upper end of the wire held 1.7 mm aside",
+   "parts": [
+    "shin_bone",
+    "ankle_servo_lower",
+    "ankle_servo_upper",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "servo_clamp_mid",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "servo_clamp_top",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_plug_out",
+    "cup_plug_in",
+    "knee_post_frame",
+    "knee_post_insert",
+    "knee_block",
+    "knee_barrel_gap",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_drum_out",
+    "slide_wire",
+    "knee_pin_lower",
+    "knee_skirt",
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_ring_inn",
+    "ankle_ring_out",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "foot_core",
+    "foot_base",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "instep_plate",
+    "heel_shell",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "sole_welt",
+    "sole_outsole"
+   ],
+   "way_out_world": [
+    -0.148,
+    -0.217,
+    -0.965
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "slide_wire",
+     "hook": "upper end of the steel wire sprung aside; the play of its lower eye gives part of the way",
+     "bend_mm": 1.7,
+     "strain_percent": 0.64
+    }
+   ]
+  },
+  {
+   "group": "E joining",
+   "step": "upper end of the wire springs into the eye of the front plate",
+   "parts": [
+    "slide_wire"
+   ],
+   "positions": 35,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "slide_wire",
+     "hook": "upper end of the steel wire sprung aside; the play of its lower eye gives part of the way",
+     "bend_mm": 1.7,
+     "strain_percent": 0.64
+    }
+   ]
+  },
+  {
+   "group": "E joining",
+   "step": "upper knee pin",
+   "parts": [
+    "knee_pin_upper"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "E joining",
+   "step": "link dowel",
+   "parts": [
+    "link_dowel"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "G thigh armour",
+   "step": "black suit: its slit stud snaps into the bone (hooks bent)",
+   "parts": [
+    "thigh_inner_black"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "thigh_inner_black",
+     "hook": "stud of thigh_inner_black (suit)",
+     "bend_mm": 0.16,
+     "strain_percent": 1.0
+    }
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "dark joint strip",
+   "parts": [
+    "thigh_gap"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_gap"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "rear carbon",
+   "parts": [
+    "thigh_carbon_rear"
+   ],
+   "way_out_world": [
+    0.529,
+    -0.828,
+    -0.186
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_carbon_rear"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "front carbon, knee bent 60 deg (45 to 90 is possible)",
+   "parts": [
+    "thigh_carbon_front"
+   ],
+   "way_out_world": [
+    -0.708,
+    0.684,
+    0.175
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_carbon_front"
+    ]
+   ],
+   "pose_deg": {
+    "knee": 60.0
+   }
+  },
+  {
+   "group": "G thigh armour",
+   "step": "hip strut: its slit stud snaps into the bone (hooks bent)",
+   "parts": [
+    "hip_strut"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "hip_strut",
+     "hook": "stud of hip_strut (strut)",
+     "bend_mm": 0.19,
+     "strain_percent": 1.28
+    }
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "arch_side_out onto the split pegs of thigh_shell_outer (bench)",
+   "parts": [
+    "arch_side_out"
+   ],
+   "way_out_world": [
+    0.805,
+    0.566,
+    -0.178
+   ],
+   "worst_overlap_mm3": 0.002,
+   "between": [
+    "arch_side_out",
+    "thigh_shell_outer"
+   ],
+   "at_mm": 0.4,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "thigh_shell_outer",
+     "hook": "split pegs for arch_side_out",
+     "bend_mm": 0.13,
+     "strain_percent": 3.43
+    }
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "arch_side_in onto the split pegs of thigh_shell_inner (bench)",
+   "parts": [
+    "arch_side_in"
+   ],
+   "way_out_world": [
+    -0.901,
+    0.399,
+    0.171
+   ],
+   "worst_overlap_mm3": 0.004,
+   "between": [
+    "arch_side_in",
+    "thigh_shell_inner"
+   ],
+   "at_mm": 0.8,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "thigh_shell_inner",
+     "hook": "split pegs for arch_side_in",
+     "bend_mm": 0.13,
+     "strain_percent": 3.43
+    }
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "inlay tray into the outer white shell from inside (bench)",
+   "parts": [
+    "thigh_slot"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.015,
+   "between": [
+    "thigh_slot",
+    "thigh_shell_outer"
+   ],
+   "at_mm": 0.5,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "thigh_shell_outer",
+     "thigh_slot"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "inner white shell with its half of the black arch",
+   "parts": [
+    "thigh_shell_inner",
+    "arch_side_in"
+   ],
+   "way_out_world": [
+    0.922,
+    -0.345,
+    -0.176
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_shell_inner"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "gold panel",
+   "parts": [
+    "thigh_gold"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.105,
+   "between": [
+    "thigh_gold",
+    "thigh_carbon_front"
+   ],
+   "at_mm": 2.0,
+   "ok": false,
+   "contacts": [
+    [
+     "thigh_gold",
+     "thigh_carbon_front",
+     0.105
+    ]
+   ],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_gold"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "outer white shell with hip collar, slot and its half of the black arch",
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot"
+   ],
+   "way_out_world": [
+    -0.982,
+    0.125,
+    0.143
+   ],
+   "worst_overlap_mm3": 0.217,
+   "between": [
+    "thigh_shell_outer",
+    "thigh_carbon_front"
+   ],
+   "at_mm": 1.4,
+   "ok": false,
+   "contacts": [
+    [
+     "thigh_shell_outer",
+     "thigh_carbon_front",
+     0.217
+    ],
+    [
+     "hip_well",
+     "thigh_bone",
+     0.051
+    ]
+   ],
+   "press_fit": [
+    [
+     "thigh_bone",
+     "thigh_shell_outer"
+    ]
+   ]
+  },
+  {
+   "group": "G thigh armour",
+   "step": "spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip) (hooks bent)",
+   "parts": [
+    "thigh_spear"
+   ],
+   "way_out_world": [
+    0.124,
+    -0.992,
+    -0.004
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "thigh_spear",
+     "hook": "split peg thigh_spear outer",
+     "bend_mm": 0.16,
+     "strain_percent": 1.95,
+     "free_length_mm": [
+      3.4,
+      3.52
+     ]
+    },
+    {
+     "part": "thigh_spear",
+     "hook": "split peg thigh_spear inner",
+     "bend_mm": 0.16,
+     "strain_percent": 1.78,
+     "free_length_mm": [
+      3.47,
+      3.52
+     ]
+    },
+    {
+     "part": "thigh_spear",
+     "hook": "split peg thigh_spear low",
+     "bend_mm": 0.16,
+     "strain_percent": 1.69,
+     "free_length_mm": [
+      3.65,
+      3.82
+     ]
+    }
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "outer hub",
+   "parts": [
+    "knee_hub_out"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.023,
+   "between": [
+    "knee_hub_out",
+    "knee_skirt"
+   ],
+   "at_mm": 0.4,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "knee_block",
+     "knee_hub_out"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "inner hub",
+   "parts": [
+    "knee_hub_in"
+   ],
+   "way_out_world": [
+    0.941,
+    -0.062,
+    -0.333
+   ],
+   "worst_overlap_mm3": 0.089,
+   "between": [
+    "knee_hub_in",
+    "arch_side_in"
+   ],
+   "at_mm": 2.4,
+   "ok": false,
+   "contacts": [
+    [
+     "knee_hub_in",
+     "arch_side_in",
+     0.089
+    ]
+   ],
+   "press_fit": [
+    [
+     "knee_block",
+     "knee_hub_in"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "outer disc carrier over both pins, its hook snaps into the knee block",
+   "parts": [
+    "carrier_out"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.015,
+   "between": [
+    "carrier_out",
+    "knee_block"
+   ],
+   "at_mm": 1.0,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "carrier_out",
+     "hook": "hook into the front wall of knee_block",
+     "bend_mm": 0.45,
+     "strain_percent": 2.13
+    }
+   ],
+   "press_fit": [
+    [
+     "carrier_out",
+     "knee_pin_lower"
+    ],
+    [
+     "carrier_out",
+     "knee_pin_upper"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "inner rear sleeve pressed into its carrier, from behind (bench)",
+   "parts": [
+    "knee_drum_in"
+   ],
+   "way_out_world": [
+    0.231,
+    -0.973,
+    -0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "carrier_in",
+     "knee_drum_in"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "inner disc carrier with rear sleeve over both pins, its hook snaps into the knee block",
+   "parts": [
+    "carrier_in",
+    "knee_drum_in"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.017,
+   "between": [
+    "carrier_in",
+    "knee_block"
+   ],
+   "at_mm": 3.2,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "carrier_in",
+     "hook": "hook into the front wall of knee_block",
+     "bend_mm": 0.45,
+     "strain_percent": 2.17
+    }
+   ],
+   "press_fit": [
+    [
+     "carrier_in",
+     "knee_pin_lower"
+    ],
+    [
+     "carrier_in",
+     "knee_pin_upper"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "knee disc out",
+   "parts": [
+    "knee_disc_out"
+   ],
+   "way_out_world": [
+    -0.953,
+    -0.231,
+    0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "carrier_out",
+     "knee_disc_out"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "knee disc in",
+   "parts": [
+    "knee_disc_in"
+   ],
+   "way_out_world": [
+    0.953,
+    0.231,
+    -0.198
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "carrier_in",
+     "knee_disc_in"
+    ]
+   ]
+  },
+  {
+   "group": "N knee sides",
+   "step": "knee cap",
+   "parts": [
+    "knee_cap"
+   ],
+   "way_out_world": [
+    -0.231,
+    0.973,
+    0.02
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "press_fit": [
+    [
+     "knee_block",
+     "knee_cap"
+    ]
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "collar half pushed on the button hole of the outer shin half (bench)",
+   "parts": [
+    "collar_half_out"
+   ],
+   "way_out_world": [
+    0.958,
+    0.248,
+    -0.143
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "F shin armour",
+   "step": "collar half pushed on the button hole of the inner shin half (bench)",
+   "parts": [
+    "collar_half_inn"
+   ],
+   "way_out_world": [
+    -0.958,
+    -0.248,
+    0.143
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "F shin armour",
+   "step": "outer shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+   "parts": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way_out_world": [
+    -0.958,
+    -0.248,
+    0.143
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_out",
+     "hook": "split peg bone upper out",
+     "bend_mm": 0.31,
+     "strain_percent": 0.42,
+     "free_length_mm": [
+      11.1,
+      10.7
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "F shin armour",
+   "step": "inner shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+   "parts": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way_out_world": [
+    0.958,
+    0.248,
+    -0.143
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_inn",
+     "hook": "split peg bone upper inn",
+     "bend_mm": 0.31,
+     "strain_percent": 0.39,
+     "free_length_mm": [
+      11.08,
+      11.55
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "F shin armour",
+   "step": "front plate from the front, over the front joint; toe 18 deg down (hooks bent)",
+   "parts": [
+    "shin_front_plate"
+   ],
+   "way_out_world": [
+    -0.247,
+    0.969,
+    0.023
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 out",
+     "bend_mm": 0.19,
+     "strain_percent": 1.33,
+     "free_length_mm": [
+      4.65,
+      4.58
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 out",
+     "bend_mm": 0.19,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 inn",
+     "bend_mm": 0.19,
+     "strain_percent": 1.55,
+     "free_length_mm": [
+      4.23,
+      4.65
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 inn",
+     "bend_mm": 0.19,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "F shin armour",
+   "step": "calf strip from behind, over the rear joint; toe 18 deg down (hooks bent)",
+   "parts": [
+    "calf_strip"
+   ],
+   "way_out_world": [
+    0.247,
+    -0.969,
+    -0.023
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 out",
+     "bend_mm": 0.16,
+     "strain_percent": 1.57,
+     "free_length_mm": [
+      3.78,
+      4.23
+     ]
+    },
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 inn",
+     "bend_mm": 0.16,
+     "strain_percent": 1.26,
+     "free_length_mm": [
+      4.23,
+      4.23
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "F shin armour",
+   "step": "spear from behind, over the tongue of the strip; toe 18 deg down (hooks bent)",
+   "parts": [
+    "calf_spear"
+   ],
+   "way_out_world": [
+    0.247,
+    -0.969,
+    -0.023
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 out",
+     "bend_mm": 0.16,
+     "strain_percent": 3.42,
+     "free_length_mm": [
+      2.57,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 inn",
+     "bend_mm": 0.16,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -35 low",
+     "bend_mm": 0.16,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.92
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "F shin armour",
+   "step": "Y crest from the front, over the upper edge of the plate; toe 18 deg down (hooks bent)",
+   "parts": [
+    "shin_crest"
+   ],
+   "way_out_world": [
+    -0.247,
+    0.969,
+    0.023
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 out",
+     "bend_mm": 0.16,
+     "strain_percent": 2.07,
+     "free_length_mm": [
+      3.3,
+      3.32
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 inn",
+     "bend_mm": 0.16,
+     "strain_percent": 2.32,
+     "free_length_mm": [
+      3.12,
+      3.3
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -54 low",
+     "bend_mm": 0.16,
+     "strain_percent": 3.29,
+     "free_length_mm": [
+      2.62,
+      2.82
+     ]
+    }
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   }
+  },
+  {
+   "group": "C foot armour",
+   "step": "toe_cap (hooks bent)",
+   "parts": [
+    "toe_cap"
+   ],
+   "way_out_world": [
+    -0.193,
+    0.68,
+    0.707
+   ],
+   "worst_overlap_mm3": 0.078,
+   "between": [
+    "toe_cap",
+    "foot_core"
+   ],
+   "at_mm": 5.2,
+   "ok": false,
+   "contacts": [
+    [
+     "toe_cap",
+     "foot_core",
+     0.078
+    ]
+   ],
+   "snap": [
+    {
+     "part": "toe_cap",
+     "hook": "stud of toe_cap (toe)",
+     "bend_mm": 0.16,
+     "strain_percent": 3.44
+    }
+   ]
+  },
+  {
+   "group": "C foot armour",
+   "step": "heel_tab (hooks bent)",
+   "parts": [
+    "heel_tab"
+   ],
+   "way_out_world": [
+    0.272,
+    -0.962,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "heel_tab",
+     "hook": "stud of heel_tab (tab)",
+     "bend_mm": 0.19,
+     "strain_percent": 3.17
+    }
+   ]
+  },
+  {
+   "group": "H hip module",
+   "step": "waist servo with its horn",
+   "parts": [
+    "waist_servo",
+    "waist_horn"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "key over the front ear of the waist servo",
+   "parts": [
+    "waist_key"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.205,
+   "between": [
+    "waist_key",
+    "pelvis_frame"
+   ],
+   "at_mm": 0.6,
+   "ok": true,
+   "contacts": [
+    [
+     "waist_key",
+     "pelvis_frame",
+     0.205
+    ]
+   ],
+   "snap": [
+    {
+     "part": "waist_key",
+     "hook": "two side tongues",
+     "bend_mm": 0.2,
+     "strain_percent": 1.9,
+     "overlap_between": [
+      [
+       "waist_key",
+       "pelvis_frame"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "H hip module",
+   "step": "roll servo with horn, crank pin and link, from above",
+   "parts": [
+    "roll_servo",
+    "roll_horn",
+    "roll_crank_pin",
+    "roll_link"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "cover over the roll servo, from the front; its spring arm clicks behind the outer rail (hooks bent)",
+   "parts": [
+    "roll_cover"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.012,
+   "between": [
+    "roll_cover",
+    "pelvis_frame"
+   ],
+   "at_mm": 19.6,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "roll_cover",
+     "hook": "spring arm of roll_cover behind the rail of pelvis_frame",
+     "bend_mm": 0.45,
+     "strain_percent": 0.5
+    }
+   ]
+  },
+  {
+   "group": "H hip module",
+   "step": "bearing_pitch_out into the yoke tube",
+   "parts": [
+    "bearing_pitch_out"
+   ],
+   "way_out_world": [
+    0.975,
+    0.136,
+    -0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "spacer_pitch into the yoke tube",
+   "parts": [
+    "spacer_pitch"
+   ],
+   "way_out_world": [
+    0.975,
+    0.136,
+    -0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "bearing_pitch_in into the yoke tube",
+   "parts": [
+    "bearing_pitch_in"
+   ],
+   "way_out_world": [
+    0.975,
+    0.136,
+    -0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "bearing_roll_rear into the yoke lug",
+   "parts": [
+    "bearing_roll_rear"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "spacer_roll into the yoke lug",
+   "parts": [
+    "spacer_roll"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "bearing_roll_front into the yoke lug",
+   "parts": [
+    "bearing_roll_front"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "flange over the yoke tube, from below",
+   "parts": [
+    "hip_flange"
+   ],
+   "way_out_world": [
+    -0.173,
+    -0.024,
+    -0.985
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "flange_pin_3 pressed into the flange, from outside",
+   "parts": [
+    "flange_pin_3"
+   ],
+   "way_out_world": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "flange_pin_2 pressed into the flange, from outside",
+   "parts": [
+    "flange_pin_2"
+   ],
+   "way_out_world": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "pitch_shaft pressed into the flange, from outside",
+   "parts": [
+    "pitch_shaft"
+   ],
+   "way_out_world": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "pitch servo with horn, crank pin and link, from the rear",
+   "parts": [
+    "pitch_servo",
+    "pitch_horn",
+    "pitch_crank_pin",
+    "pitch_link"
+   ],
+   "way_out_world": [
+    0.138,
+    -0.99,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "arm pin through the pitch link, from outside",
+   "parts": [
+    "pitch_arm_pin"
+   ],
+   "way_out_world": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "cover over the pitch servo, from the inner end",
+   "parts": [
+    "pitch_cover"
+   ],
+   "way_out_world": [
+    0.975,
+    0.136,
+    -0.174
+   ],
+   "worst_overlap_mm3": 0.506,
+   "between": [
+    "pitch_cover",
+    "hip_yoke"
+   ],
+   "at_mm": 1.5,
+   "ok": true,
+   "contacts": [
+    [
+     "pitch_cover",
+     "hip_yoke",
+     0.506
+    ]
+   ],
+   "snap": [
+    {
+     "part": "pitch_cover",
+     "hook": "spring tongue",
+     "bend_mm": 0.3,
+     "strain_percent": 1.0,
+     "overlap_between": [
+      [
+       "pitch_cover",
+       "hip_yoke"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "H hip module",
+   "step": "yoke set into the pelvis, from below",
+   "parts": [
+    "hip_yoke",
+    "bearing_pitch_out",
+    "spacer_pitch",
+    "bearing_pitch_in",
+    "bearing_roll_rear",
+    "spacer_roll",
+    "bearing_roll_front",
+    "hip_flange",
+    "flange_pin_3",
+    "flange_pin_2",
+    "pitch_shaft",
+    "pitch_servo",
+    "pitch_horn",
+    "pitch_crank_pin",
+    "pitch_link",
+    "pitch_arm_pin",
+    "pitch_cover"
+   ],
+   "way_out_world": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "roll shaft, from the front",
+   "parts": [
+    "roll_shaft"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "key in front of the roll shaft, from outside",
+   "parts": [
+    "roll_key"
+   ],
+   "way_out_world": [
+    -1.0,
+    -0.0,
+    -0.0
+   ],
+   "worst_overlap_mm3": 0.207,
+   "between": [
+    "roll_key",
+    "pelvis_frame"
+   ],
+   "at_mm": 0.7,
+   "ok": true,
+   "contacts": [
+    [
+     "roll_key",
+     "pelvis_frame",
+     0.207
+    ]
+   ],
+   "snap": [
+    {
+     "part": "roll_key",
+     "hook": "spring tongue",
+     "bend_mm": 0.3,
+     "strain_percent": 1.9,
+     "overlap_between": [
+      [
+       "roll_key",
+       "pelvis_frame"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "H hip module",
+   "step": "yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link",
+   "parts": [
+    "hip_yoke",
+    "bearing_pitch_out",
+    "spacer_pitch",
+    "bearing_pitch_in",
+    "bearing_roll_rear",
+    "spacer_roll",
+    "bearing_roll_front",
+    "hip_flange",
+    "flange_pin_3",
+    "flange_pin_2",
+    "pitch_shaft",
+    "pitch_servo",
+    "pitch_horn",
+    "pitch_crank_pin",
+    "pitch_link",
+    "pitch_arm_pin",
+    "pitch_cover",
+    "roll_arm_pin",
+    "roll_link",
+    "roll_horn",
+    "roll_crank_pin"
+   ],
+   "positions": 21,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "H hip module",
+   "step": "yoke turned back to 0 deg",
+   "parts": [
+    "hip_yoke",
+    "bearing_pitch_out",
+    "spacer_pitch",
+    "bearing_pitch_in",
+    "bearing_roll_rear",
+    "spacer_roll",
+    "bearing_roll_front",
+    "hip_flange",
+    "flange_pin_3",
+    "flange_pin_2",
+    "pitch_shaft",
+    "pitch_servo",
+    "pitch_horn",
+    "pitch_crank_pin",
+    "pitch_link",
+    "pitch_arm_pin",
+    "pitch_cover",
+    "roll_arm_pin",
+    "roll_link",
+    "roll_horn",
+    "roll_crank_pin"
+   ],
+   "positions": 46,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "drum part on the yoke, from the front (only while the leg is off)",
+   "parts": [
+    "hip_drum"
+   ],
+   "way_out_world": [
+    -0.138,
+    0.99,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "belt carrier, from the side",
+   "parts": [
+    "belt_liner"
+   ],
+   "way_out_world": [
+    -0.957,
+    0.0,
+    0.289
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end",
+   "parts": [
+    "hip_yoke",
+    "bearing_pitch_out",
+    "spacer_pitch",
+    "bearing_pitch_in",
+    "bearing_roll_rear",
+    "spacer_roll",
+    "bearing_roll_front",
+    "hip_flange",
+    "flange_pin_3",
+    "flange_pin_2",
+    "pitch_shaft",
+    "pitch_servo",
+    "pitch_horn",
+    "pitch_crank_pin",
+    "pitch_link",
+    "pitch_arm_pin",
+    "pitch_cover",
+    "roll_arm_pin",
+    "roll_link",
+    "roll_horn",
+    "roll_crank_pin",
+    "hip_drum",
+    "buttock_rim"
+   ],
+   "positions": 57,
+   "worst_overlap_mm3": 0.007,
+   "between": [
+    "buttock_rim",
+    "belt_liner"
+   ],
+   "at_position": 43,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "buttock_rim",
+     "hook": "spring tongue of buttock_rim under the rail of the servo tray",
+     "bend_mm": 0.75,
+     "strain_percent": 0.89
+    }
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "buttock shell on its carrier, from behind (hooks bent)",
+   "parts": [
+    "buttock_shell"
+   ],
+   "way_out_world": [
+    -0.08,
+    -0.997,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "buttock_shell",
+     "hook": "split stud 1 of buttock_shell",
+     "bend_mm": 0.12,
+     "strain_percent": 2.58
+    },
+    {
+     "part": "buttock_shell",
+     "hook": "split stud 2 of buttock_shell",
+     "bend_mm": 0.15,
+     "strain_percent": 2.73
+    },
+    {
+     "part": "buttock_shell",
+     "hook": "split stud 3 of buttock_shell",
+     "bend_mm": 0.15,
+     "strain_percent": 3.09
+    }
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos (hooks bent)",
+   "parts": [
+    "rear_plate"
+   ],
+   "way_out_world": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "worst_overlap_mm3": 0.284,
+   "between": [
+    "rear_plate",
+    "pelvis_frame"
+   ],
+   "at_mm": 0.1,
+   "ok": true,
+   "contacts": [
+    [
+     "rear_plate",
+     "pelvis_frame",
+     0.284
+    ]
+   ],
+   "snap": [
+    {
+     "part": "rear_plate",
+     "hook": "spring arm of the rear plate",
+     "bend_mm": 0.6,
+     "strain_percent": 0.47,
+     "releases": "only by lifting the tooth 0.6 mm from above, abdomen off"
+    }
+   ],
+   "press_fit": [
+    [
+     "pelvis_frame",
+     "rear_plate"
+    ]
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "front cover: two pegs into the pelvis",
+   "parts": [
+    "front_cover"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.276,
+   "between": [
+    "front_cover",
+    "pelvis_frame"
+   ],
+   "at_mm": 0.1,
+   "ok": true,
+   "contacts": [
+    [
+     "front_cover",
+     "pelvis_frame",
+     0.276
+    ]
+   ],
+   "press_fit": [
+    [
+     "front_cover",
+     "pelvis_frame"
+    ]
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "strut: peg through the belt carrier into the pelvis",
+   "parts": [
+    "crotch_strut"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.138,
+   "between": [
+    "crotch_strut",
+    "pelvis_frame"
+   ],
+   "at_mm": 0.1,
+   "ok": true,
+   "contacts": [
+    [
+     "crotch_strut",
+     "pelvis_frame",
+     0.138
+    ],
+    [
+     "crotch_strut",
+     "belt_liner",
+     0.06
+    ]
+   ],
+   "press_fit": [
+    [
+     "belt_liner",
+     "crotch_strut"
+    ],
+    [
+     "crotch_strut",
+     "pelvis_frame"
+    ]
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "crotch plate on the front cover (hooks bent)",
+   "parts": [
+    "crotch_plate"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "crotch_plate",
+     "hook": "split stud 1 of crotch_plate",
+     "bend_mm": 0.15,
+     "strain_percent": 3.23
+    },
+    {
+     "part": "crotch_plate",
+     "hook": "split stud 2 of crotch_plate",
+     "bend_mm": 0.15,
+     "strain_percent": 3.23
+    },
+    {
+     "part": "crotch_plate",
+     "hook": "split stud 3 of crotch_plate",
+     "bend_mm": 0.15,
+     "strain_percent": 2.85
+    },
+    {
+     "part": "crotch_plate",
+     "hook": "split stud 4 of crotch_plate",
+     "bend_mm": 0.15,
+     "strain_percent": 2.85
+    }
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "white belt on its carrier (hooks bent)",
+   "parts": [
+    "belt_white"
+   ],
+   "way_out_world": [
+    -0.931,
+    -0.1,
+    0.35
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "belt_white",
+     "hook": "split stud 1 of belt_white",
+     "bend_mm": 0.12,
+     "strain_percent": 2.93
+    },
+    {
+     "part": "belt_white",
+     "hook": "split stud 2 of belt_white",
+     "bend_mm": 0.09,
+     "strain_percent": 2.9
+    },
+    {
+     "part": "belt_white",
+     "hook": "split stud 3 of belt_white",
+     "bend_mm": 0.09,
+     "strain_percent": 2.67
+    }
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)",
+   "parts": [
+    "belt_gold"
+   ],
+   "positions": 83,
+   "worst_overlap_mm3": 0.037,
+   "between": [
+    "belt_gold",
+    "buttock_rim"
+   ],
+   "at_position": 53,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "belt_gold",
+     "hook": "split stud 1 of belt_gold",
+     "bend_mm": 0.09,
+     "strain_percent": 3.16
+    },
+    {
+     "part": "belt_gold",
+     "hook": "split stud 2 of belt_gold",
+     "bend_mm": 0.09,
+     "strain_percent": 2.9
+    },
+    {
+     "part": "belt_gold",
+     "hook": "split stud 3 of belt_gold",
+     "bend_mm": 0.09,
+     "strain_percent": 2.67
+    }
+   ]
+  },
+  {
+   "group": "P pelvis armour",
+   "step": "finished hip module on the tube of the stand (tube moves here)",
+   "parts": [
+    "stand_tube"
+   ],
+   "way_out_world": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "worst_overlap_mm3": 2.722,
+   "between": [
+    "stand_tube",
+    "pelvis_frame"
+   ],
+   "at_mm": 3.2,
+   "ok": true,
+   "contacts": [
+    [
+     "stand_tube",
+     "pelvis_frame",
+     2.722
+    ]
+   ],
+   "snap": [
+    {
+     "part": "pelvis_frame",
+     "hook": "spring tongue under the stand socket",
+     "bend_mm": 0.6,
+     "strain_percent": 1.1,
+     "overlap_between": [
+      [
+       "stand_tube",
+       "pelvis_frame"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "J leg on the hip",
+   "step": "whole leg up beside the flange, then 4.9 mm inward onto its two pins",
+   "parts": [
+    "shin_bone",
+    "ankle_servo_lower",
+    "ankle_servo_upper",
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower",
+    "ankle_rod_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "servo_clamp_mid",
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "servo_clamp_top",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_plug_out",
+    "cup_plug_in",
+    "knee_post_frame",
+    "knee_post_insert",
+    "knee_block",
+    "knee_barrel_gap",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_drum_out",
+    "slide_wire",
+    "knee_pin_lower",
+    "knee_skirt",
+    "ankle_cross",
+    "foot_riser",
+    "ankle_pin_roll",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_ring_inn",
+    "ankle_ring_out",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "foot_core",
+    "foot_base",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "instep_plate",
+    "heel_shell",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "sole_welt",
+    "sole_outsole",
+    "thigh_bone",
+    "knee_servo",
+    "servo_lock",
+    "knee_horn",
+    "knee_link",
+    "link_pin",
+    "horn_cap",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_stop",
+    "knee_pin_upper",
+    "link_dowel",
+    "thigh_inner_black",
+    "thigh_gap",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "hip_strut",
+    "thigh_shell_inner",
+    "arch_side_in",
+    "thigh_gold",
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot",
+    "thigh_spear",
+    "knee_hub_out",
+    "knee_hub_in",
+    "carrier_out",
+    "carrier_in",
+    "knee_drum_in",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_cap",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip",
+    "calf_spear",
+    "shin_crest",
+    "toe_cap",
+    "heel_tab"
+   ],
+   "positions": 105,
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_position": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "J leg on the hip",
+   "step": "lock ring from outside, a quarter turn from its final position, then turned until it clicks",
+   "parts": [
+    "hip_lock"
+   ],
+   "positions": 73,
+   "worst_overlap_mm3": 0.195,
+   "between": [
+    "hip_lock",
+    "thigh_bone"
+   ],
+   "at_position": 25,
+   "ok": true,
+   "contacts": [
+    [
+     "hip_lock",
+     "thigh_bone",
+     0.195
+    ]
+   ],
+   "snap": [
+    {
+     "part": "hip_lock",
+     "hook": "ring lifts over its click bump",
+     "bend_mm": 0.25,
+     "strain_percent": 0.75,
+     "overlap_between": [
+      [
+       "hip_lock",
+       "thigh_bone"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "group": "J leg on the hip",
+   "step": "hip disc: two split pegs snap into the hip plate; it seats only on a closed lock (hooks bent)",
+   "parts": [
+    "hip_disc"
+   ],
+   "way_out_world": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "hip_disc",
+     "hook": "stud of hip_disc (front)",
+     "bend_mm": 0.19,
+     "strain_percent": 2.03
+    },
+    {
+     "part": "hip_disc",
+     "hook": "stud of hip_disc (rear)",
+     "bend_mm": 0.19,
+     "strain_percent": 2.03
+    }
+   ]
+  }
+ ]
+}

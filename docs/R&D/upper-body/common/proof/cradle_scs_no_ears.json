@@ -1,0 +1,78 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 2.2,
+ "tests": {
+  "servo and its flange do not overlap": {
+   "ok": true,
+   "mm3": 0.0
+  },
+  "servo with flange goes in": {
+   "ok": true,
+   "worst_mm3": 0.0
+  },
+  "flange turns free": {
+   "ok": true,
+   "worst_mm3": 0.0
+  },
+  "servo cannot go in reversed": {
+   "ok": true,
+   "mm3": 519.9
+  },
+  "key": {
+   "goes_in": true,
+   "holds": true,
+   "play_mm": 0.12,
+   "worst_mm3": 0.0,
+   "strain_percent": 0.22,
+   "problems": []
+  },
+  "control: servo comes out without the key": {
+   "ok": true,
+   "came_out": true
+  },
+  "servo holds": {
+   "play_mm": 0.17,
+   "ok": true,
+   "search_complete": true
+  },
+  "flange holds along x": {
+   "ok": true
+  },
+  "one body: cradle": {
+   "ok": true,
+   "volumes": [
+    2933.98
+   ]
+  },
+  "one body: key": {
+   "ok": true,
+   "volumes": [
+    542.58
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "cradle": [
+     0.6,
+     0,
+     [
+      -28.45,
+      6.66,
+      -6.83
+     ]
+    ],
+    "key": [
+     0.8,
+     0,
+     [
+      -15.59,
+      7.29,
+      18.15
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1551 @@
+[
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_column": 0.05
+},
+"sum": 0.05
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_column": 0.11,
+"ankle_disc_out": 0.03
+},
+"sum": 0.14
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_column": 0.2,
+"ankle_disc_out": 0.07
+},
+"sum": 0.27
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_column": 0.32,
+"ankle_disc_out": 0.02
+},
+"sum": 0.34
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"ankle_column": 0.03
+},
+"sum": 0.03
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 0.02
+},
+"sum": 0.02
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_column": 0.05
+},
+"sum": 0.05
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_column": 0.11,
+"ankle_disc_out": 0.03
+},
+"sum": 0.14
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_column": 0.2,
+"ankle_disc_out": 0.07
+},
+"sum": 0.27
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_column": 0.32,
+"ankle_disc_out": 0.02
+},
+"sum": 0.34
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"ankle_column": 0.03
+},
+"sum": 0.03
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 0.02
+},
+"sum": 0.02
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_column": 0.05
+},
+"sum": 0.05
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_column": 0.11,
+"ankle_disc_out": 0.03
+},
+"sum": 0.14
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_column": 0.2,
+"ankle_disc_out": 0.07
+},
+"sum": 0.27
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_column": 0.32,
+"ankle_disc_out": 0.02
+},
+"sum": 0.34
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"ankle_column": 0.03
+},
+"sum": 0.03
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 0.02
+},
+"sum": 0.02
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"instep_plate": 0.36
+},
+"sum": 0.36
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 60,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 3.0
+},
+"sum": 3.0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 0.59
+},
+"sum": 0.59
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 60,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 4.56,
+"foot_core": 0.43
+},
+"sum": 4.99
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 2.75
+},
+"sum": 2.75
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 0.49
+},
+"sum": 0.49
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 0.02
+},
+"sum": 0.02
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"instep_plate": 2.01
+},
+"sum": 2.01
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"instep_plate": 0.13
+},
+"sum": 0.13
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 60,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 3.9,
+"foot_core": 0.21
+},
+"sum": 4.11
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 2.21
+},
+"sum": 2.21
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 40,
+"blocked": {
+"instep_plate": 0.21
+},
+"sum": 0.21
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 60,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 4.59,
+"foot_core": 0.85
+},
+"sum": 5.44
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 3.51,
+"foot_core": 0.1
+},
+"sum": 3.61
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 1.75
+},
+"sum": 1.75
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 0.02
+},
+"sum": 0.02
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"instep_plate": 3.27,
+"foot_core": 0.11
+},
+"sum": 3.38
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"instep_plate": 1.82
+},
+"sum": 1.82
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"instep_plate": 0.29
+},
+"sum": 0.29
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 60,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 4.04,
+"foot_core": 0.73
+},
+"sum": 4.77
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 3.23,
+"foot_core": 0.11
+},
+"sum": 3.34
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 40,
+"blocked": {
+"instep_plate": 1.93
+},
+"sum": 1.93
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"instep_plate": 0.13
+},
+"sum": 0.13
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 4.24,
+"foot_core": 1.23
+},
+"sum": 5.47
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 3.73,
+"foot_core": 0.53
+},
+"sum": 4.26
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 2.86,
+"foot_core": 0.03
+},
+"sum": 2.89
+},
+{
+"half": "outer",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"instep_plate": 0.98,
+"shin_bone": 0.02
+},
+"sum": 1.0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.51
+},
+"sum": 0.51
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.4
+},
+"sum": 0.4
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.23
+},
+"sum": 0.23
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_disc_in": 0.05,
+"shin_bone": 1.89
+},
+"sum": 1.94
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 0.26
+},
+"sum": 0.26
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 1.16
+},
+"sum": 1.16
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"shin_bone": 0.73
+},
+"sum": 0.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": -9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 32.39
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.51
+},
+"sum": 0.51
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.4
+},
+"sum": 0.4
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.23
+},
+"sum": 0.23
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_disc_in": 0.05,
+"shin_bone": 1.89
+},
+"sum": 1.94
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 0.11
+},
+"sum": 0.11
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"shin_bone": 0.73
+},
+"sum": 0.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 0.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 32.39
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.51
+},
+"sum": 0.51
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.4
+},
+"sum": 0.4
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.23
+},
+"sum": 0.23
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"ankle_disc_in": 0.05,
+"shin_bone": 1.89
+},
+"sum": 1.94
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 0,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 20,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"shin_bone": 0.73
+},
+"sum": 0.73
+},
+{
+"half": "inner",
+"pitch": -18.0,
+"roll": 9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 32.39
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.5,
+"instep_plate": 2.84
+},
+"sum": 3.34
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.36
+},
+"sum": 0.36
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.19
+},
+"sum": 0.19
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"shin_bone": 1.89
+},
+"sum": 1.89
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 16.36,
+"foot_core": 2.29
+},
+"sum": 18.65
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 7.62
+},
+"sum": 7.62
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 40,
+"blocked": {
+"instep_plate": 1.59
+},
+"sum": 1.59
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 20.48,
+"foot_core": 5.69
+},
+"sum": 26.17
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 16.85,
+"foot_core": 1.55
+},
+"sum": 18.4
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 9.7,
+"shin_bone": 0.73
+},
+"sum": 10.43
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": -9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"instep_plate": 1.58,
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 33.97
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.5
+},
+"sum": 0.5
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.36
+},
+"sum": 0.36
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.19
+},
+"sum": 0.19
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"shin_bone": 1.89
+},
+"sum": 1.89
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 10.64,
+"foot_core": 0.38
+},
+"sum": 11.02
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 2.55
+},
+"sum": 2.55
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 19.08,
+"foot_core": 3.23
+},
+"sum": 22.31
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 12.79,
+"foot_core": 0.32
+},
+"sum": 13.11
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 4.29,
+"shin_bone": 0.73
+},
+"sum": 5.02
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 0.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 32.39
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 0,
+"blocked": {
+"ankle_disc_in": 0.5
+},
+"sum": 0.5
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 20,
+"blocked": {
+"ankle_disc_in": 0.36
+},
+"sum": 0.36
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 40,
+"blocked": {
+"ankle_disc_in": 0.19
+},
+"sum": 0.19
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": -15,
+"el": 60,
+"blocked": {
+"shin_bone": 1.89
+},
+"sum": 1.89
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 0,
+"blocked": {
+"instep_plate": 5.51
+},
+"sum": 5.51
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 20,
+"blocked": {
+"instep_plate": 0.17
+},
+"sum": 0.17
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 40,
+"blocked": {},
+"sum": 0
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 0,
+"el": 60,
+"blocked": {
+"shin_bone": 5.83,
+"ankle_servo_lower": 1.9
+},
+"sum": 7.73
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 0,
+"blocked": {
+"instep_plate": 16.48,
+"foot_core": 1.66
+},
+"sum": 18.14
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 20,
+"blocked": {
+"instep_plate": 8.16
+},
+"sum": 8.16
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 40,
+"blocked": {
+"instep_plate": 0.8,
+"shin_bone": 0.73
+},
+"sum": 1.53
+},
+{
+"half": "inner",
+"pitch": 0.0,
+"roll": 9.0,
+"az": 15,
+"el": 60,
+"blocked": {
+"shin_bone": 24.66,
+"ankle_servo_lower": 7.73
+},
+"sum": 32.39
+}
+]

@@ -1,0 +1,329 @@
+{
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 3032.8,
+   "sil": 0.9788,
+   "colour": 0.8072,
+   "dark": 0.8193,
+   "leg_covers_mm2": 296.1,
+   "part_iou": {
+    "hip_core": [
+     816.6,
+     0.0
+    ],
+    "belt_liner": [
+     78.1,
+     0.368
+    ],
+    "belt_rail": [
+     33.6,
+     0.166
+    ],
+    "hip_drum": [
+     55.4,
+     0.23
+    ],
+    "hip_drum_rim": [
+     8.0,
+     0.0
+    ],
+    "hip_rod_front": [
+     92.0,
+     0.349
+    ],
+    "hip_hose": [
+     26.6,
+     0.584
+    ],
+    "hip_piston": [
+     130.4,
+     0.146
+    ],
+    "hip_piston_eye": [
+     9.6,
+     0.0
+    ],
+    "crotch_side": [
+     90.2,
+     0.0
+    ],
+    "crotch_strut": [
+     149.8,
+     0.813
+    ],
+    "crotch_upper": [
+     262.9,
+     0.0
+    ],
+    "crotch_lower": [
+     431.8,
+     0.0
+    ],
+    "belt_gold": [
+     382.3,
+     0.838
+    ],
+    "belt_white": [
+     336.7,
+     0.781
+    ]
+   },
+   "border_mm": [
+    1.06,
+    4.56
+   ]
+  },
+  "side2": {
+   "area_mm2": 1377.4,
+   "sil": 0.9778,
+   "colour": 0.8147,
+   "dark": 0.8296,
+   "leg_covers_mm2": 44.6,
+   "part_iou": {
+    "hip_core": [
+     314.4,
+     0.0
+    ],
+    "belt_liner": [
+     55.6,
+     0.276
+    ],
+    "belt_rail": [
+     23.5,
+     0.0
+    ],
+    "hip_rod_front": [
+     21.3,
+     0.0
+    ],
+    "crotch_strut": [
+     38.6,
+     0.444
+    ],
+    "crotch_upper": [
+     43.4,
+     0.0
+    ],
+    "crotch_lower": [
+     73.7,
+     0.0
+    ],
+    "buttock_shell": [
+     103.8,
+     0.589
+    ],
+    "belt_gold": [
+     389.0,
+     0.925
+    ],
+    "belt_white": [
+     245.9,
+     0.873
+    ]
+   },
+   "border_mm": [
+    0.9,
+    4.47
+   ]
+  },
+  "back": {
+   "area_mm2": 4408.2,
+   "sil": 0.988,
+   "colour": 0.9403,
+   "dark": 0.9403,
+   "leg_covers_mm2": 60.6,
+   "part_iou": {
+    "hip_core": [
+     213.9,
+     0.0
+    ],
+    "belt_liner": [
+     70.0,
+     0.218
+    ],
+    "rear_plate": [
+     1178.1,
+     0.879
+    ],
+    "buttock_rim": [
+     135.0,
+     0.554
+    ],
+    "buttock_shell": [
+     2033.3,
+     0.971
+    ],
+    "belt_gold": [
+     375.9,
+     0.835
+    ],
+    "belt_white": [
+     366.0,
+     0.881
+    ]
+   },
+   "border_mm": [
+    0.65,
+    3.81
+   ]
+  }
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    669,
+    697
+   ],
+   "mm2": 41.2,
+   "want": "hip_piston",
+   "got": "hip_flange"
+  },
+  {
+   "view": "full",
+   "px": [
+    715,
+    666
+   ],
+   "mm2": 26.8,
+   "want": "leg",
+   "got": "hip_drum_core"
+  },
+  {
+   "view": "side2",
+   "px": [
+    489,
+    626
+   ],
+   "mm2": 19.5,
+   "want": "hip_core",
+   "got": "crotch_strut"
+  },
+  {
+   "view": "full",
+   "px": [
+    684,
+    683
+   ],
+   "mm2": 19.1,
+   "want": "hip_piston",
+   "got": "hip_yoke"
+  },
+  {
+   "view": "full",
+   "px": [
+    448,
+    609
+   ],
+   "mm2": 18.7,
+   "want": "background",
+   "got": "buttock_shell"
+  },
+  {
+   "view": "full",
+   "px": [
+    699,
+    683
+   ],
+   "mm2": 18.1,
+   "want": "hip_core",
+   "got": "hip_rod_front"
+  },
+  {
+   "view": "side2",
+   "px": [
+    672,
+    694
+   ],
+   "mm2": 16.5,
+   "want": "buttock_shell",
+   "got": "buttock_rim"
+  },
+  {
+   "view": "side2",
+   "px": [
+    504,
+    639
+   ],
+   "mm2": 15.8,
+   "want": "hip_rod_front",
+   "got": "front_cover"
+  },
+  {
+   "view": "full",
+   "px": [
+    691,
+    600
+   ],
+   "mm2": 14.8,
+   "want": "belt_gold",
+   "got": "belt_white"
+  },
+  {
+   "view": "full",
+   "px": [
+    700,
+    659
+   ],
+   "mm2": 14.7,
+   "want": "hip_drum",
+   "got": "hip_drum_core"
+  },
+  {
+   "view": "back",
+   "px": [
+    594,
+    682
+   ],
+   "mm2": 14.0,
+   "want": "hip_core",
+   "got": "buttock_rim"
+  },
+  {
+   "view": "side2",
+   "px": [
+    677,
+    707
+   ],
+   "mm2": 13.4,
+   "want": "background",
+   "got": "buttock_shell"
+  },
+  {
+   "view": "full",
+   "px": [
+    721,
+    669
+   ],
+   "mm2": 12.9,
+   "want": "leg",
+   "got": "hip_flange"
+  },
+  {
+   "view": "full",
+   "px": [
+    694,
+    681
+   ],
+   "mm2": 12.2,
+   "want": "hip_rod_front",
+   "got": "hip_yoke"
+  },
+  {
+   "view": "full",
+   "px": [
+    489,
+    593
+   ],
+   "mm2": 11.8,
+   "want": "belt_rail",
+   "got": "pelvis_frame"
+  }
+ ],
+ "mean": {
+  "sil": 0.9815,
+  "colour": 0.8541,
+  "dark": 0.8631
+ }
+}

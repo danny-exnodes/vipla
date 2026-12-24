@@ -1,0 +1,97 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_waist_hose",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin, painted orange; stiff rod, two split pegs into the core",
+   "cover": "added: hose and cylinder of the concept",
+   "copies": 2
+  },
+  {
+   "name": "t_hose_sleeve",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; open ring, clips on the hose",
+   "cover": "added: hose and cylinder of the concept",
+   "copies": 2
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "boss.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "hose beside the belly, two split pegs",
+   "parts": [
+    "t_waist_hose"
+   ],
+   "way_out_world": [
+    -0.5,
+    0.8660254,
+    0.0
+   ],
+   "after": [
+    "t_waist_filler"
+   ],
+   "before": [
+    "t_belly_1",
+    "t_arch_lip"
+   ],
+   "snap": [
+    {
+     "part": "t_waist_hose",
+     "hook": "2 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_waist_hose",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "sleeve onto the hose from the front, its slit opens",
+   "parts": [
+    "t_hose_sleeve"
+   ],
+   "way_out_world": [
+    -0.4999856516680839,
+    0.866033645255114,
+    -0.0002709468231524777
+   ],
+   "before": [
+    "t_belly_1",
+    "t_arch_lip"
+   ],
+   "snap": [
+    {
+     "part": "t_hose_sleeve",
+     "hook": "open ring",
+     "bend_mm": 0.22,
+     "strain_percent": 1.57,
+     "overlap_between": [
+      [
+       "t_hose_sleeve",
+       "t_waist_hose"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "note": "moment taken as constant along the whole bone (safe side); no notch factor in the MPa; tough resin assumed about 35-45 MPa at break in bending, no data sheet",
+ "rows": {
+  "bending fore-aft, joined": {
+   "before": {
+    "weakest_z": -92.75,
+    "W_mm3": 62.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.7,
+    "hip servo stalled 9.1 kg cm": 14.4
+   },
+   "after": {
+    "weakest_z": -92.75,
+    "W_mm3": 62.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.7,
+    "hip servo stalled 9.1 kg cm": 14.4
+   },
+   "at upper holes": {
+    "before": 432.8,
+    "after": 432.8
+   },
+   "at lower holes": {
+    "before": 353.1,
+    "after": 353.1
+   }
+  },
+  "bending sideways, joined": {
+   "before": {
+    "weakest_z": -92.75,
+    "W_mm3": 58.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.9,
+    "hip servo stalled 9.1 kg cm": 15.4
+   },
+   "after": {
+    "weakest_z": -92.75,
+    "W_mm3": 58.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.9,
+    "hip servo stalled 9.1 kg cm": 15.4
+   },
+   "at upper holes": {
+    "before": 722.8,
+    "after": 722.8
+   },
+   "at lower holes": {
+    "before": 580.6,
+    "after": 554.6
+   }
+  },
+  "bending fore-aft, plates apart": {
+   "before": {
+    "weakest_z": -92.75,
+    "W_mm3": 62.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.7,
+    "hip servo stalled 9.1 kg cm": 14.4
+   },
+   "after": {
+    "weakest_z": -92.75,
+    "W_mm3": 62.1,
+    "leg hanging, hip pitch 1.72 kg cm": 2.7,
+    "hip servo stalled 9.1 kg cm": 14.4
+   },
+   "at upper holes": {
+    "before": 432.8,
+    "after": 200.0
+   },
+   "at lower holes": {
+    "before": 464.7,
+    "after": 464.7
+   }
+  },
+  "bending sideways, plates apart": {
+   "before": {
+    "weakest_z": -36.25,
+    "W_mm3": 13.0,
+    "leg hanging, hip pitch 1.72 kg cm": 13.0,
+    "hip servo stalled 9.1 kg cm": 68.8
+   },
+   "after": {
+    "weakest_z": -36.25,
+    "W_mm3": 13.0,
+    "leg hanging, hip pitch 1.72 kg cm": 13.0,
+    "hip servo stalled 9.1 kg cm": 68.8
+   },
+   "at upper holes": {
+    "before": 722.8,
+    "after": 722.8
+   },
+   "at lower holes": {
+    "before": 580.6,
+    "after": 554.6
+   }
+  }
+ },
+ "area_mm2": {
+  "before": {
+   "weakest": 52.5,
+   "z": -92.75,
+   "upper": 170.5,
+   "lower": 234.1
+  },
+  "after": {
+   "weakest": 52.5,
+   "z": -92.75,
+   "upper": 170.5,
+   "lower": 234.1
+  }
+ }
+}

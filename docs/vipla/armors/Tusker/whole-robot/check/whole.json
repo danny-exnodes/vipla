@@ -1,0 +1,7692 @@
+{
+ "what": "Kiểm độc lập cả robot VPII trên bản giao 24/12/2026, quy tắc avoid 24 hộp lúc 16:20 (305 loại, 519 khối, 292 bước). Tính trên máy, chưa in mảnh nào.",
+ "tool": "docs/vipla/tools/lower-body/check_whole.py",
+ "input": "docs/vipla/armors/Tusker/vpii-modular/whole-robot",
+ "input_sha256_12": "aee94e401da0",
+ "complete": true,
+ "passed": {
+  "solids": true,
+  "static": true,
+  "motion": false,
+  "assembly": true,
+  "self_tests": true
+ },
+ "limits_mm3": {
+  "recorded_from": 0.005,
+  "contact_from": 0.05
+ },
+ "rerun": "cd D:/Projects/Danny/en-gunpla; source env/activate.sh; export PYTHONIOENCODING=utf-8; for k in self solids static single combo arms edge hunt steps legsteps risk report; do \"$VIPLA_PY\" docs/vipla/tools/lower-body/check_whole.py $k; done",
+ "zero_pose": "Tư thế thẳng do mục static xét: mọi chỗ chồng trên 0,05 mm³ đều đã khai. Phép tự thử chỉ xét một tư thế đi bộ quen thuộc.",
+ "self_tests": {
+  "hai khối hộp chồng 0,06 mm³": {
+   "passed": true,
+   "seen": 0.06000000000000005
+  },
+  "bảng góc theo khâu đúng": {
+   "passed": true,
+   "seen": []
+  },
+  "tư thế quen thuộc thông": {
+   "passed": true,
+   "seen": []
+  },
+  "tư thế cấm phải chạm: cúi, tay xoay vào": {
+   "passed": true,
+   "seen": {
+    "rule": "avoid 3 bên L",
+    "said_mm3": 1013,
+    "worst": [
+     [
+      663.5312,
+      0.0,
+      "R:knee_servo",
+      "R:a_hand",
+      [
+       51.8,
+       3.3,
+       194.2
+      ]
+     ],
+     [
+      663.5312,
+      0.0,
+      "L:knee_servo",
+      "L:a_hand",
+      [
+       -51.8,
+       3.3,
+       194.2
+      ]
+     ]
+    ]
+   }
+  },
+  "tư thế cấm phải chạm: nhấc chân, cúi": {
+   "passed": true,
+   "seen": {
+    "rule": "avoid 3 bên L",
+    "said_mm3": 122,
+    "worst": [
+     [
+      139.2571,
+      0.0,
+      "R:thigh_shell_outer",
+      "R:a_hand",
+      [
+       53.6,
+       32.8,
+       252.1
+      ]
+     ],
+     [
+      139.2571,
+      0.0,
+      "L:thigh_shell_outer",
+      "L:a_hand",
+      [
+       -53.6,
+       32.8,
+       252.1
+      ]
+     ]
+    ]
+   }
+  },
+  "cài va chạm tĩnh 0,4 mm": {
+   "passed": true,
+   "seen": [
+    0.0,
+    10.066631882669197
+   ]
+  },
+  "đường đúng: khoá vai": {
+   "passed": true,
+   "seen": []
+  },
+  "đường ngược chiều: khoá vai": {
+   "passed": true,
+   "seen": [
+    [
+     [
+      "L:a_roll_key",
+      "L:a_shoulder_roll_servo"
+     ],
+     262.593,
+     6.0
+    ],
+    [
+     [
+      "L:a_roll_key",
+      "L:a_roll_horn"
+     ],
+     219.783,
+     1.3
+    ]
+   ]
+  },
+  "đường đúng: vòng khoá eo": {
+   "passed": true,
+   "seen": []
+  },
+  "bỏ phần xoay của vòng khoá eo": {
+   "passed": true,
+   "seen": [
+    [
+     [
+      "M:t_waist_lock_ring",
+      "M:t_abdomen_core"
+     ],
+     96.536,
+     2.185
+    ],
+    [
+     [
+      "M:t_waist_lock_ring",
+      "M:t_waist_flange"
+     ],
+     28.492,
+     1.858
+    ]
+   ]
+  }
+ },
+ "solids": {
+  "part_types": 305,
+  "solids": 519,
+  "stl_files": 305,
+  "not_closed": [],
+  "not_positive": [],
+  "more_than_one_body": {},
+  "four_wires_in_one_file": [
+   "a_roll_wires",
+   "t_crunch_wires",
+   "t_shoulder_wires",
+   "t_waist_wires"
+  ],
+  "inner_voids_mm3": {
+   "t_chest_core": [
+    -0.0001
+   ]
+  },
+  "edges_with_more_than_two_triangles": {
+   "t_spine_upper": 6,
+   "t_arch_lip": 2,
+   "a_hand": 16,
+   "a_cap_lid": 4
+  },
+  "volume_differs_from_manifest": {
+   "hip_disc": {
+    "stl": 1435.58,
+    "manifest": 1438.4
+   },
+   "knee_disc_out": {
+    "stl": 893.46,
+    "manifest": 896.2
+   },
+   "knee_disc_in": {
+    "stl": 862.58,
+    "manifest": 865.1
+   },
+   "ankle_disc_out": {
+    "stl": 952.09,
+    "manifest": 953.8
+   },
+   "ankle_disc_in": {
+    "stl": 1268.24,
+    "manifest": 1270.0
+   },
+   "ankle_rod_upper": {
+    "stl": 88.3,
+    "manifest": 88.1
+   },
+   "ankle_hub_out": {
+    "stl": 100.47,
+    "manifest": 100.6
+   },
+   "ankle_pin_pitch": {
+    "stl": 94.23,
+    "manifest": 94.4
+   },
+   "slide_rod_1": {
+    "stl": 43.35,
+    "manifest": 43.5
+   },
+   "slide_rod_2": {
+    "stl": 43.28,
+    "manifest": 43.5
+   },
+   "slide_wire": {
+    "stl": 16.48,
+    "manifest": 16.6
+   },
+   "ankle_cup_lower_horn": {
+    "stl": 36.05,
+    "manifest": 36.1
+   }
+  },
+  "no_volume_in_manifest": 165,
+  "files_without_manifest_row": [],
+  "parts_not_in_exactly_one_body": [],
+  "bodies_name_unknown_parts": [],
+  "mounted_in_robot": 304,
+  "not_mounted": [
+   "stand_plug"
+  ],
+  "named_in_no_step": [
+   "pelvis_frame",
+   "stand_plug"
+  ],
+  "order_faults": [],
+  "unknown_names_in_steps": [],
+  "forbidden_words": [],
+  "axes": {
+   "waist_yaw": {
+    "part": "waist_horn",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "crunch": {
+    "part": "t_crunch_horn",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "neck_yaw": {
+    "part": "h_neck_disc",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "neck_pitch": {
+    "part": "h_pitch_disc",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "shoulder_pitch": {
+    "part": "t_shoulder_horn",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "shoulder_roll": {
+    "part": "a_roll_horn",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "elbow": {
+    "part": "a_elbow_disc",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "wrist": {
+    "part": "a_wrist_post",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "cap_lift": {
+    "part": "a_cap_pin_front",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "hip_roll": {
+    "part": "roll_shaft",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "hip_pitch": {
+    "part": "pitch_shaft",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "knee_upper": {
+    "part": "knee_pin_upper",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "knee_lower": {
+    "part": "knee_pin_lower",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "ankle_pitch": {
+    "part": "ankle_pin_pitch",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "ankle_roll": {
+    "part": "ankle_pin_roll",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   }
+  },
+  "passed": true
+ },
+ "static": {
+  "passed": true,
+  "solids": 519,
+  "pairs_near": 2414,
+  "over_limit": 53,
+  "declared_press_fits": [
+   {
+    "a": "M:waist_horn",
+    "b": "M:t_waist_wires",
+    "mm3": 16.0735,
+    "thick_mm": 0.571,
+    "at": [
+     0.0,
+     7.6,
+     288.5
+    ],
+    "declared": "manifest press_fits",
+    "manifest_mm3": 16.5
+   },
+   {
+    "a": "R:front_plate",
+    "b": "R:slide_rod_1",
+    "mm3": 0.3495,
+    "thick_mm": 0.028,
+    "at": [
+     45.2,
+     24.3,
+     164.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:front_plate",
+    "b": "L:slide_rod_1",
+    "mm3": 0.3495,
+    "thick_mm": 0.028,
+    "at": [
+     -45.2,
+     24.3,
+     164.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:front_plate",
+    "b": "R:slide_rod_2",
+    "mm3": 0.3368,
+    "thick_mm": 0.027,
+    "at": [
+     48.8,
+     23.4,
+     165.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:front_plate",
+    "b": "L:slide_rod_2",
+    "mm3": 0.3368,
+    "thick_mm": 0.027,
+    "at": [
+     -48.8,
+     23.4,
+     165.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:ankle_horn_lower",
+    "b": "R:ankle_ball_pin_lower",
+    "mm3": 0.3135,
+    "thick_mm": 0.023,
+    "at": [
+     48.8,
+     2.2,
+     93.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:ankle_horn_lower",
+    "b": "L:ankle_ball_pin_lower",
+    "mm3": 0.3135,
+    "thick_mm": 0.023,
+    "at": [
+     -48.8,
+     2.2,
+     93.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:ankle_horn_upper",
+    "b": "R:ankle_ball_pin_upper",
+    "mm3": 0.3129,
+    "thick_mm": 0.023,
+    "at": [
+     62.0,
+     0.8,
+     118.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:ankle_horn_upper",
+    "b": "L:ankle_ball_pin_upper",
+    "mm3": 0.3129,
+    "thick_mm": 0.023,
+    "at": [
+     -62.0,
+     0.8,
+     118.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_shell_outer",
+    "b": "R:thigh_bone",
+    "mm3": 0.3117,
+    "thick_mm": 0.029,
+    "at": [
+     58.0,
+     7.4,
+     196.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_shell_outer",
+    "b": "L:thigh_bone",
+    "mm3": 0.3117,
+    "thick_mm": 0.029,
+    "at": [
+     -58.0,
+     7.4,
+     196.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:ankle_pin_roll",
+    "b": "R:foot_riser",
+    "mm3": 0.2846,
+    "thick_mm": 0.03,
+    "at": [
+     62.7,
+     -6.6,
+     26.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:ankle_pin_roll",
+    "b": "L:foot_riser",
+    "mm3": 0.2846,
+    "thick_mm": 0.03,
+    "at": [
+     -62.7,
+     -6.6,
+     26.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "M:rear_plate",
+    "mm3": 0.2839,
+    "thick_mm": 0.05,
+    "at": [
+     0.0,
+     -23.7,
+     260.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "M:front_cover",
+    "mm3": 0.2756,
+    "thick_mm": 0.05,
+    "at": [
+     0.0,
+     29.6,
+     259.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:foot_riser",
+    "b": "R:ball_stud_lo",
+    "mm3": 0.2675,
+    "thick_mm": 0.026,
+    "at": [
+     64.3,
+     4.3,
+     30.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:foot_riser",
+    "b": "L:ball_stud_lo",
+    "mm3": 0.2675,
+    "thick_mm": 0.026,
+    "at": [
+     -64.3,
+     4.3,
+     30.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:foot_riser",
+    "b": "R:ball_stud_up",
+    "mm3": 0.2657,
+    "thick_mm": 0.026,
+    "at": [
+     66.9,
+     2.9,
+     32.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:foot_riser",
+    "b": "L:ball_stud_up",
+    "mm3": 0.2657,
+    "thick_mm": 0.026,
+    "at": [
+     -66.9,
+     2.9,
+     32.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_carbon_front",
+    "b": "R:thigh_bone",
+    "mm3": 0.2041,
+    "thick_mm": 0.028,
+    "at": [
+     31.7,
+     25.9,
+     193.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_carbon_front",
+    "b": "L:thigh_bone",
+    "mm3": 0.2041,
+    "thick_mm": 0.028,
+    "at": [
+     -31.7,
+     25.9,
+     193.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_shell_inner",
+    "b": "R:thigh_bone",
+    "mm3": 0.2036,
+    "thick_mm": 0.028,
+    "at": [
+     23.7,
+     1.3,
+     170.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_shell_inner",
+    "b": "L:thigh_bone",
+    "mm3": 0.2036,
+    "thick_mm": 0.028,
+    "at": [
+     -23.7,
+     1.3,
+     170.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_carbon_rear",
+    "b": "R:thigh_bone",
+    "mm3": 0.2012,
+    "thick_mm": 0.028,
+    "at": [
+     24.6,
+     -14.4,
+     198.9
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_carbon_rear",
+    "b": "L:thigh_bone",
+    "mm3": 0.2012,
+    "thick_mm": 0.028,
+    "at": [
+     -24.6,
+     -14.4,
+     198.9
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "R:crotch_strut",
+    "mm3": 0.1378,
+    "thick_mm": 0.05,
+    "at": [
+     14.0,
+     22.6,
+     271.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "L:crotch_strut",
+    "mm3": 0.1378,
+    "thick_mm": 0.05,
+    "at": [
+     -14.0,
+     22.6,
+     271.6
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_cap",
+    "b": "R:knee_block",
+    "mm3": 0.1325,
+    "thick_mm": 0.028,
+    "at": [
+     52.8,
+     26.0,
+     140.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_cap",
+    "b": "L:knee_block",
+    "mm3": 0.1325,
+    "thick_mm": 0.028,
+    "at": [
+     -52.8,
+     26.0,
+     140.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_gold",
+    "b": "R:thigh_bone",
+    "mm3": 0.1257,
+    "thick_mm": 0.035,
+    "at": [
+     30.1,
+     21.4,
+     168.9
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_gold",
+    "b": "L:thigh_bone",
+    "mm3": 0.1257,
+    "thick_mm": 0.035,
+    "at": [
+     -30.1,
+     21.4,
+     168.9
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:thigh_gap",
+    "b": "R:thigh_bone",
+    "mm3": 0.1205,
+    "thick_mm": 0.035,
+    "at": [
+     24.9,
+     24.1,
+     198.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:thigh_gap",
+    "b": "L:thigh_bone",
+    "mm3": 0.1205,
+    "thick_mm": 0.035,
+    "at": [
+     -24.9,
+     24.1,
+     198.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_hub_in",
+    "b": "R:knee_block",
+    "mm3": 0.1175,
+    "thick_mm": 0.035,
+    "at": [
+     41.6,
+     17.4,
+     139.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_hub_in",
+    "b": "L:knee_block",
+    "mm3": 0.1175,
+    "thick_mm": 0.035,
+    "at": [
+     -41.6,
+     17.4,
+     139.1
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_hub_out",
+    "b": "R:knee_block",
+    "mm3": 0.1169,
+    "thick_mm": 0.034,
+    "at": [
+     61.7,
+     11.1,
+     140.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_hub_out",
+    "b": "L:knee_block",
+    "mm3": 0.1169,
+    "thick_mm": 0.034,
+    "at": [
+     -61.7,
+     11.1,
+     140.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_disc_in",
+    "b": "R:carrier_in",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "at": [
+     35.0,
+     7.3,
+     141.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_disc_in",
+    "b": "L:carrier_in",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "at": [
+     -35.0,
+     7.3,
+     141.2
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_disc_out",
+    "b": "R:carrier_out",
+    "mm3": 0.1026,
+    "thick_mm": 0.028,
+    "at": [
+     60.9,
+     0.4,
+     146.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_disc_out",
+    "b": "L:carrier_out",
+    "mm3": 0.1026,
+    "thick_mm": 0.028,
+    "at": [
+     -60.9,
+     0.4,
+     146.4
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_barrel",
+    "b": "R:knee_block",
+    "mm3": 0.0961,
+    "thick_mm": 0.015,
+    "at": [
+     46.1,
+     0.9,
+     145.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_barrel",
+    "b": "L:knee_block",
+    "mm3": 0.0961,
+    "thick_mm": 0.015,
+    "at": [
+     -46.1,
+     0.9,
+     145.7
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:knee_drum_in",
+    "b": "R:carrier_in",
+    "mm3": 0.0774,
+    "thick_mm": 0.033,
+    "at": [
+     35.4,
+     2.8,
+     142.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "L:knee_drum_in",
+    "b": "L:carrier_in",
+    "mm3": 0.0774,
+    "thick_mm": 0.033,
+    "at": [
+     -35.4,
+     2.8,
+     142.0
+    ],
+    "declared": "press_fit trong build-order"
+   },
+   {
+    "a": "R:a_blade_low",
+    "b": "R:a_blade_tip",
+    "mm3": 0.0704,
+    "thick_mm": 0.022,
+    "at": [
+     114.3,
+     -34.0,
+     320.0
+    ],
+    "declared": "manifest press_fits",
+    "manifest_mm3": 0.07
+   },
+   {
+    "a": "L:a_blade_low",
+    "b": "L:a_blade_tip",
+    "mm3": 0.0704,
+    "thick_mm": 0.021,
+    "at": [
+     -114.3,
+     -34.0,
+     320.0
+    ],
+    "declared": "manifest press_fits",
+    "manifest_mm3": 0.07
+   }
+  ],
+  "bought_or_exchanged": [
+   {
+    "a": "M:stand_tube",
+    "b": "M:stand_plug",
+    "mm3": 392.2179,
+    "thick_mm": 0.88,
+    "at": [
+     0.0,
+     -26.0,
+     250.0
+    ],
+    "declared": "hai khối dùng thay nhau, không lắp cùng lúc"
+   },
+   {
+    "a": "M:waist_servo",
+    "b": "M:waist_horn",
+    "mm3": 4.0601,
+    "thick_mm": 0.097,
+    "at": [
+     0.0,
+     7.6,
+     287.6
+    ],
+    "declared": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "R:roll_servo",
+    "b": "R:roll_horn",
+    "mm3": 4.0599,
+    "thick_mm": 0.097,
+    "at": [
+     17.0,
+     -13.6,
+     274.5
+    ],
+    "declared": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:roll_servo",
+    "b": "L:roll_horn",
+    "mm3": 4.0599,
+    "thick_mm": 0.097,
+    "at": [
+     -17.0,
+     -13.6,
+     274.5
+    ],
+    "declared": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "R:pitch_servo",
+    "b": "R:pitch_horn",
+    "mm3": 4.0598,
+    "thick_mm": 0.097,
+    "at": [
+     42.7,
+     -5.4,
+     235.4
+    ],
+    "declared": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:pitch_servo",
+    "b": "L:pitch_horn",
+    "mm3": 4.0598,
+    "thick_mm": 0.097,
+    "at": [
+     -42.7,
+     -5.4,
+     235.4
+    ],
+    "declared": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   }
+  ],
+  "undeclared": [],
+  "under_limit_undeclared": [
+   {
+    "a": "M:t_arch_lip",
+    "b": "R:t_lower",
+    "mm3": 0.0083,
+    "thick_mm": 0.045,
+    "at": [
+     21.1,
+     35.5,
+     328.8
+    ]
+   },
+   {
+    "a": "R:a_forearm",
+    "b": "R:a_fore_piston",
+    "mm3": 0.012,
+    "thick_mm": 0.041,
+    "at": [
+     105.3,
+     11.2,
+     243.3
+    ]
+   },
+   {
+    "a": "L:knee_hub_out",
+    "b": "L:knee_drum_out",
+    "mm3": 0.0315,
+    "thick_mm": 0.05,
+    "at": [
+     -54.6,
+     -6.1,
+     146.2
+    ]
+   },
+   {
+    "a": "M:t_chest_core",
+    "b": "L:t_lower",
+    "mm3": 0.016,
+    "thick_mm": 0.06,
+    "at": [
+     -32.7,
+     -39.3,
+     338.5
+    ]
+   },
+   {
+    "a": "M:front_cover",
+    "b": "M:crotch_plate",
+    "mm3": 0.009,
+    "thick_mm": 0.001,
+    "at": [
+     0.1,
+     30.4,
+     240.0
+    ]
+   },
+   {
+    "a": "M:t_chest_core",
+    "b": "R:t_lower",
+    "mm3": 0.016,
+    "thick_mm": 0.06,
+    "at": [
+     32.7,
+     -39.3,
+     338.5
+    ]
+   },
+   {
+    "a": "L:a_forearm",
+    "b": "L:a_fore_piston",
+    "mm3": 0.012,
+    "thick_mm": 0.041,
+    "at": [
+     -105.3,
+     11.2,
+     243.3
+    ]
+   },
+   {
+    "a": "L:a_cuff",
+    "b": "L:a_blade_low",
+    "mm3": 0.0102,
+    "thick_mm": 0.009,
+    "at": [
+     -117.9,
+     3.1,
+     231.3
+    ]
+   },
+   {
+    "a": "R:knee_hub_out",
+    "b": "R:knee_drum_out",
+    "mm3": 0.0315,
+    "thick_mm": 0.05,
+    "at": [
+     54.6,
+     -6.1,
+     146.2
+    ]
+   },
+   {
+    "a": "R:a_cuff",
+    "b": "R:a_blade_low",
+    "mm3": 0.0102,
+    "thick_mm": 0.009,
+    "at": [
+     117.9,
+     3.1,
+     231.3
+    ]
+   }
+  ]
+ },
+ "motion": {
+  "passed": false,
+  "what": "mm³ là phần chồng THÊM so với tư thế thẳng; cặp có 'reason' là chỗ cọ đã khai hoặc sai số lưới đa giác",
+  "single_joint": {
+   "joints": 24,
+   "angles": 1974,
+   "step_deg": 1,
+   "contacts": [
+    {
+     "a": "L:a_twist_clip",
+     "b": "L:a_arm_lower",
+     "times": 24,
+     "worst_mm3": 0.127,
+     "at": [
+      -68.8,
+      -16.8,
+      346.5
+     ],
+     "pose": {
+      "L.arm_twist": 38.0
+     },
+     "where": "L.arm_twist",
+     "reason": "ngàm của khớp arm_twist cọ trong rãnh, đã khai ở 'catch' (uốn 0.25 mm)"
+    },
+    {
+     "a": "R:a_twist_clip",
+     "b": "R:a_arm_lower",
+     "times": 24,
+     "worst_mm3": 0.127,
+     "at": [
+      68.8,
+      -16.8,
+      346.5
+     ],
+     "pose": {
+      "R.arm_twist": 38.0
+     },
+     "where": "R.arm_twist",
+     "reason": "ngàm của khớp arm_twist cọ trong rãnh, đã khai ở 'catch' (uốn 0.25 mm)"
+    },
+    {
+     "a": "L:bearing_pitch_out",
+     "b": "L:pitch_shaft",
+     "times": 14,
+     "worst_mm3": 0.053,
+     "at": [
+      -42.0,
+      8.8,
+      243.0
+     ],
+     "pose": {
+      "L.hip_pitch": 41.0
+     },
+     "where": "L.hip_pitch",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "L:bearing_pitch_in",
+     "b": "L:pitch_shaft",
+     "times": 14,
+     "worst_mm3": 0.053,
+     "at": [
+      -28.4,
+      10.7,
+      240.6
+     ],
+     "pose": {
+      "L.hip_pitch": 41.0
+     },
+     "where": "L.hip_pitch",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "L:roll_shaft",
+     "b": "L:bearing_roll_rear",
+     "times": 8,
+     "worst_mm3": 0.053,
+     "at": [
+      -32.0,
+      -12.8,
+      262.0
+     ],
+     "pose": {
+      "L.hip_roll": 19.0
+     },
+     "where": "L.hip_roll",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "L:roll_shaft",
+     "b": "L:bearing_roll_front",
+     "times": 8,
+     "worst_mm3": 0.053,
+     "at": [
+      -32.0,
+      4.4,
+      262.0
+     ],
+     "pose": {
+      "L.hip_roll": 19.0
+     },
+     "where": "L.hip_roll",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "R:bearing_pitch_out",
+     "b": "R:pitch_shaft",
+     "times": 14,
+     "worst_mm3": 0.053,
+     "at": [
+      42.0,
+      8.8,
+      243.0
+     ],
+     "pose": {
+      "R.hip_pitch": 41.0
+     },
+     "where": "R.hip_pitch",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "R:bearing_pitch_in",
+     "b": "R:pitch_shaft",
+     "times": 14,
+     "worst_mm3": 0.053,
+     "at": [
+      28.4,
+      10.7,
+      240.6
+     ],
+     "pose": {
+      "R.hip_pitch": 41.0
+     },
+     "where": "R.hip_pitch",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "R:roll_shaft",
+     "b": "R:bearing_roll_rear",
+     "times": 8,
+     "worst_mm3": 0.053,
+     "at": [
+      32.0,
+      -12.8,
+      262.0
+     ],
+     "pose": {
+      "R.hip_roll": 19.0
+     },
+     "where": "R.hip_roll",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    },
+    {
+     "a": "R:roll_shaft",
+     "b": "R:bearing_roll_front",
+     "times": 8,
+     "worst_mm3": 0.053,
+     "at": [
+      32.0,
+      4.4,
+      262.0
+     ],
+     "pose": {
+      "R.hip_roll": 19.0
+     },
+     "where": "R.hip_roll",
+     "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+    }
+   ]
+  },
+  "combined": {
+   "poses": 800,
+   "seeds": [
+    11,
+    12
+   ],
+   "half": "nửa bốc đều, nửa đẩy từng khớp ra sát ranh giới quy tắc",
+   "pairs": "mọi cặp khối mà vị trí với nhau phụ thuộc từ hai góc trở lên; cặp chỉ phụ thuộc một góc đã quét hết ở single_joint",
+   "contacts": []
+  },
+  "arms_pushed": {
+   "poses": 6000,
+   "seed": 13,
+   "pairs": "cẳng tay, bàn tay với mọi khối ngoài cánh tay đó",
+   "contacts": []
+  },
+  "known_gap": {
+   "pose": {
+    "L.hip_pitch": 45,
+    "L.hip_roll": 20,
+    "crunch": 15,
+    "waist_yaw": -10.99,
+    "L.shoulder_roll": 5,
+    "L.arm_twist": -0.9,
+    "L.elbow": -17.9
+   },
+   "allowed_by_rules": false,
+   "lean_pose": {
+    "waist_yaw": 8.344,
+    "crunch": 15.0,
+    "R.hip_pitch": -0.618,
+    "R.hip_roll": 0.999,
+    "R.knee": 17.797,
+    "R.shoulder_pitch": 9.772,
+    "R.arm_twist": 7.923,
+    "R.elbow": -57.537,
+    "R.wrist": 8.592
+   },
+   "lean_pose_allowed_by_rules": true,
+   "contacts": {
+    "lỗ hổng đã biết, tay trái": [
+     [
+      17.6715,
+      0.0,
+      "L:thigh_shell_outer",
+      "L:a_hand",
+      [
+       -91.0,
+       44.2,
+       198.4
+      ]
+     ]
+    ],
+    "lỗ hổng đã biết, tay phải": [
+     [
+      17.6715,
+      0.0,
+      "R:thigh_shell_outer",
+      "R:a_hand",
+      [
+       91.0,
+       44.2,
+       198.4
+      ]
+     ]
+    ],
+    "lỗ hổng cúi người, chân thẳng": [
+     [
+      38.5926,
+      0.0,
+      "R:thigh_shell_outer",
+      "R:a_hand",
+      [
+       66.2,
+       -1.9,
+       189.6
+      ]
+     ]
+    ]
+   },
+   "around": {
+    "poses": 3000,
+    "seed": 15,
+    "touching": 0,
+    "range_of_angles_when_touching": {},
+    "contacts": []
+   }
+  },
+  "downhill_search": {
+   "how": "Mỗi lượt bốc 25 tư thế được phép, lấy tư thế gần nhất rồi nhích các góc 400 lần để cẳng tay, bàn tay lại gần một đích (đùi, gối, ống chân, hông, thân) mà vẫn trong quy tắc; tư thế cuối đo chồng lấn thật.",
+   "rules_now": {
+    "searches": 800,
+    "touching": 9,
+    "closest_mm": [
+     0.55,
+     0.56,
+     0.73,
+     0.95,
+     1.0
+    ],
+    "contacts": [
+     {
+      "a": "L:thigh_shell_outer",
+      "b": "L:a_hand",
+      "times": 7,
+      "worst_mm3": 40.361,
+      "at": [
+       -57.6,
+       24.7,
+       252.2
+      ],
+      "pose": {
+       "waist_yaw": -1.062,
+       "crunch": -25.0,
+       "L.hip_pitch": -1.125,
+       "L.hip_roll": 0.904,
+       "L.knee": 3.99,
+       "L.shoulder_pitch": -19.997,
+       "L.arm_twist": -1.983,
+       "L.elbow": 63.458,
+       "L.wrist": 3.374
+      },
+      "where": "dò mới 46",
+      "reason": null
+     },
+     {
+      "a": "R:thigh_shell_outer",
+      "b": "R:a_hand",
+      "times": 2,
+      "worst_mm3": 6.728,
+      "at": [
+       59.5,
+       26.8,
+       232.9
+      ],
+      "pose": {
+       "waist_yaw": -1.509,
+       "crunch": -24.974,
+       "R.hip_pitch": 0.677,
+       "R.hip_roll": -0.423,
+       "R.knee": -0.551,
+       "R.shoulder_pitch": -19.97,
+       "R.shoulder_roll": 0.217,
+       "R.arm_twist": -1.833,
+       "R.elbow": 59.544,
+       "R.wrist": -27.883
+      },
+      "where": "dò mới 671",
+      "reason": null
+     },
+     {
+      "a": "L:hip_well",
+      "b": "L:a_hand",
+      "times": 1,
+      "worst_mm3": 1.38,
+      "at": [
+       -58.0,
+       20.9,
+       250.1
+      ],
+      "pose": {
+       "waist_yaw": 0.202,
+       "crunch": -25.0,
+       "L.hip_pitch": -9.651,
+       "L.hip_roll": 0.943,
+       "L.knee": 52.307,
+       "L.shoulder_pitch": -20.0,
+       "L.arm_twist": -1.998,
+       "L.elbow": 65.147,
+       "L.wrist": 12.215
+      },
+      "where": "dò mới 288",
+      "reason": null
+     }
+    ]
+   },
+   "old_rules_as_control": {
+    "meaning": "Dò y như vậy với 20 hộp avoid cũ: phải tìm ra chỗ chạm, nếu không thì phép dò vô nghĩa.",
+    "source": "docs/R&D/upper-body/snapshots/5-cap-spine-blade/kinematics.json",
+    "searches": 64,
+    "touching": 29,
+    "closest_mm": [
+     0.32,
+     0.34,
+     0.36,
+     0.39,
+     0.47
+    ],
+    "contacts": [
+     {
+      "a": "R:thigh_shell_outer",
+      "b": "R:a_hand",
+      "times": 10,
+      "worst_mm3": 84.521,
+      "at": [
+       78.5,
+       59.2,
+       196.0
+      ],
+      "pose": {
+       "waist_yaw": 10.976,
+       "crunch": 12.035,
+       "R.hip_pitch": 35.402,
+       "R.hip_roll": 9.621,
+       "R.knee": 85.36,
+       "R.shoulder_pitch": 1.935,
+       "R.arm_twist": -0.46,
+       "R.elbow": -9.14,
+       "R.wrist": -2.232
+      },
+      "where": "dò cũ 31",
+      "reason": null
+     },
+     {
+      "a": "R:shin_half_out",
+      "b": "R:a_hand",
+      "times": 3,
+      "worst_mm3": 54.445,
+      "at": [
+       80.8,
+       -61.6,
+       178.8
+      ],
+      "pose": {
+       "waist_yaw": -30.0,
+       "crunch": -1.165,
+       "R.hip_pitch": -10.0,
+       "R.hip_roll": 19.936,
+       "R.knee": 87.939,
+       "R.shoulder_pitch": 0.774,
+       "R.shoulder_roll": 5.197,
+       "R.arm_twist": -1.785,
+       "R.elbow": -17.087,
+       "R.wrist": -10.908
+      },
+      "where": "dò cũ 23",
+      "reason": null
+     },
+     {
+      "a": "L:shin_half_out",
+      "b": "L:a_hand",
+      "times": 1,
+      "worst_mm3": 51.926,
+      "at": [
+       -68.2,
+       -58.8,
+       167.8
+      ],
+      "pose": {
+       "waist_yaw": 29.57,
+       "crunch": 15.0,
+       "L.hip_pitch": -10.0,
+       "L.hip_roll": 9.645,
+       "L.knee": 79.56,
+       "L.shoulder_pitch": -10.849,
+       "L.arm_twist": -1.841,
+       "L.elbow": -14.39,
+       "L.wrist": 21.248
+      },
+      "where": "dò cũ 6",
+      "reason": null
+     },
+     {
+      "a": "L:thigh_shell_outer",
+      "b": "L:a_hand",
+      "times": 7,
+      "worst_mm3": 47.903,
+      "at": [
+       -61.0,
+       23.0,
+       247.1
+      ],
+      "pose": {
+       "waist_yaw": -5.374,
+       "crunch": -25.0,
+       "L.hip_pitch": -8.085,
+       "L.hip_roll": 6.912,
+       "L.knee": 14.145,
+       "L.shoulder_pitch": -19.733,
+       "L.arm_twist": -1.955,
+       "L.elbow": 62.644,
+       "L.wrist": 19.396
+      },
+      "where": "dò cũ 46",
+      "reason": null
+     },
+     {
+      "a": "L:arch_side_out",
+      "b": "L:a_hand",
+      "times": 3,
+      "worst_mm3": 45.564,
+      "at": [
+       -79.7,
+       52.6,
+       184.2
+      ],
+      "pose": {
+       "waist_yaw": -10.393,
+       "crunch": 14.622,
+       "L.hip_pitch": 42.315,
+       "L.hip_roll": 9.711,
+       "L.knee": 53.944,
+       "L.shoulder_pitch": 0.608,
+       "L.arm_twist": -0.24,
+       "L.elbow": -11.786,
+       "L.wrist": -23.275
+      },
+      "where": "dò cũ 34",
+      "reason": null
+     },
+     {
+      "a": "R:knee_disc_out",
+      "b": "R:a_hand",
+      "times": 4,
+      "worst_mm3": 41.449,
+      "at": [
+       78.7,
+       61.3,
+       182.1
+      ],
+      "pose": {
+       "waist_yaw": 10.984,
+       "crunch": -4.905,
+       "R.hip_pitch": 45.0,
+       "R.hip_roll": 7.995,
+       "R.knee": 90.0,
+       "R.shoulder_pitch": 18.848,
+       "R.arm_twist": -0.968,
+       "R.elbow": -17.92,
+       "R.wrist": -13.77
+      },
+      "where": "dò cũ 7",
+      "reason": null
+     },
+     {
+      "a": "L:knee_disc_out",
+      "b": "L:a_hand",
+      "times": 2,
+      "worst_mm3": 30.625,
+      "at": [
+       -81.3,
+       64.1,
+       184.2
+      ],
+      "pose": {
+       "waist_yaw": -10.393,
+       "crunch": 14.622,
+       "L.hip_pitch": 42.315,
+       "L.hip_roll": 9.711,
+       "L.knee": 53.944,
+       "L.shoulder_pitch": 0.608,
+       "L.arm_twist": -0.24,
+       "L.elbow": -11.786,
+       "L.wrist": -23.275
+      },
+      "where": "dò cũ 34",
+      "reason": null
+     },
+     {
+      "a": "L:carrier_out",
+      "b": "L:a_hand",
+      "times": 2,
+      "worst_mm3": 23.427,
+      "at": [
+       -78.5,
+       61.1,
+       182.1
+      ],
+      "pose": {
+       "waist_yaw": -10.393,
+       "crunch": 14.622,
+       "L.hip_pitch": 42.315,
+       "L.hip_roll": 9.711,
+       "L.knee": 53.944,
+       "L.shoulder_pitch": 0.608,
+       "L.arm_twist": -0.24,
+       "L.elbow": -11.786,
+       "L.wrist": -23.275
+      },
+      "where": "dò cũ 34",
+      "reason": null
+     },
+     {
+      "a": "R:arch_side_out",
+      "b": "R:a_hand",
+      "times": 5,
+      "worst_mm3": 23.291,
+      "at": [
+       78.5,
+       57.9,
+       187.4
+      ],
+      "pose": {
+       "waist_yaw": 10.926,
+       "crunch": 14.755,
+       "R.hip_pitch": 44.139,
+       "R.hip_roll": 8.771,
+       "R.knee": 14.063,
+       "R.shoulder_pitch": 2.053,
+       "R.shoulder_roll": 0.009,
+       "R.arm_twist": 1.019,
+       "R.elbow": -13.32,
+       "R.wrist": -33.958
+      },
+      "where": "dò cũ 51",
+      "reason": null
+     },
+     {
+      "a": "R:carrier_out",
+      "b": "R:a_hand",
+      "times": 3,
+      "worst_mm3": 15.26,
+      "at": [
+       78.3,
+       69.6,
+       185.5
+      ],
+      "pose": {
+       "waist_yaw": 10.926,
+       "crunch": 14.755,
+       "R.hip_pitch": 44.139,
+       "R.hip_roll": 8.771,
+       "R.knee": 14.063,
+       "R.shoulder_pitch": 2.053,
+       "R.shoulder_roll": 0.009,
+       "R.arm_twist": 1.019,
+       "R.elbow": -13.32,
+       "R.wrist": -33.958
+      },
+      "where": "dò cũ 51",
+      "reason": null
+     },
+     {
+      "a": "R:thigh_slot",
+      "b": "R:a_blade_tip",
+      "times": 1,
+      "worst_mm3": 9.691,
+      "at": [
+       76.3,
+       36.0,
+       233.6
+      ],
+      "pose": {
+       "waist_yaw": 30.0,
+       "crunch": 15.0,
+       "R.hip_pitch": 45.0,
+       "R.hip_roll": 20.0,
+       "R.knee": 78.748,
+       "R.shoulder_pitch": 56.229,
+       "R.shoulder_roll": 5.158,
+       "R.arm_twist": 22.835,
+       "R.elbow": 69.927,
+       "R.wrist": 23.978
+      },
+      "where": "dò cũ 5",
+      "reason": null
+     },
+     {
+      "a": "R:cup_liner_out",
+      "b": "R:a_hand",
+      "times": 1,
+      "worst_mm3": 8.508,
+      "at": [
+       96.7,
+       47.0,
+       179.7
+      ],
+      "pose": {
+       "waist_yaw": 10.835,
+       "crunch": 2.551,
+       "R.hip_pitch": 45.0,
+       "R.hip_roll": 20.0,
+       "R.knee": 90.0,
+       "R.shoulder_pitch": 9.75,
+       "R.shoulder_roll": 5.029,
+       "R.arm_twist": -0.289,
+       "R.elbow": -17.963,
+       "R.wrist": -15.843
+      },
+      "where": "dò cũ 39",
+      "reason": null
+     },
+     {
+      "a": "L:knee_hub_out",
+      "b": "L:a_hand",
+      "times": 2,
+      "worst_mm3": 7.15,
+      "at": [
+       -77.8,
+       60.3,
+       183.5
+      ],
+      "pose": {
+       "waist_yaw": -10.393,
+       "crunch": 14.622,
+       "L.hip_pitch": 42.315,
+       "L.hip_roll": 9.711,
+       "L.knee": 53.944,
+       "L.shoulder_pitch": 0.608,
+       "L.arm_twist": -0.24,
+       "L.elbow": -11.786,
+       "L.wrist": -23.275
+      },
+      "where": "dò cũ 34",
+      "reason": null
+     },
+     {
+      "a": "R:thigh_shell_outer",
+      "b": "R:a_blade_tip",
+      "times": 3,
+      "worst_mm3": 6.899,
+      "at": [
+       77.0,
+       38.8,
+       237.4
+      ],
+      "pose": {
+       "waist_yaw": 30.0,
+       "crunch": 15.0,
+       "R.hip_pitch": 45.0,
+       "R.hip_roll": 20.0,
+       "R.knee": 78.748,
+       "R.shoulder_pitch": 56.229,
+       "R.shoulder_roll": 5.158,
+       "R.arm_twist": 22.835,
+       "R.elbow": 69.927,
+       "R.wrist": 23.978
+      },
+      "where": "dò cũ 5",
+      "reason": null
+     },
+     {
+      "a": "L:thigh_shell_outer",
+      "b": "L:a_blade_tip",
+      "times": 5,
+      "worst_mm3": 6.47,
+      "at": [
+       -75.0,
+       43.7,
+       238.4
+      ],
+      "pose": {
+       "waist_yaw": -27.286,
+       "crunch": 15.0,
+       "L.hip_pitch": 45.0,
+       "L.hip_roll": 20.0,
+       "L.knee": 78.208,
+       "L.shoulder_pitch": 60.592,
+       "L.shoulder_roll": 5.891,
+       "L.arm_twist": 22.508,
+       "L.elbow": 70.0,
+       "L.wrist": 76.331
+      },
+      "where": "dò cũ 16",
+      "reason": null
+     },
+     {
+      "a": "R:knee_hub_out",
+      "b": "R:a_hand",
+      "times": 2,
+      "worst_mm3": 3.39,
+      "at": [
+       77.0,
+       67.2,
+       186.7
+      ],
+      "pose": {
+       "waist_yaw": 10.926,
+       "crunch": 14.755,
+       "R.hip_pitch": 44.139,
+       "R.hip_roll": 8.771,
+       "R.knee": 14.063,
+       "R.shoulder_pitch": 2.053,
+       "R.shoulder_roll": 0.009,
+       "R.arm_twist": 1.019,
+       "R.elbow": -13.32,
+       "R.wrist": -33.958
+      },
+      "where": "dò cũ 51",
+      "reason": null
+     },
+     {
+      "a": "L:hip_well",
+      "b": "L:a_hand",
+      "times": 1,
+      "worst_mm3": 3.099,
+      "at": [
+       -60.4,
+       20.9,
+       248.1
+      ],
+      "pose": {
+       "waist_yaw": -5.374,
+       "crunch": -25.0,
+       "L.hip_pitch": -8.085,
+       "L.hip_roll": 6.912,
+       "L.knee": 14.145,
+       "L.shoulder_pitch": -19.733,
+       "L.arm_twist": -1.955,
+       "L.elbow": 62.644,
+       "L.wrist": 19.396
+      },
+      "where": "dò cũ 46",
+      "reason": null
+     },
+     {
+      "a": "R:thigh_carbon_front",
+      "b": "R:a_hand",
+      "times": 1,
+      "worst_mm3": 1.32,
+      "at": [
+       76.2,
+       73.8,
+       192.7
+      ],
+      "pose": {
+       "waist_yaw": 10.525,
+       "crunch": 2.024,
+       "R.hip_pitch": 42.717,
+       "R.hip_roll": 9.538,
+       "R.knee": 0.758,
+       "R.shoulder_pitch": 14.514,
+       "R.arm_twist": 3.008,
+       "R.elbow": -13.828,
+       "R.wrist": -38.472
+      },
+      "where": "dò cũ 47",
+      "reason": null
+     }
+    ]
+   }
+  }
+ },
+ "assembly": {
+  "passed": true,
+  "rule": "đạt = thông, hoặc chỗ chạm nằm trong độ uốn ngàm / gân ép đã khai của bước",
+  "numbering": "số bước đếm từ 0",
+  "upper": {
+   "steps": "138 đến 291",
+   "steps_replayed": 154,
+   "right_side_replayed_too": 21,
+   "clear": 55,
+   "explained": 120,
+   "blocked": [],
+   "snap_named_but_nothing_bends": [],
+   "by_kind": {
+    "ngàm có tên trong bước": 107,
+    "ngàm có tên trong bước, kèm vết rất nhỏ sâu hơn độ uốn": 1,
+    "ngàm có tên, bước không ghi nó bám mảnh nào": 15
+   },
+   "light_undeclared": [],
+   "snap_without_partner": [
+    {
+     "step": 222,
+     "side": "L",
+     "pair": [
+      "L:a_fore_inner",
+      "L:a_forearm"
+     ],
+     "extra_mm3": 0.124,
+     "depth_mm": 0.071
+    },
+    {
+     "step": 223,
+     "side": "L",
+     "pair": [
+      "L:a_fore_outer",
+      "L:a_forearm"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 224,
+     "side": "L",
+     "pair": [
+      "L:a_cuff",
+      "L:a_forearm"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.071
+    },
+    {
+     "step": 226,
+     "side": "L",
+     "pair": [
+      "L:a_fore_front",
+      "L:a_forearm"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 227,
+     "side": "L",
+     "pair": [
+      "L:a_fore_strip",
+      "L:a_forearm"
+     ],
+     "extra_mm3": 0.184,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 228,
+     "side": "L",
+     "pair": [
+      "L:a_fore_vent",
+      "L:a_fore_strip"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 231,
+     "side": "L",
+     "pair": [
+      "L:a_blade_tip",
+      "L:a_blade_low"
+     ],
+     "extra_mm3": 0.456,
+     "depth_mm": 0.29
+    },
+    {
+     "step": 232,
+     "side": "L",
+     "pair": [
+      "L:a_blade_low",
+      "L:a_cuff"
+     ],
+     "extra_mm3": 0.639,
+     "depth_mm": 0.183
+    },
+    {
+     "step": 266,
+     "side": "L",
+     "pair": [
+      "M:h_helmet",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.157,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 267,
+     "side": "L",
+     "pair": [
+      "M:h_side_panel_l",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 268,
+     "side": "L",
+     "pair": [
+      "M:h_side_panel_r",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 269,
+     "side": "L",
+     "pair": [
+      "M:h_rear_panel",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.184,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 270,
+     "side": "L",
+     "pair": [
+      "M:h_rear_band_l",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.061,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 271,
+     "side": "L",
+     "pair": [
+      "M:h_rear_band_r",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.061,
+     "depth_mm": 0.07
+    },
+    {
+     "step": 280,
+     "side": "L",
+     "pair": [
+      "M:h_crown_strip",
+      "M:h_skull"
+     ],
+     "extra_mm3": 0.123,
+     "depth_mm": 0.07
+    }
+   ],
+   "detail": [
+    {
+     "step": 138,
+     "side": "L",
+     "name": "neck flange onto the spline of the servo; servo at its zero angle first",
+     "onto": "t_neck_yaw_servo",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 139,
+     "side": "L",
+     "name": "neck servo with flange from the front into its cradle",
+     "onto": "t_chest_core",
+     "positions": 144,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 140,
+     "side": "L",
+     "name": "neck key from below until it clicks",
+     "onto": "t_chest_core",
+     "positions": 320,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_neck_key",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.432,
+       "depth_mm": 0.3,
+       "at": "mốc 0+0.04",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 141,
+     "side": "L",
+     "name": "shoulder horn and four wires into the flange",
+     "onto": "t_shoulder_flange",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 142,
+     "side": "L",
+     "name": "shoulder flange onto the spline of the servo; servo at its zero angle first",
+     "onto": "t_shoulder_pitch_servo",
+     "positions": 101,
+     "moving": 3,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 143,
+     "side": "L",
+     "name": "shoulder servo with horn, wires and flange from below into its cradle",
+     "onto": "t_chest_core",
+     "positions": 433,
+     "moving": 4,
+     "obstacles": 8,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 143,
+     "side": "R",
+     "name": "shoulder servo with horn, wires and flange from below into its cradle",
+     "onto": "t_chest_core",
+     "positions": 433,
+     "moving": 4,
+     "obstacles": 8,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 144,
+     "side": "L",
+     "name": "shoulder key from the middle of the chest until it clicks",
+     "onto": "t_chest_core",
+     "positions": 320,
+     "moving": 1,
+     "obstacles": 13,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_shoulder_key",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.425,
+       "depth_mm": 0.3,
+       "at": "mốc 0+0.04",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 144,
+     "side": "R",
+     "name": "shoulder key from the middle of the chest until it clicks",
+     "onto": "t_chest_core",
+     "positions": 320,
+     "moving": 1,
+     "obstacles": 13,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_shoulder_key",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.425,
+       "depth_mm": 0.3,
+       "at": "mốc 0+0.04",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 145,
+     "side": "L",
+     "name": "ribbed disc over the front ring, four split pegs",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 15,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_drum",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 145,
+     "side": "R",
+     "name": "ribbed disc over the front ring, four split pegs",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 15,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_drum",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "1.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 146,
+     "side": "L",
+     "name": "crunch horn and four wires into the flange",
+     "onto": "t_crunch_flange",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 147,
+     "side": "L",
+     "name": "crunch flange onto the spline of the servo; servo at its zero angle first",
+     "onto": "t_crunch_servo",
+     "positions": 101,
+     "moving": 3,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 148,
+     "side": "L",
+     "name": "steel pins 3 and 2 mm into the right arm of the chest",
+     "onto": "t_chest_core",
+     "positions": 855,
+     "moving": 2,
+     "obstacles": 16,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "t_drum",
+      "t_neck_flange",
+      "t_neck_key",
+      "t_neck_yaw_servo",
+      "t_shoulder_flange",
+      "t_shoulder_horn",
+      "t_shoulder_key",
+      "t_shoulder_pitch_servo",
+      "t_shoulder_wires"
+     ]
+    },
+    {
+     "step": 149,
+     "side": "L",
+     "name": "crunch servo with horn, wires and flange onto the right arm of the chest",
+     "onto": "t_chest_core",
+     "positions": 847,
+     "moving": 4,
+     "obstacles": 18,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 150,
+     "side": "L",
+     "name": "crunch lock ring in, a quarter turn until it clicks",
+     "onto": "t_chest_core",
+     "positions": 285,
+     "moving": 1,
+     "obstacles": 22,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_crunch_lock_ring",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.976,
+       "depth_mm": 0.204,
+       "at": "mốc 3+0.56",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 151,
+     "side": "L",
+     "name": "crunch cover disc; goes in only on a closed lock",
+     "onto": "t_chest_core",
+     "positions": 230,
+     "moving": 1,
+     "obstacles": 23,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_crunch_cover_disc",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.253,
+       "at": "mốc 0+0.60",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 152,
+     "side": "L",
+     "name": "steel pins 3 and 2 mm into the abdomen",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 153,
+     "side": "L",
+     "name": "side rod onto the side plate, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 4,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_side_rod",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_waist_pin_2",
+      "t_waist_pin_3"
+     ]
+    },
+    {
+     "step": 153,
+     "side": "R",
+     "name": "side rod onto the side plate, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 4,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_side_rod",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_waist_pin_2",
+      "t_waist_pin_3"
+     ]
+    },
+    {
+     "step": 154,
+     "side": "L",
+     "name": "side piston onto the side plate, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 6,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_side_piston",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_waist_pin_2",
+      "t_waist_pin_3"
+     ]
+    },
+    {
+     "step": 154,
+     "side": "R",
+     "name": "side piston onto the side plate, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 6,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_side_piston",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_waist_pin_2",
+      "t_waist_pin_3"
+     ]
+    },
+    {
+     "step": 155,
+     "side": "L",
+     "name": "abdomen from the front over the crunch servo",
+     "onto": "t_chest_core",
+     "positions": 142,
+     "moving": 7,
+     "obstacles": 24,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 156,
+     "side": "L",
+     "name": "steel pin into the rear end of the crunch axis",
+     "onto": "t_chest_core",
+     "positions": 109,
+     "moving": 1,
+     "obstacles": 31,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 157,
+     "side": "L",
+     "name": "key over the pin from the rear until it clicks",
+     "onto": "t_chest_core",
+     "positions": 138,
+     "moving": 1,
+     "obstacles": 32,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_crunch_pin_key",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.432,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 158,
+     "side": "L",
+     "name": "key over the crunch servo from the left until it clicks",
+     "onto": "t_chest_core",
+     "positions": 130,
+     "moving": 1,
+     "obstacles": 33,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_crunch_key",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.432,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 159,
+     "side": "L",
+     "name": "dark cover of the lower back onto the abdomen until it clicks, before the lower spine",
+     "onto": "t_abdomen_core",
+     "positions": 118,
+     "moving": 1,
+     "obstacles": 34,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_spine_cover",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "1.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 160,
+     "side": "L",
+     "name": "lower spine onto the abdomen, two split pegs",
+     "onto": "t_chest_core",
+     "positions": 121,
+     "moving": 1,
+     "obstacles": 35,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_spine_lower",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_spine_cover"
+     ]
+    },
+    {
+     "step": 161,
+     "side": "L",
+     "name": "dark screen between the rear rails until it clicks, before the upper spine",
+     "onto": "t_chest_core",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 36,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_spine_screen",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 162,
+     "side": "L",
+     "name": "upper spine onto the rear rails, four split pegs",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 37,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_spine_upper",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "1.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "t_spine_cover",
+      "t_spine_screen"
+     ]
+    },
+    {
+     "step": 163,
+     "side": "L",
+     "name": "waist horn and four wires into the flange",
+     "onto": "t_waist_flange",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 164,
+     "side": "L",
+     "name": "waist flange with horn from the rear into the waist ring",
+     "onto": "t_waist_ring",
+     "positions": 105,
+     "moving": 3,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 165,
+     "side": "L",
+     "name": "waist ring with horn and flange down onto the waist servo, two legs snap under the ledge; servo at its zero angle first",
+     "onto": "pelvis_frame",
+     "positions": 101,
+     "moving": 4,
+     "obstacles": 269,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_waist_ring",
+        "M:pelvis_frame"
+       ],
+       "extra_mm3": 3.854,
+       "depth_mm": 0.5,
+       "at": "4.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 166,
+     "side": "L",
+     "name": "steel strut from below into the neck sleeve, on the bench: l1",
+     "onto": "t_neck_sleeve",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 167,
+     "side": "L",
+     "name": "steel strut from below into the neck sleeve, on the bench: r1",
+     "onto": "t_neck_sleeve",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 2,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "t_neck_strut_l1"
+     ]
+    },
+    {
+     "step": 168,
+     "side": "L",
+     "name": "steel strut from below into the neck sleeve, on the bench: l2",
+     "onto": "t_neck_sleeve",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "t_neck_strut_l1",
+      "t_neck_strut_r1"
+     ]
+    },
+    {
+     "step": 169,
+     "side": "L",
+     "name": "steel strut from below into the neck sleeve, on the bench: r2",
+     "onto": "t_neck_sleeve",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 4,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "t_neck_strut_l1",
+      "t_neck_strut_l2",
+      "t_neck_strut_r1"
+     ]
+    },
+    {
+     "step": 170,
+     "side": "L",
+     "name": "neck sleeve with its struts from above until it clicks",
+     "onto": "t_chest_core",
+     "positions": 108,
+     "moving": 5,
+     "obstacles": 38,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_neck_sleeve",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.388,
+       "depth_mm": 0.109,
+       "at": "3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 171,
+     "side": "L",
+     "name": "side panel of the abdomen from the side, three split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 116,
+     "moving": 1,
+     "obstacles": 44,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_abdomen_side",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.186,
+       "depth_mm": 0.073,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 171,
+     "side": "R",
+     "name": "side panel of the abdomen from the side, three split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 116,
+     "moving": 1,
+     "obstacles": 44,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_abdomen_side",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.185,
+       "depth_mm": 0.072,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 172,
+     "side": "L",
+     "name": "dark panel beside the belly, three split pegs, before the armour of the chest",
+     "onto": "t_abdomen_core",
+     "positions": 109,
+     "moving": 1,
+     "obstacles": 46,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_waist_filler",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.186,
+       "depth_mm": 0.073,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 172,
+     "side": "R",
+     "name": "dark panel beside the belly, three split pegs, before the armour of the chest",
+     "onto": "t_abdomen_core",
+     "positions": 109,
+     "moving": 1,
+     "obstacles": 46,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_waist_filler",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.185,
+       "depth_mm": 0.072,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 173,
+     "side": "L",
+     "name": "hose beside the belly, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 104,
+     "moving": 1,
+     "obstacles": 48,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_waist_hose",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.073,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 173,
+     "side": "R",
+     "name": "hose beside the belly, two split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 104,
+     "moving": 1,
+     "obstacles": 48,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_waist_hose",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.073,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 174,
+     "side": "L",
+     "name": "sleeve onto the hose from the front, its slit opens",
+     "onto": "t_waist_hose",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 50,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_hose_sleeve",
+        "L:t_waist_hose"
+       ],
+       "extra_mm3": 2.604,
+       "depth_mm": 0.15,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 174,
+     "side": "R",
+     "name": "sleeve onto the hose from the front, its slit opens",
+     "onto": "t_waist_hose",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 50,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_hose_sleeve",
+        "R:t_waist_hose"
+       ],
+       "extra_mm3": 2.604,
+       "depth_mm": 0.15,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 175,
+     "side": "L",
+     "name": "dark lip from the front, two split pegs",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 51,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_arch_lip",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 176,
+     "side": "L",
+     "name": "lower chest halves from both sides, three split pegs each",
+     "onto": "t_chest_core",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 53,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_lower",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.168,
+       "depth_mm": 0.143,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 176,
+     "side": "R",
+     "name": "lower chest halves from both sides, three split pegs each",
+     "onto": "t_chest_core",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 53,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_lower",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.168,
+       "depth_mm": 0.143,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 177,
+     "side": "L",
+     "name": "pair of wires beside the column until it clicks",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 55,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_spine_wire",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 177,
+     "side": "R",
+     "name": "pair of wires beside the column until it clicks",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 55,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_spine_wire",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 178,
+     "side": "L",
+     "name": "back plate from behind onto three posts until it clicks",
+     "onto": "t_chest_core",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 57,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_back",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 178,
+     "side": "R",
+     "name": "back plate from behind onto three posts until it clicks",
+     "onto": "t_chest_core",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 57,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_back",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "1.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 179,
+     "side": "L",
+     "name": "breast plates from the front, 20 degrees from outside, three split pegs each",
+     "onto": "t_chest_core",
+     "positions": 124,
+     "moving": 1,
+     "obstacles": 59,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_breast",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 179,
+     "side": "R",
+     "name": "breast plates from the front, 20 degrees from outside, three split pegs each",
+     "onto": "t_chest_core",
+     "positions": 124,
+     "moving": 1,
+     "obstacles": 59,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_breast",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 180,
+     "side": "L",
+     "name": "collar from above until it clicks",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 60,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_collar",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 181,
+     "side": "L",
+     "name": "cheek from outside until it clicks, before the arm",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 62,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_cheek",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 181,
+     "side": "R",
+     "name": "cheek from outside until it clicks, before the arm",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 62,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_cheek",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 182,
+     "side": "L",
+     "name": "gold disc into the cheek until it clicks",
+     "onto": "t_cheek",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 64,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_cheek_disc",
+        "L:t_cheek"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 182,
+     "side": "R",
+     "name": "gold disc into the cheek until it clicks",
+     "onto": "t_cheek",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 64,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_cheek_disc",
+        "R:t_cheek"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 183,
+     "side": "L",
+     "name": "upper belly plate from the front, three split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 65,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_belly_1",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.185,
+       "depth_mm": 0.072,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 184,
+     "side": "L",
+     "name": "label into the pocket on the shoulder, two split pegs",
+     "onto": "t_breast",
+     "positions": 127,
+     "moving": 1,
+     "obstacles": 67,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_shoulder_label",
+        "L:t_breast"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 184,
+     "side": "R",
+     "name": "label into the pocket on the shoulder, two split pegs",
+     "onto": "t_breast",
+     "positions": 127,
+     "moving": 1,
+     "obstacles": 67,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_shoulder_label",
+        "R:t_breast"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 185,
+     "side": "L",
+     "name": "badge into the pocket of the lower chest, two split pegs",
+     "onto": "t_lower",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 69,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_side_badge",
+        "L:t_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.091,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 185,
+     "side": "R",
+     "name": "badge into the pocket of the lower chest, two split pegs",
+     "onto": "t_lower",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 69,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_side_badge",
+        "R:t_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.091,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 186,
+     "side": "L",
+     "name": "breastbone plate from the front, two split pegs",
+     "onto": "t_chest_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 70,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_sternum",
+        "M:t_chest_core"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 187,
+     "side": "L",
+     "name": "gold pin into the upper sleeve, on the bench",
+     "onto": "t_sternum_sleeve",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 188,
+     "side": "L",
+     "name": "lower sleeve onto the gold pin, on the bench",
+     "onto": "t_sternum_pin",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 2,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 189,
+     "side": "L",
+     "name": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+     "onto": "t_sternum",
+     "positions": 101,
+     "moving": 3,
+     "obstacles": 74,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:t_sternum_sleeve",
+        "M:t_sternum"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "1.9 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "L:t_sternum_sleeve_low",
+        "M:t_sternum"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 189,
+     "side": "R",
+     "name": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+     "onto": "t_sternum",
+     "positions": 101,
+     "moving": 3,
+     "obstacles": 74,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:t_sternum_sleeve",
+        "M:t_sternum"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "R:t_sternum_sleeve_low",
+        "M:t_sternum"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 190,
+     "side": "L",
+     "name": "torso down onto the waist flange",
+     "onto": "pelvis_frame",
+     "positions": 101,
+     "moving": 77,
+     "obstacles": 273,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 191,
+     "side": "L",
+     "name": "waist lock ring in, a quarter turn until it clicks",
+     "onto": "t_chest_core",
+     "positions": 299,
+     "moving": 1,
+     "obstacles": 350,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_waist_lock_ring",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.976,
+       "depth_mm": 0.204,
+       "at": "mốc 13+0.33",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 192,
+     "side": "L",
+     "name": "waist cover disc; goes in only on a closed lock",
+     "onto": "t_chest_core",
+     "positions": 735,
+     "moving": 1,
+     "obstacles": 351,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_waist_cover_disc",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.253,
+       "at": "mốc 0+0.60",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 193,
+     "side": "L",
+     "name": "lower belly plate from the front onto the bracket of the waist ring, three split pegs",
+     "onto": "t_waist_ring",
+     "positions": 204,
+     "moving": 1,
+     "obstacles": 352,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_belly_3",
+        "M:t_waist_ring"
+       ],
+       "extra_mm3": 0.186,
+       "depth_mm": 0.072,
+       "at": "mốc 0+0.60",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 194,
+     "side": "L",
+     "name": "middle belly plate from the front over the waist lock, three split pegs",
+     "onto": "t_abdomen_core",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 353,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:t_belly_2",
+        "M:t_abdomen_core"
+       ],
+       "extra_mm3": 0.185,
+       "depth_mm": 0.072,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 195,
+     "side": "L",
+     "name": "two steel pins into the yoke",
+     "onto": "a_yoke",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 196,
+     "side": "L",
+     "name": "roll horn and four wires into the flange (bench)",
+     "onto": "a_roll_flange",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 197,
+     "side": "L",
+     "name": "roll flange with horn onto the spline of the servo (bench); servo at its zero angle first",
+     "onto": "a_shoulder_roll_servo",
+     "positions": 101,
+     "moving": 3,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 198,
+     "side": "L",
+     "name": "roll servo with horn, wires and flange into the yoke",
+     "onto": "a_yoke",
+     "positions": 116,
+     "moving": 4,
+     "obstacles": 3,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 199,
+     "side": "L",
+     "name": "roll key with the bearing stub, until it clicks",
+     "onto": "a_yoke",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 7,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_roll_key",
+        "L:a_yoke"
+       ],
+       "extra_mm3": 0.428,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 200,
+     "side": "L",
+     "name": "two steel pins into the upper arm",
+     "onto": "a_upper_arm",
+     "positions": 118,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 201,
+     "side": "L",
+     "name": "upper arm onto the roll flange",
+     "onto": "a_yoke",
+     "positions": 118,
+     "moving": 3,
+     "obstacles": 8,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 202,
+     "side": "L",
+     "name": "roll lock ring, a quarter turn until it clicks",
+     "onto": "a_upper_arm",
+     "positions": 172,
+     "moving": 1,
+     "obstacles": 11,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_roll_ring",
+        "L:a_upper_arm"
+       ],
+       "extra_mm3": 0.976,
+       "depth_mm": 0.204,
+       "at": "mốc 13+0.33",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 203,
+     "side": "L",
+     "name": "roll cover disc; goes in only on a closed lock",
+     "onto": "a_upper_arm",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 12,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_roll_disc",
+        "L:a_upper_arm"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.253,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 204,
+     "side": "L",
+     "name": "elbow flange onto the spline of the servo (bench); servo at its zero angle first",
+     "onto": "a_elbow_servo",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 205,
+     "side": "L",
+     "name": "elbow servo and flange into the cradle",
+     "onto": "a_arm_lower",
+     "positions": 104,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 206,
+     "side": "L",
+     "name": "elbow key with the bearing stub, until it clicks",
+     "onto": "a_arm_lower",
+     "positions": 110,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_key",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.432,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 207,
+     "side": "L",
+     "name": "wrist post onto the spline of the wrist servo (bench); servo at its zero angle first",
+     "onto": "a_wrist_servo",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 208,
+     "side": "L",
+     "name": "wrist servo and wrist post into the forearm",
+     "onto": "a_forearm",
+     "positions": 141,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_wrist_post",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 4.08,
+       "depth_mm": 0.269,
+       "at": "3.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 209,
+     "side": "L",
+     "name": "wrist key, until it clicks",
+     "onto": "a_forearm",
+     "positions": 133,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_wrist_key",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.449,
+       "depth_mm": 0.3,
+       "at": "0.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 210,
+     "side": "L",
+     "name": "two steel pins into the forearm",
+     "onto": "a_forearm",
+     "positions": 112,
+     "moving": 2,
+     "obstacles": 4,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "a_wrist_key",
+      "a_wrist_post",
+      "a_wrist_servo"
+     ]
+    },
+    {
+     "step": 211,
+     "side": "L",
+     "name": "forearm onto the elbow flange",
+     "onto": "a_arm_lower",
+     "positions": 111,
+     "moving": 6,
+     "obstacles": 4,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 212,
+     "side": "L",
+     "name": "elbow lock ring, a quarter turn until it clicks",
+     "onto": "a_arm_lower",
+     "positions": 160,
+     "moving": 1,
+     "obstacles": 10,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_ring",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.978,
+       "depth_mm": 0.204,
+       "at": "mốc 2+0.88",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 213,
+     "side": "L",
+     "name": "elbow cover disc; goes in only on a closed lock",
+     "onto": "a_arm_lower",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 11,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_disc",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.152,
+       "depth_mm": 0.253,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 214,
+     "side": "L",
+     "name": "inner elbow cheek onto the stub, two split pegs into the forearm",
+     "onto": "a_arm_lower",
+     "positions": 102,
+     "moving": 1,
+     "obstacles": 12,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_cheek",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.099,
+       "depth_mm": 0.061,
+       "at": "2.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 215,
+     "side": "L",
+     "name": "lower arm with its spigot into the collar from below",
+     "onto": "a_yoke",
+     "positions": 101,
+     "moving": 13,
+     "obstacles": 13,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 216,
+     "side": "L",
+     "name": "fork clip from behind into the groove of the spigot",
+     "onto": "a_arm_lower",
+     "positions": 105,
+     "moving": 1,
+     "obstacles": 26,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_twist_clip",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.057,
+       "depth_mm": 0.123,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 217,
+     "side": "L",
+     "name": "rear cheek onto the stub, two split pegs into the upper arm; closes the way of the fork",
+     "onto": "a_upper_arm",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 27,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_upper_rear",
+        "L:a_upper_arm"
+       ],
+       "extra_mm3": 0.157,
+       "depth_mm": 0.07,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 218,
+     "side": "L",
+     "name": "hand onto the wrist post until it clicks",
+     "onto": "a_wrist_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 28,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_hand",
+        "L:a_wrist_post"
+       ],
+       "extra_mm3": 2.253,
+       "depth_mm": 0.2,
+       "at": "2.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 219,
+     "side": "L",
+     "name": "half drum onto the front of the elbow cradle, elbow bent back",
+     "onto": "a_arm_lower",
+     "positions": 108,
+     "moving": 1,
+     "obstacles": 29,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_drum",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 220,
+     "side": "L",
+     "name": "two steel rods from below into the grey cylinder (bench)",
+     "onto": "a_fore_piston",
+     "positions": 109,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 221,
+     "side": "L",
+     "name": "grey cylinder with rods and hoses into the window of the forearm",
+     "onto": "a_forearm",
+     "positions": 132,
+     "moving": 3,
+     "obstacles": 30,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_piston",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.111,
+       "depth_mm": 0.192,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước, kèm vết rất nhỏ sâu hơn độ uốn"
+      }
+     ]
+    },
+    {
+     "step": 222,
+     "side": "L",
+     "name": "inner half of the forearm shell",
+     "onto": "a_yoke",
+     "positions": 152,
+     "moving": 1,
+     "obstacles": 33,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_inner",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.124,
+       "depth_mm": 0.071,
+       "at": "2.4 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 223,
+     "side": "L",
+     "name": "outer half of the forearm shell",
+     "onto": "a_yoke",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 34,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_outer",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 224,
+     "side": "L",
+     "name": "cuff onto the bar of the lower ring",
+     "onto": "a_yoke",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 35,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_cuff",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.071,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 225,
+     "side": "L",
+     "name": "ringed disc onto the outer elbow cheek",
+     "onto": "a_forearm",
+     "positions": 107,
+     "moving": 1,
+     "obstacles": 36,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_ring_out",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 226,
+     "side": "L",
+     "name": "front plate",
+     "onto": "a_yoke",
+     "positions": 134,
+     "moving": 1,
+     "obstacles": 37,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_front",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 227,
+     "side": "L",
+     "name": "strip over the front joints",
+     "onto": "a_yoke",
+     "positions": 109,
+     "moving": 1,
+     "obstacles": 38,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_strip",
+        "L:a_forearm"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 228,
+     "side": "L",
+     "name": "insert in the window of the strip",
+     "onto": "a_yoke",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 39,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_fore_vent",
+        "L:a_fore_strip"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.4 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 229,
+     "side": "L",
+     "name": "rear cover onto the cradle of the elbow servo",
+     "onto": "a_arm_lower",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 40,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_back",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 230,
+     "side": "L",
+     "name": "cylinder and hoses behind the elbow disc",
+     "onto": "a_arm_lower",
+     "positions": 119,
+     "moving": 1,
+     "obstacles": 41,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_hose",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 231,
+     "side": "L",
+     "name": "tip into the lower part of the blade until it clicks (bench)",
+     "onto": "a_blade_low",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_blade_tip",
+        "L:a_blade_low"
+       ],
+       "extra_mm3": 0.456,
+       "depth_mm": 0.29,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 232,
+     "side": "L",
+     "name": "blade over the T head and 8.2 mm down into the cup until it clicks",
+     "onto": "a_yoke",
+     "positions": 213,
+     "moving": 2,
+     "obstacles": 42,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_blade_low",
+        "L:a_cuff"
+       ],
+       "extra_mm3": 0.639,
+       "depth_mm": 0.183,
+       "at": "mốc 18+1.00",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 233,
+     "side": "L",
+     "name": "dark cover onto the front edge of the yoke, two split pegs",
+     "onto": "a_yoke",
+     "positions": 111,
+     "moving": 1,
+     "obstacles": 44,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_shoulder_cover",
+        "L:a_yoke"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 234,
+     "side": "L",
+     "name": "front half of the upper arm shell",
+     "onto": "a_arm_lower",
+     "positions": 138,
+     "moving": 1,
+     "obstacles": 45,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_uarm_front",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 235,
+     "side": "L",
+     "name": "rear half of the upper arm shell",
+     "onto": "a_arm_lower",
+     "positions": 105,
+     "moving": 1,
+     "obstacles": 46,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_uarm_rear",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 236,
+     "side": "L",
+     "name": "gold plate of the upper arm",
+     "onto": "a_arm_lower",
+     "positions": 130,
+     "moving": 1,
+     "obstacles": 47,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_uarm_gold",
+        "L:a_arm_lower"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 237,
+     "side": "L",
+     "name": "cylinder onto the gold plate",
+     "onto": "a_uarm_gold",
+     "positions": 132,
+     "moving": 1,
+     "obstacles": 48,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_uarm_cylinder",
+        "L:a_uarm_gold"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.071,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 238,
+     "side": "L",
+     "name": "ringed disc onto the inner elbow cheek",
+     "onto": "a_elbow_cheek",
+     "positions": 110,
+     "moving": 1,
+     "obstacles": 49,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_elbow_ring_in",
+        "L:a_elbow_cheek"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 239,
+     "side": "L",
+     "name": "hand back onto the hand",
+     "onto": "a_hand",
+     "positions": 103,
+     "moving": 1,
+     "obstacles": 50,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_hand_back",
+        "L:a_hand"
+       ],
+       "extra_mm3": 0.124,
+       "depth_mm": 0.07,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 240,
+     "side": "L",
+     "name": "knuckle plate onto the hand",
+     "onto": "a_hand",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 51,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_knuckle_plate",
+        "L:a_hand"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 241,
+     "side": "L",
+     "name": "roller from behind into the groove of the dome, held there by the tip of the steel pin put into the window from the front (bench)",
+     "onto": "a_cap",
+     "positions": 128,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 242,
+     "side": "L",
+     "name": "lid into the dome (bench)",
+     "onto": "a_cap",
+     "positions": 131,
+     "moving": 1,
+     "obstacles": 2,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 243,
+     "side": "L",
+     "name": "front hinge pin from the front, inside the dome (bench)",
+     "onto": "a_cap",
+     "positions": 112,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "a_cap_roller"
+     ]
+    },
+    {
+     "step": 244,
+     "side": "L",
+     "name": "rear hinge pin from the rear, inside the dome (bench)",
+     "onto": "a_cap",
+     "positions": 112,
+     "moving": 1,
+     "obstacles": 4,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "a_cap_pin_front",
+      "a_cap_roller"
+     ]
+    },
+    {
+     "step": 245,
+     "side": "L",
+     "name": "arm raised to 55 degrees: dome with its lid onto the yoke, three split pegs",
+     "onto": "a_yoke",
+     "positions": 174,
+     "moving": 5,
+     "obstacles": 52,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_cap_lid",
+        "L:a_yoke"
+       ],
+       "extra_mm3": 0.218,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 246,
+     "side": "L",
+     "name": "arm still raised to 55 degrees: steel pin from the front through the window of the dome and the roller into the front cheek, pushed until it meets the higher ribs (its end is then 0.15 below the floor of the groove). To take the dome off: arm to 55 degrees, push this pin 1 mm further in through the window with a 0.8 rod, then pull the dome off outwards and up; the pin is taken out afterwards with tweezers in the recess round it",
+     "onto": "a_upper_arm",
+     "positions": 107,
+     "moving": 1,
+     "obstacles": 57,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 247,
+     "side": "L",
+     "name": "arm onto the shoulder flange of the chest",
+     "onto": "pelvis_frame",
+     "positions": 126,
+     "moving": 58,
+     "obstacles": 412,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 247,
+     "side": "R",
+     "name": "arm onto the shoulder flange of the chest",
+     "onto": "pelvis_frame",
+     "positions": 126,
+     "moving": 58,
+     "obstacles": 412,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 248,
+     "side": "L",
+     "name": "shoulder lock ring from below, a quarter turn until it clicks",
+     "onto": "a_yoke",
+     "positions": 266,
+     "moving": 1,
+     "obstacles": 471,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_shoulder_ring",
+        "L:a_yoke"
+       ],
+       "extra_mm3": 0.976,
+       "depth_mm": 0.204,
+       "at": "mốc 2+0.78",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 248,
+     "side": "R",
+     "name": "shoulder lock ring from below, a quarter turn until it clicks",
+     "onto": "a_yoke",
+     "positions": 266,
+     "moving": 1,
+     "obstacles": 471,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:a_shoulder_ring",
+        "R:a_yoke"
+       ],
+       "extra_mm3": 0.976,
+       "depth_mm": 0.204,
+       "at": "mốc 2+0.78",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 249,
+     "side": "L",
+     "name": "shoulder cover disc from below; goes in only on a closed lock",
+     "onto": "a_yoke",
+     "positions": 237,
+     "moving": 1,
+     "obstacles": 473,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "L:a_shoulder_disc",
+        "L:a_yoke"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.253,
+       "at": "mốc 3+1.00",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 249,
+     "side": "R",
+     "name": "shoulder cover disc from below; goes in only on a closed lock",
+     "onto": "a_yoke",
+     "positions": 237,
+     "moving": 1,
+     "obstacles": 473,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "R:a_shoulder_disc",
+        "R:a_yoke"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.253,
+       "at": "mốc 3+1.00",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 250,
+     "side": "L",
+     "name": "pitch flange onto the spline of the servo (bench); servo at its zero angle first",
+     "onto": "h_neck_pitch_servo",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 251,
+     "side": "L",
+     "name": "pitch servo with its flange into the skull, from below and in front",
+     "onto": "h_skull",
+     "positions": 111,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 252,
+     "side": "L",
+     "name": "slide key over the servo, from the right, until it clicks",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_pitch_key",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.432,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 253,
+     "side": "L",
+     "name": "two steel pins for the nod into the neck post (bench)",
+     "onto": "h_neck_post",
+     "positions": 109,
+     "moving": 2,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 254,
+     "side": "L",
+     "name": "two steel pins for the turn into the neck post (bench)",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 3,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "h_pitch_pin_2",
+      "h_pitch_pin_3"
+     ]
+    },
+    {
+     "step": 255,
+     "side": "L",
+     "name": "neck post from the left onto the pitch flange",
+     "onto": "h_skull",
+     "positions": 110,
+     "moving": 5,
+     "obstacles": 4,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 256,
+     "side": "L",
+     "name": "lock ring into the left cheek, a quarter turn until it clicks",
+     "onto": "h_neck_post",
+     "positions": 122,
+     "moving": 1,
+     "obstacles": 9,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_pitch_ring",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.977,
+       "depth_mm": 0.203,
+       "at": "mốc 9+0.62",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 257,
+     "side": "L",
+     "name": "cover disc over the lock",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 10,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_pitch_disc",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.152,
+       "depth_mm": 0.253,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 258,
+     "side": "L",
+     "name": "right cheek: trunnion into the skull, pegs into the stub",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 11,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_cheek",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 259,
+     "side": "L",
+     "name": "vent into the rear panel, from inside, on the bench",
+     "onto": "h_rear_panel",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 260,
+     "side": "L",
+     "name": "rear cover of the neck from behind",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 12,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_rear",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 261,
+     "side": "L",
+     "name": "copper hose left, from behind",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 13,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 262,
+     "side": "L",
+     "name": "copper hose right, from behind",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 14,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 263,
+     "side": "L",
+     "name": "rod left into the side of the neck",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 15,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 264,
+     "side": "L",
+     "name": "rod right into the side of the neck",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 16,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 265,
+     "side": "L",
+     "name": "visor from below, four pegs into the chin bar",
+     "onto": "h_skull",
+     "positions": 108,
+     "moving": 1,
+     "obstacles": 17,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_visor",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 266,
+     "side": "L",
+     "name": "helmet in one piece, from the front and above",
+     "onto": "h_visor",
+     "positions": 138,
+     "moving": 1,
+     "obstacles": 18,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_helmet",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.157,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      },
+      {
+       "pair": [
+        "M:h_helmet",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.197,
+       "depth_mm": 0.125,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 267,
+     "side": "L",
+     "name": "side panel left",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 19,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_side_panel_l",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 268,
+     "side": "L",
+     "name": "side panel right",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 20,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_side_panel_r",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 269,
+     "side": "L",
+     "name": "rear panel with its vent, from behind",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 2,
+     "obstacles": 21,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_rear_panel",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.184,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 270,
+     "side": "L",
+     "name": "gold band left",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 23,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_rear_band_l",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 271,
+     "side": "L",
+     "name": "gold band right",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 24,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_rear_band_r",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 272,
+     "side": "L",
+     "name": "knuckle left",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 25,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_barrel_joint_l",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 273,
+     "side": "L",
+     "name": "knuckle right",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 26,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_barrel_joint_r",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 274,
+     "side": "L",
+     "name": "short barrel into the left knuckle",
+     "onto": "h_ear_barrel_joint_l",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 27,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_barrel",
+        "M:h_ear_barrel_joint_l"
+       ],
+       "extra_mm3": 0.063,
+       "depth_mm": 0.07,
+       "at": "2.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 275,
+     "side": "L",
+     "name": "cap into the short barrel",
+     "onto": "h_ear_barrel",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 28,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_barrel_cap",
+        "M:h_ear_barrel"
+       ],
+       "extra_mm3": 0.081,
+       "depth_mm": 0.07,
+       "at": "3.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 276,
+     "side": "L",
+     "name": "ear disc left",
+     "onto": "h_side_panel_l",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 29,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_disc_l",
+        "M:h_side_panel_l"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 277,
+     "side": "L",
+     "name": "ear disc right",
+     "onto": "h_side_panel_r",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 30,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_ear_disc_r",
+        "M:h_side_panel_r"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "2.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 278,
+     "side": "L",
+     "name": "gold plate left",
+     "onto": "h_visor",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 31,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_visor_plate_l",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 279,
+     "side": "L",
+     "name": "gold plate right",
+     "onto": "h_visor",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 32,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_visor_plate_r",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 280,
+     "side": "L",
+     "name": "crown strip over the pegs of the helmet",
+     "onto": "h_skull",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 33,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_crown_strip",
+        "M:h_skull"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 281,
+     "side": "L",
+     "name": "head onto the neck flange, straight down",
+     "onto": "pelvis_frame",
+     "positions": 101,
+     "moving": 34,
+     "obstacles": 474,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 282,
+     "side": "L",
+     "name": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
+     "onto": "h_neck_post",
+     "positions": 207,
+     "moving": 1,
+     "obstacles": 508,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_ring",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.977,
+       "depth_mm": 0.203,
+       "at": "mốc 2+0.88",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 283,
+     "side": "L",
+     "name": "cover disc of the neck, same way",
+     "onto": "h_neck_post",
+     "positions": 195,
+     "moving": 1,
+     "obstacles": 509,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_disc",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.152,
+       "depth_mm": 0.253,
+       "at": "mốc 1+0.25",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 284,
+     "side": "L",
+     "name": "front cover of the neck, last, head nodded up",
+     "onto": "h_neck_post",
+     "positions": 191,
+     "moving": 1,
+     "obstacles": 510,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_front",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.07,
+       "at": "mốc 21+0.80",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 285,
+     "side": "L",
+     "name": "steel strut from below into the jaw, on the bench: left",
+     "onto": "h_jaw",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 286,
+     "side": "L",
+     "name": "steel strut from below into the jaw, on the bench: right",
+     "onto": "h_jaw",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 2,
+     "result": "thông",
+     "contacts": [],
+     "mounted_but_missing_in_against": [
+      "h_visor_strut_l"
+     ]
+    },
+    {
+     "step": 287,
+     "side": "L",
+     "name": "lip from below into the jaw, on the bench",
+     "onto": "h_jaw",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 3,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_jaw_lip",
+        "M:h_jaw"
+       ],
+       "extra_mm3": 0.246,
+       "depth_mm": 0.07,
+       "at": "2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 288,
+     "side": "L",
+     "name": "chin plate from the front into the lip, on the bench",
+     "onto": "h_jaw",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 4,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_chin_plate",
+        "M:h_jaw_lip"
+       ],
+       "extra_mm3": 0.102,
+       "depth_mm": 0.1,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 289,
+     "side": "L",
+     "name": "jaw group onto the visor, up and back",
+     "onto": "h_visor",
+     "positions": 130,
+     "moving": 5,
+     "obstacles": 511,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_jaw",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.117,
+       "at": "2.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 290,
+     "side": "L",
+     "name": "round cover left through the jaw into the visor",
+     "onto": "h_visor",
+     "positions": 189,
+     "moving": 1,
+     "obstacles": 516,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_jaw_cap_l",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 291,
+     "side": "L",
+     "name": "round cover right through the jaw into the visor",
+     "onto": "h_visor",
+     "positions": 189,
+     "moving": 1,
+     "obstacles": 517,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_jaw_cap_r",
+        "M:h_visor"
+       ],
+       "extra_mm3": 0.061,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    }
+   ]
+  },
+  "lower": {
+   "steps": "0 đến 137, cộng 3 bước tháo servo cổ chân và nút đế (138 đến 141 trong bảng này)",
+   "changed_parts": [
+    "ankle_cup_lower_foot",
+    "ankle_cup_lower_horn",
+    "ankle_cup_upper_foot",
+    "ankle_cup_upper_horn",
+    "ankle_ring_inn",
+    "arch_side_in",
+    "arch_side_out",
+    "buttock_shell",
+    "collar_half_inn",
+    "collar_half_out",
+    "front_plate",
+    "hip_drum",
+    "hip_yoke",
+    "knee_barrel_gap",
+    "knee_drum_out",
+    "knee_pin_lower",
+    "knee_pin_upper",
+    "knee_skirt",
+    "pitch_link",
+    "roll_link",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "thigh_carbon_front",
+    "thigh_slot"
+   ],
+   "steps_with_changed_parts": [
+    6,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    30,
+    33,
+    35,
+    36,
+    37,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    52,
+    63,
+    64,
+    65,
+    68,
+    70,
+    75,
+    77,
+    78,
+    79,
+    80,
+    82,
+    92,
+    93,
+    94,
+    95,
+    104,
+    116,
+    119,
+    122,
+    123,
+    124,
+    126,
+    127,
+    135,
+    138
+   ],
+   "clear": 89,
+   "explained": 53,
+   "blocked": [],
+   "by_kind": {
+    "ngàm có tên trong bước": 61,
+    "chạm nhẹ researcher đã khai": 4,
+    "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)": 4,
+    "gân ép có tên trong bước": 1
+   },
+   "detail": [
+    {
+     "step": 0,
+     "name": "knee servo",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 1,
+     "name": "servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "servo_lock",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.662,
+       "depth_mm": 0.479,
+       "at": "[-0.22, -0.03, -1.08]",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "name": "servo horn",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 3,
+     "name": "link",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 4,
+     "name": "link pin through the link into the horn",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 5,
+     "name": "horn cap over horn and link, both hooks bent out until they snap behind the rails",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "horn_cap",
+        "thigh_bone"
+       ],
+       "extra_mm3": 4.779,
+       "depth_mm": 0.622,
+       "at": "1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "name": "front plate",
+     "changed_parts": [
+      "front_plate"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 7,
+     "name": "steel rod 1 through lugs of the plate and bore of the thigh bone, from below",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 8,
+     "name": "steel rod 2 through lugs of the plate and bore of the thigh bone, from below",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 9,
+     "name": "clip under both rods, its two hooks spread until they snap over the lower lug of the plate",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "slide_stop",
+        "front_plate"
+       ],
+       "extra_mm3": 0.151,
+       "depth_mm": 0.351,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "name": "lower ankle servo under the two hooks at its ear (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 11,
+     "name": "upper ankle servo",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 12,
+     "name": "ball pin pressed into the upper crank (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 13,
+     "name": "upper rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 14,
+     "name": "upper rod through the yoke from above, its foot cup not yet clipped on (bench)",
+     "changed_parts": [
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 15,
+     "name": "upper rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_upper_foot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 16,
+     "name": "upper rod snapped on its crank, the yoke hangs on the rod (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 17,
+     "name": "ball pin pressed into the lower crank (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 18,
+     "name": "lower rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_lower_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 19,
+     "name": "lower rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_lower_foot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 20,
+     "name": "lower rod snapped on its crank (bench) (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 21,
+     "name": "lower crank with its rod along the shaft, crank turned by -20 deg, then turned back",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 22,
+     "name": "yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "servo_clamp_mid",
+        "shin_bone"
+       ],
+       "extra_mm3": 5.382,
+       "depth_mm": 0.536,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 23,
+     "name": "top clamp: its two tongues snap into the plates, the bridle closes the upper crank (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "servo_clamp_top",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.732,
+       "depth_mm": 0.388,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 24,
+     "name": "outer cup on its rail (no snap: held by its plug, later its stub lies in the fork of the shin half)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 25,
+     "name": "inner cup on its rail",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 26,
+     "name": "push plug of the outer cup (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "cup_plug_out",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.219,
+       "depth_mm": 0.215,
+       "at": "3.2 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "cup_plug_out",
+        "cup_liner_out"
+       ],
+       "extra_mm3": 0.216,
+       "depth_mm": 0.215,
+       "at": "4.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 27,
+     "name": "push plug of the inner cup (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "cup_plug_in",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.179,
+       "depth_mm": 0.213,
+       "at": "0.9 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "cup_plug_in",
+        "cup_liner_inn"
+       ],
+       "extra_mm3": 0.218,
+       "depth_mm": 0.215,
+       "at": "4.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 28,
+     "name": "centre post",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 29,
+     "name": "post inlay: its stud passes the post and snaps into the bone (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "knee_post_insert",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.051,
+       "depth_mm": 0.154,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "knee_post_insert",
+        "knee_post_frame"
+       ],
+       "extra_mm3": 0.078,
+       "depth_mm": 0.124,
+       "at": "0.4 mm",
+       "kind": "chạm nhẹ researcher đã khai"
+      }
+     ]
+    },
+    {
+     "step": 30,
+     "name": "barrel carrier (bench)",
+     "changed_parts": [
+      "knee_barrel_gap"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 31,
+     "name": "barrel (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 32,
+     "name": "link bar (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 33,
+     "name": "outer rear sleeve (bench)",
+     "changed_parts": [
+      "knee_drum_out"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 34,
+     "name": "wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 35,
+     "name": "knee block into the shin fork, slanting: its rear sleeve passes behind the gear teeth",
+     "changed_parts": [
+      "knee_barrel_gap",
+      "knee_drum_out"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 36,
+     "name": "lower knee pin",
+     "changed_parts": [
+      "knee_pin_lower"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 37,
+     "name": "knee skirt",
+     "changed_parts": [
+      "knee_skirt"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 38,
+     "name": "riser on the cross (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 39,
+     "name": "roll pin through riser and cross, light press in the riser (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 40,
+     "name": "ball_stud_up pressed into the lever (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 41,
+     "name": "ball_stud_lo pressed into the lever (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 42,
+     "name": "hub out from above between the arms, then outwards through the cross (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 43,
+     "name": "hub in from above between the arms, then outwards through the cross (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 44,
+     "name": "ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 45,
+     "name": "both rods 2.25 mm aside, unit further up to 4 mm under its place",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 46,
+     "name": "upper rod: cup over its ball (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_upper_foot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 47,
+     "name": "upper rod pushed sideways onto its ball, against all other parts",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 48,
+     "name": "lower rod: cup over its ball (hooks bent)",
+     "changed_parts": [
+      "ankle_cup_lower_foot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 49,
+     "name": "lower rod pushed sideways onto its ball, against all other parts",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 50,
+     "name": "ankle unit lifted into its place, the cranks turn back",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 51,
+     "name": "pitch pin",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 52,
+     "name": "inner half of the ankle ring along the hub axis, over the inner hub",
+     "changed_parts": [
+      "ankle_ring_inn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 53,
+     "name": "outer half of the ankle ring along the hub axis; both tongues click (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "ankle_ring_out",
+        "ankle_ring_inn"
+       ],
+       "extra_mm3": 0.456,
+       "depth_mm": 0.24,
+       "at": "1.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 54,
+     "name": "ankle disc out: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "ankle_disc_out",
+        "ankle_hub_out"
+       ],
+       "extra_mm3": 0.17,
+       "depth_mm": 0.164,
+       "at": "2.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 55,
+     "name": "ankle disc in: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "ankle_disc_in",
+        "ankle_hub_in"
+       ],
+       "extra_mm3": 0.172,
+       "depth_mm": 0.161,
+       "at": "3.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 56,
+     "name": "base plate under the foot core (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 57,
+     "name": "foot_disc_out (bench) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "foot_disc_out",
+        "foot_base"
+       ],
+       "extra_mm3": 0.056,
+       "depth_mm": 0.112,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 58,
+     "name": "foot_disc_in (bench) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "foot_disc_in",
+        "foot_base"
+       ],
+       "extra_mm3": 0.1,
+       "depth_mm": 0.143,
+       "at": "1.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 59,
+     "name": "foot_strap (bench) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "foot_strap",
+        "foot_base"
+       ],
+       "extra_mm3": 0.13,
+       "depth_mm": 0.173,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 60,
+     "name": "instep_plate (bench) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "instep_plate",
+        "foot_base"
+       ],
+       "extra_mm3": 0.147,
+       "depth_mm": 0.153,
+       "at": "1.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 61,
+     "name": "heel_shell (bench) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "heel_shell",
+        "foot_base"
+       ],
+       "extra_mm3": 0.073,
+       "depth_mm": 0.152,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 62,
+     "name": "foot frame with discs, strap, instep and heel from below, over the three posts of the riser",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 63,
+     "name": "steel pin 1: into its groove from below, then slid through the post",
+     "changed_parts": [
+      "sole_pin_1"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 64,
+     "name": "steel pin 2: into its groove from below, then slid through the post",
+     "changed_parts": [
+      "sole_pin_2"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 65,
+     "name": "steel pin 3: into its groove from below, then slid through the post",
+     "changed_parts": [
+      "sole_pin_3"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 66,
+     "name": "welt: its three ribs lock the pins",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 67,
+     "name": "outsole: five split pegs through the welt into the base plate (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "sole_outsole",
+        "foot_base"
+       ],
+       "extra_mm3": 0.773,
+       "depth_mm": 0.167,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "sole_outsole",
+        "sole_welt"
+       ],
+       "extra_mm3": 0.074,
+       "depth_mm": 0.069,
+       "at": "2.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 68,
+     "name": "whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm; upper end of the wire held 1.7 mm aside",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn",
+      "ankle_ring_inn",
+      "knee_barrel_gap",
+      "knee_drum_out",
+      "knee_pin_lower",
+      "knee_skirt",
+      "sole_pin_1",
+      "sole_pin_2",
+      "sole_pin_3"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 69,
+     "name": "upper end of the wire springs into the eye of the front plate",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 70,
+     "name": "upper knee pin",
+     "changed_parts": [
+      "knee_pin_upper"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 71,
+     "name": "link dowel",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 72,
+     "name": "black suit: its slit stud snaps into the bone (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "thigh_inner_black",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.073,
+       "depth_mm": 0.152,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 73,
+     "name": "dark joint strip",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 74,
+     "name": "rear carbon",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 75,
+     "name": "front carbon, knee bent 60 deg (45 to 90 is possible)",
+     "changed_parts": [
+      "thigh_carbon_front"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 76,
+     "name": "hip strut: its slit stud snaps into the bone (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "hip_strut",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.129,
+       "depth_mm": 0.174,
+       "at": "1.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 77,
+     "name": "arch_side_out onto the split pegs of thigh_shell_outer (bench)",
+     "changed_parts": [
+      "arch_side_out"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "arch_side_out",
+        "thigh_shell_outer"
+       ],
+       "extra_mm3": 0.169,
+       "depth_mm": 0.113,
+       "at": "1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 78,
+     "name": "arch_side_in onto the split pegs of thigh_shell_inner (bench)",
+     "changed_parts": [
+      "arch_side_in"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "arch_side_in",
+        "thigh_shell_inner"
+       ],
+       "extra_mm3": 0.115,
+       "depth_mm": 0.115,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 79,
+     "name": "inlay tray into the outer white shell from inside (bench)",
+     "changed_parts": [
+      "thigh_slot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 80,
+     "name": "inner white shell with its half of the black arch",
+     "changed_parts": [
+      "arch_side_in"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 81,
+     "name": "gold panel",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": [],
+     "differs_from_old_model": {
+      "thigh_carbon_front x thigh_gold": {
+       "before": 0.105,
+       "now": 0
+      }
+     }
+    },
+    {
+     "step": 82,
+     "name": "outer white shell with hip collar, slot and its half of the black arch",
+     "changed_parts": [
+      "arch_side_out",
+      "thigh_slot"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "thigh_shell_outer",
+        "thigh_carbon_front"
+       ],
+       "extra_mm3": 0.218,
+       "depth_mm": 0.311,
+       "at": "1.4 mm",
+       "kind": "chạm nhẹ researcher đã khai"
+      },
+      {
+       "pair": [
+        "hip_well",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.051,
+       "depth_mm": 0.049,
+       "at": "1.4 mm",
+       "kind": "chạm nhẹ researcher đã khai"
+      }
+     ]
+    },
+    {
+     "step": 83,
+     "name": "spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip) (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "thigh_spear",
+        "thigh_shell_inner"
+       ],
+       "extra_mm3": 0.122,
+       "depth_mm": 0.131,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "thigh_spear",
+        "thigh_shell_outer"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.131,
+       "at": "3.1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 84,
+     "name": "outer hub",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 85,
+     "name": "inner hub",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": [],
+     "differs_from_old_model": {
+      "arch_side_in x knee_hub_in": {
+       "before": 0.093,
+       "now": 0
+      }
+     }
+    },
+    {
+     "step": 86,
+     "name": "outer disc carrier over both pins, its hook snaps into the knee block",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "carrier_out",
+        "knee_block"
+       ],
+       "extra_mm3": 0.754,
+       "depth_mm": 0.4,
+       "at": "1.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 87,
+     "name": "inner rear sleeve pressed into its carrier, from behind (bench)",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 88,
+     "name": "inner disc carrier with rear sleeve over both pins, its hook snaps into the knee block",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "carrier_in",
+        "knee_block"
+       ],
+       "extra_mm3": 0.863,
+       "depth_mm": 0.4,
+       "at": "1.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 89,
+     "name": "knee disc out",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 90,
+     "name": "knee disc in",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 91,
+     "name": "knee cap",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 92,
+     "name": "collar half pushed on the button hole of the outer shin half (bench)",
+     "changed_parts": [
+      "collar_half_out"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 93,
+     "name": "collar half pushed on the button hole of the inner shin half (bench)",
+     "changed_parts": [
+      "collar_half_inn"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 94,
+     "name": "outer shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+     "changed_parts": [
+      "collar_half_out"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "shin_half_out",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.226,
+       "depth_mm": 0.25,
+       "at": "2.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 95,
+     "name": "inner shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+     "changed_parts": [
+      "collar_half_inn"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "shin_half_inn",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.226,
+       "depth_mm": 0.25,
+       "at": "3.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 96,
+     "name": "front plate from the front, over the front joint; toe 18 deg down (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "shin_front_plate",
+        "collar_half_inn"
+       ],
+       "extra_mm3": 0.085,
+       "depth_mm": 0.15,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "shin_front_plate",
+        "collar_half_out"
+       ],
+       "extra_mm3": 0.085,
+       "depth_mm": 0.15,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "shin_front_plate",
+        "shin_half_inn"
+       ],
+       "extra_mm3": 0.085,
+       "depth_mm": 0.15,
+       "at": "3.9 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "shin_front_plate",
+        "shin_half_out"
+       ],
+       "extra_mm3": 0.085,
+       "depth_mm": 0.15,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 97,
+     "name": "calf strip from behind, over the rear joint; toe 18 deg down (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "calf_strip",
+        "collar_half_inn"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.13,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "calf_strip",
+        "collar_half_out"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.13,
+       "at": "2.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 98,
+     "name": "spear from behind, over the tongue of the strip; toe 18 deg down (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "calf_spear",
+        "calf_strip"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.13,
+       "at": "2.2 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "calf_spear",
+        "shin_half_inn"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.131,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "calf_spear",
+        "shin_half_out"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.131,
+       "at": "1.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 99,
+     "name": "Y crest from the front, over the upper edge of the plate; toe 18 deg down (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "shin_crest",
+        "shin_front_plate"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.132,
+       "at": "2.4 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "shin_crest",
+        "shin_half_inn"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.131,
+       "at": "2.7 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "shin_crest",
+        "shin_half_out"
+       ],
+       "extra_mm3": 0.062,
+       "depth_mm": 0.132,
+       "at": "3.2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 100,
+     "name": "toe_cap (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "toe_cap",
+        "foot_base"
+       ],
+       "extra_mm3": 0.072,
+       "depth_mm": 0.153,
+       "at": "2.1 mm",
+       "kind": "ngàm có tên trong bước"
+      },
+      {
+       "pair": [
+        "toe_cap",
+        "foot_core"
+       ],
+       "extra_mm3": 0.084,
+       "depth_mm": 0.238,
+       "at": "5.4 mm",
+       "kind": "chạm nhẹ researcher đã khai"
+      }
+     ]
+    },
+    {
+     "step": 101,
+     "name": "heel_tab (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "heel_tab",
+        "foot_base"
+       ],
+       "extra_mm3": 0.128,
+       "depth_mm": 0.172,
+       "at": "2 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 102,
+     "name": "waist servo with its horn",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 103,
+     "name": "key over the front ear of the waist servo",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "waist_key",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 0.205,
+       "depth_mm": 0.15,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 104,
+     "name": "roll servo with horn, crank pin and link, from above",
+     "changed_parts": [
+      "roll_link"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 105,
+     "name": "cover over the roll servo, from the front; its spring arm clicks behind the outer rail (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "roll_cover",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 0.377,
+       "depth_mm": 0.4,
+       "at": "1.1 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 106,
+     "name": "bearing_pitch_out into the yoke tube",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 107,
+     "name": "spacer_pitch into the yoke tube",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 108,
+     "name": "bearing_pitch_in into the yoke tube",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 109,
+     "name": "bearing_roll_rear into the yoke lug",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 110,
+     "name": "spacer_roll into the yoke lug",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 111,
+     "name": "bearing_roll_front into the yoke lug",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 112,
+     "name": "flange over the yoke tube, from below",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 113,
+     "name": "flange_pin_3 pressed into the flange, from outside",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 114,
+     "name": "flange_pin_2 pressed into the flange, from outside",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 115,
+     "name": "pitch_shaft pressed into the flange, from outside",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 116,
+     "name": "pitch servo with horn, crank pin and link, from the rear",
+     "changed_parts": [
+      "pitch_link"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 117,
+     "name": "arm pin through the pitch link, from outside",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 118,
+     "name": "cover over the pitch servo, from the inner end",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "pitch_cover",
+        "hip_yoke"
+       ],
+       "extra_mm3": 0.506,
+       "depth_mm": 0.3,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 119,
+     "name": "yoke set into the pelvis, from below",
+     "changed_parts": [
+      "hip_yoke",
+      "pitch_link"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 120,
+     "name": "roll shaft, from the front",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 121,
+     "name": "key in front of the roll shaft, from outside",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "roll_key",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 0.207,
+       "depth_mm": 0.3,
+       "at": "0.7 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 122,
+     "name": "yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link",
+     "changed_parts": [
+      "hip_yoke",
+      "pitch_link",
+      "roll_link"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "bearing_roll_rear",
+        "roll_shaft"
+       ],
+       "extra_mm3": 0.053,
+       "depth_mm": 0.0,
+       "at": "nghiêng 26 độ, chốt ra 0.1 mm",
+       "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)"
+      },
+      {
+       "pair": [
+        "bearing_roll_front",
+        "roll_shaft"
+       ],
+       "extra_mm3": 0.053,
+       "depth_mm": 0.0,
+       "at": "nghiêng 26 độ, chốt ra 0.1 mm",
+       "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)"
+      }
+     ]
+    },
+    {
+     "step": 123,
+     "name": "yoke turned back to 0 deg",
+     "changed_parts": [
+      "hip_yoke",
+      "pitch_link",
+      "roll_link"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "bearing_roll_rear",
+        "roll_shaft"
+       ],
+       "extra_mm3": 0.053,
+       "depth_mm": 0.0,
+       "at": "nghiêng 26 độ, chốt ra 0 mm",
+       "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)"
+      },
+      {
+       "pair": [
+        "bearing_roll_front",
+        "roll_shaft"
+       ],
+       "extra_mm3": 0.053,
+       "depth_mm": 0.0,
+       "at": "nghiêng 26 độ, chốt ra 0 mm",
+       "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)"
+      }
+     ]
+    },
+    {
+     "step": 124,
+     "name": "drum part on the yoke, from the front (only while the leg is off)",
+     "changed_parts": [
+      "hip_drum"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 125,
+     "name": "belt carrier, from the side",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 126,
+     "name": "buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end",
+     "changed_parts": [
+      "hip_drum",
+      "hip_yoke",
+      "pitch_link",
+      "roll_link"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "hip_yoke",
+        "buttock_rim"
+       ],
+       "extra_mm3": 1.374,
+       "depth_mm": 0.639,
+       "at": "[0.21, 0.02, 1.18]",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 127,
+     "name": "buttock shell on its carrier, from behind (hooks bent)",
+     "changed_parts": [
+      "buttock_shell"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "buttock_shell",
+        "buttock_rim"
+       ],
+       "extra_mm3": 0.137,
+       "depth_mm": 0.145,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 128,
+     "name": "rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "rear_plate",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 4.547,
+       "depth_mm": 0.55,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 129,
+     "name": "front cover: two pegs into the pelvis",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 130,
+     "name": "strut: peg through the belt carrier into the pelvis",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "crotch_strut",
+        "belt_liner"
+       ],
+       "extra_mm3": 0.06,
+       "depth_mm": 0.095,
+       "at": "2.8 mm",
+       "kind": "gân ép có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 131,
+     "name": "crotch plate on the front cover (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "crotch_plate",
+        "front_cover"
+       ],
+       "extra_mm3": 0.177,
+       "depth_mm": 0.145,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 132,
+     "name": "white belt on its carrier (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "belt_white",
+        "belt_liner"
+       ],
+       "extra_mm3": 0.083,
+       "depth_mm": 0.112,
+       "at": "0.5 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 133,
+     "name": "gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "belt_gold",
+        "belt_liner"
+       ],
+       "extra_mm3": 0.072,
+       "depth_mm": 0.099,
+       "at": "[-1.2, 0.0, 0.0]",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 134,
+     "name": "finished hip module on the tube of the stand (tube moves here)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "stand_tube",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 2.722,
+       "depth_mm": 0.6,
+       "at": "2.9 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 135,
+     "name": "whole leg up beside the flange, then 4.9 mm inward onto its two pins",
+     "changed_parts": [
+      "ankle_cup_lower_foot",
+      "ankle_cup_lower_horn",
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn",
+      "ankle_ring_inn",
+      "arch_side_in",
+      "arch_side_out",
+      "collar_half_inn",
+      "collar_half_out",
+      "front_plate",
+      "knee_barrel_gap",
+      "knee_drum_out",
+      "knee_pin_lower",
+      "knee_pin_upper",
+      "knee_skirt",
+      "sole_pin_1",
+      "sole_pin_2",
+      "sole_pin_3",
+      "thigh_carbon_front",
+      "thigh_slot"
+     ],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 136,
+     "name": "lock ring from outside, a quarter turn from its final position, then turned until it clicks",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "hip_lock",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.194,
+       "depth_mm": 0.257,
+       "at": "quay 55 độ",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 137,
+     "name": "hip disc: two split pegs snap into the hip plate; it seats only on a closed lock (hooks bent)",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "hip_disc",
+        "thigh_bone"
+       ],
+       "extra_mm3": 0.241,
+       "depth_mm": 0.171,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 138,
+     "name": "yoke with upper crank and rod off",
+     "changed_parts": [
+      "ankle_cup_upper_foot",
+      "ankle_cup_upper_horn"
+     ],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "servo_clamp_mid",
+        "shin_bone"
+       ],
+       "extra_mm3": 5.382,
+       "depth_mm": 0.536,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 139,
+     "name": "upper servo out, lower servo stays",
+     "changed_parts": [],
+     "result": "thông",
+     "contacts": []
+    },
+    {
+     "step": 140,
+     "name": "lower servo out after that",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 141,
+     "name": "trapezoid plug into the empty socket, from behind; out again with a finger nail in the groove at its lower edge",
+     "changed_parts": [],
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "stand_plug",
+        "pelvis_frame"
+       ],
+       "extra_mm3": 2.404,
+       "depth_mm": 0.547,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "printing_risk": {
+  "printed_part_types": 221,
+  "walls": {
+   "how": "12000 tia mỗi mảnh, bắn từ mặt vào trong; chỗ mỏng = hai mặt gần song song cách nhau dưới 0,3 mm, vùng từ 1 mm² trở lên",
+   "places_under_03": [
+    {
+     "part": "front_cover",
+     "area_mm2": 3.8,
+     "median": 0.242,
+     "min": 0.219,
+     "reach_mm": 1.15,
+     "at": [
+      -0.3,
+      15.8,
+      228.4
+     ],
+     "size": [
+      1.3,
+      0.4,
+      0.1
+     ]
+    },
+    {
+     "part": "ankle_ring_inn",
+     "area_mm2": 1.79,
+     "median": 0.257,
+     "min": 0.183,
+     "reach_mm": 0.89,
+     "at": [
+      -57.1,
+      3.5,
+      35.1
+     ],
+     "size": [
+      0.7,
+      0.8,
+      2.1
+     ]
+    },
+    {
+     "part": "hip_well",
+     "area_mm2": 1.68,
+     "median": 0.249,
+     "min": 0.248,
+     "reach_mm": 0.47,
+     "at": [
+      -53.1,
+      16.2,
+      253.4
+     ],
+     "size": [
+      0.4,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "part": "ankle_ring_inn",
+     "area_mm2": 1.62,
+     "median": 0.072,
+     "min": 0.027,
+     "reach_mm": 1.15,
+     "at": [
+      -56.5,
+      1.8,
+      40.2
+     ],
+     "size": [
+      0.1,
+      0.4,
+      0.3
+     ]
+    },
+    {
+     "part": "belt_liner",
+     "area_mm2": 1.54,
+     "median": 0.043,
+     "min": 0.006,
+     "reach_mm": 0.35,
+     "at": [
+      -27.9,
+      -19.6,
+      275.1
+     ],
+     "size": [
+      0.8,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "part": "slide_stop",
+     "area_mm2": 1.3,
+     "median": 0.166,
+     "min": 0.121,
+     "reach_mm": 0.23,
+     "at": [
+      -52.1,
+      22.3,
+      155.4
+     ],
+     "size": [
+      0.6,
+      1.4,
+      0.3
+     ]
+    },
+    {
+     "part": "hip_well",
+     "area_mm2": 1.29,
+     "median": 0.25,
+     "min": 0.25,
+     "reach_mm": 0.36,
+     "at": [
+      -50.7,
+      -1.1,
+      253.5
+     ],
+     "size": [
+      0.4,
+      0.7,
+      1.1
+     ]
+    },
+    {
+     "part": "slide_stop",
+     "area_mm2": 1.22,
+     "median": 0.168,
+     "min": 0.122,
+     "reach_mm": 0.25,
+     "at": [
+      -45.8,
+      23.8,
+      154.1
+     ],
+     "size": [
+      0.6,
+      1.3,
+      0.2
+     ]
+    },
+    {
+     "part": "rear_plate",
+     "area_mm2": 1.21,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.56,
+     "at": [
+      -10.2,
+      -24.2,
+      261.7
+     ],
+     "size": [
+      0.2,
+      2.9,
+      0.2
+     ]
+    },
+    {
+     "part": "rear_plate",
+     "area_mm2": 1.21,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.31,
+     "at": [
+      -12.8,
+      -23.3,
+      261.8
+     ],
+     "size": [
+      0.2,
+      1.8,
+      0.2
+     ]
+    }
+   ],
+   "thin_05_mm2_by_part": {
+    "knee_disc_out": 27.27,
+    "knee_disc_in": 25.22,
+    "thigh_bone": 24.65,
+    "foot_core": 13.98,
+    "hip_well": 13.41,
+    "a_fore_piston": 10.08,
+    "front_cover": 8.68,
+    "cup_liner_inn": 8.09,
+    "cup_liner_out": 7.97,
+    "a_roll_key": 7.1,
+    "hip_yoke": 6.84,
+    "a_elbow_key": 6.49,
+    "rear_plate": 6.06,
+    "hip_drum": 6.03
+   }
+  },
+  "trapped_resin": {
+   "how": "hốc mà bi 0,6 mm nằm lọt nhưng không ra ngoài được; lưới ô vuông 0,12 mm trở lên (cell_mm), hốc dưới 2 mm³ bỏ qua",
+   "pockets": [
+    {
+     "part": "h_skull",
+     "cell_mm": 0.169,
+     "mm3": 11.1,
+     "at": [
+      10.7,
+      26.0,
+      450.0
+     ],
+     "widest_ball_mm": 1.86
+    },
+    {
+     "part": "h_skull",
+     "cell_mm": 0.169,
+     "mm3": 10.9,
+     "at": [
+      -10.7,
+      26.0,
+      450.0
+     ],
+     "widest_ball_mm": 1.86
+    },
+    {
+     "part": "servo_lock",
+     "cell_mm": 0.12,
+     "mm3": 4.2,
+     "at": [
+      -42.9,
+      15.7,
+      194.9
+     ],
+     "widest_ball_mm": 0.68
+    },
+    {
+     "part": "stand_plug",
+     "cell_mm": 0.12,
+     "mm3": 3.0,
+     "at": [
+      0.0,
+      -30.4,
+      255.3
+     ],
+     "widest_ball_mm": 0.64
+    }
+   ]
+  },
+  "named_in_letter": {
+   "h_skull": {
+    "cell_mm": 0.169,
+    "solid_mm3": 9726.7,
+    "pockets": [
+     {
+      "mm3": 11.1,
+      "at": [
+       10.7,
+       26.0,
+       450.0
+      ],
+      "widest_ball_mm": 1.86
+     },
+     {
+      "mm3": 10.9,
+      "at": [
+       -10.7,
+       26.0,
+       450.0
+      ],
+      "widest_ball_mm": 1.86
+     }
+    ]
+   },
+   "sole_outsole": {
+    "cell_mm": 0.129,
+    "solid_mm3": 7088.9,
+    "pockets": []
+   }
+  }
+ },
+ "not_checked": [
+  "Thể tích 165 loại mảnh thân trên: manifest không ghi nên không có số để so.",
+  "Khe hẹp dưới 0,6 mm giữ resin (ví dụ khe ở sole_outsole trong thư): cách đo dùng bi 0,6 mm nên không thấy.",
+  "Khi nhiều góc cùng đổi chỉ bốc ngẫu nhiên có đẩy ra biên, không chứng minh được là hết va chạm.",
+  "Chỗ cho ngón tay và dụng cụ, lực bấm, độ bền, sai số in, co ngót, độ rơ.",
+  "Ngàm uốn thật: chỉ so độ lấn đo được với độ uốn đã khai.",
+  "Dây điện; ống đế kéo dài ra sau (chỉ có đoạn ống trong mẫu); đế trưng bày.",
+  "Đường đi từ tư thế này sang tư thế khác: chỉ thử từng tư thế, không thử quãng ở giữa.",
+  "Tải của servo.",
+  "Độ dư khi nắp vai có độ rơ: chỉ thử nắp vai đúng góc 0,68 x shoulder_roll.",
+  "Mảnh đã lắp có tự rơi ra không (phép 'hold' cũ chỉ có cho thân dưới bản 140 loại)."
+ ]
+}

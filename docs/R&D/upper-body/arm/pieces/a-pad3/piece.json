@@ -1,0 +1,159 @@
+{
+ "finished": false,
+ "parts": [
+  {
+   "name": "a_pad_top",
+   "body": "shoulder",
+   "what": "resin; upper part of the shoulder cap, three split pegs into the yoke; lip painted",
+   "colour": "white",
+   "kind": "shell",
+   "paint": {
+    "cap_top": [
+     "white",
+     "shoulder_pad"
+    ],
+    "lip_top": [
+     "black",
+     "pad_lip"
+    ],
+    "a_pad_top_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_pad_swing",
+   "body": "upper_arm",
+   "what": "resin; lower and outer part of the shoulder cap, swings with the arm, two split pegs and one pin into the front cheek; lip painted",
+   "colour": "white",
+   "kind": "shell",
+   "paint": {
+    "cap_swing": [
+     "white",
+     "shoulder_pad"
+    ],
+    "lip_swing": [
+     "black",
+     "pad_lip"
+    ],
+    "a_pad_swing_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_yoke",
+   "add": [
+    "yoke_bosses.stl"
+   ],
+   "subtract": [
+    "yoke_holes.stl"
+   ]
+  },
+  {
+   "part": "a_upper_arm",
+   "add": [
+    "arm_bosses.stl"
+   ],
+   "subtract": [
+    "arm_cuts.stl",
+    "arm_holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "upper part of the shoulder cap, three split pegs into the yoke",
+   "parts": [
+    "a_pad_top"
+   ],
+   "way_out_world": [
+    -0.7904585990197377,
+    0.1480859147530648,
+    0.5943448200224357
+   ],
+   "snap": [
+    {
+     "part": "a_pad_top",
+     "hook": "split peg front",
+     "bend_mm": 0.09,
+     "strain_percent": 0.9,
+     "overlap_between": [
+      [
+       "a_pad_top",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_pad_top",
+     "hook": "split peg rear",
+     "bend_mm": 0.09,
+     "strain_percent": 0.9,
+     "overlap_between": [
+      [
+       "a_pad_top",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_pad_top",
+     "hook": "split peg low",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_pad_top",
+       "a_yoke"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "swinging part of the shoulder cap from outside, two split pegs and a pin into the front cheek",
+   "parts": [
+    "a_pad_swing"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "before": [
+    "a_uarm_gold"
+   ],
+   "snap": [
+    {
+     "part": "a_pad_swing",
+     "hook": "split peg neck",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_pad_swing",
+       "a_upper_arm"
+      ]
+     ]
+    },
+    {
+     "part": "a_pad_swing",
+     "hook": "split peg collar",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_pad_swing",
+       "a_upper_arm"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

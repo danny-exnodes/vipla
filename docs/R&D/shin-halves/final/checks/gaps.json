@@ -1,0 +1,421 @@
+{
+ "shin_bone x ankle_pin_pitch": [
+  0.03,
+  0.0,
+  {
+   "ankle_pitch": -9.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x knee_pin_lower": [
+  0.043,
+  0.0,
+  {
+   "knee": 15.0
+  }
+ ],
+ "shin_bone x thigh_bone": [
+  0.097,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x ankle_cross": [
+  0.289,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x knee_block": [
+  0.29,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 45.0
+  }
+ ],
+ "collar_half_inn x ankle_disc_in": [
+  0.308,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_half_out x ankle_rod_upper": [
+  0.311,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x knee_drum_out": [
+  0.315,
+  0.0,
+  {
+   "knee": 15.0
+  }
+ ],
+ "collar_half_out x ankle_disc_out": [
+  0.318,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x ankle_column": [
+  0.325,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_out x ankle_column": [
+  0.333,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_inn x knee_drum_in": [
+  0.333,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "calf_spear x thigh_shell_inner": [
+  0.336,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "shin_half_inn x arch_side_in": [
+  0.351,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "shin_front_plate x instep_plate": [
+  0.354,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x foot_riser": [
+  0.355,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_out x knee_drum_out": [
+  0.357,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "cup_liner_inn x arch_side_in": [
+  0.368,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "collar_half_inn x instep_plate": [
+  0.381,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_out x knee_hub_out": [
+  0.384,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_out x instep_plate": [
+  0.387,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_half_inn x knee_skirt": [
+  0.391,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_crest x knee_skirt": [
+  0.393,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x ankle_cup_lower_foot": [
+  0.394,
+  0.0,
+  {
+   "ankle_pitch": 9.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x ankle_column": [
+  0.399,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x ankle_hub_in": [
+  0.442,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x ankle_hub_out": [
+  0.443,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_inn x knee_skirt": [
+  0.445,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_inn x knee_hub_in": [
+  0.446,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x foot_core": [
+  0.459,
+  0.0,
+  {
+   "ankle_pitch": 0.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_front_plate x ankle_column": [
+  0.479,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x knee_barrel": [
+  0.508,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "calf_spear x thigh_shell_outer": [
+  0.508,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "cup_liner_out x arch_side_out": [
+  0.539,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "shin_half_out x arch_side_out": [
+  0.551,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "collar_half_out x ankle_rod_upper": [
+  0.552,
+  0.0,
+  {
+   "ankle_pitch": 9.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x ankle_rod_lower": [
+  0.555,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x ankle_rod_lower": [
+  0.567,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_half_out x thigh_shell_outer": [
+  0.567,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "shin_bone x ankle_rod_upper": [
+  0.578,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": 0.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_bone x knee_barrel_gap": [
+  0.582,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_half_out x knee_skirt": [
+  0.605,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_inn x ball_stud_lo": [
+  0.62,
+  0.0,
+  {
+   "ankle_pitch": 9.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "collar_half_out x ankle_cup_upper_foot": [
+  0.634,
+  0.0,
+  {
+   "ankle_pitch": 18.0,
+   "ankle_roll": -9.0,
+   "knee": 0.0
+  }
+ ],
+ "cup_liner_inn x knee_barrel_gap": [
+  0.657,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ],
+ "shin_front_plate x ankle_rod_upper": [
+  0.678,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": 9.0,
+   "knee": 0.0
+  }
+ ],
+ "shin_half_inn x thigh_shell_inner": [
+  0.686,
+  0.0,
+  {
+   "ankle_pitch": -18.0,
+   "ankle_roll": -9.0,
+   "knee": 90.0
+  }
+ ]
+}

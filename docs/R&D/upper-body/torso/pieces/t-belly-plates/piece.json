@@ -1,0 +1,89 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_belly_1",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin, carbon-weave surface; three split pegs into the keel, ledge behind plate 2",
+   "ref": "belly_plate_1",
+   "copies": 1
+  },
+  {
+   "name": "t_belly_2",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin, carbon-weave surface; three split pegs into the keel, comes off alone, covers the waist lock",
+   "ref": "belly_plate_2",
+   "copies": 1
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "boss.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "upper belly plate from the front, three split pegs",
+   "parts": [
+    "t_belly_1"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_belly_1",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_belly_1",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "middle belly plate from the front over the waist lock, three split pegs",
+   "parts": [
+    "t_belly_2"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "after": [
+    "t_waist_cover_disc"
+   ],
+   "snap": [
+    {
+     "part": "t_belly_2",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_belly_2",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

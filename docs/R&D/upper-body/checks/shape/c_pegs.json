@@ -1,0 +1,6484 @@
+[
+{
+"step": 146,
+"part": "t_drum",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"four split pegs"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+-28.3,
+362.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+8.5,
+360.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+5.0,
+383.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+-26.0,
+385.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.0
+},
+{
+"step": 154,
+"part": "t_side_rod",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-28.0,
+9.0,
+311.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-28.0,
+7.4,
+298.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 155,
+"part": "t_side_piston",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-28.0,
+17.0,
+311.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-28.0,
+19.4,
+298.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 160,
+"part": "t_spine_lower",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+6.0,
+-6.8,
+297.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-6.0,
+-6.8,
+297.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 161,
+"part": "t_spine_screen",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-6.6,
+-26.7,
+353.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+6.6,
+-26.7,
+353.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+0.0,
+-24.2,
+381.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.7
+},
+{
+"step": 162,
+"part": "t_spine_upper",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"four split pegs"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-12.1,
+-27.8,
+347.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-12.1,
+-27.8,
+376.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+12.1,
+-27.8,
+347.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+12.1,
+-27.8,
+376.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 170,
+"part": "t_neck_sleeve",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+14.8,
+-5.4,
+384.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-14.8,
+-5.4,
+384.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.4
+},
+{
+"step": 171,
+"part": "t_spine_hose",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-12.2,
+-30.8,
+362.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-12.2,
+-30.8,
+380.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.7
+},
+{
+"step": 172,
+"part": "t_abdomen_side",
+"said": [
+[
+0.1,
+1.25
+]
+],
+"hook": [
+"3 split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-21.8,
+-17.6,
+308.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-25.2,
+-8.0,
+297.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.015,
+"at": [
+-29.8,
+12.9,
+304.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.65,
+"t": 0.08,
+"c": 0.047,
+"bend": 0.06,
+"strain": 0.12,
+"strain_rect": 0.1
+},
+{
+"L": 2.8,
+"t": 0.07,
+"c": 0.045,
+"bend": 0.06,
+"strain": 0.1,
+"strain_rect": 0.08
+}
+],
+"strain": 0.12,
+"closes": false
+}
+],
+"s": 2.1
+},
+{
+"step": 173,
+"part": "t_waist_filler",
+"said": [
+[
+0.1,
+1.28
+]
+],
+"hook": [
+"3 split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-25.6,
+20.0,
+294.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-13.6,
+23.8,
+308.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-24.0,
+20.1,
+308.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.0
+},
+{
+"step": 174,
+"part": "t_waist_hose",
+"said": [
+[
+0.1,
+1.28
+]
+],
+"hook": [
+"2 split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-19.0,
+25.2,
+293.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-19.8,
+23.1,
+311.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 176,
+"part": "t_arch_lip",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+4.6,
+38.8,
+347.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-4.6,
+38.8,
+347.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 3.5
+},
+{
+"step": 177,
+"part": "t_lower",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-4.4,
+40.2,
+344.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-29.9,
+-37.6,
+340.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-36.5,
+11.0,
+340.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_arch_lip",
+"overlap": 0.02,
+"note": "not split at barb",
+"at": [
+-4.4,
+43.0,
+339.1
+]
+}
+],
+"s": 5.5
+},
+{
+"step": 178,
+"part": "t_back",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-19.0,
+-42.2,
+346.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-27.5,
+-42.1,
+374.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-17.5,
+-43.2,
+376.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_lower",
+"overlap": 0.029,
+"note": "not split at barb",
+"at": [
+-37.6,
+-38.6,
+347.0
+]
+}
+],
+"s": 4.5
+},
+{
+"step": 179,
+"part": "t_breast",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-26.2,
+32.9,
+353.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-28.6,
+18.9,
+375.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-8.1,
+36.5,
+363.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.7
+},
+{
+"step": 180,
+"part": "t_collar",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (4)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+17.0,
+-23.4,
+403.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-17.0,
+-23.4,
+403.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+33.6,
+-6.5,
+395.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-33.6,
+-6.5,
+395.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 4.6
+},
+{
+"step": 181,
+"part": "t_cheek",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+-35.2,
+361.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+-14.0,
+391.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-38.2,
+14.3,
+361.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.9
+},
+{
+"step": 182,
+"part": "t_cheek_disc",
+"said": [
+[
+0.09,
+1.68
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "t_cheek",
+"overlap": 0.031,
+"at": [
+-37.1,
+-36.3,
+377.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.55,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.23,
+"strain_rect": 1.05
+},
+{
+"L": 2.55,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.23,
+"strain_rect": 1.05
+}
+],
+"strain": 1.23,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 183,
+"part": "t_belly_1",
+"said": [
+[
+0.1,
+1.28
+]
+],
+"hook": [
+"3 split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-9.5,
+35.1,
+309.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+9.4,
+35.1,
+309.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-0.0,
+35.8,
+321.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.6
+},
+{
+"step": 184,
+"part": "t_shoulder_label",
+"said": [
+[
+0.09,
+2.5
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_breast",
+"overlap": 0.031,
+"at": [
+-27.7,
+17.8,
+381.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+},
+{
+"mate": "t_breast",
+"overlap": 0.031,
+"at": [
+-29.5,
+12.7,
+386.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.1,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.82,
+"strain_rect": 1.55
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.82,
+"closes": false
+}
+],
+"s": 0.8
+},
+{
+"step": 185,
+"part": "t_side_badge",
+"said": [
+[
+0.09,
+3.0
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_lower",
+"overlap": 0.032,
+"at": [
+-42.0,
+-8.5,
+324.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.08,
+"strain": 1.98,
+"strain_rect": 1.69
+},
+{
+"L": 1.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 2.11,
+"strain_rect": 1.79
+}
+],
+"strain": 2.11,
+"closes": false
+},
+{
+"mate": "t_lower",
+"overlap": 0.031,
+"at": [
+-40.7,
+6.5,
+325.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 1.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 2.11,
+"strain_rect": 1.79
+}
+],
+"strain": 2.11,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 186,
+"part": "t_sternum",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-0.0,
+38.8,
+347.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_chest_core",
+"overlap": 0.031,
+"at": [
+-0.0,
+33.8,
+362.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.4
+},
+{
+"step": 189,
+"part": "t_sternum_sleeve",
+"said": [
+[
+0.09,
+2.44
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "t_sternum",
+"overlap": 0.025,
+"at": [
+-1.6,
+32.1,
+370.6
+],
+"barb_d": 1.84,
+"slot": 0.3,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.72,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.72,
+"strain_rect": 1.48
+}
+],
+"strain": 1.72,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 189,
+"part": "t_sternum_sleeve_low",
+"said": [
+[
+0.09,
+2.44
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "t_sternum",
+"overlap": 0.025,
+"at": [
+-2.1,
+41.2,
+354.6
+],
+"barb_d": 1.84,
+"slot": 0.3,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.72,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.72,
+"strain_rect": 1.48
+}
+],
+"strain": 1.72,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 193,
+"part": "t_belly_3",
+"said": [
+[
+0.1,
+1.25
+]
+],
+"hook": [
+"3 split pegs"
+],
+"pegs": [
+{
+"mate": "t_waist_ring",
+"overlap": 0.031,
+"at": [
+-9.6,
+34.3,
+286.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_waist_ring",
+"overlap": 0.031,
+"at": [
+9.6,
+34.3,
+286.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_waist_ring",
+"overlap": 0.031,
+"at": [
+-0.0,
+34.3,
+274.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 194,
+"part": "t_belly_2",
+"said": [
+[
+0.1,
+1.25
+]
+],
+"hook": [
+"3 split pegs"
+],
+"pegs": [
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+-9.5,
+32.8,
+294.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+9.4,
+32.8,
+294.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "t_abdomen_core",
+"overlap": 0.031,
+"at": [
+0.0,
+34.6,
+301.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.8
+},
+{
+"step": 210,
+"part": "a_elbow_cheek",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-79.5,
+-12.9,
+293.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-79.8,
+-18.2,
+290.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 213,
+"part": "a_upper_rear",
+"said": [
+[
+0.09,
+0.89
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "a_upper_arm",
+"overlap": 0.039,
+"at": [
+-65.4,
+-25.9,
+344.0
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+},
+{
+"mate": "a_upper_arm",
+"overlap": 0.039,
+"at": [
+-73.0,
+-25.9,
+346.6
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 215,
+"part": "a_shoulder_cover",
+"said": [
+[
+0.09,
+1.28
+],
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split peg upper",
+"split peg lower"
+],
+"pegs": [
+{
+"mate": "a_yoke",
+"overlap": 0.031,
+"at": [
+-47.1,
+2.2,
+369.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_yoke",
+"overlap": 0.031,
+"at": [
+-47.1,
+2.2,
+379.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 216,
+"part": "a_elbow_drum",
+"said": [
+[
+0.09,
+2.45
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 1.752,
+"note": "not split at barb",
+"at": [
+-86.3,
+-15.6,
+297.7
+]
+},
+{
+"mate": "a_forearm",
+"overlap": 0.118,
+"note": "not split at barb",
+"at": [
+-79.9,
+-14.6,
+295.7
+]
+},
+{
+"mate": "a_forearm",
+"overlap": 0.105,
+"note": "not split at barb",
+"at": [
+-93.4,
+-16.1,
+299.9
+]
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-89.5,
+-15.8,
+307.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-78.4,
+-14.5,
+304.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 217,
+"part": "a_elbow_ring_out",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-99.4,
+-34.0,
+311.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-101.3,
+-16.7,
+311.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 218,
+"part": "a_elbow_back",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-69.0,
+-25.7,
+323.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-79.5,
+-26.8,
+326.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-83.4,
+-29.1,
+298.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 219,
+"part": "a_elbow_hose",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-89.9,
+-28.2,
+328.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-91.2,
+-28.4,
+324.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 220,
+"part": "a_uarm_front",
+"said": [
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.28
+],
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split peg front_top",
+"split peg front_low",
+"split peg front_in"
+],
+"pegs": [
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-74.3,
+-11.8,
+318.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-66.6,
+-25.5,
+327.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-64.3,
+-14.2,
+333.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 8.4
+},
+{
+"step": 221,
+"part": "a_uarm_rear",
+"said": [
+[
+0.09,
+1.28
+],
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split peg rear_low",
+"split peg rear_top"
+],
+"pegs": [
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-80.7,
+-29.0,
+340.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-88.2,
+-30.7,
+329.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.1
+},
+{
+"step": 222,
+"part": "a_pad_top",
+"said": [
+[
+0.09,
+0.9
+],
+[
+0.09,
+0.9
+],
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split peg front",
+"split peg rear",
+"split peg low"
+],
+"pegs": [
+{
+"mate": "a_yoke",
+"overlap": 0.039,
+"at": [
+-57.4,
+-22.8,
+388.7
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+},
+{
+"mate": "a_yoke",
+"overlap": 0.039,
+"at": [
+-57.4,
+-4.0,
+388.7
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.84,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+},
+{
+"mate": "a_yoke",
+"overlap": 0.031,
+"at": [
+-76.4,
+-13.9,
+365.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 12.6
+},
+{
+"step": 223,
+"part": "a_pad_swing",
+"said": [
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split peg neck",
+"split peg collar"
+],
+"pegs": [
+{
+"mate": "a_upper_arm",
+"overlap": 0.031,
+"at": [
+-70.4,
+1.9,
+352.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_upper_arm",
+"overlap": 0.031,
+"at": [
+-77.8,
+-17.0,
+348.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 10.9
+},
+{
+"step": 224,
+"part": "a_uarm_gold",
+"said": [
+[
+0.09,
+1.28
+],
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split peg gold_low",
+"split peg gold_top"
+],
+"pegs": [
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-86.8,
+-21.9,
+327.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_arm_lower",
+"overlap": 0.031,
+"at": [
+-80.8,
+-16.3,
+340.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.7
+},
+{
+"step": 225,
+"part": "a_uarm_cylinder",
+"said": [
+[
+0.09,
+2.23
+],
+[
+0.09,
+2.23
+]
+],
+"hook": [
+"split peg cyl_top",
+"split peg cyl_low"
+],
+"pegs": [
+{
+"mate": "a_uarm_gold",
+"overlap": 0.031,
+"at": [
+-86.3,
+-13.4,
+335.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.58,
+"strain_rect": 1.35
+},
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.58,
+"strain_rect": 1.35
+}
+],
+"strain": 1.58,
+"closes": false
+},
+{
+"mate": "a_uarm_gold",
+"overlap": 0.031,
+"at": [
+-84.3,
+-11.9,
+339.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.58,
+"strain_rect": 1.35
+},
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.58,
+"strain_rect": 1.35
+}
+],
+"strain": 1.58,
+"closes": false
+}
+],
+"s": 1.4
+},
+{
+"step": 226,
+"part": "a_elbow_ring_in",
+"said": [
+[
+0.09,
+2.38
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_elbow_cheek",
+"overlap": 0.031,
+"at": [
+-70.1,
+-16.1,
+302.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+},
+{
+"mate": "a_elbow_cheek",
+"overlap": 0.031,
+"at": [
+-68.8,
+-27.8,
+302.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 228,
+"part": "a_fore_piston",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-91.2,
+-3.4,
+275.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-87.3,
+-8.9,
+286.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.009,
+"note": "not split at barb",
+"at": [
+-105.3,
+11.3,
+243.3
+]
+}
+],
+"s": 1.5
+},
+{
+"step": 229,
+"part": "a_fore_inner",
+"said": [
+[
+0.09,
+1.82
+],
+[
+0.09,
+1.82
+]
+],
+"hook": [
+"split peg",
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-79.0,
+-19.4,
+281.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+},
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+}
+],
+"strain": 1.33,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-83.9,
+-17.5,
+270.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+},
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+}
+],
+"strain": 1.33,
+"closes": false
+}
+],
+"s": 3.3
+},
+{
+"step": 230,
+"part": "a_fore_outer",
+"said": [
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split peg",
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-105.4,
+-14.7,
+270.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-105.4,
+-17.7,
+291.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 3.5
+},
+{
+"step": 231,
+"part": "a_cuff",
+"said": [
+[
+0.09,
+1.98
+]
+],
+"hook": [
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-108.5,
+7.5,
+242.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 1.45,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 232,
+"part": "a_fore_front",
+"said": [
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split peg",
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-99.1,
+-5.6,
+289.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-97.9,
+0.0,
+274.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.5
+},
+{
+"step": 233,
+"part": "a_fore_strip",
+"said": [
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.25
+],
+[
+0.09,
+1.82
+]
+],
+"hook": [
+"split peg",
+"split peg",
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-105.0,
+-14.3,
+292.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-106.6,
+-10.5,
+284.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_forearm",
+"overlap": 0.031,
+"at": [
+-106.6,
+10.4,
+242.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+},
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+}
+],
+"strain": 1.33,
+"closes": false
+}
+],
+"s": 3.4
+},
+{
+"step": 234,
+"part": "a_fore_vent",
+"said": [
+[
+0.09,
+1.82
+],
+[
+0.09,
+1.82
+]
+],
+"hook": [
+"split peg",
+"split peg"
+],
+"pegs": [
+{
+"mate": "a_fore_strip",
+"overlap": 0.031,
+"at": [
+-108.4,
+-5.4,
+270.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+},
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+}
+],
+"strain": 1.33,
+"closes": false
+},
+{
+"mate": "a_fore_strip",
+"overlap": 0.031,
+"at": [
+-109.5,
+1.4,
+253.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+},
+{
+"L": 2.45,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.33,
+"strain_rect": 1.14
+}
+],
+"strain": 1.33,
+"closes": false
+}
+],
+"s": 1.6
+},
+{
+"step": 236,
+"part": "a_hand_back",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_hand",
+"overlap": 0.031,
+"at": [
+-110.4,
+14.5,
+220.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_hand",
+"overlap": 0.031,
+"at": [
+-112.1,
+7.3,
+217.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_hand",
+"overlap": 0.021,
+"note": "not split at barb",
+"at": [
+-111.4,
+2.0,
+223.7
+]
+}
+],
+"s": 2.4
+},
+{
+"step": 237,
+"part": "a_knuckle_plate",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "a_hand",
+"overlap": 0.031,
+"at": [
+-112.8,
+10.8,
+207.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "a_hand",
+"overlap": 0.031,
+"at": [
+-111.1,
+17.5,
+208.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.0
+},
+{
+"step": 246,
+"part": "h_neck_cheek",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"two split pegs"
+],
+"pegs": [
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+8.0,
+-0.0,
+410.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+8.0,
+0.0,
+414.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.8
+},
+{
+"step": 248,
+"part": "h_neck_rear",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+8.6,
+-4.3,
+413.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+-8.6,
+-4.3,
+413.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 249,
+"part": "h_neck_hose_l",
+"said": [
+[
+0.09,
+2.21
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_neck_rear",
+"overlap": 0.025,
+"at": [
+-8.0,
+-6.7,
+410.4
+],
+"barb_d": 1.84,
+"slot": 0.3,
+"half": [
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.57,
+"strain_rect": 1.35
+},
+{
+"L": 2.3,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.5,
+"strain_rect": 1.29
+}
+],
+"strain": 1.57,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 250,
+"part": "h_neck_hose_r",
+"said": [
+[
+0.09,
+2.21
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_neck_rear",
+"overlap": 0.025,
+"at": [
+8.0,
+-6.7,
+410.4
+],
+"barb_d": 1.84,
+"slot": 0.3,
+"half": [
+{
+"L": 2.25,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.57,
+"strain_rect": 1.35
+},
+{
+"L": 2.3,
+"t": 0.65,
+"c": 0.378,
+"bend": 0.07,
+"strain": 1.5,
+"strain_rect": 1.29
+}
+],
+"strain": 1.57,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 251,
+"part": "h_neck_rod_l",
+"said": [
+[
+0.09,
+2.07
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_neck_post",
+"overlap": 0.022,
+"at": [
+-8.4,
+5.1,
+410.5
+],
+"barb_d": 1.64,
+"slot": 0.3,
+"half": [
+{
+"L": 2.15,
+"t": 0.55,
+"c": 0.32,
+"bend": 0.07,
+"strain": 1.46,
+"strain_rect": 1.25
+},
+{
+"L": 2.15,
+"t": 0.55,
+"c": 0.32,
+"bend": 0.1,
+"strain": 2.08,
+"strain_rect": 1.78
+}
+],
+"strain": 2.08,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 252,
+"part": "h_neck_rod_r",
+"said": [
+[
+0.09,
+2.07
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_neck_post",
+"overlap": 0.022,
+"at": [
+8.4,
+5.1,
+410.5
+],
+"barb_d": 1.64,
+"slot": 0.3,
+"half": [
+{
+"L": 2.15,
+"t": 0.55,
+"c": 0.32,
+"bend": 0.1,
+"strain": 2.08,
+"strain_rect": 1.78
+},
+{
+"L": 2.15,
+"t": 0.55,
+"c": 0.32,
+"bend": 0.07,
+"strain": 1.46,
+"strain_rect": 1.25
+}
+],
+"strain": 2.08,
+"closes": false
+}
+],
+"s": 0.3
+},
+{
+"step": 253,
+"part": "h_visor",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (4)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+7.8,
+32.2,
+427.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-7.8,
+32.2,
+427.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-1.9,
+35.0,
+427.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+1.9,
+35.0,
+427.1
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.7
+},
+{
+"step": 254,
+"part": "h_helmet",
+"said": [
+[
+0.09,
+0.9
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.1,
+"note": "not split at barb",
+"at": [
+10.6,
+33.0,
+421.6
+]
+},
+{
+"mate": "h_visor",
+"overlap": 0.098,
+"note": "not split at barb",
+"at": [
+-10.6,
+33.0,
+421.6
+]
+},
+{
+"mate": "h_skull",
+"overlap": 0.039,
+"at": [
+0.0,
+6.4,
+459.7
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.039,
+"at": [
+-0.0,
+28.5,
+452.4
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.496,
+"bend": 0.07,
+"strain": 0.67,
+"strain_rect": 0.57
+}
+],
+"strain": 0.67,
+"closes": false
+}
+],
+"s": 11.5
+},
+{
+"step": 255,
+"part": "h_side_panel_l",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-13.2,
+3.4,
+451.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-13.2,
+16.0,
+453.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.8
+},
+{
+"step": 256,
+"part": "h_side_panel_r",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+13.2,
+16.0,
+453.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+13.2,
+3.4,
+451.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.2
+},
+{
+"step": 257,
+"part": "h_rear_panel",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (3)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-7.0,
+-9.4,
+450.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-0.0,
+-11.9,
+440.6
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+7.0,
+-9.4,
+450.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 2.6
+},
+{
+"step": 258,
+"part": "h_rear_band_l",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-13.7,
+-7.4,
+446.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.6
+},
+{
+"step": 259,
+"part": "h_rear_band_r",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+13.7,
+-7.4,
+446.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.3
+},
+{
+"step": 260,
+"part": "h_ear_barrel_joint_l",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-11.4,
+-5.0,
+456.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.7
+},
+{
+"step": 261,
+"part": "h_ear_barrel_joint_r",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+11.4,
+-5.0,
+456.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 262,
+"part": "h_ear_barrel",
+"said": [
+[
+0.08,
+1.02
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_ear_barrel_joint_l",
+"overlap": 0.031,
+"at": [
+-17.6,
+-7.8,
+451.8
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.352,
+"bend": 0.07,
+"strain": 0.85,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.352,
+"bend": 0.07,
+"strain": 0.85,
+"strain_rect": 0.78
+}
+],
+"strain": 0.85,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 263,
+"part": "h_ear_barrel_cap",
+"said": [
+[
+0.08,
+0.73
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_ear_barrel",
+"overlap": 0.041,
+"at": [
+-16.2,
+-15.9,
+453.4
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.457,
+"bend": 0.07,
+"strain": 0.62,
+"strain_rect": 0.57
+},
+{
+"L": 3.95,
+"t": 0.85,
+"c": 0.457,
+"bend": 0.07,
+"strain": 0.62,
+"strain_rect": 0.57
+}
+],
+"strain": 0.62,
+"closes": false
+}
+],
+"s": 0.2
+},
+{
+"step": 264,
+"part": "h_ear_disc_l",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_side_panel_l",
+"overlap": 0.031,
+"at": [
+-16.9,
+13.6,
+432.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_side_panel_l",
+"overlap": 0.031,
+"at": [
+-16.9,
+14.4,
+442.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.1
+},
+{
+"step": 265,
+"part": "h_ear_disc_r",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_side_panel_r",
+"overlap": 0.031,
+"at": [
+16.9,
+13.6,
+432.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_side_panel_r",
+"overlap": 0.031,
+"at": [
+16.9,
+14.4,
+442.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.9
+},
+{
+"step": 266,
+"part": "h_visor_plate_l",
+"said": [
+[
+0.09,
+1.98
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+-3.5,
+32.4,
+415.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 1.45,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 267,
+"part": "h_visor_plate_r",
+"said": [
+[
+0.09,
+1.98
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+3.5,
+32.4,
+415.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 1.45,
+"closes": false
+}
+],
+"s": 0.3
+},
+{
+"step": 268,
+"part": "h_crown_strip",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+0.0,
+20.0,
+459.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_skull",
+"overlap": 0.031,
+"at": [
+-0.0,
+1.1,
+459.9
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.8
+},
+{
+"step": 272,
+"part": "h_neck_front",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+-8.6,
+4.3,
+413.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_neck_post",
+"overlap": 0.031,
+"at": [
+8.6,
+4.3,
+413.2
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 0.7
+},
+{
+"step": 275,
+"part": "h_jaw_lip",
+"said": [
+[
+0.09,
+2.03
+]
+],
+"hook": [
+"split pegs (4)"
+],
+"pegs": [
+{
+"mate": "h_jaw",
+"overlap": 0.031,
+"at": [
+13.6,
+17.1,
+416.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 1.45,
+"closes": false
+},
+{
+"mate": "h_jaw",
+"overlap": 0.031,
+"at": [
+-8.2,
+30.2,
+409.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.41,
+"strain": 8.49,
+"strain_rect": 7.24
+}
+],
+"strain": 8.49,
+"closes": false
+},
+{
+"mate": "h_jaw",
+"overlap": 0.031,
+"at": [
+8.2,
+30.2,
+409.5
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.41,
+"strain": 8.49,
+"strain_rect": 7.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 8.49,
+"closes": false
+},
+{
+"mate": "h_jaw",
+"overlap": 0.031,
+"at": [
+-13.6,
+17.1,
+416.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+},
+{
+"L": 2.35,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.45,
+"strain_rect": 1.24
+}
+],
+"strain": 1.45,
+"closes": false
+}
+],
+"s": 2.7
+},
+{
+"step": 276,
+"part": "h_chin_plate",
+"said": [
+[
+0.09,
+1.25
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_jaw_lip",
+"overlap": 0.031,
+"at": [
+2.6,
+31.3,
+405.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_jaw_lip",
+"overlap": 0.031,
+"at": [
+-2.6,
+31.3,
+405.0
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 1.0
+},
+{
+"step": 277,
+"part": "h_jaw",
+"said": [
+[
+0.09,
+1.28
+]
+],
+"hook": [
+"split pegs (2)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+3.2,
+32.3,
+410.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+},
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+-3.2,
+32.3,
+410.7
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+},
+{
+"L": 2.95,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 0.92,
+"strain_rect": 0.78
+}
+],
+"strain": 0.92,
+"closes": false
+}
+],
+"s": 5.3
+},
+{
+"step": 278,
+"part": "h_jaw_cap_l",
+"said": [
+[
+0.09,
+2.08
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+-15.3,
+16.3,
+422.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.3,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.51,
+"strain_rect": 1.29
+},
+{
+"L": 2.55,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.23,
+"strain_rect": 1.05
+}
+],
+"strain": 1.51,
+"closes": false
+}
+],
+"s": 0.4
+},
+{
+"step": 279,
+"part": "h_jaw_cap_r",
+"said": [
+[
+0.09,
+2.08
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_visor",
+"overlap": 0.031,
+"at": [
+15.3,
+16.3,
+422.3
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.55,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.23,
+"strain_rect": 1.05
+},
+{
+"L": 2.3,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.51,
+"strain_rect": 1.29
+}
+],
+"strain": 1.51,
+"closes": false
+}
+],
+"s": 0.5
+},
+{
+"step": 280,
+"part": "h_mouth_barrel_tip",
+"said": [
+[
+0.08,
+1.03
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_mouth_barrel",
+"overlap": 0.041,
+"at": [
+-6.8,
+46.2,
+398.7
+],
+"barb_d": 2.84,
+"slot": 0.91,
+"half": [
+{
+"L": 3.35,
+"t": 0.85,
+"c": 0.457,
+"bend": 0.07,
+"strain": 0.86,
+"strain_rect": 0.79
+},
+{
+"L": 3.35,
+"t": 0.85,
+"c": 0.457,
+"bend": 0.07,
+"strain": 0.86,
+"strain_rect": 0.79
+}
+],
+"strain": 0.86,
+"closes": false
+}
+],
+"s": 0.2
+},
+{
+"step": 281,
+"part": "h_mouth_barrel",
+"said": [
+[
+0.09,
+2.38
+]
+],
+"hook": [
+"split pegs (1)"
+],
+"pegs": [
+{
+"mate": "h_jaw_lip",
+"overlap": 0.031,
+"at": [
+-5.6,
+29.5,
+404.4
+],
+"barb_d": 2.24,
+"slot": 0.7,
+"half": [
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+},
+{
+"L": 2.15,
+"t": 0.65,
+"c": 0.381,
+"bend": 0.07,
+"strain": 1.73,
+"strain_rect": 1.48
+}
+],
+"strain": 1.73,
+"closes": false
+}
+],
+"s": 0.6
+}
+]

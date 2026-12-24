@@ -9,7 +9,17 @@ Thư mục nghiên cứu của phiên `researcher` (bắt đầu 2026-12-21). Ch
 | [`09-leg-straight-concept-match.md`](09-leg-straight-concept-match.md) | Chân đứng thẳng khớp concept: giải pháp, điểm chấm, giới hạn; mô hình và ảnh ở `leg-straight/` | Mô hình 3D đã chấm; chưa in |
 | [`10-leg-motion-limits.md`](10-leg-motion-limits.md) | Góc mở tối đa của khung **cũ** (22/12), chỗ cản, lực servo | Khung đã thay ở báo cáo 11 |
 | [`11-leg-frame-redesign.md`](11-leg-frame-redesign.md) | Khung gối và cụm đẩy cổ chân sửa lại, góc trước và sau; mã và ảnh ở `leg-straight/` | Đã mô phỏng và kiểm độc lập; chưa in |
-| [`12-leg-complete-motion.md`](12-leg-complete-motion.md) | **Mới nhất.** Chân đủ giáp gập gối 90°, cổ chân 18° và 9°; chỗ khoét, thời gian từng bước; mã và ảnh ở `leg-sliding/` | Đã mô phỏng và kiểm độc lập; chưa in |
+| [`12-leg-complete-motion.md`](12-leg-complete-motion.md) | Chân đủ giáp gập gối 90°, cổ chân 18° và 9°; chỗ khoét, thời gian từng bước; mã và ảnh ở `leg-sliding/` | Đã mô phỏng và kiểm độc lập; chưa in |
+| [`14-hip-pelvis-module.md`](14-hip-pelvis-module.md) | Cụm hông và khung chậu: bốn servo hông, chân cắm bằng chốt và vòng khóa, bảng góc quay, thời gian từng bước; mã và ảnh ở `hip-pelvis/` | Đã mô phỏng và kiểm độc lập; chưa in |
+| [`15-leg-no-screws.md`](15-leg-no-screws.md) | Chân không vít, không keo: cách giữ từng nhóm chi tiết, mẫu cần in thử trước, thời gian từng bước; mã và ảnh ở `leg-snap/` | Đã mô phỏng và kiểm độc lập; đã gộp với hông, xem báo cáo 16; chưa in |
+| [`18-upper-body.md`](18-upper-body.md) | **Mới nhất.** Ngực, bụng, tay, đầu, đã nối với thân dưới thành cả robot; góc, quy tắc tư thế, chỗ yếu, chỗ chưa giống concept, thời gian từng bước; file ở `upper-body/whole/out` | Đã mô phỏng và kiểm độc lập; chờ Danny xem; chưa in |
+| [`19-in-vat-lieu-nha-cung-cap.md`](19-in-vat-lieu-nha-cung-cap.md) | Máy in nên chọn, vật liệu của từng mảnh, servo, kim loại, nhà cung cấp ở TP. Hồ Chí Minh; bảng 299 loại mảnh và danh sách mua ở [`print-study/`](print-study/) | Giá xem trên web ngày 24/12/2026, đã kiểm hai lượt; chưa liên hệ cửa hàng, chưa mua, chưa in |
+| [`20-cho-dat-pin.md`](20-cho-dat-pin.md) | Có chỗ đặt pin không: đo chỗ trống trong thân, ước tính thời gian chạy, đề xuất đặt trong đế |
+| [`21-servo-gia-re.md`](21-servo-gia-re.md) | Dùng SG90 cho cả 22 khớp để giá thành thấp nhất: lực từng khớp, tỉ số bánh răng cần có, cách thử SG90 | Tính trên mô hình, chưa mua, chưa đo servo |
+| [`stand/README.md`](stand/README.md) | Đế trưng bày có chỗ pin, bản nháp 2 có chạc ba và thanh chéo: các mảnh, bản vẽ kích thước, đồ cần mua, việc chưa xong |
+| [`16-lower-body-merged.md`](16-lower-body-merged.md) | Chân, hông, chậu thành một bộ 140 loại mảnh, ống chân hai nửa, không vít, không keo; góc, lực servo, 138 bước lắp, chỗ còn yếu; file ở `lower-body/out` | Đã mô phỏng và kiểm độc lập; chưa in |
+| [17-split-armour-and-cover-pieces.md](17-split-armour-and-cover-pieces.md) | Cách làm chung: giáp chia hai nửa, mảnh giáp ngoài che đường ghép (Danny duyệt cho cả mô hình); mẫu ở [shin-halves/](shin-halves/) | Ống chân đã xong và gộp; mảnh che sau đùi và lưng hông (`thigh-hip-covers/`) đã duyệt và gộp; chưa in |
+| [`workbench/SPEC.md`](workbench/SPEC.md) | Bộ công cụ dựng, kiểm tra và xem 3D: mục tiêu, công cụ, ba đợt; việc chi tiết ở [`workbench/PLAN.md`](workbench/PLAN.md) | Kế hoạch, chưa làm |
 | [`08-leg-concept-match.md`](08-leg-concept-match.md) | **Số liệu sai tỉ lệ, đã thay bằng 09.** So giáp chân trái đời 3 với concept: bảng đo, bảng SHIN/THIGH đề xuất, đĩa khớp, câu hỏi cho Danny | Đo trên ảnh + tính; chưa dựng thử |
 | [`07-rg-frame-hip-and-other-joints.md`](07-rg-frame-hip-and-other-joints.md) | Hông, eo, vai, khuỷu, cổ chân của khung RG cùng mẫu kit của Danny; vị trí trục hông VPII; đính chính vị trí servo gối | Ảnh, sách hướng dẫn + tính toán |
 | [`06-inner-frame-mechanics-and-servo-layout.md`](06-inner-frame-mechanics-and-servo-layout.md) | Nguyên lý khung xương các hãng; số đo cơ cấu trượt trong đùi từ video kit của Danny (Bandai RG Strike Freedom); phương án gối hai trục và bố trí 22 servo khi gắn giá đỡ | Số đo + tính toán; phương án chưa thử |
@@ -37,6 +47,18 @@ docs/R&D/
 ├── 10-leg-motion-limits.md                       góc mở tối đa của chân
 ├── 11-leg-frame-redesign.md                      khung gối, cụm đẩy cổ chân mới
 ├── 12-leg-complete-motion.md                     chân đủ giáp cử động được
+├── 13-module-interfaces.md                       nháp: bảy cụm độc lập nối bằng chốt và lỗ
+├── 14-hip-pelvis-module.md                       cụm hông và khung chậu, mã và ảnh ở hip-pelvis/
+├── 15-leg-no-screws.md                          chân toàn chốt và ngàm, mã và ảnh ở leg-snap/
+├── 16-lower-body-merged.md                      thân dưới đã gộp, file ở lower-body/out
+├── 17-split-armour-and-cover-pieces.md          cách làm chung: giáp chia nửa, mảnh che đường ghép
+├── 18-upper-body.md                             ngực, bụng, tay, đầu, nối thành cả robot
+├── 19-in-vat-lieu-nha-cung-cap.md              máy in, vật liệu, servo, kim loại, nhà cung cấp TP. HCM (bảng ở print-study/)
+├── 20-cho-dat-pin.md                          chỗ đặt pin trong thân hoặc trong đế, số đo ở battery-study/
+├── 21-servo-gia-re.md                         servo giá rẻ: tính lực, tiền, chỗ phải sửa (script ở servo-re/)
+├── stand/                                       đế trưng bày có chỗ pin: bản vẽ, file, hình, kết quả kiểm
+├── upper-body/                                  mã, file, ảnh, kết quả kiểm của thân trên và cả robot (whole/out)
+├── workbench/                                   kế hoạch bộ công cụ và trang xem 3D
 ├── leg-sliding/                                  chân đủ giáp cử động, danh sách chỗ khoét, hai hướng đã thử
 ├── leg-straight/                                 camera, bản đồ mảnh, mô hình chân thử, ảnh
 ├── sources/                           4 báo cáo tra cứu gốc (tiếng Anh, nguyên văn)

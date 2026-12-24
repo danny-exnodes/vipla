@@ -1,0 +1,614 @@
+[
+ {
+  "joint": "crunch",
+  "deg": -25,
+  "view": "back",
+  "more_frame_mm2": 1737,
+  "parts": [
+   {
+    "part": "t_chest_core",
+    "mm2": 310,
+    "place": [
+     -2,
+     -2,
+     350
+    ]
+   },
+   {
+    "part": "R_a_yoke",
+    "mm2": 208,
+    "place": [
+     54,
+     -19,
+     368
+    ]
+   },
+   {
+    "part": "a_yoke",
+    "mm2": 198,
+    "place": [
+     -54,
+     -19,
+     368
+    ]
+   },
+   {
+    "part": "t_abdomen_core",
+    "mm2": 170,
+    "place": [
+     -1,
+     4,
+     309
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "crunch",
+  "deg": 15,
+  "view": "front left above",
+  "more_frame_mm2": 625,
+  "parts": [
+   {
+    "part": "t_abdomen_core",
+    "mm2": 210,
+    "place": [
+     -6,
+     19,
+     317
+    ]
+   },
+   {
+    "part": "a_hand",
+    "mm2": 96,
+    "place": [
+     -98,
+     22,
+     200
+    ]
+   },
+   {
+    "part": "R_a_upper_arm",
+    "mm2": 72,
+    "place": [
+     62,
+     4,
+     355
+    ]
+   },
+   {
+    "part": "a_upper_arm",
+    "mm2": 52,
+    "place": [
+     -71,
+     1,
+     349
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "waist_yaw",
+  "deg": 30,
+  "view": "left side",
+  "more_frame_mm2": 1224,
+  "parts": [
+   {
+    "part": "R_a_hand",
+    "mm2": 185,
+    "place": [
+     93,
+     22,
+     198
+    ]
+   },
+   {
+    "part": "a_hand",
+    "mm2": 142,
+    "place": [
+     -99,
+     20,
+     198
+    ]
+   },
+   {
+    "part": "R_a_forearm",
+    "mm2": 127,
+    "place": [
+     98,
+     1,
+     267
+    ]
+   },
+   {
+    "part": "hip_yoke",
+    "mm2": 85,
+    "place": [
+     -36,
+     -7,
+     264
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "neck_yaw",
+  "deg": 60,
+  "view": "front",
+  "more_frame_mm2": 366,
+  "parts": [
+   {
+    "part": "h_neck_cheek",
+    "mm2": 208,
+    "place": [
+     18,
+     -2,
+     427
+    ]
+   },
+   {
+    "part": "h_neck_post",
+    "mm2": 140,
+    "place": [
+     10,
+     3,
+     409
+    ]
+   },
+   {
+    "part": "t_neck_flange",
+    "mm2": 10,
+    "place": [
+     7,
+     4,
+     404
+    ]
+   },
+   {
+    "part": "h_skull",
+    "mm2": 5,
+    "place": [
+     3,
+     -5,
+     438
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "neck_pitch",
+  "deg": -15,
+  "view": "back",
+  "more_frame_mm2": 152,
+  "parts": [
+   {
+    "part": "h_skull",
+    "mm2": 123,
+    "place": [
+     2,
+     -1,
+     431
+    ]
+   },
+   {
+    "part": "h_neck_post",
+    "mm2": 13,
+    "place": [
+     -13,
+     -7,
+     425
+    ]
+   },
+   {
+    "part": "h_pitch_flange",
+    "mm2": 7,
+    "place": [
+     -11,
+     -6,
+     427
+    ]
+   },
+   {
+    "part": "h_neck_pitch_servo",
+    "mm2": 5,
+    "place": [
+     -2,
+     -9,
+     431
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "neck_pitch",
+  "deg": 20,
+  "view": "front left above",
+  "more_frame_mm2": 143,
+  "parts": [
+   {
+    "part": "h_neck_post",
+    "mm2": 110,
+    "place": [
+     -10,
+     5,
+     410
+    ]
+   },
+   {
+    "part": "t_chest_core",
+    "mm2": 15,
+    "place": [
+     5,
+     -1,
+     380
+    ]
+   },
+   {
+    "part": "t_neck_strut_r1",
+    "mm2": 10,
+    "place": [
+     18,
+     2,
+     392
+    ]
+   },
+   {
+    "part": "t_neck_flange",
+    "mm2": 8,
+    "place": [
+     -3,
+     9,
+     404
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "shoulder_pitch",
+  "deg": -20,
+  "view": "back",
+  "more_frame_mm2": 345,
+  "parts": [
+   {
+    "part": "a_yoke",
+    "mm2": 178,
+    "place": [
+     -53,
+     -19,
+     369
+    ]
+   },
+   {
+    "part": "a_arm_lower",
+    "mm2": 125,
+    "place": [
+     -87,
+     -28,
+     306
+    ]
+   },
+   {
+    "part": "a_shoulder_roll_servo",
+    "mm2": 14,
+    "place": [
+     -60,
+     -28,
+     375
+    ]
+   },
+   {
+    "part": "a_elbow_key",
+    "mm2": 10,
+    "place": [
+     -71,
+     -28,
+     304
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "shoulder_pitch",
+  "deg": 90,
+  "view": "front left above",
+  "more_frame_mm2": 755,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 511,
+    "place": [
+     -99,
+     19,
+     194
+    ]
+   },
+   {
+    "part": "a_yoke",
+    "mm2": 202,
+    "place": [
+     -53,
+     -4,
+     365
+    ]
+   },
+   {
+    "part": "a_arm_lower",
+    "mm2": 28,
+    "place": [
+     -81,
+     -14,
+     321
+    ]
+   },
+   {
+    "part": "a_shoulder_roll_servo",
+    "mm2": 8,
+    "place": [
+     -71,
+     -8,
+     362
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "shoulder_roll",
+  "deg": 45,
+  "view": "left side",
+  "more_frame_mm2": 516,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 336,
+    "place": [
+     -101,
+     18,
+     193
+    ]
+   },
+   {
+    "part": "hip_yoke",
+    "mm2": 83,
+    "place": [
+     -36,
+     -7,
+     264
+    ]
+   },
+   {
+    "part": "a_yoke",
+    "mm2": 58,
+    "place": [
+     -72,
+     -11,
+     364
+    ]
+   },
+   {
+    "part": "roll_servo",
+    "mm2": 15,
+    "place": [
+     -36,
+     -6,
+     273
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "shoulder_roll",
+  "deg": 80,
+  "view": "front left above",
+  "more_frame_mm2": 617,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 443,
+    "place": [
+     -99,
+     20,
+     196
+    ]
+   },
+   {
+    "part": "a_arm_lower",
+    "mm2": 64,
+    "place": [
+     -87,
+     -15,
+     316
+    ]
+   },
+   {
+    "part": "a_yoke",
+    "mm2": 48,
+    "place": [
+     -53,
+     3,
+     375
+    ]
+   },
+   {
+    "part": "a_upper_arm",
+    "mm2": 39,
+    "place": [
+     -69,
+     4,
+     350
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "arm_twist",
+  "deg": -45,
+  "view": "front",
+  "more_frame_mm2": 263,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 191,
+    "place": [
+     -99,
+     20,
+     196
+    ]
+   },
+   {
+    "part": "a_upper_arm",
+    "mm2": 35,
+    "place": [
+     -65,
+     5,
+     352
+    ]
+   },
+   {
+    "part": "a_arm_lower",
+    "mm2": 27,
+    "place": [
+     -87,
+     -15,
+     316
+    ]
+   },
+   {
+    "part": "a_elbow_hose",
+    "mm2": 10,
+    "place": [
+     -92,
+     -27,
+     338
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "arm_twist",
+  "deg": 45,
+  "view": "left side",
+  "more_frame_mm2": 498,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 235,
+    "place": [
+     -99,
+     20,
+     197
+    ]
+   },
+   {
+    "part": "a_arm_lower",
+    "mm2": 115,
+    "place": [
+     -89,
+     -15,
+     316
+    ]
+   },
+   {
+    "part": "a_forearm",
+    "mm2": 71,
+    "place": [
+     -102,
+     -11,
+     295
+    ]
+   },
+   {
+    "part": "a_elbow_cheek",
+    "mm2": 42,
+    "place": [
+     -73,
+     -13,
+     298
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "elbow",
+  "deg": -90,
+  "view": "back",
+  "more_frame_mm2": 416,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 412,
+    "place": [
+     -101,
+     17,
+     191
+    ]
+   },
+   {
+    "part": "a_wrist_post",
+    "mm2": 4,
+    "place": [
+     -104,
+     2,
+     237
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "elbow",
+  "deg": 35,
+  "view": "front left above",
+  "more_frame_mm2": 265,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 265,
+    "place": [
+     -99,
+     21,
+     198
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "elbow",
+  "deg": 70,
+  "view": "front left above",
+  "more_frame_mm2": 420,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 420,
+    "place": [
+     -99,
+     19,
+     196
+    ]
+   }
+  ]
+ },
+ {
+  "joint": "wrist",
+  "deg": -90,
+  "view": "front",
+  "more_frame_mm2": 0,
+  "parts": []
+ },
+ {
+  "joint": "wrist",
+  "deg": 90,
+  "view": "front",
+  "more_frame_mm2": 150,
+  "parts": [
+   {
+    "part": "a_hand",
+    "mm2": 150,
+    "place": [
+     -102,
+     19,
+     195
+    ]
+   }
+  ]
+ }
+]

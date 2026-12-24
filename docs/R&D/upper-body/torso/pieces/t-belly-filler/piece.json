@@ -1,0 +1,65 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_waist_filler",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin, carbon-weave surface; added panel, three split pegs into the core",
+   "cover": "hides the open frame between belly plates and side panel",
+   "copies": 2
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "boss.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  },
+  {
+   "part": "t_waist_ring",
+   "add": [
+    "wing.stl"
+   ],
+   "subtract": [
+    "ring_cut.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "dark panel beside the belly, three split pegs, before the armour of the chest",
+   "parts": [
+    "t_waist_filler"
+   ],
+   "way_out_world": [
+    -0.5,
+    0.8660254,
+    0.0
+   ],
+   "before": [
+    "t_belly_1",
+    "t_arch_lip"
+   ],
+   "snap": [
+    {
+     "part": "t_waist_filler",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_waist_filler",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

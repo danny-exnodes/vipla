@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06080b">
+<title>VPII Tusker, VIPLA</title>
+<meta name="description" content="Robot mô hình lắp ráp VPII Tusker. Mô phỏng trên máy, chưa in thử.">
+<link rel="icon" href="brand/vipla-mark_color-dark.svg">
+<link rel="stylesheet" href="show.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fonts.css" media="print" onload="this.media='all'">      <!-- the picture does not wait for the letters -->
+<script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js"}}</script>
+<link rel="modulepreload" href="vendor/three.module.js">
+<script type="module" src="js/start.js"></script>
+</head>
+<body>
+
+<main id="show" aria-label="Trình diễn">
+  <div id="room"></div>
+  <p id="mast" aria-hidden="true">TUSKER</p>
+  <canvas id="stage" tabindex="0" role="img" aria-label="Robot VPII Tusker, mô hình 3D. Kéo để xoay, chụm hai ngón hoặc lăn chuột để phóng. Bàn phím: giữ Shift và phím mũi tên để xoay, cộng và trừ để phóng, mũi tên trái và phải để đổi chương."></canvas>
+  <img id="poster" src="brand/concept.jpg" width="1104" height="1472" alt="Ảnh concept của robot VPII Tusker" fetchpriority="high" style="background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAA4ACoDASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAAAAMEBQYCAQf/xAAvEAACAQMDAwIFAgcAAAAAAAABAgMABBEFEiETMUFRcQYjMmGBIqEUFUKRseHw/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/APmYFd7CACRjIyM+lGK1mmQxW/xEvUsjdiGGJY49oI3FFOSD38/5qoq/hsWkd8Jb61S5hB5R1yGHnHqe3aouux2aaxcrpylbUN8tTn9PAyOee+a31ld2WurfRazYtBamTbbrGABEyjBYY7Enz24qg+LtP06NUu7OR1lkRGMbEnjlT3+4B9j9qDIYrzFMK0baDoDPFbK9ij/lKapbXbw3XRgYqBwwK7SM+6Vjk71oLS6W50VrKecr0yojUJnI3E8n0G4/vShRguFsgxugBtEvR3FWOT9WP6vxnFWNtDcXdhPYfLNu8PUi55WQLuXA8Zw39zTdcaG3+HtPuIg63EEwaMFuRnJIqBp12ZYF1GSVjcLeqZWHOQVJGB7gj81BnW8GimXAAmcL9IY49s0rNaBGVzyanWhLzIkOS7HAA7moawN6VP0yNkv4GHB3YB9+Kgn31w01rZmWZGLFvkhfpPbJPn28VFkR4ILrrt0GLx4hCY3Yz+r7U7WIDDqskaqFMRHjGT3J/em6sBdWFtcI4bLsr+oOB/ugoZCvg0rI9akPbt6Vx/DP6UEt2IbAFOsmzeRdRWKbhnacH8UUVUTtfe2kv+vZyMUlUFlaNl2HtjnvXVndFLe4iuYoJbeRt2BmMhscEEZ/4miioqt389qaAMdqKKqP/9k=) 0 0 / 100% 100%">
+  <span id="wipe" aria-hidden="true"></span>
+  <header id="lockup">
+    <img src="brand/vipla-mark_color-dark.svg" alt="VIPLA" width="34" height="34">
+    <div><h1>VPII Tusker</h1><p>Mô phỏng trên máy, chưa in thử</p></div>
+    <button id="to-work">Kỹ thuật</button>
+  </header>
+  <section id="desk" aria-label="Phim">
+    <div id="say"><h2 id="line" aria-live="polite">Robot mô hình lắp&nbsp;ráp</h2></div>
+    <p id="under"><span id="fact">Ảnh concept. Đang tải mô hình 3D</span><span id="hint"></span></p>
+    <div id="run"><button id="play" class="on" aria-label="Dừng phim"></button><input id="handle" type="range" min="0" max="1" step="any" value="0" aria-label="Kéo để xoay" disabled></div>
+    <nav id="chapters" aria-label="Chương"></nav>
+  </section>
+</main>
+
+<div id="work">
+  <header id="bar">
+    <img id="mark" src="brand/vipla-mark_color-dark.svg" alt="VIPLA" width="26" height="26">
+    <div id="title"><h1 id="name">Đang mở…</h1><p id="summary"></p></div>
+    <span id="tools" role="toolbar" aria-label="Công cụ">
+      <span class="group"><button id="show-left" aria-pressed="true" aria-controls="left">Mảnh</button><button id="show-right" aria-pressed="true" aria-controls="right">Khớp</button></span>
+      <span class="group" data-group="look" role="group" aria-label="Xem"></span>
+      <span class="group" data-group="check" role="group" aria-label="Kiểm tra"></span>
+      <span class="group" data-group="change" role="group" aria-label="Sửa"></span>
+    </span>
+    <button id="reload" title="Đọc lại thư mục cụm sau khi dựng lại mảnh">Nạp lại</button>
+    <button id="to-show">Trình diễn</button>
+  </header>
+  <section id="faults" role="alert" hidden></section>
+  <main id="page">
+    <aside id="left" aria-label="Danh sách mảnh"></aside>
+    <section id="view" aria-label="Hình 3D">
+      <canvas id="canvas" tabindex="0" aria-label="Mô hình 3D. Kéo chuột để xoay, lăn chuột để phóng, kéo chuột phải để dời. Bàn phím: phím mũi tên để dời, giữ Shift và mũi tên để xoay, cộng và trừ để phóng, F để vừa khung, Enter để bấm vào chỗ dấu chữ thập ở giữa hình."></canvas>
+      <span id="cross" aria-hidden="true"></span>
+      <span id="views" role="group" aria-label="Góc nhìn">
+        <button data-view="front">Trước</button><button data-view="side">Bên</button><button data-view="back">Sau</button><button data-view="top">Trên</button><button data-view="fit" title="Đưa phần đang chọn, hoặc cả cụm, vào giữa khung (phím F)">Vừa khung</button>
+      </span>
+      <p id="status" role="status"></p>
+    </section>
+    <aside id="right" aria-label="Khớp và công cụ">
+      <div id="tool-panels"></div>
+      <div id="pose-panels"></div>
+    </aside>
+    <button id="grab" aria-label="Kéo để đổi chiều cao bảng"></button>
+  </main>
+  <footer><strong class="wide">Kết quả là ước tính trên máy, chưa in thử.</strong><strong class="slim">Mô phỏng trên máy, chưa in thử</strong></footer>
+</div>
+
+</body>
+</html>

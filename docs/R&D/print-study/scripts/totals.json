@@ -1,0 +1,537 @@
+{
+ "R1": {
+  "kinds": 30,
+  "pieces": 58,
+  "cm3": 58.2,
+  "ml_30": 76,
+  "ml_40": 81,
+  "parts": [
+   "thigh_gold",
+   "thigh_carbon_rear",
+   "thigh_carbon_front",
+   "thigh_gap",
+   "thigh_slot",
+   "knee_cap",
+   "knee_skirt",
+   "knee_disc_out",
+   "knee_disc_in",
+   "knee_hub_out",
+   "knee_hub_in",
+   "knee_drum_out",
+   "knee_drum_in",
+   "knee_barrel",
+   "knee_link_bar",
+   "knee_barrel_gap",
+   "knee_post_frame",
+   "cup_liner_out",
+   "cup_liner_inn",
+   "arch_side_in",
+   "arch_side_out",
+   "collar_half_out",
+   "collar_half_inn",
+   "ankle_ring_out",
+   "hip_drum",
+   "front_cover",
+   "belt_liner",
+   "crotch_strut",
+   "stand_plug",
+   "t_sternum_pin"
+  ]
+ },
+ "R2": {
+  "kinds": 188,
+  "pieces": 311,
+  "cm3": 561.6,
+  "ml_30": 730,
+  "ml_40": 786
+ },
+ "F": {
+  "kinds": 3,
+  "pieces": 6,
+  "cm3": 15.3,
+  "parts": [
+   "hip_well",
+   "foot_core",
+   "sole_welt"
+  ]
+ },
+ "M1": {
+  "kinds": 17,
+  "pieces": 32,
+  "cm3": 8.8
+ },
+ "M2": {
+  "kinds": 54,
+  "pieces": 90,
+  "cm3": 7.4
+ },
+ "S": {
+  "kinds": 13,
+  "pieces": 22,
+  "cm3": 161.0
+ },
+ "bodies": 537,
+ "resin_by_colour_cm3": {
+  "white": 138.9,
+  "carbon": 30.0,
+  "gold": 9.5,
+  "steel": 1.8,
+  "gunmetal": 45.6,
+  "black": 354.7,
+  "light": 3.0,
+  "mesh": 36.2
+ },
+ "servo": {
+  "STS3032": {
+   "total": 12,
+   "cut": {}
+  },
+  "SCS0009": {
+   "total": 10,
+   "cut": {
+    "ankle_servo_upper": 2,
+    "ankle_servo_lower": 2,
+    "a_wrist_servo": 2
+   }
+  }
+ },
+ "cuts": [
+  {
+   "d": 1.0,
+   "length": 4.3,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "a_cap_groove_pin"
+   ],
+   "next_stock": 5
+  },
+  {
+   "d": 1.2,
+   "length": 4.85,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "a_cap_pin_front",
+    "a_cap_pin_rear"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.2,
+   "length": 13.4,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "h_visor_strut_l",
+    "h_visor_strut_r"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.2,
+   "length": 19.3,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "t_neck_strut_l1",
+    "t_neck_strut_r1",
+    "t_neck_strut_l2",
+    "t_neck_strut_r2"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.5,
+   "length": 24.8,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "slide_rod_1",
+    "slide_rod_2"
+   ],
+   "next_stock": 25
+  },
+  {
+   "d": 1.6,
+   "length": 6.6,
+   "count": 24,
+   "hard": "tôi cứng",
+   "parts": [
+    "t_waist_wires",
+    "t_crunch_wires",
+    "t_shoulder_wires",
+    "a_roll_wires"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.6,
+   "length": 6.9,
+   "count": 2,
+   "hard": "tôi cứng",
+   "parts": [
+    "pitch_crank_pin"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.6,
+   "length": 7.3,
+   "count": 2,
+   "hard": "tôi cứng",
+   "parts": [
+    "roll_crank_pin"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 1.6,
+   "length": 21.9,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "a_fore_rod_1",
+    "a_fore_rod_2"
+   ],
+   "next_stock": null
+  },
+  {
+   "d": 2.0,
+   "length": 3.85,
+   "count": 6,
+   "hard": "",
+   "parts": [
+    "t_waist_pin_2",
+    "t_crunch_pin_2",
+    "a_shoulder_pin_2",
+    "a_roll_pin_2"
+   ],
+   "next_stock": 4
+  },
+  {
+   "d": 2.0,
+   "length": 4.5,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "a_elbow_pin_2",
+    "h_pitch_pin_2",
+    "h_neck_pin_2"
+   ],
+   "next_stock": 5
+  },
+  {
+   "d": 2.0,
+   "length": 5.5,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "pitch_arm_pin"
+   ],
+   "next_stock": 6
+  },
+  {
+   "d": 2.0,
+   "length": 5.6,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "roll_arm_pin"
+   ],
+   "next_stock": 6
+  },
+  {
+   "d": 2.0,
+   "length": 6.0,
+   "count": 6,
+   "hard": "",
+   "parts": [
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3"
+   ],
+   "next_stock": 6
+  },
+  {
+   "d": 2.0,
+   "length": 6.2,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "flange_pin_2"
+   ],
+   "next_stock": 8
+  },
+  {
+   "d": 3.0,
+   "length": 3.85,
+   "count": 6,
+   "hard": "",
+   "parts": [
+    "t_waist_pin_3",
+    "t_crunch_pin_3",
+    "a_shoulder_pin_3",
+    "a_roll_pin_3"
+   ],
+   "next_stock": 4
+  },
+  {
+   "d": 3.0,
+   "length": 4.5,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "a_elbow_pin_3",
+    "h_pitch_pin_3",
+    "h_neck_pin_3"
+   ],
+   "next_stock": 5
+  },
+  {
+   "d": 3.0,
+   "length": 7.6,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "link_dowel"
+   ],
+   "next_stock": 8
+  },
+  {
+   "d": 3.0,
+   "length": 10.0,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "flange_pin_3"
+   ],
+   "next_stock": 10
+  },
+  {
+   "d": 3.0,
+   "length": 12.1,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "ankle_pin_roll"
+   ],
+   "next_stock": 15
+  },
+  {
+   "d": 3.0,
+   "length": 13.4,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "ankle_pin_pitch"
+   ],
+   "next_stock": 15
+  },
+  {
+   "d": 3.0,
+   "length": 25.0,
+   "count": 4,
+   "hard": "",
+   "parts": [
+    "knee_pin_upper",
+    "knee_pin_lower"
+   ],
+   "next_stock": 25
+  },
+  {
+   "d": 4.0,
+   "length": 7.0,
+   "count": 1,
+   "hard": "",
+   "parts": [
+    "t_crunch_pin"
+   ],
+   "next_stock": 8
+  },
+  {
+   "d": 4.0,
+   "length": 31.0,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "roll_shaft"
+   ],
+   "next_stock": 35
+  },
+  {
+   "d": 4.0,
+   "length": 32.0,
+   "count": 2,
+   "hard": "",
+   "parts": [
+    "pitch_shaft"
+   ],
+   "next_stock": 35
+  }
+ ],
+ "bar_mm": {
+  "1.0": 13,
+  "1.2": 152,
+  "1.5": 116,
+  "1.6": 355,
+  "2.0": 159,
+  "3.0": 286,
+  "4.0": 155
+ },
+ "special": [
+  {
+   "what": "thanh truyền dày 1.5, 40.25 giữa hai lỗ",
+   "length": 46.3,
+   "count": 2,
+   "part": "knee_link"
+  },
+  {
+   "what": "dây lò xo Ø1.2, uốn hai đầu",
+   "length": 78.1,
+   "count": 2,
+   "part": "ankle_rod_upper"
+  },
+  {
+   "what": "dây lò xo Ø1.2, uốn hai đầu",
+   "length": 55.3,
+   "count": 2,
+   "part": "ankle_rod_lower"
+  },
+  {
+   "what": "chốt bi Ø3, chân trơn Ø1.6, một khối",
+   "length": 5.91,
+   "count": 2,
+   "part": "ball_stud_up"
+  },
+  {
+   "what": "chốt bi Ø3, chân trơn Ø1.6, một khối",
+   "length": 5.81,
+   "count": 2,
+   "part": "ball_stud_lo"
+  },
+  {
+   "what": "dây lò xo Ø1.0, uốn hai đầu",
+   "length": 21.0,
+   "count": 2,
+   "part": "slide_wire"
+  },
+  {
+   "what": "chốt bậc Ø3.0 / Ø1.56",
+   "length": 3.76,
+   "count": 2,
+   "part": "link_pin"
+  },
+  {
+   "what": "chốt bi Ø3, chân trơn Ø1.6, một khối",
+   "length": 5.71,
+   "count": 2,
+   "part": "ankle_ball_pin_upper"
+  },
+  {
+   "what": "chốt bi Ø3, chân trơn Ø1.6, một khối",
+   "length": 5.71,
+   "count": 2,
+   "part": "ankle_ball_pin_lower"
+  },
+  {
+   "what": "ống vuông 10 x 10 x 1, một lỗ Ø3",
+   "length": 57.9,
+   "count": 1,
+   "part": "stand_tube"
+  },
+  {
+   "what": "thanh truyền dày 2.4, 16.62 giữa hai lỗ",
+   "length": 21.0,
+   "count": 2,
+   "part": "roll_link"
+  },
+  {
+   "what": "thanh truyền dày 2.4, 15.04 giữa hai lỗ",
+   "length": 19.4,
+   "count": 2,
+   "part": "pitch_link"
+  }
+ ],
+ "spline": [
+  "a_elbow_flange",
+  "a_wrist_post",
+  "ankle_horn_lower",
+  "ankle_horn_upper",
+  "h_pitch_flange",
+  "t_neck_flange"
+ ],
+ "thin_skin": [
+  "knee_drum_out"
+ ],
+ "strain_3_up": [
+  "thigh_shell_outer",
+  "thigh_shell_inner",
+  "toe_cap",
+  "instep_plate",
+  "heel_shell",
+  "heel_tab",
+  "foot_disc_out",
+  "foot_disc_in",
+  "foot_strap",
+  "sole_outsole",
+  "ankle_disc_out",
+  "ankle_cup_upper_horn",
+  "ankle_cup_upper_foot",
+  "ankle_cup_lower_horn",
+  "ankle_cup_lower_foot",
+  "calf_spear",
+  "shin_crest",
+  "buttock_shell",
+  "crotch_plate",
+  "belt_gold",
+  "t_side_badge"
+ ],
+ "with_catch": [
+  156,
+  255
+ ],
+ "R2_by_kind": {
+  "shell": [
+   103,
+   167,
+   227.9
+  ],
+  "frame": [
+   85,
+   144,
+   333.7
+  ]
+ },
+ "fdm_thinkable": [
+  "thigh_gold",
+  "thigh_carbon_rear",
+  "thigh_carbon_front",
+  "thigh_slot",
+  "knee_cap",
+  "knee_skirt",
+  "knee_hub_out",
+  "knee_hub_in",
+  "collar_half_out",
+  "collar_half_inn",
+  "ankle_ring_out",
+  "front_cover",
+  "belt_liner"
+ ],
+ "fdm_mockup": [
+  "thigh_bone",
+  "shin_bone",
+  "foot_base",
+  "pelvis_frame",
+  "hip_yoke",
+  "t_waist_ring",
+  "t_abdomen_core",
+  "t_chest_core",
+  "a_yoke",
+  "a_upper_arm",
+  "a_arm_lower",
+  "a_forearm",
+  "a_hand",
+  "h_skull"
+ ]
+}

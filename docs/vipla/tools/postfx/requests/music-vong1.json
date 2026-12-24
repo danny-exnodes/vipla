@@ -1,0 +1,53 @@
+[
+ {
+  "id": "hybrid",
+  "engine": "ace",
+  "prompt": "Hybrid orchestral trailer music, instrumental, no vocals. Driving taiko drums and huge cinematic percussion, staccato low strings ostinato, deep brass braams, distorted synth bass pulses, metallic industrial hits, long risers and massive drops. Dark, urgent, futuristic, mecha engineering, powerful wide stereo mix, blockbuster film score.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "id": "mecha",
+  "engine": "ace",
+  "prompt": "Aggressive industrial electronic cinematic music, instrumental, no vocals. Mechanical metal percussion, heavy distorted bass synth, glitchy sequencer arpeggio, sub drops, punchy drums, sci-fi robot assembly energy, tense build up into a massive drop. High tech, sharp, modern, polished mix.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ {
+  "id": "heroic",
+  "engine": "ace",
+  "prompt": "Epic heroic cinematic logo reveal music, instrumental, no vocals. Pulsing synth arpeggio, powerful drums, soaring brass and strings, choir-like pads, sparkling bells, sub bass, uplifting triumphant climax with a huge final chord. Futuristic technology brand, inspiring, premium, wide.",
+  "key": "D major",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ }
+]

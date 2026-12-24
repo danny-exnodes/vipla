@@ -1,0 +1,101 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_side_panel_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; two split pegs and a stub in bosses of h_skull",
+   "ref": "side_panel"
+  },
+  {
+   "name": "h_side_panel_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; two split pegs and a stub in bosses of h_skull",
+   "ref": "side_panel"
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "boss_skull.stl"
+   ],
+   "subtract": [
+    "cut_skull.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "side panel left",
+   "parts": [
+    "h_side_panel_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_side_panel_l",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "free_length_mm": [
+      [
+       2.9,
+       2.9
+      ],
+      [
+       2.9,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_helmet",
+    "h_neck_rod_l"
+   ]
+  },
+  {
+   "step": "side panel right",
+   "parts": [
+    "h_side_panel_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_side_panel_r",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "free_length_mm": [
+      [
+       2.9,
+       2.9
+      ],
+      [
+       2.9,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_helmet",
+    "h_neck_rod_r"
+   ]
+  }
+ ]
+}

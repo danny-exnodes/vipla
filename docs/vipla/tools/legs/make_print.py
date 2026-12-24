@@ -66,6 +66,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--printer", default=str(P.ROOT / "docs/vipla/tools/resin/printers/msla-16k-211x118.ini"))
     a = ap.parse_args()
+    if P.banned():
+        raise SystemExit(f"DỪNG: {len(P.banned())} khối còn vít, ren hoặc keo, trái quy tắc của Danny: {', '.join(P.banned())}")
     I = read_ini(a.printer)
     W, D, H = (float(I[k]) for k in ("display_width", "display_height", "max_print_height"))
     out, C = P.OUT / "print", P.codes()

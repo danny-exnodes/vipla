@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 1.3,
+ "tests": {
+  "peg": {
+   "goes_in": true,
+   "holds": true,
+   "play_mm": 0.16,
+   "worst_mm3": 0.0,
+   "strain_percent": 1.25,
+   "problems": []
+  },
+  "free length on the solid": {
+   "ok": true,
+   "planned": 2.9,
+   "measured": [
+    [
+     2.9,
+     2.9
+    ],
+    [
+     2.9,
+     2.9
+    ]
+   ]
+  },
+  "one body: pegs": {
+   "ok": true,
+   "volumes": [
+    149.23
+   ]
+  },
+  "one body: host": {
+   "ok": true,
+   "volumes": [
+    641.32
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "pegs": [
+     0.6,
+     0,
+     [
+      2.14,
+      0.35,
+      0.31
+     ]
+    ],
+    "host": [
+     1.7,
+     0,
+     [
+      4.3,
+      0.75,
+      0.71
+     ]
+    ]
+   }
+  }
+ }
+}

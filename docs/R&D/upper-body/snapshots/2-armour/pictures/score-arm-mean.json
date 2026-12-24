@@ -1,0 +1,151 @@
+{
+ "zone": "arm",
+ "stance": "mean",
+ "views": {
+  "full": {
+   "area_mm2": 14849,
+   "sil": 0.7120513653422168,
+   "colour": 0.4467029283497709,
+   "dark": 0.4522527628223293,
+   "covers": 0.46269585110132766,
+   "outline": [
+    4.09,
+    10.0
+   ],
+   "border": [
+    2.49,
+    6.95
+   ],
+   "seam": [
+    5.89,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 8589,
+   "sil": 0.8574902603042259,
+   "colour": 0.6074468349090548,
+   "dark": 0.6082657137894241,
+   "covers": 0.6314424675550262,
+   "outline": [
+    4.66,
+    10.0
+   ],
+   "border": [
+    2.22,
+    5.84
+   ],
+   "seam": [
+    4.89,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 15374,
+   "sil": 0.5305575420763297,
+   "colour": 0.36738381583041724,
+   "dark": 0.3694309937274469,
+   "covers": 0.3935713154892209,
+   "outline": [
+    5.75,
+    10.0
+   ],
+   "border": [
+    5.53,
+    10.0
+   ],
+   "seam": [
+    7.49,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.7,
+  "colour": 0.4738,
+  "dark": 0.4766,
+  "covers": 0.4959
+ },
+ "spots": [
+  {
+   "view": "back",
+   "px": [
+    834,
+    526
+   ],
+   "mm2": 6905.5,
+   "want": "background",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    324,
+    556
+   ],
+   "mm2": 5952.0,
+   "want": "background",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    284,
+    580
+   ],
+   "mm2": 4553.7,
+   "want": "background",
+   "got": "blade"
+  },
+  {
+   "view": "full",
+   "px": [
+    782,
+    604
+   ],
+   "mm2": 1822.5,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    641,
+    545
+   ],
+   "mm2": 1715.0,
+   "want": "blade",
+   "got": "forearm_shell"
+  },
+  {
+   "view": "back",
+   "px": [
+    290,
+    408
+   ],
+   "mm2": 1390.4,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    754,
+    335
+   ],
+   "mm2": 775.4,
+   "want": "background",
+   "got": "blade"
+  },
+  {
+   "view": "full",
+   "px": [
+    470,
+    362
+   ],
+   "mm2": 342.4,
+   "want": "shoulder_joint",
+   "got": "nothing"
+  }
+ ]
+}

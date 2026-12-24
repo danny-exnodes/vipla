@@ -1,0 +1,151 @@
+{
+ "zone": "head",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 3436,
+   "sil": 0.8017864179692631,
+   "colour": 0.6897083935373702,
+   "dark": 0.6969000394062788,
+   "covers": 0.6897083935373702,
+   "outline": [
+    2.25,
+    10.0
+   ],
+   "border": [
+    1.76,
+    10.0
+   ],
+   "seam": [
+    9.73,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 3437,
+   "sil": 0.882058377808526,
+   "colour": 0.700632536074323,
+   "dark": 0.7265599262041247,
+   "covers": 0.700632536074323,
+   "outline": [
+    2.44,
+    10.0
+   ],
+   "border": [
+    1.22,
+    4.48
+   ],
+   "seam": [
+    8.17,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 2107,
+   "sil": 0.9701572647737642,
+   "colour": 0.6653963823734635,
+   "dark": 0.7901883956846116,
+   "covers": 0.6653963823734635,
+   "outline": [
+    1.4,
+    10.0
+   ],
+   "border": [
+    1.37,
+    4.61
+   ],
+   "seam": [
+    6.57,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.8847,
+  "colour": 0.6852,
+  "dark": 0.7379,
+  "covers": 0.6852
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    595,
+    213
+   ],
+   "mm2": 796.6,
+   "want": "neck",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    611,
+    123
+   ],
+   "mm2": 383.7,
+   "want": "neck_hose",
+   "got": "rear_panel"
+  },
+  {
+   "view": "side2",
+   "px": [
+    496,
+    219
+   ],
+   "mm2": 316.2,
+   "want": "mouth_barrel",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    558,
+    166
+   ],
+   "mm2": 215.2,
+   "want": "collar",
+   "got": "neck"
+  },
+  {
+   "view": "back",
+   "px": [
+    614,
+    125
+   ],
+   "mm2": 100.4,
+   "want": "rear_panel",
+   "got": "h_neck_cheek"
+  },
+  {
+   "view": "back",
+   "px": [
+    502,
+    107
+   ],
+   "mm2": 66.8,
+   "want": "ear_disc",
+   "got": "rear_band"
+  },
+  {
+   "view": "side2",
+   "px": [
+    654,
+    64
+   ],
+   "mm2": 57.5,
+   "want": "ear_barrel",
+   "got": "ear_barrel"
+  },
+  {
+   "view": "side2",
+   "px": [
+    523,
+    42
+   ],
+   "mm2": 55.2,
+   "want": "background",
+   "got": "helmet"
+  }
+ ]
+}

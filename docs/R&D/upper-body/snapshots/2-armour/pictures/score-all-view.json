@@ -1,0 +1,151 @@
+{
+ "zone": "upper body",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 27102,
+   "sil": 0.9181089869395817,
+   "colour": 0.7068326522854699,
+   "dark": 0.7382297162736697,
+   "covers": 0.7309950460482009,
+   "outline": [
+    1.72,
+    6.11
+   ],
+   "border": [
+    1.65,
+    5.19
+   ],
+   "seam": [
+    4.66,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 16712,
+   "sil": 0.9530892602459567,
+   "colour": 0.7617058206183902,
+   "dark": 0.7819622722746966,
+   "covers": 0.7780872420010225,
+   "outline": [
+    1.75,
+    9.35
+   ],
+   "border": [
+    1.44,
+    4.41
+   ],
+   "seam": [
+    3.61,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 28563,
+   "sil": 0.8887323300024372,
+   "colour": 0.7105166951011455,
+   "dark": 0.7286170180355838,
+   "covers": 0.7281295698269559,
+   "outline": [
+    2.27,
+    9.76
+   ],
+   "border": [
+    2.01,
+    7.43
+   ],
+   "seam": [
+    5.55,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.92,
+  "colour": 0.7264,
+  "dark": 0.7496,
+  "covers": 0.7457
+ },
+ "spots": [
+  {
+   "view": "side2",
+   "px": [
+    584,
+    241
+   ],
+   "mm2": 948.7,
+   "want": "shoulder_joint",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    813,
+    444
+   ],
+   "mm2": 913.8,
+   "want": "elbow_disc",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    683,
+    424
+   ],
+   "mm2": 904.2,
+   "want": "elbow_disc",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    798,
+    548
+   ],
+   "mm2": 818.0,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    469,
+    345
+   ],
+   "mm2": 631.9,
+   "want": "shoulder_joint",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    304,
+    459
+   ],
+   "mm2": 603.7,
+   "want": "elbow_disc",
+   "got": "a_elbow_ring_out"
+  },
+  {
+   "view": "back",
+   "px": [
+    598,
+    340
+   ],
+   "mm2": 566.4,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "full",
+   "px": [
+    690,
+    521
+   ],
+   "mm2": 516.2,
+   "want": "upper_arm_rear",
+   "got": "belly_plate_1"
+  }
+ ]
+}

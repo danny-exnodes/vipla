@@ -1,7 +1,8 @@
-"""One build order for the whole leg, tested on the saved STL files: every step moves its parts out along one straight line against everything already mounted.
+"""One build order for the left leg AND the hip module, tested on the saved STL files (leg: out/stl, hip module and changed leg parts: ../out/stl; right side = mirror image, stands there as obstacle R_*).
+Every step moves its parts out along one straight line against everything already mounted.
 The ankle rods are swung, pushed and lifted as in reality (stage()), against every mounted part; the shin frame follows the path of insert_frame.py into the shell.
 
-    "$VIPLA_PY" build_order.py            # writes out/build-order.json
+    "$VIPLA_PY" build_order.py            # writes ../out/old/build-order-old-leg-with-screws.json: OLD leg with screws; the present order is ../../lower-body/build/build_order.py
 This replaces the two partial orders in out/frame-upper.json and out/frame-lower.json (they were made before shin_head and shin_bone became one part).
 A step passes below LIMIT mm3 of overlap at every position (0.2-0.4 mm apart). Snags up to 0.5 mm3 are sub-0.1 mm contacts at rounded edges: sand or flex."""
 import json
@@ -19,7 +20,10 @@ import insert_frame as IN  # noqa: E402
 from kit import F_ankle, F_foot, F_leg, pt  # noqa: E402
 
 LIMIT = 0.05
-M = A.load(whole=True)
+HIP = pathlib.Path(__file__).resolve().parent.parent / "out"
+M = {**A.load(whole=True), **A.load(HIP / "stl", whole=True)}
+for _n in ("screw_hip_1", "screw_hip_2", "screw_hip_3", "screw_hip_4"):      # gone: the leg plugs onto the pins of hip_flange
+    del M[_n]
 G = {n: A.man(m) for n, m in M.items()}
 B = {n: (m.v.min(0).astype(float), m.v.max(0).astype(float)) for n, m in M.items()}
 STEPS, have = [], []
@@ -30,7 +34,7 @@ def go(group, what, parts, F, d, fixed=None, far=None, step=0.4):
     d = F[:3, :3] @ np.asarray(d, float) if F is not None else np.asarray(d, float)
     d /= np.linalg.norm(d)
     o = [n for n in (have if fixed is None else fixed) if n not in parts]
-    worst = (0.0, "", "", 0.0)
+    worst, pairs = (0.0, "", "", 0.0), {}
     if o:
         lo, hi = np.min([B[n][0] for n in o], 0), np.max([B[n][1] for n in o], 0)
         ways = [min((hi[i] - B[a][0][i]) / d[i] if d[i] > 1e-6 else (lo[i] - B[a][1][i]) / d[i] if d[i] < -1e-6 else 1e9 for i in range(3)) for a in parts]
@@ -40,10 +44,12 @@ def go(group, what, parts, F, d, fixed=None, far=None, step=0.4):
                 for b in o:
                     if (B[a][0] + v < B[b][1]).all() and (B[b][0] < B[a][1] + v).all():
                         q = (G[a].translate(v.tolist()) ^ G[b]).volume()
+                        if q > max(LIMIT, pairs.get((a, b), 0)):
+                            pairs[a, b] = round(float(q), 3)
                         if q > worst[0]:
                             worst = (round(float(q), 3), a, b, round(float(s), 1))
     ok = worst[0] < LIMIT
-    STEPS.append(dict(group=group, step=what, parts=parts, way_out_world=d.round(3).tolist(), worst_overlap_mm3=worst[0], between=list(worst[1:3]) if worst[0] else None, at_mm=worst[3] if worst[0] else None, ok=bool(ok)))
+    STEPS.append(dict(group=group, step=what, parts=parts, way_out_world=d.round(3).tolist(), worst_overlap_mm3=worst[0], between=list(worst[1:3]) if worst[0] else None, at_mm=worst[3] if worst[0] else None, ok=bool(ok), contacts=[[*k, v] for k, v in pairs.items()]))
     print("ok  " if ok else "SNAG", group, what, worst if worst[0] > 0.005 else "", flush=True)
     if fixed is None:
         have.extend(n for n in parts if n not in have)
@@ -53,6 +59,16 @@ def shift(v):
     M = np.eye(4)
     M[:3, 3] = v
     return M
+
+
+def snap(hook, mm, strain, pairs, kind="bends"):
+    """Marks the last step: 'hook' bends by mm (strain in %, straight-beam estimate) or is crushed; the overlap the rigid test finds between these pairs is that hook."""
+    s = STEPS[-1]
+    ok = {frozenset(p) for p in pairs}
+    other = [c for c in s.get("contacts", []) if frozenset(c[:2]) not in ok]
+    s["snap"] = dict(kind=kind, hook=hook, bend_mm=mm, strain_percent=strain, overlap_between=[list(p) for p in pairs], overlap_mm3=[c[2] for c in s.get("contacts", []) if frozenset(c[:2]) in ok], other_contacts=other)
+    s["ok"] = not other
+    print("     snap:", hook, mm, "mm", strain, "%", "rest free" if not other else f"OTHER CONTACT {other}", flush=True)
 
 
 SIDE = {"up": "upper", "lo": "lower"}
@@ -79,7 +95,7 @@ def hang(s, q, spin=0.0):
 def stage(group, what, states, fixed, allowed=(), note=None):
     """Several parts on different ways at once. states: list of {part: 4x4}; every moved part is tested against the fixed parts and against the parts moved otherwise.
     Only overlap beyond that of the finished leg counts. allowed: pairs that must overlap here (cup over its ball)."""
-    skip, rest, worst = {frozenset(p) for p in allowed}, {}, (0.0, "", "", 0)
+    skip, rest, worst, pairs = {frozenset(p) for p in allowed}, {}, (0.0, "", "", 0), {}
     for i, S in enumerate(states):
         g = {n: G[n].transform(M[:3]) for n, M in S.items()}
         b = {n: A.bb(v) for n, v in g.items()}
@@ -93,10 +109,12 @@ def stage(group, what, states, fixed, allowed=(), note=None):
                     if (x, y) not in rest:
                         rest[x, y] = float((G[x] ^ G[y]).volume())
                     v = float((g[x] ^ g.get(y, G[y])).volume()) - rest[x, y]
+                    if v > max(LIMIT, pairs.get((x, y), 0)):
+                        pairs[x, y] = round(v, 3)
                     if v > worst[0]:
                         worst = (round(v, 3), x, y, i)
     ok = worst[0] < LIMIT
-    STEPS.append(dict(group=group, step=what, parts=list(states[0]), positions=len(states), worst_overlap_mm3=worst[0], between=list(worst[1:3]) if worst[0] else None, at_position=worst[3] if worst[0] else None, ok=bool(ok), **(note or {})))
+    STEPS.append(dict(group=group, step=what, parts=list(states[0]), positions=len(states), worst_overlap_mm3=worst[0], between=list(worst[1:3]) if worst[0] else None, at_position=worst[3] if worst[0] else None, ok=bool(ok), contacts=[[*k, v] for k, v in pairs.items()], **(note or {})))
     print("ok  " if ok else "SNAG", group, what, worst if worst[0] > 0.005 else "", flush=True)
 
 
@@ -286,12 +304,136 @@ for t, s in (("out", 1), ("in", -1)):
     go(e, f"carrier screws {t}", [f"screw_carrier_upper_{t}", f"screw_carrier_lower_{t}"], K, (s, 0, 0))
     go(e, f"knee disc {t}", [f"knee_disc_{t}"], K, (s, 0, 0))
 go(e, "knee cap", ["knee_cap"], K, (0, 1, 0))
-go(e, "4 screws into the horn of the hip servo", scr("screw_hip", 1, 2, 3, 4), FU.F_HIP, (1, 0, 0))
-go(e, "hip disc", ["hip_disc"], FU.F_HIP, (1, 0, 0))
 for i, (p, n, _) in enumerate(FL.set_screws()):
     go(e, f"white filler dot {i + 1}", [f"set_plug_{i + 1}"], F_leg, n)
 
-placed = set(have)
+# H: hip module, frame. Steps are for the left side; the right half (R_*) already has the same parts, so each step sees the fuller case
+import frame_pelvis as FP  # noqa: E402
+
+leg_all = list(have)
+MID = {p["name"] for p in json.loads((HIP / "manifest.json").read_text(encoding="utf-8"))["parts"] if p["side"] == "middle"}
+X, Y_, Z_ = np.eye(3)
+Lp = FP.L                                                    # X outward along the pitch axis, Y front, Z up
+
+
+def right(*names):
+    """the same parts of the right side stand there"""
+    for n in names:
+        if n in MID:
+            continue
+        G["R_" + n] = G[n].mirror((1, 0, 0))
+        B["R_" + n] = A.bb(G["R_" + n])
+        have.append("R_" + n)
+
+
+def turned_roll(r, pin=0.0):
+    """yoke set at roll r (degrees outward) with roll horn and link; pin = mm the arm pin is still out to the rear"""
+    a, b = FP.r_pins(r)
+    a0, b0 = FP.r_pins(0)
+    w = lambda p, q: np.degrees(np.arctan2(q[1] - p[1], q[0] - p[0]))
+    link = FP.rot(np.array([a0[0], 0, a0[1]]), Y_, -(w(a, b) - w(a0, b0)))
+    link[[0, 2], 3] += np.array([a[0] - a0[0], a[1] - a0[1]])
+    c = np.array([FP.PR[0] + FP.SR[0], FP.PR[2] + FP.SR[1]])
+    horn = FP.rot(np.array([c[0], 0, c[1]]), Y_, -(w(c, a) - w(c, a0)))
+    return {**{n: FP.Mr(r) for n in yoke}, "roll_arm_pin": shift(-pin * Y_) @ FP.Mr(r), "roll_link": link, "roll_horn": horn, "roll_crank_pin": horn}
+
+
+h = "H hip module"
+have = ["pelvis_frame"]
+go(h, "waist servo with its horn", ["waist_servo", "waist_horn"], None, Z_)
+go(h, "key over the front ear of the waist servo", ["waist_key"], None, Y_)
+snap("two side tongues of waist_key", 0.2, 1.9, [("waist_key", "pelvis_frame")])
+u4 = ["roll_servo", "roll_horn", "roll_crank_pin", "roll_link"]
+right(*u4)
+go(h, "roll servo with horn, crank pin and link, from above", u4, None, Z_)
+right("roll_cover")
+go(h, "cover over the roll servo, from the front", ["roll_cover"], None, Y_)
+pel = list(have)
+have = ["hip_yoke"]
+for n in ("bearing_pitch_out", "spacer_pitch", "bearing_pitch_in"):
+    go(h, n + " into the yoke tube", [n], Lp, (-1, 0, 0))
+for n in ("bearing_roll_rear", "spacer_roll", "bearing_roll_front"):
+    go(h, n + " into the yoke lug", [n], None, Y_)
+go(h, "flange over the yoke tube, from below", ["hip_flange"], Lp, (0, 0, -1))
+for n in ("flange_pin_3", "flange_pin_2", "pitch_shaft"):
+    go(h, n + " pressed into the flange, from outside", [n], Lp, (1, 0, 0))
+go(h, "pitch servo with horn, crank pin and link, from the rear", ["pitch_servo", "pitch_horn", "pitch_crank_pin", "pitch_link"], Lp, (0, -1, 0))
+go(h, "arm pin through the pitch link, from outside", ["pitch_arm_pin"], Lp, (1, 0, 0))
+go(h, "cover over the pitch servo, from the inner end", ["pitch_cover"], Lp, (-1, 0, 0))
+snap("spring tongue of pitch_cover", 0.3, 1.0, [("pitch_cover", "hip_yoke")])
+yoke = list(have)
+have = pel
+right(*yoke)
+go(h, "yoke set into the pelvis, from below", yoke, None, -Z_)
+right("roll_shaft", "roll_key")
+go(h, "roll shaft, from the front", ["roll_shaft"], None, Y_)
+go(h, "key in front of the roll shaft, from outside", ["roll_key"], None, -X)
+snap("spring tongue of roll_key", 0.3, 1.9, [("roll_key", "pelvis_frame")])
+fit = [("roll_link", "roll_arm_pin"), ("roll_link", "roll_crank_pin"), ("roll_shaft", "bearing_roll_front"), ("roll_shaft", "bearing_roll_rear"), ("roll_horn", "roll_servo")]
+stage(h, "yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link", [turned_roll(26, s) for s in np.arange(20, -0.01, -1.0)], have, fit)
+stage(h, "yoke turned back to 0 deg", [turned_roll(r) for r in np.arange(26, -0.01, -2.0)], have, fit)
+have.append("roll_arm_pin")
+right("roll_arm_pin")
+
+# P: armour of the pelvis
+p_ = "P pelvis armour"
+right("hip_drum")
+go(p_, "drum part on the yoke, from the front (only while the leg is off)", ["hip_drum"], Lp, (0, 1, 0))
+right("belt_liner")
+go(p_, "belt carrier, from the side", ["belt_liner"], None, (-0.96, 0, 0.29))
+right("buttock_rim")
+rim = [2.6 * Lp[:3, 2] - s * Lp[:3, 1] for s in np.arange(0, 8.1, 1.0)]
+rim += [rim[-1] + s * (0.6 * Lp[:3, 0] - Lp[:3, 1] - 0.5 * Lp[:3, 2]) for s in range(1, 36)]
+out15 = {**turned_roll(15), "hip_drum": FP.Mr(15)}      # at 0 deg its inner edge would catch the belt carrier
+stage(p_, "buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray", [{**out15, "buttock_rim": FP.Mr(15) @ shift(v)} for v in rim[::-1]] + [{**out15, "buttock_rim": FP.Mr(15) @ shift(s * Lp[:3, 2])} for s in np.arange(2.4, -0.01, -0.2)], have, fit)
+snap("lower end of the thin hook of buttock_rim", 0.2, 3.1, [("buttock_rim", "hip_yoke")])
+have.append("buttock_rim")
+right("buttock_shell")
+split = "split heads of the snap studs"
+go(p_, "buttock shell on its carrier, from behind", ["buttock_shell"], None, (-0.08, -1, 0))
+snap(split, 0.12, 2.5, [("buttock_shell", "buttock_rim")])
+go(p_, "rear plate: pegs through both belt carriers into the pelvis", ["rear_plate"], None, -Y_)
+snap("crush ribs on the two pegs", 0.08, None, [("rear_plate", "pelvis_frame")], "crushed")
+go(p_, "front cover: two pegs into the pelvis", ["front_cover"], None, Y_)
+snap("crush ribs on the two pegs", 0.08, None, [("front_cover", "pelvis_frame")], "crushed")
+right("crotch_strut")
+go(p_, "strut: peg through the belt carrier into the pelvis", ["crotch_strut"], None, Y_)
+snap("crush ribs on the peg", 0.08, None, [("crotch_strut", "pelvis_frame"), ("crotch_strut", "belt_liner")], "crushed")
+go(p_, "crotch plate on the front cover", ["crotch_plate"], None, Y_)
+snap(split, 0.12, 2.3, [("crotch_plate", "front_cover")])
+right("belt_white")
+go(p_, "white belt on its carrier", ["belt_white"], None, (-0.93, -0.1, 0.35))
+snap(split, 0.12, 3.4, [("belt_white", "belt_liner")])
+right("belt_gold")
+gold = [-4.0 * X + s * np.array([-1, 0, 0.3]) / 1.044 for s in np.arange(45, 0, -0.8)] + [-s * X for s in np.arange(4, -0.01, -0.4)]
+stage(p_, "gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)", [{"belt_gold": shift(v)} for v in gold], have)
+have.append("belt_gold")
+snap(split, 0.12, 3.7, [("belt_gold", "belt_liner")])
+go(p_, "finished hip module on the tube of the stand (tube moves here)", ["stand_tube"], None, -Y_)
+snap("spring tongue under the stand socket", 0.6, 1.1, [("stand_tube", "pelvis_frame")])
+
+# J: finished leg onto the hip module
+j = "J leg on the hip"
+right(*leg_all, "hip_lock", "hip_disc")
+seg, way_ = np.zeros(3), []
+for v in (4.9 * Lp[:3, 0], -18 * Lp[:3, 2], 1.5 * Lp[:3, 0] - 6 * Lp[:3, 2], -46 * Lp[:3, 2]):
+    k_ = int(np.ceil(np.linalg.norm(v)))
+    way_ += [seg + v * i / k_ for i in range(k_)]
+    seg = seg + v
+stage(j, "whole leg up beside the flange, then 4.9 mm inward onto its two pins", [{n: shift(v) for n in leg_all} for v in [*way_, seg][::-1]], have)
+have += leg_all
+Rx = lambda a: Lp @ FP.rot(np.zeros(3), X, a) @ FP.Li
+stage(j, "lock ring from outside, a quarter turn from its final position, then turned until it clicks", [{"hip_lock": shift(s * Lp[:3, 0]) @ Rx(90)} for s in np.arange(25, -0.01, -1.0)] + [{"hip_lock": Rx(a)} for a in np.arange(80, -1, -10.0)], have)
+snap("lock ring bends over its click bump", 0.2, 0.6, [("hip_lock", "thigh_bone")])
+have.append("hip_lock")
+go(j, "hip disc: two pegs into the thigh bone, seats only on a closed lock", ["hip_disc"], Lp, (1, 0, 0))
+snap("two pegs with a light friction fit", 0.03, None, [("hip_disc", "thigh_bone")], "pressed")
+
+have = [n for n in have if not n.startswith("R_")]
+placed = set(have) | {"stand_plug"}
+for d_ in (G, B):
+    for n in [n for n in d_ if n.startswith("R_")]:
+        del d_[n]
 # taking an ankle servo out: lower leg off, ankle unit off, frame out of the shell (all in reverse order), then
 build, service = list(STEPS), []
 have = [n for n in frame_only if n not in ("servo_clamp_top", "screw_clamp_1", "screw_clamp_2")]
@@ -303,7 +445,7 @@ go(v, "upper servo out, lower servo stays", ["ankle_servo_upper"], up, (0, 0, 1)
 go(v, "lower servo out after that", ["ankle_servo_lower"], lo, (0, 0, 1), fixed=[n for n in have if n in ("shin_bone",)])
 service, have, STEPS = STEPS[len(build):], list(G), build
 
-r = dict(limit_mm3=LIMIT, steps=len(STEPS), clear=sum(s["ok"] for s in STEPS), worst=max(STEPS, key=lambda s: s["worst_overlap_mm3"])["worst_overlap_mm3"], parts_not_placed=sorted(set(G) - placed),
+r = dict(limit_mm3=LIMIT, note="A step marked 'snap' overlaps on purpose: the named hook bends (bend_mm, strain_percent = highest value of that part, straight-beam estimate), is crushed or pressed. Steps still not ok are old contacts inside the frozen leg.", steps=len(STEPS), clear=sum(s["ok"] for s in STEPS), worst=max((s for s in STEPS if "snap" not in s), key=lambda s: s["worst_overlap_mm3"])["worst_overlap_mm3"], snap_steps=[s["step"] for s in STEPS if "snap" in s], parts_not_placed=sorted(set(G) - placed),
          not_tested="room for fingers and tools, force of the snaps, cables, bending of the parts", ankle_servo_service=service, order=STEPS)
-(A.OUT / "build-order.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+(HIP / "old/build-order-old-leg-with-screws.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
 print({q: r[q] for q in ("steps", "clear", "worst", "parts_not_placed")})

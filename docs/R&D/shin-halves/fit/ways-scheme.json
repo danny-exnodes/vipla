@@ -1,0 +1,312 @@
+{
+"ways": [
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"front_crest"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"rear_spear"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"calf_strip"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"front_plate"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"half_in",
+"collar_in"
+],
+"way": [
+-1,
+0,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0
+},
+"off": [
+"half_out",
+"collar_out"
+],
+"way": [
+1,
+0,
+0
+],
+"blocked": {}
+},
+{
+"pose": {},
+"off": [
+"front_crest"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {},
+"off": [
+"rear_spear"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {},
+"off": [
+"calf_strip"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {},
+"off": [
+"front_plate"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {},
+"off": [
+"half_in",
+"collar_in"
+],
+"way": [
+-1,
+0,
+0
+],
+"blocked": {
+"collar_in x instep_plate": [
+1.67,
+3.4,
+9.6
+]
+}
+},
+{
+"pose": {},
+"off": [
+"half_out",
+"collar_out"
+],
+"way": [
+1,
+0,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"front_crest"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"rear_spear"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"calf_strip"
+],
+"way": [
+0,
+-1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"front_plate"
+],
+"way": [
+0,
+1,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"half_in",
+"collar_in"
+],
+"way": [
+-1,
+0,
+0
+],
+"blocked": {}
+},
+{
+"pose": {
+"ankle_pitch": -18.0,
+"knee": 45.0
+},
+"off": [
+"half_out",
+"collar_out"
+],
+"way": [
+1,
+0,
+0
+],
+"blocked": {}
+}
+],
+"bent": [
+[
+"front_plate -59 out",
+0.0
+],
+[
+"front_plate -92 out",
+0.0
+],
+[
+"front_crest -46 out",
+0.0
+],
+[
+"calf_strip -90 out",
+0.0
+],
+[
+"rear_spear -30 out",
+0.0
+],
+[
+"half bone upper out",
+0.0
+],
+[
+"front_plate -59 in",
+0.0
+],
+[
+"front_plate -92 in",
+0.0
+],
+[
+"front_crest -46 in",
+0.0
+],
+[
+"calf_strip -90 in",
+0.0
+],
+[
+"rear_spear -30 in",
+0.0
+],
+[
+"half bone upper in",
+0.0
+]
+]
+}

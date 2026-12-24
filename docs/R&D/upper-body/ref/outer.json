@@ -1,0 +1,131 @@
+{
+ "about": "outer.stl = docs/vipla/frames/VPII/concept.stl, blade stub cut off, bent onto the picture outlines (mirror-symmetric). Below z 289.5 the body is unchanged. Blades are in blade.stl.",
+ "pose_note": "picture_pose: small move of the upper body per picture (mm x, y, z; degrees about the vertical through (0, 7.58)) that makes the pictures agree; arm_in_back: extra move of the arms in the back picture (mm outward, front, up; degrees of outward swing about the shoulder), i.e. that picture shows the arms closer to the body.",
+ "picture_pose": {
+  "full": [
+   3.673,
+   -2.238,
+   -1.035,
+   -2.199
+  ],
+  "side2": [
+   0.196,
+   0.868,
+   1.133,
+   -1.428
+  ],
+  "back": [
+   -1.116,
+   0.194,
+   -0.039,
+   -0.026
+  ]
+ },
+ "arm_in_back": [
+  -7.181,
+  10.295,
+  4.749,
+  -0.71
+ ],
+ "moved_mm_out_front_up": {
+  "helmet": [
+   -0.8,
+   -6.0,
+   -0.4
+  ],
+  "collar": [
+   -0.0,
+   -4.8,
+   0.7
+  ],
+  "chest_front_z360_385": [
+   -0.2,
+   -0.4,
+   1.3
+  ],
+  "shoulder_pad": [
+   0.8,
+   -1.6,
+   -1.1
+  ],
+  "elbow": [
+   -0.7,
+   1.1,
+   1.1
+  ],
+  "wrist": [
+   3.8,
+   0.5,
+   -1.6
+  ],
+  "hand": [
+   4.0,
+   -1.4,
+   1.0
+  ],
+  "waist_z300": [
+   -0.4,
+   -0.1,
+   0.9
+  ]
+ },
+ "closed": "Closed when read back from the file. At 00:43 a folded scar of the cut blade stub (|x| about 109, z 290 to 297) was filled with balls of 0.6 mm radius: +3.8 mm3, nothing else moved. Versions before 00:43 have 46 edges shared by four triangles there.",
+ "outline_overlap": {
+  "order": "full, side2, back",
+  "old_fixed_camera_vs_cutouts": [
+   0.8899,
+   0.8436,
+   0.8463
+  ],
+  "own_masks_picture_pose": {
+   "old": [
+    0.8304,
+    0.8539,
+    0.8203
+   ],
+   "new": [
+    0.8467,
+    0.9115,
+    0.8383
+   ],
+   "new_with_blades": [
+    0.9025,
+    0.9344,
+    0.914
+   ]
+  },
+  "own_masks_fixed_camera": {
+   "old": [
+    0.7675,
+    0.8469,
+    0.7795
+   ],
+   "new": [
+    0.7664,
+    0.8942,
+    0.7728
+   ],
+   "new_with_blades": [
+    0.7959,
+    0.8895,
+    0.6983
+   ]
+  },
+  "blade_and_barrel_areas_ignored_each_in_its_own_best_pose": {
+   "old": [
+    0.9046,
+    0.8933,
+    0.899
+   ],
+   "new": [
+    0.9331,
+    0.9559,
+    0.9387
+   ]
+  }
+ },
+ "known_errors": [
+  "full: the middle line of the solid lies 2.3 to 5.9 mm to the right of the picture (measured at 7 points) with poses.json; the pose that would remove it is about 10 mm in x, close to the 11.6 mm of the pelvis. A second fit with that pose gave the same painted colour score (82.7 against 82.9 %), so this solid was kept.",
+  "back: arms and blades stand 7 to 15 mm closer to the body than in full and side2 and the blade is about 13 mm longer. full wins; not averaged. Blade scores at the fixed camera are therefore low in back."
+ ]
+}

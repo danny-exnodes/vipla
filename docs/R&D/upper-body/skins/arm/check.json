@@ -1,0 +1,97 @@
+{
+ "closed": {
+  "shoulder_pad": true,
+  "pad_lip": true,
+  "upper_arm_front": true,
+  "upper_arm_back": true,
+  "upper_arm_rear": true,
+  "upper_arm_cylinder": true,
+  "forearm_shell_outer": true,
+  "forearm_shell_inner": true,
+  "forearm_shell_front": true,
+  "forearm_strip": true,
+  "forearm_vent": true,
+  "blade": true,
+  "cuff": true,
+  "hand_back": true,
+  "knuckle_plate": true,
+  "finger_index_1": true,
+  "finger_index_2": true,
+  "finger_index_3": true,
+  "finger_middle_1": true,
+  "finger_middle_2": true,
+  "finger_middle_3": true,
+  "finger_ring_1": true,
+  "finger_ring_2": true,
+  "finger_ring_3": true,
+  "finger_pinky_1": true,
+  "finger_pinky_2": true,
+  "finger_pinky_3": true,
+  "finger_thumb_1": true,
+  "finger_thumb_2": true,
+  "finger_thumb_3": true
+ },
+ "gaps_under_0.3": {
+  "shoulder_pad / pad_lip": 0.25,
+  "upper_arm_front / upper_arm_back": 0.23,
+  "upper_arm_rear / upper_arm_cylinder": 0.09,
+  "forearm_shell_outer / forearm_shell_inner": 0.18,
+  "forearm_shell_outer / forearm_strip": 0.27,
+  "blade / cuff": 0.14,
+  "hand_back / knuckle_plate": 0.27
+ },
+ "servo_gap": {
+  "a_shoulder_roll_servo": [
+   0.36,
+   "shoulder_pad"
+  ],
+  "a_elbow_servo": [
+   0.37,
+   "upper_arm_front"
+  ],
+  "a_wrist_servo": [
+   1.53,
+   "forearm_shell_inner"
+  ]
+ },
+ "outside_territory_mm3_inside_x_-56": {
+  "shoulder_pad": 11.7,
+  "pad_lip": 8.3
+ },
+ "joint_clash_mm3": {},
+ "way_in_clash_mm3": {},
+ "volume_mm3": {
+  "shoulder_pad": 8851,
+  "pad_lip": 1068,
+  "upper_arm_front": 6358,
+  "upper_arm_back": 1742,
+  "upper_arm_rear": 1136,
+  "upper_arm_cylinder": 320,
+  "forearm_shell_outer": 3216,
+  "forearm_shell_inner": 4140,
+  "forearm_shell_front": 1494,
+  "forearm_strip": 1772,
+  "forearm_vent": 540,
+  "blade": 10328,
+  "cuff": 383,
+  "hand_back": 1137,
+  "knuckle_plate": 322,
+  "finger_index_1": 80,
+  "finger_index_2": 65,
+  "finger_index_3": 56,
+  "finger_middle_1": 110,
+  "finger_middle_2": 68,
+  "finger_middle_3": 58,
+  "finger_ring_1": 109,
+  "finger_ring_2": 35,
+  "finger_ring_3": 53,
+  "finger_pinky_1": 67,
+  "finger_pinky_2": 31,
+  "finger_pinky_3": 42,
+  "finger_thumb_1": 70,
+  "finger_thumb_2": 48,
+  "finger_thumb_3": 78,
+  "hand_core": 9425
+ },
+ "pitch": 0.2
+}

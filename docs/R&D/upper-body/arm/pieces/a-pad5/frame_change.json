@@ -1,0 +1,33 @@
+{
+ "why": "a_cap turns against the yoke, driven by the roll of the arm: angle = K * shoulder_roll",
+ "joints": {
+  "cap_lift": {
+   "parent": "shoulder",
+   "child": "cap",
+   "point": [
+    -51.5,
+    0.0,
+    393.5
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  }
+ },
+ "bodies": {
+  "cap": {
+   "parts": []
+  }
+ },
+ "limits_deg": {
+  "shoulder_roll": {
+   "why": "81 instead of 90 of the contract: the groove that drives the shoulder cap a_cap ends there, and its gaps are made for 0 to 81",
+   "drives": {
+    "shoulder_roll": 1.0,
+    "cap_lift": 0.68
+   }
+  }
+ }
+}

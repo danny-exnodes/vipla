@@ -1,0 +1,151 @@
+{
+ "zone": "torso",
+ "stance": "mean",
+ "views": {
+  "full": {
+   "area_mm2": 9823,
+   "sil": 0.9452086706346895,
+   "colour": 0.6196871396456735,
+   "dark": 0.6799063515544012,
+   "covers": 0.6669423316599303,
+   "outline": [
+    5.52,
+    10.0
+   ],
+   "border": [
+    3.11,
+    8.69
+   ],
+   "seam": [
+    4.98,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 5482,
+   "sil": 0.9172041702162184,
+   "colour": 0.647843900855949,
+   "dark": 0.6892620989006532,
+   "covers": 0.6882073749543629,
+   "outline": [
+    3.71,
+    10.0
+   ],
+   "border": [
+    2.53,
+    8.43
+   ],
+   "seam": [
+    4.93,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 11287,
+   "sil": 0.9681598883370925,
+   "colour": 0.7977829248803973,
+   "dark": 0.8135006928359749,
+   "covers": 0.814491903427768,
+   "outline": [
+    3.55,
+    10.0
+   ],
+   "border": [
+    1.82,
+    7.43
+   ],
+   "seam": [
+    5.07,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9435,
+  "colour": 0.6884,
+  "dark": 0.7276,
+  "covers": 0.7232
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    665,
+    410
+   ],
+   "mm2": 1299.2,
+   "want": "chest_upper",
+   "got": "chest_upper"
+  },
+  {
+   "view": "full",
+   "px": [
+    585,
+    515
+   ],
+   "mm2": 1048.0,
+   "want": "belly_core",
+   "got": "t_waist_filler"
+  },
+  {
+   "view": "side2",
+   "px": [
+    557,
+    294
+   ],
+   "mm2": 770.7,
+   "want": "armhole_liner",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    546,
+    379
+   ],
+   "mm2": 753.6,
+   "want": "spine_insert",
+   "got": "spine_column"
+  },
+  {
+   "view": "full",
+   "px": [
+    517,
+    300
+   ],
+   "mm2": 545.2,
+   "want": "chest_upper",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "side2",
+   "px": [
+    717,
+    338
+   ],
+   "mm2": 414.7,
+   "want": "spine_hose",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    470,
+    484
+   ],
+   "mm2": 264.9,
+   "want": "side_rod",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    521,
+    518
+   ],
+   "mm2": 238.4,
+   "want": "belly_core",
+   "got": "belly_core"
+  }
+ ]
+}

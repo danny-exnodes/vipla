@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 0.9,
+ "tests": {
+  "peg": {
+   "ok": true,
+   "goes_in": true,
+   "note": "friction only by design: no catch; the way in is tested without the ribs"
+  },
+  "one body: peg": {
+   "ok": true,
+   "volumes": [
+    97.91
+   ]
+  },
+  "one body: host": {
+   "ok": true,
+   "volumes": [
+    359.4
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "peg": [
+     1.2,
+     0,
+     [
+      -1.2,
+      3.92,
+      -3.3
+     ]
+    ],
+    "host": [
+     1.7,
+     0,
+     [
+      4.3,
+      -1.26,
+      0.44
+     ]
+    ]
+   }
+  }
+ }
+}

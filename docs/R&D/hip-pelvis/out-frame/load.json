@@ -1,0 +1,33 @@
+{
+ "basis": "STS3032 rated 1.5 kg cm at 6 V (1.15 at 4.8 V); static, upright, no friction",
+ "leg_g": 222.2,
+ "leg_com": [
+  -50.35,
+  2.68,
+  126.73
+ ],
+ "flange_g": 6.9,
+ "yoke_g": 36.7,
+ "pitch_45": {
+  "kgcm": 1.72,
+  "factor": 1.76
+ },
+ "roll_20": {
+  "kgcm": -1.44,
+  "factor": 2.28
+ },
+ "worst_pitch": {
+  "pitch": 40.0,
+  "roll": 0.0,
+  "kgcm": 1.55,
+  "ratio": 1.74,
+  "factor": 1.68
+ },
+ "worst_roll": {
+  "pitch": 17.5,
+  "roll": 17.5,
+  "kgcm": -1.38,
+  "ratio": 1.99,
+  "factor": 2.16
+ }
+}

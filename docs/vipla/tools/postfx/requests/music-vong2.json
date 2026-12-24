@@ -1,0 +1,103 @@
+[
+ {
+  "id": "hybrid",
+  "engine": "ace",
+  "prompt": "Hybrid orchestral trailer music, instrumental, no vocals. Driving taiko drums and huge cinematic percussion, staccato low strings ostinato, deep brass braams, distorted synth bass pulses, metallic industrial hits, long risers and massive drops. Dark, urgent, futuristic, mecha engineering, powerful wide stereo mix, blockbuster film score.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": "mecha",
+  "engine": "ace",
+  "prompt": "Aggressive industrial electronic cinematic music, instrumental, no vocals. Mechanical metal percussion, heavy distorted bass synth, glitchy sequencer arpeggio, sub drops, punchy drums, sci-fi robot assembly energy, tense build up into a massive drop. High tech, sharp, modern, polished mix.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   15
+  ]
+ },
+ {
+  "id": "heroic",
+  "engine": "ace",
+  "prompt": "Epic heroic cinematic logo reveal music, instrumental, no vocals. Pulsing synth arpeggio, powerful drums, soaring brass and strings, choir-like pads, sparkling bells, sub bass, uplifting triumphant climax with a huge final chord. Futuristic technology brand, inspiring, premium, wide.",
+  "key": "D major",
+  "bpm": 138,
+  "seconds": 42,
+  "structure": "[Intro - low pulse, ticking]\n[Instrumental]\n\n[Build Up - rising tension, accelerating percussion]\n[Instrumental]\n\n[Drop - massive impact, full power]\n[Instrumental]\n\n[Break - tension]\n[Instrumental]\n\n[Climax - triumphant]\n[Instrumental]\n\n[Outro - final hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   11
+  ]
+ },
+ {
+  "id": "drive",
+  "engine": "ace",
+  "prompt": "Fast driving cinematic action trailer music, instrumental, no vocals. Relentless taiko and tom ostinato from the first second, staccato strings, metallic anvil hits, pulsing distorted synth bass, brass braams, snare roll build up into a massive drop. Urgent, powerful, futuristic mecha, blockbuster, wide punchy mix.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 28,
+  "structure": "[Intro - driving percussion from the first beat]\n[Instrumental]\n\n[Build Up - drums get faster and louder, riser]\n[Instrumental]\n\n[Drop - massive impact, full orchestra and synth bass]\n[Instrumental]\n\n[Outro - one final huge hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ]
+ },
+ {
+  "id": "assembly",
+  "engine": "ace",
+  "prompt": "Futuristic hybrid trailer music, instrumental, no vocals. Tight mechanical percussion, ticking clock pulse, deep synth bass sequence in sixteenth notes, orchestral brass stabs, huge cinematic drums, rising tension then an explosive drop. Robot assembly, high tech engineering, precise, powerful, clean modern master.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 28,
+  "structure": "[Intro - driving percussion from the first beat]\n[Instrumental]\n\n[Build Up - drums get faster and louder, riser]\n[Instrumental]\n\n[Drop - massive impact, full orchestra and synth bass]\n[Instrumental]\n\n[Outro - one final huge hit, long reverb tail]\n[Instrumental]",
+  "seeds": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ]
+ },
+ {
+  "id": "finalhit",
+  "engine": "ace",
+  "prompt": "Epic trailer ending, instrumental, no vocals. Full orchestra with brass, choir pads, deep sub bass and giant taiko drums hitting one final massive chord, long hall reverb tail decaying to silence. Heroic, powerful, premium.",
+  "key": "D minor",
+  "bpm": 138,
+  "seconds": 14,
+  "structure": "[Climax]\n[Instrumental]\n\n[Final hit - long reverb tail]\n[Instrumental]",
+  "seeds": [
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ }
+]

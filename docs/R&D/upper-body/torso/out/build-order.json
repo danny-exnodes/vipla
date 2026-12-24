@@ -1,0 +1,3845 @@
+{
+ "plug_in": {
+  "step": "torso down onto the waist flange",
+  "way_out_world": [
+   0,
+   0,
+   1
+  ]
+ },
+ "parts_not_placed": [],
+ "order": [
+  {
+   "group": "frame",
+   "step": "neck flange onto the spline of the servo; servo at its zero angle first",
+   "parts": [
+    "t_neck_flange"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "against": [
+    "t_neck_yaw_servo"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "neck servo with flange from the front into its cradle",
+   "parts": [
+    "t_neck_yaw_servo",
+    "t_neck_flange"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "against": [
+    "t_chest_core"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "neck key from below until it clicks",
+   "parts": [
+    "t_neck_key"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -17.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      -60.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -17.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_neck_key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.22,
+     "overlap_between": [
+      [
+       "t_neck_key",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "shoulder horn and four wires into the flange",
+   "parts": [
+    "t_shoulder_horn",
+    "t_shoulder_wires"
+   ],
+   "way_out_world": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "against": [
+    "t_shoulder_flange"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "shoulder flange onto the spline of the servo; servo at its zero angle first",
+   "parts": [
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "against": [
+    "t_shoulder_pitch_servo"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "shoulder servo with horn, wires and flange from below into its cradle",
+   "parts": [
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -25.8
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -70.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -25.8
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "shoulder key from the middle of the chest until it clicks",
+   "parts": [
+    "t_shoulder_key"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      19.2
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      19.2
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -11.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -80.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -11.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_shoulder_key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.13,
+     "overlap_between": [
+      [
+       "t_shoulder_key",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "ribbed disc over the front ring, four split pegs",
+   "parts": [
+    "t_drum"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_drum",
+     "hook": "four split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_drum",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "crunch horn and four wires into the flange",
+   "parts": [
+    "t_crunch_horn",
+    "t_crunch_wires"
+   ],
+   "way_out_world": [
+    -1.0,
+    -0.0,
+    -0.0
+   ],
+   "against": [
+    "t_crunch_flange"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "crunch flange onto the spline of the servo; servo at its zero angle first",
+   "parts": [
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires"
+   ],
+   "way_out_world": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "against": [
+    "t_crunch_servo"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "steel pins 3 and 2 mm into the right arm of the chest",
+   "parts": [
+    "t_crunch_pin_3",
+    "t_crunch_pin_2"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -5.5
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -5.5
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -80.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "against": [
+    "t_chest_core"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "crunch servo with horn, wires and flange onto the right arm of the chest",
+   "parts": [
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -4.7
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -4.7
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -80.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "crunch lock ring in, a quarter turn until it clicks",
+   "parts": [
+    "t_crunch_lock_ring"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.9961947,
+      -0.0871557,
+      28.223727
+     ],
+     [
+      0.0,
+      0.0871557,
+      0.9961947,
+      0.5703746
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.9848078,
+      -0.1736482,
+      56.2903427
+     ],
+     [
+      0.0,
+      0.1736482,
+      0.9848078,
+      3.5984387
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.9659258,
+      -0.258819,
+      83.9862433
+     ],
+     [
+      0.0,
+      0.258819,
+      0.9659258,
+      9.0611468
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.9396926,
+      -0.3420201,
+      111.1006463
+     ],
+     [
+      0.0,
+      0.3420201,
+      0.9396926,
+      16.9169245
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.9063078,
+      -0.4226183,
+      137.4271946
+     ],
+     [
+      0.0,
+      0.4226183,
+      0.9063078,
+      27.1059845
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.8660254,
+      -0.5,
+      162.7655274
+     ],
+     [
+      0.0,
+      0.5,
+      0.8660254,
+      39.5507819
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.819152,
+      -0.5735764,
+      186.9228047
+     ],
+     [
+      0.0,
+      0.5735764,
+      0.819152,
+      54.1566043
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.7660444,
+      -0.6427876,
+      209.7151749
+     ],
+     [
+      0.0,
+      0.6427876,
+      0.7660444,
+      70.8122926
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.7071068,
+      -0.7071068,
+      230.9691743
+     ],
+     [
+      0.0,
+      0.7071068,
+      0.7071068,
+      89.3910869
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.6427876,
+      -0.7660444,
+      250.5230473
+     ],
+     [
+      0.0,
+      0.7660444,
+      0.6427876,
+      109.7515914
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.5735764,
+      -0.819152,
+      268.2279769
+     ],
+     [
+      0.0,
+      0.819152,
+      0.5735764,
+      131.7388503
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.5,
+      -0.8660254,
+      283.9492181
+     ],
+     [
+      0.0,
+      0.8660254,
+      0.5,
+      155.1855274
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.4226183,
+      -0.9063078,
+      297.5671227
+     ],
+     [
+      0.0,
+      0.9063078,
+      0.4226183,
+      179.9131793
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.3420201,
+      -0.9396926,
+      308.9780501
+     ],
+     [
+      0.0,
+      0.9396926,
+      0.3420201,
+      205.7336136
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.258819,
+      -0.9659258,
+      318.0951564
+     ],
+     [
+      0.0,
+      0.9659258,
+      0.258819,
+      232.4503211
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.1736482,
+      -0.9848078,
+      324.8490549
+     ],
+     [
+      0.0,
+      0.9848078,
+      0.1736482,
+      259.8599718
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0871557,
+      -0.9961947,
+      329.1883443
+     ],
+     [
+      0.0,
+      0.9961947,
+      0.0871557,
+      287.7539614
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0,
+      331.08
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      315.92
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0,
+      331.08
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      315.92
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0,
+      331.08
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      315.92
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      8.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0,
+      331.08
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      315.92
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      68.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0,
+      331.08
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      315.92
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_crunch_lock_ring",
+     "hook": "two arc fingers of the ring",
+     "bend_mm": 0.22,
+     "strain_percent": 0.4,
+     "overlap_between": [
+      [
+       "t_crunch_lock_ring",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "crunch cover disc; goes in only on a closed lock",
+   "parts": [
+    "t_crunch_cover_disc"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      8.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      68.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_crunch_cover_disc",
+     "hook": "two arc fingers of the disc",
+     "bend_mm": 0.27,
+     "strain_percent": 1.0,
+     "overlap_between": [
+      [
+       "t_crunch_cover_disc",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "steel pins 3 and 2 mm into the abdomen",
+   "parts": [
+    "t_waist_pin_3",
+    "t_waist_pin_2"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "against": [
+    "t_abdomen_core"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "side rod onto the side plate, two split pegs",
+   "parts": [
+    "t_side_rod"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_side_rod",
+     "hook": "two split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_side_rod",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_abdomen_core"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "side piston onto the side plate, two split pegs",
+   "parts": [
+    "t_side_piston"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_side_piston",
+     "hook": "two split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_side_piston",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_abdomen_core",
+    "t_side_rod",
+    "R_t_side_rod"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "abdomen from the front over the crunch servo",
+   "parts": [
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "t_side_piston"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "steel pin into the rear end of the crunch axis",
+   "parts": [
+    "t_crunch_pin"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "key over the pin from the rear until it clicks",
+   "parts": [
+    "t_crunch_pin_key"
+   ],
+   "way_out_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_crunch_pin_key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.97,
+     "overlap_between": [
+      [
+       "t_crunch_pin_key",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "key over the crunch servo from the left until it clicks",
+   "parts": [
+    "t_crunch_key"
+   ],
+   "way_out_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_crunch_key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.13,
+     "overlap_between": [
+      [
+       "t_crunch_key",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key"
+   ]
+  },
+  {
+   "step": "dark cover of the lower back onto the abdomen until it clicks, before the lower spine",
+   "parts": [
+    "t_spine_cover"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_spine_cover",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_cover",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-spine2"
+  },
+  {
+   "group": "frame",
+   "step": "lower spine onto the abdomen, two split pegs",
+   "parts": [
+    "t_spine_lower"
+   ],
+   "way_out_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_spine_lower",
+     "hook": "two split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_lower",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_crunch_key"
+   ]
+  },
+  {
+   "step": "dark screen between the rear rails until it clicks, before the upper spine",
+   "parts": [
+    "t_spine_screen"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_spine_screen",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_screen",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-spine2"
+  },
+  {
+   "group": "frame",
+   "step": "upper spine onto the rear rails, four split pegs",
+   "parts": [
+    "t_spine_upper"
+   ],
+   "way_out_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_spine_upper",
+     "hook": "four split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_upper",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_crunch_key",
+    "t_spine_lower"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "waist horn and four wires into the flange",
+   "parts": [
+    "waist_horn",
+    "t_waist_wires"
+   ],
+   "way_out_world": [
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "against": [
+    "t_waist_flange"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "waist flange with horn from the rear into the waist ring",
+   "parts": [
+    "t_waist_flange",
+    "waist_horn",
+    "t_waist_wires"
+   ],
+   "way_out_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "against": [
+    "t_waist_ring"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "waist ring with horn and flange down onto the waist servo, two legs snap under the ledge; servo at its zero angle first",
+   "parts": [
+    "t_waist_flange",
+    "waist_horn",
+    "t_waist_wires",
+    "t_waist_ring"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "snap": [
+    {
+     "part": "t_waist_ring",
+     "hook": "two legs",
+     "bend_mm": 0.55,
+     "strain_percent": 2.15,
+     "overlap_between": [
+      [
+       "t_waist_ring",
+       "pelvis_frame"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: l1",
+   "parts": [
+    "t_neck_strut_l1"
+   ],
+   "way_out_world": [
+    -0.2452,
+    0.0215,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "group": "armour h-neckbase"
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: r1",
+   "parts": [
+    "t_neck_strut_r1"
+   ],
+   "way_out_world": [
+    0.2452,
+    0.0215,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "group": "armour h-neckbase"
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: l2",
+   "parts": [
+    "t_neck_strut_l2"
+   ],
+   "way_out_world": [
+    -0.2341,
+    -0.0761,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "group": "armour h-neckbase"
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: r2",
+   "parts": [
+    "t_neck_strut_r2"
+   ],
+   "way_out_world": [
+    0.2341,
+    -0.0761,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "group": "armour h-neckbase"
+  },
+  {
+   "step": "neck sleeve with its struts from above until it clicks",
+   "parts": [
+    "t_neck_sleeve",
+    "t_neck_strut_l1",
+    "t_neck_strut_r1",
+    "t_neck_strut_l2",
+    "t_neck_strut_r2"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    1
+   ],
+   "snap": [
+    {
+     "part": "t_neck_sleeve",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_neck_sleeve",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour h-neckbase"
+  },
+  {
+   "step": "side panel of the abdomen from the side, three split pegs",
+   "parts": [
+    "t_abdomen_side"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_abdomen_side",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_abdomen_side",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-side"
+  },
+  {
+   "step": "dark panel beside the belly, three split pegs, before the armour of the chest",
+   "parts": [
+    "t_waist_filler"
+   ],
+   "way_out_world": [
+    -0.5,
+    0.8660254,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_waist_filler",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_waist_filler",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-filler"
+  },
+  {
+   "step": "hose beside the belly, two split pegs",
+   "parts": [
+    "t_waist_hose"
+   ],
+   "way_out_world": [
+    -0.5,
+    0.8660254,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_waist_hose",
+     "hook": "2 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_waist_hose",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-hose"
+  },
+  {
+   "step": "sleeve onto the hose from the front, its slit opens",
+   "parts": [
+    "t_hose_sleeve"
+   ],
+   "way_out_world": [
+    -0.4999856516680839,
+    0.866033645255114,
+    -0.0002709468231524777
+   ],
+   "snap": [
+    {
+     "part": "t_hose_sleeve",
+     "hook": "open ring",
+     "bend_mm": 0.22,
+     "strain_percent": 1.57,
+     "overlap_between": [
+      [
+       "t_hose_sleeve",
+       "t_waist_hose"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-hose"
+  },
+  {
+   "step": "dark lip from the front, two split pegs",
+   "parts": [
+    "t_arch_lip"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_arch_lip",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_arch_lip",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-lower"
+  },
+  {
+   "step": "lower chest halves from both sides, three split pegs each",
+   "parts": [
+    "t_lower"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_lower",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_lower",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-lower"
+  },
+  {
+   "step": "pair of wires beside the column until it clicks",
+   "parts": [
+    "t_spine_wire"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_spine_wire",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_wire",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-spine2"
+  },
+  {
+   "step": "back plate from behind onto three posts until it clicks",
+   "parts": [
+    "t_back"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_back",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_back",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-back-plates"
+  },
+  {
+   "step": "breast plates from the front, 20 degrees from outside, three split pegs each",
+   "parts": [
+    "t_breast"
+   ],
+   "way_out_world": [
+    -0.34190359677664744,
+    0.9397350320761653,
+    0.0
+   ],
+   "snap": [
+    {
+     "part": "t_breast",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_breast",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-breast"
+  },
+  {
+   "step": "collar from above until it clicks",
+   "parts": [
+    "t_collar"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    1
+   ],
+   "snap": [
+    {
+     "part": "t_collar",
+     "hook": "split pegs (4)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_collar",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-back-collar"
+  },
+  {
+   "step": "cheek from outside until it clicks, before the arm",
+   "parts": [
+    "t_cheek"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_cheek",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_cheek",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-back-cheek"
+  },
+  {
+   "step": "gold disc into the cheek until it clicks",
+   "parts": [
+    "t_cheek_disc"
+   ],
+   "way_out_world": [
+    -0.520672,
+    -0.807966,
+    0.275847
+   ],
+   "snap": [
+    {
+     "part": "t_cheek_disc",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.68,
+     "overlap_between": [
+      [
+       "t_cheek_disc",
+       "t_cheek"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-back-cheek"
+  },
+  {
+   "step": "upper belly plate from the front, three split pegs",
+   "parts": [
+    "t_belly_1"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_belly_1",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_belly_1",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-plates"
+  },
+  {
+   "step": "label into the pocket on the shoulder, two split pegs",
+   "parts": [
+    "t_shoulder_label"
+   ],
+   "way_out_world": [
+    -0.3520461210629867,
+    0.7550989244390767,
+    0.5530724572381582
+   ],
+   "snap": [
+    {
+     "part": "t_shoulder_label",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.5,
+     "overlap_between": [
+      [
+       "t_shoulder_label",
+       "t_breast"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-breast"
+  },
+  {
+   "step": "badge into the pocket of the lower chest, two split pegs",
+   "parts": [
+    "t_side_badge"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_side_badge",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 3.0,
+     "overlap_between": [
+      [
+       "t_side_badge",
+       "t_lower"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-lower"
+  },
+  {
+   "step": "breastbone plate from the front, two split pegs",
+   "parts": [
+    "t_sternum"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_sternum",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_sternum",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-sternum"
+  },
+  {
+   "step": "gold pin into the upper sleeve, on the bench",
+   "parts": [
+    "t_sternum_pin"
+   ],
+   "way_out_world": [
+    -0.013725557624973437,
+    0.4941200744990503,
+    -0.869285316248317
+   ],
+   "against": [
+    "t_sternum_sleeve"
+   ],
+   "group": "armour t-front-sternum"
+  },
+  {
+   "step": "lower sleeve onto the gold pin, on the bench",
+   "parts": [
+    "t_sternum_sleeve_low"
+   ],
+   "way_out_world": [
+    -0.013725557624973437,
+    0.4941200744990503,
+    -0.869285316248317
+   ],
+   "against": [
+    "t_sternum_pin",
+    "t_sternum_sleeve"
+   ],
+   "group": "armour t-front-sternum"
+  },
+  {
+   "step": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+   "parts": [
+    "t_sternum_sleeve",
+    "t_sternum_pin",
+    "t_sternum_sleeve_low"
+   ],
+   "way_out_world": [
+    -0.0,
+    0.8693672105551088,
+    0.4941666249471215
+   ],
+   "snap": [
+    {
+     "part": "t_sternum_sleeve",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.44,
+     "overlap_between": [
+      [
+       "t_sternum_sleeve",
+       "t_sternum"
+      ]
+     ]
+    },
+    {
+     "part": "t_sternum_sleeve_low",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.44,
+     "overlap_between": [
+      [
+       "t_sternum_sleeve_low",
+       "t_sternum"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-front-sternum"
+  },
+  {
+   "group": "frame",
+   "step": "torso down onto the waist flange",
+   "parts": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_crunch_key",
+    "t_spine_lower",
+    "t_spine_upper",
+    "t_spine_cover",
+    "t_spine_screen",
+    "t_neck_strut_l1",
+    "t_neck_strut_r1",
+    "t_neck_strut_l2",
+    "t_neck_strut_r2",
+    "t_neck_sleeve",
+    "t_abdomen_side",
+    "t_waist_filler",
+    "t_waist_hose",
+    "t_hose_sleeve",
+    "t_arch_lip",
+    "t_lower",
+    "t_spine_wire",
+    "t_back",
+    "t_breast",
+    "t_collar",
+    "t_cheek",
+    "t_cheek_disc",
+    "t_belly_1",
+    "t_shoulder_label",
+    "t_side_badge",
+    "t_sternum",
+    "t_sternum_pin",
+    "t_sternum_sleeve_low",
+    "t_sternum_sleeve"
+   ],
+   "way_out_world": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "against": [
+    "t_waist_ring",
+    "t_waist_flange",
+    "waist_horn",
+    "t_waist_wires",
+    "pelvis_frame",
+    "waist_servo",
+    "waist_key",
+    "rear_plate",
+    "front_cover",
+    "belt_white",
+    "belt_gold",
+    "belt_liner",
+    "R_belt_white",
+    "R_belt_gold",
+    "R_belt_liner"
+   ],
+   "plug_in": true
+  },
+  {
+   "group": "frame",
+   "step": "waist lock ring in, a quarter turn until it clicks",
+   "parts": [
+    "t_waist_lock_ring"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.9961947,
+      -0.0871557,
+      0.0,
+      0.6606405
+     ],
+     [
+      0.0871557,
+      0.9961947,
+      0.0,
+      0.0288442
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.9848078,
+      -0.1736482,
+      0.0,
+      1.3162532
+     ],
+     [
+      0.1736482,
+      0.9848078,
+      0.0,
+      0.1151572
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.9659258,
+      -0.258819,
+      0.0,
+      1.9618484
+     ],
+     [
+      0.258819,
+      0.9659258,
+      0.0,
+      0.2582822
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.9396926,
+      -0.3420201,
+      0.0,
+      2.5925127
+     ],
+     [
+      0.3420201,
+      0.9396926,
+      0.0,
+      0.4571299
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.9063078,
+      -0.4226183,
+      0.0,
+      3.2034464
+     ],
+     [
+      0.4226183,
+      0.9063078,
+      0.0,
+      0.710187
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.8660254,
+      -0.5,
+      0.0,
+      3.79
+     ],
+     [
+      0.5,
+      0.8660254,
+      0.0,
+      1.0155274
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.819152,
+      -0.5735764,
+      0.0,
+      4.3477094
+     ],
+     [
+      0.5735764,
+      0.819152,
+      0.0,
+      1.3708275
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.7660444,
+      -0.6427876,
+      0.0,
+      4.8723301
+     ],
+     [
+      0.6427876,
+      0.7660444,
+      0.0,
+      1.7733831
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.7071068,
+      -0.7071068,
+      0.0,
+      5.3598694
+     ],
+     [
+      0.7071068,
+      0.7071068,
+      0.0,
+      2.2201306
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.6427876,
+      -0.7660444,
+      0.0,
+      5.8066169
+     ],
+     [
+      0.7660444,
+      0.6427876,
+      0.0,
+      2.7076699
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.5735764,
+      -0.819152,
+      0.0,
+      6.2091725
+     ],
+     [
+      0.819152,
+      0.5735764,
+      0.0,
+      3.2322906
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.5,
+      -0.8660254,
+      0.0,
+      6.5644726
+     ],
+     [
+      0.8660254,
+      0.5,
+      0.0,
+      3.79
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.4226183,
+      -0.9063078,
+      0.0,
+      6.869813
+     ],
+     [
+      0.9063078,
+      0.4226183,
+      0.0,
+      4.3765536
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.3420201,
+      -0.9396926,
+      0.0,
+      7.1228701
+     ],
+     [
+      0.9396926,
+      0.3420201,
+      0.0,
+      4.9874873
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.258819,
+      -0.9659258,
+      0.0,
+      7.3217178
+     ],
+     [
+      0.9659258,
+      0.258819,
+      0.0,
+      5.6181516
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.1736482,
+      -0.9848078,
+      0.0,
+      7.4648428
+     ],
+     [
+      0.9848078,
+      0.1736482,
+      0.0,
+      6.2637468
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0871557,
+      -0.9961947,
+      0.0,
+      7.5511558
+     ],
+     [
+      0.9961947,
+      0.0871557,
+      0.0,
+      6.9193595
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0,
+      0.0,
+      7.58
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      7.58
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0,
+      0.0,
+      7.58
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      7.58
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0,
+      0.0,
+      7.58
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      7.58
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      2.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0,
+      0.0,
+      7.58
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      7.58
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      3.45
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -1.0,
+      0.0,
+      7.58
+     ],
+     [
+      1.0,
+      0.0,
+      0.0,
+      77.58
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      3.45
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_waist_lock_ring",
+     "hook": "two arc fingers of the ring",
+     "bend_mm": 0.22,
+     "strain_percent": 0.4,
+     "overlap_between": [
+      [
+       "t_waist_lock_ring",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_crunch_key",
+    "t_spine_lower",
+    "t_spine_upper",
+    "t_waist_ring",
+    "t_waist_flange",
+    "waist_horn",
+    "t_waist_wires"
+   ]
+  },
+  {
+   "group": "frame",
+   "step": "waist cover disc; goes in only on a closed lock",
+   "parts": [
+    "t_waist_cover_disc"
+   ],
+   "path": [
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      3.45
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      70.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      3.45
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_waist_cover_disc",
+     "hook": "two arc fingers of the disc",
+     "bend_mm": 0.27,
+     "strain_percent": 1.0,
+     "overlap_between": [
+      [
+       "t_waist_cover_disc",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "against": [
+    "t_chest_core",
+    "t_neck_yaw_servo",
+    "t_neck_flange",
+    "t_neck_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_flange",
+    "t_shoulder_horn",
+    "t_shoulder_wires",
+    "t_shoulder_key",
+    "R_t_shoulder_pitch_servo",
+    "R_t_shoulder_flange",
+    "R_t_shoulder_horn",
+    "R_t_shoulder_wires",
+    "R_t_shoulder_key",
+    "t_drum",
+    "R_t_drum",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_servo",
+    "t_crunch_flange",
+    "t_crunch_horn",
+    "t_crunch_wires",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_abdomen_core",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_side_rod",
+    "R_t_side_rod",
+    "t_side_piston",
+    "R_t_side_piston",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_crunch_key",
+    "t_spine_lower",
+    "t_spine_upper",
+    "t_waist_ring",
+    "t_waist_flange",
+    "waist_horn",
+    "t_waist_wires",
+    "t_waist_lock_ring"
+   ]
+  },
+  {
+   "step": "lower belly plate from the front onto the bracket of the waist ring, three split pegs",
+   "parts": [
+    "t_belly_3"
+   ],
+   "path": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      1,
+      2.2
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      3.5
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      12
+     ],
+     [
+      0,
+      0,
+      1,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      40
+     ],
+     [
+      0,
+      0,
+      1,
+      30
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "snap": [
+    {
+     "part": "t_belly_3",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_belly_3",
+       "t_waist_ring"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-low"
+  },
+  {
+   "step": "middle belly plate from the front over the waist lock, three split pegs",
+   "parts": [
+    "t_belly_2"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_belly_2",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_belly_2",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ],
+   "group": "armour t-belly-plates"
+  }
+ ]
+}

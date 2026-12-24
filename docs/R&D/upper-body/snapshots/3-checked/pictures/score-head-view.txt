@@ -1,0 +1,13 @@
+--- head  stance=view   outline %  colour %  dark %  covers as shell %   outline / border / seam mm (mean, p95)
+full     82.2   71.8   72.5   71.8   [1.75, 10.0] [1.6, 10.0] [9.7, 10.0]
+side2    92.4   74.2   76.8   74.2   [1.59, 7.85] [1.1, 3.82] [8.51, 10.0]
+back     97.0   66.6   79.1   66.6   [1.4, 10.0] [1.37, 4.61] [6.55, 10.0]
+mean     90.6   70.9   76.1   70.9
+   wrong   686.5 mm2 at full [583, 210]: want neck, got nothing
+   wrong   383.3 mm2 at side2 [611, 123]: want neck_hose, got rear_panel
+   wrong   214.5 mm2 at back [558, 166]: want collar, got neck
+   wrong   105.6 mm2 at side2 [537, 215]: want neck, got nothing
+   wrong   100.4 mm2 at back [614, 125]: want rear_panel, got h_neck_cheek
+   wrong    66.8 mm2 at back [502, 107]: want ear_disc, got rear_band
+   wrong    57.5 mm2 at side2 [654, 64]: want ear_barrel, got ear_barrel
+   wrong    55.2 mm2 at side2 [523, 42]: want background, got helmet

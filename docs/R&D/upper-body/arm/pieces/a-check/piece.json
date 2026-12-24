@@ -1,0 +1,37 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "a_arm_lower",
+   "subtract": [
+    "subtract_a_arm_lower.stl"
+   ]
+  },
+  {
+   "part": "a_elbow_flange",
+   "add": [
+    "add_a_elbow_flange.stl"
+   ]
+  },
+  {
+   "part": "a_wrist_post",
+   "subtract": [
+    "subtract_a_wrist_post.stl"
+   ]
+  },
+  {
+   "part": "a_upper_rear",
+   "subtract": [
+    "subtract_a_upper_rear.stl"
+   ]
+  },
+  {
+   "part": "a_upper_arm",
+   "subtract": [
+    "subtract_a_upper_arm.stl"
+   ]
+  }
+ ],
+ "steps": []
+}

@@ -1,0 +1,37 @@
+{
+ "about": "Where the parts stand in each picture relative to the build position. picture: mm x, y, z and degrees about the vertical through (0, 7.58). arm_in_back / blade_in_back: extra for that picture: mm outward, front, up, degrees of outward swing about the shoulder (|x| 57.7, z 378.4), mm x common to both arms.",
+ "picture": {
+  "full": [
+   3.673,
+   -2.238,
+   -1.035,
+   -2.199
+  ],
+  "side2": [
+   0.196,
+   0.868,
+   1.133,
+   -1.428
+  ],
+  "back": [
+   -1.116,
+   0.194,
+   -0.039,
+   -0.026
+  ]
+ },
+ "arm_in_back": [
+  -7.181,
+  10.295,
+  4.749,
+  -0.71,
+  0.0
+ ],
+ "blade_in_back": [
+  -15.179,
+  10.849,
+  1.135,
+  2.047,
+  5.446
+ ]
+}

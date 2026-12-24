@@ -1,0 +1,97 @@
+{
+ "finished": false,
+ "parts": [
+  {
+   "name": "t_spine_screen",
+   "file": "t_spine_screen.stl",
+   "body": "chest",
+   "copies": 1,
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark sheet 0.95 behind the column, three split pegs into t_chest_core",
+   "cover": "hides the open frame between the back plates"
+  },
+  {
+   "name": "t_spine_hose",
+   "file": "t_spine_hose.stl",
+   "body": "chest",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin, copper paint; two hoses in one piece, two split pegs into the rear rail"
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "bosses.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "dark screen between the rear rails until it clicks, before the upper spine",
+   "parts": [
+    "t_spine_screen"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "before": [
+    "t_spine_upper"
+   ],
+   "snap": [
+    {
+     "part": "t_spine_screen",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_screen",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "pair of hoses beside the column until it clicks",
+   "parts": [
+    "t_spine_hose"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "after": [
+    "t_spine_upper"
+   ],
+   "before": [
+    "t_back",
+    "t_collar"
+   ],
+   "snap": [
+    {
+     "part": "t_spine_hose",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_hose",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

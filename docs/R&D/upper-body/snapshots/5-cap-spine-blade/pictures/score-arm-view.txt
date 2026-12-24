@@ -1,0 +1,13 @@
+--- arm  stance=view   outline %  colour %  dark %  covers as shell %   outline / border / seam mm (mean, p95)
+full     85.0   64.6   65.6   66.8   [2.23, 10.0] [1.86, 6.19] [5.11, 10.0]
+side2    96.2   78.8   79.0   79.8   [3.39, 10.0] [1.58, 4.75] [3.41, 10.0]
+back     82.1   67.4   67.6   70.1   [2.51, 10.0] [2.73, 10.0] [6.05, 10.0]
+mean     87.8   70.3   70.7   72.2
+   wrong   889.7 mm2 at back [814, 449]: want elbow_disc, got a_forearm
+   wrong   824.8 mm2 at full [797, 548]: want blade, got nothing
+   wrong   609.0 mm2 at full [469, 347]: want shoulder_joint, got nothing
+   wrong   606.4 mm2 at full [305, 459]: want elbow_disc, got a_elbow_ring_out
+   wrong   561.9 mm2 at side2 [664, 478]: want elbow_disc, got a_forearm
+   wrong   509.7 mm2 at back [248, 624]: want blade, got nothing
+   wrong   481.7 mm2 at back [838, 682]: want blade, got forearm_shell
+   wrong   437.2 mm2 at back [303, 414]: want blade, got nothing

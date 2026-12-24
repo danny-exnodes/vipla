@@ -1,0 +1,44 @@
+{
+ "fps": 30,
+ "frames": 628,
+ "thay": 118,
+ "dong_bang": 46,
+ "chay_lai": 562,
+ "booms": [
+  {
+   "f": 26,
+   "manh": 1.0,
+   "p": [
+    0,
+    -1.7189910411834717,
+    130
+   ]
+  },
+  {
+   "f": 562,
+   "manh": 1.2,
+   "p": [
+    0,
+    -1.7189910411834717,
+    130
+   ]
+  }
+ ],
+ "servo": [
+  {
+   "khoi": "knee_servo",
+   "toi": 126,
+   "roi": 238
+  },
+  {
+   "khoi": "ankle_servo_upper",
+   "toi": 268,
+   "roi": 380
+  },
+  {
+   "khoi": "ankle_servo_lower",
+   "toi": 410,
+   "roi": 522
+  }
+ ]
+}

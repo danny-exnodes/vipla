@@ -1,0 +1,733 @@
+{
+ "joints": {
+  "shoulder_pitch": {
+   "parent": "chest",
+   "child": "shoulder",
+   "point": [
+    -43.7,
+    -8.3,
+    374.4
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "servo": "t_shoulder_pitch_servo"
+  },
+  "shoulder_roll": {
+   "parent": "shoulder",
+   "child": "upper_arm",
+   "point": [
+    -66.0,
+    0.0,
+    369.5
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "servo": "a_shoulder_roll_servo"
+  },
+  "arm_twist": {
+   "parent": "upper_arm",
+   "child": "arm_lower",
+   "point": [
+    -69.3,
+    -17.1,
+    345.0
+   ],
+   "axis": [
+    0.31906,
+    0.15228,
+    0.93542
+   ],
+   "catch": {
+    "parts": [
+     "a_twist_clip",
+     "a_arm_lower"
+    ],
+    "until_deg": 45,
+    "bend_mm": 0.25,
+    "strain_percent": 1.59
+   }
+  },
+  "elbow": {
+   "parent": "arm_lower",
+   "child": "forearm",
+   "point": [
+    -82.5,
+    -23.4,
+    306.3
+   ],
+   "axis": [
+    0.94849,
+    0.1044,
+    -0.2991
+   ],
+   "servo": "a_elbow_servo"
+  },
+  "wrist": {
+   "parent": "forearm",
+   "child": "hand",
+   "point": [
+    -104.6,
+    8.0,
+    233.0
+   ],
+   "axis": [
+    -0.31028,
+    0.43547,
+    -0.84504
+   ],
+   "servo": "a_wrist_servo"
+  },
+  "cap_lift": {
+   "parent": "shoulder",
+   "child": "cap",
+   "point": [
+    -51.5,
+    0.0,
+    393.5
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  }
+ },
+ "bodies": {
+  "chest": {
+   "parts": [
+    "a_stub_chest",
+    "t_shoulder_pitch_servo"
+   ]
+  },
+  "shoulder": {
+   "parts": [
+    "a_stub_horn",
+    "a_stub_wires",
+    "a_stub_flange",
+    "a_shoulder_pin_3",
+    "a_shoulder_pin_2",
+    "a_shoulder_ring",
+    "a_shoulder_disc",
+    "a_yoke",
+    "a_shoulder_roll_servo",
+    "a_roll_key"
+   ]
+  },
+  "upper_arm": {
+   "parts": [
+    "a_roll_horn",
+    "a_roll_wires",
+    "a_roll_flange",
+    "a_roll_pin_3",
+    "a_roll_pin_2",
+    "a_roll_ring",
+    "a_roll_disc",
+    "a_upper_arm",
+    "a_upper_rear",
+    "a_twist_clip"
+   ]
+  },
+  "arm_lower": {
+   "parts": [
+    "a_arm_lower",
+    "a_elbow_servo",
+    "a_elbow_key"
+   ]
+  },
+  "forearm": {
+   "parts": [
+    "a_elbow_flange",
+    "a_elbow_pin_3",
+    "a_elbow_pin_2",
+    "a_elbow_ring",
+    "a_elbow_disc",
+    "a_forearm",
+    "a_elbow_cheek",
+    "a_wrist_servo",
+    "a_wrist_key"
+   ]
+  },
+  "hand": {
+   "parts": [
+    "a_wrist_post",
+    "a_hand"
+   ]
+  },
+  "cap": {
+   "parts": []
+  }
+ },
+ "limits_deg": {
+  "shoulder_pitch": {
+   "range": [
+    -20,
+    90
+   ]
+  },
+  "shoulder_roll": {
+   "range": [
+    0,
+    81
+   ],
+   "why": "81 instead of 90 of the contract: the groove that drives the shoulder cap a_cap ends there, and its gaps are made for 0 to 81",
+   "drives": {
+    "shoulder_roll": 1.0,
+    "cap_lift": 0.68
+   }
+  },
+  "arm_twist": {
+   "range": [
+    -45,
+    45
+   ]
+  },
+  "elbow": {
+   "range": [
+    -90,
+    70
+   ]
+  },
+  "wrist": {
+   "range": [
+    -90,
+    90
+   ]
+  }
+ },
+ "sides": {
+  "middle": []
+ },
+ "least_angle": [
+  {
+   "joint": "shoulder_roll",
+   "against": "shoulder_pitch",
+   "at": [
+    -20,
+    0,
+    20,
+    45,
+    70,
+    90
+   ],
+   "least": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "joint": "shoulder_roll",
+   "against": "hip_roll",
+   "at": [
+    -5,
+    10,
+    11,
+    20
+   ],
+   "least": [
+    0,
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "joint": "arm_twist",
+   "against": "elbow",
+   "at": [
+    -90,
+    30,
+    40,
+    50,
+    60,
+    70
+   ],
+   "least": [
+    -45,
+    -45,
+    -41,
+    -36,
+    -32,
+    -29
+   ],
+   "why": "both arms turned in alike: the hands meet"
+  },
+  {
+   "joint": "elbow",
+   "against": "shoulder_pitch",
+   "at": [
+    -20,
+    10,
+    11,
+    90
+   ],
+   "least": [
+    -90,
+    -90,
+    -30,
+    -30
+   ],
+   "why": "arm forward and elbow bent backward: the hand meets the thigh, also the one of a straight leg"
+  },
+  {
+   "joint": "elbow",
+   "against": "arm_twist",
+   "at": [
+    -45,
+    30,
+    31,
+    45
+   ],
+   "least": [
+    -90,
+    -90,
+    -30,
+    -30
+   ],
+   "why": "arm turned out and elbow bent backward: the hands meet behind the back, or a hand meets the thigh"
+  }
+ ],
+ "avoid": [
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "shoulder_roll": [
+     48,
+     81
+    ],
+    "elbow": [
+     -68,
+     -3
+    ]
+   },
+   "why": "arm raised sideways, elbow a little over-stretched backward: the tip of the blade touches back plate, helmet or mouth barrel; measured 24 Dec on the real armour (integrator); widened 24 Dec 06:27 after the independent motion check"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     50,
+     90
+    ],
+    "shoulder_roll": [
+     58,
+     81
+    ],
+    "elbow": [
+     -60,
+     12
+    ]
+   },
+   "why": "arm raised sideways, elbow a little over-stretched backward: the tip of the blade touches back plate, helmet or mouth barrel; measured 24 Dec on the real armour (integrator); from roll 58 on since 24 Dec 13:42: with all its play open the shoulder cap a_cap comes into the way of the blade tip (independent motion check)"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     50,
+     90
+    ],
+    "shoulder_roll": [
+     40,
+     65
+    ],
+    "arm_twist": [
+     15,
+     45
+    ],
+    "elbow": [
+     -30,
+     15
+    ]
+   },
+   "why": "the tip of the blade touches the back plate of the chest; the software keeps out of this box of angles (a slightly over-stretched elbow with the arm raised)"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     30
+    ],
+    "elbow": [
+     -26,
+     70
+    ],
+    "arm_twist": [
+     -45,
+     -2
+    ]
+   },
+   "why": "hanging arm turned in: hand and forearm meet thigh and pelvis; widened 24 Dec 06:27 after the independent motion check"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     15,
+     90
+    ],
+    "shoulder_roll": [
+     0,
+     66
+    ],
+    "elbow": [
+     5,
+     70
+    ],
+    "arm_twist": [
+     15,
+     45
+    ]
+   },
+   "why": "arm forward, elbow bent and the ring of the upper arm turned out: the tip of the blade meets belt, hip or thigh; measured 24 Dec on the real armour (integrator); widened 24 Dec 06:27 after the independent motion check; widened 24 Dec afternoon from twist 23 and roll 60: the tip met the thigh of a raised leg (4.7 mm3)"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     1,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     72
+    ],
+    "arm_twist": [
+     -45,
+     -1
+    ]
+   },
+   "why": "leg raised and hanging arm turned in, even by 5 deg: the hand meets the thigh; free at twist 0 and outward; measured 24 Dec on the real armour (integrator); widened 24 Dec 06:27 after the independent motion check"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     10,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "waist_yaw": [
+     -30,
+     -11
+    ]
+   },
+   "why": "leg raised and waist turned: a hanging hand meets thigh or knee; free with the arms further forward than 50; measured 24 Dec on the real armour (integrator); from hip 10 on since the independent motion check"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     21,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "crunch": [
+     -25,
+     -11
+    ]
+   },
+   "why": "leg raised and chest bent forward: a hanging hand meets the thigh (122 mm3 at hip 45, crunch -25, elbow 70, twist -5); free with the arms further forward than 50; measured 24 Dec on the real armour (integrator)"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     10,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "waist_yaw": [
+     11,
+     30
+    ]
+   },
+   "why": "leg raised and waist turned: a hanging hand meets thigh or knee; free with the arms further forward than 50; measured 24 Dec on the real armour (integrator); from hip 10 on since the independent motion check"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     45
+    ],
+    "crunch": [
+     -25,
+     -3
+    ],
+    "arm_twist": [
+     -45,
+     -2
+    ]
+   },
+   "why": "chest bowed and hanging arm turned in: the hand goes through the thigh (1013 mm3 at crunch -25, shoulder_pitch 20, twist -45, elbow 5); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     1,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     62
+    ],
+    "crunch": [
+     -25,
+     -5
+    ]
+   },
+   "why": "leg raised and chest bowed: hand and knee meet up to shoulder_pitch 60 (149 mm3); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "hip_roll": [
+     1,
+     20
+    ],
+    "shoulder_pitch": [
+     -20,
+     60
+    ],
+    "elbow": [
+     -90,
+     -18
+    ]
+   },
+   "why": "leg spread and elbow bent backward: hand and lower leg or thigh; found by the independent motion check, added 24 Dec 06:27; from hip_roll 1 instead of 3, 24 Dec afternoon"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     1,
+     45
+    ],
+    "shoulder_pitch": [
+     -20,
+     60
+    ],
+    "elbow": [
+     -90,
+     -18
+    ]
+   },
+   "why": "leg raised and elbow bent backward: the hand meets the hip plates (146 mm3); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "knee": [
+     30,
+     90
+    ],
+    "shoulder_pitch": [
+     -20,
+     60
+    ],
+    "elbow": [
+     -90,
+     -18
+    ]
+   },
+   "why": "knee bent and elbow bent backward behind the body: the hand meets the lower leg (257 mm3); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     20
+    ],
+    "arm_twist": [
+     8,
+     45
+    ],
+    "elbow": [
+     -90,
+     -30
+    ]
+   },
+   "why": "hand behind the back, arm turned out: it meets the tube of the display stand (185 mm3, tube taken as going on to y -230); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     20
+    ],
+    "waist_yaw": [
+     10,
+     30
+    ],
+    "elbow": [
+     -90,
+     -30
+    ]
+   },
+   "why": "waist turned and hand behind the back: it meets the tube of the display stand (265 mm3); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     20
+    ],
+    "waist_yaw": [
+     -30,
+     -10
+    ],
+    "elbow": [
+     -90,
+     -30
+    ]
+   },
+   "why": "waist turned and hand behind the back: it meets the tube of the display stand (265 mm3); found by the independent motion check, added 24 Dec 06:27"
+  },
+  {
+   "pose": {
+    "waist_yaw": [
+     12,
+     30
+    ],
+    "shoulder_pitch": [
+     -20,
+     30
+    ],
+    "arm_twist": [
+     23,
+     45
+    ],
+    "elbow": [
+     5,
+     70
+    ]
+   },
+   "why": "waist turned, hanging arm turned out and bent: the lower tip of the blade meets the tube of the display stand (tube taken as going on to y -230); found by the independent motion check, added 24 Dec 06:30"
+  },
+  {
+   "pose": {
+    "waist_yaw": [
+     -30,
+     -12
+    ],
+    "shoulder_pitch": [
+     -20,
+     30
+    ],
+    "arm_twist": [
+     23,
+     45
+    ],
+    "elbow": [
+     5,
+     70
+    ]
+   },
+   "why": "waist turned, hanging arm turned out and bent: the lower tip of the blade meets the tube of the display stand (tube taken as going on to y -230); found by the independent motion check, added 24 Dec 06:30"
+  },
+  {
+   "pose": {
+    "hip_roll": [
+     8,
+     20
+    ],
+    "shoulder_pitch": [
+     -20,
+     45
+    ],
+    "crunch": [
+     -25,
+     -3
+    ]
+   },
+   "why": "leg spread and chest bowed: a hanging hand meets the thigh (67 mm3); found by the independent motion check, 24 Dec 06:34"
+  },
+  {
+   "pose": {
+    "hip_roll": [
+     1,
+     20
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "shoulder_roll": [
+     0,
+     12
+    ]
+   },
+   "why": "leg spread: a hanging arm must be spread more than 12 deg, else the hand meets thigh or knee (117 mm3 with the leg also raised, 5 mm3 at the lower leg with the leg backward); found 24 Dec afternoon by the builder's check and a downhill search"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     10,
+     45
+    ],
+    "waist_yaw": [
+     -30,
+     -4
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "shoulder_roll": [
+     0,
+     12
+    ]
+   },
+   "why": "leg raised and waist turned a little: a hanging arm must be spread more than 12 deg, else the hand meets the thigh (51 mm3 at waist_yaw -10, hip_roll 2); found 24 Dec afternoon by the builder's check and a downhill search"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     10,
+     45
+    ],
+    "waist_yaw": [
+     4,
+     30
+    ],
+    "shoulder_pitch": [
+     -20,
+     50
+    ],
+    "shoulder_roll": [
+     0,
+     12
+    ]
+   },
+   "why": "the same with the waist turned the other way; found 24 Dec afternoon by the builder's check and a downhill search"
+  },
+  {
+   "pose": {
+    "hip_pitch": [
+     -10,
+     -1
+    ],
+    "shoulder_pitch": [
+     -20,
+     60
+    ],
+    "elbow": [
+     -90,
+     -18
+    ]
+   },
+   "why": "leg backward and elbow bent backward: the hand meets the thigh (12 mm3 with the chest leaning back); found 24 Dec afternoon by the builder's check and a downhill search"
+  }
+ ]
+}

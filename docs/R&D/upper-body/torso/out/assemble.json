@@ -1,0 +1,613 @@
+{
+ "frame": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\torso\\frame",
+ "pieces": [
+  "h-neckbase",
+  "t-back-cheek",
+  "t-back-collar",
+  "t-back-plates",
+  "t-belly-filler",
+  "t-belly-hose",
+  "t-belly-low",
+  "t-belly-plates",
+  "t-belly-side",
+  "t-check",
+  "t-front-breast",
+  "t-front-lower",
+  "t-front-sternum",
+  "t-print",
+  "t-spine2",
+  "t-wall"
+ ],
+ "refused": {},
+ "remarks": [
+  "not finished, left out: t-back-spine"
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "piece": "h-neckbase",
+   "file": "bosses.stl",
+   "how": "add",
+   "mm3": 122.169
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "h-neckbase",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 30.473
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-cheek",
+   "file": "bosses.stl",
+   "how": "add",
+   "mm3": 632.422
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-cheek",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 92.044
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-collar",
+   "file": "posts.stl",
+   "how": "add",
+   "mm3": 1161.131
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-collar",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 61.085
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-plates",
+   "file": "posts.stl",
+   "how": "add",
+   "mm3": 1561.822
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-back-plates",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 91.628
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-breast",
+   "file": "frame_add.stl",
+   "how": "add",
+   "mm3": 1015.181
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-breast",
+   "file": "frame_cut.stl",
+   "how": "subtract",
+   "mm3": 91.628
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-lower",
+   "file": "frame_add.stl",
+   "how": "add",
+   "mm3": 1455.543
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-lower",
+   "file": "frame_cut.stl",
+   "how": "subtract",
+   "mm3": 119.956
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-sternum",
+   "file": "frame_add.stl",
+   "how": "add",
+   "mm3": 45.411
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-front-sternum",
+   "file": "frame_cut.stl",
+   "how": "subtract",
+   "mm3": 41.884
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-print",
+   "file": "add_t_chest_core.stl",
+   "how": "add",
+   "mm3": 2.046
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-print",
+   "file": "cut_t_chest_core.stl",
+   "how": "subtract",
+   "mm3": 0.09
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-spine2",
+   "file": "chest_bosses.stl",
+   "how": "add",
+   "mm3": 253.515
+  },
+  {
+   "part": "t_chest_core",
+   "piece": "t-spine2",
+   "file": "chest_holes.stl",
+   "how": "subtract",
+   "mm3": 136.455
+  },
+  {
+   "part": "t_drum",
+   "piece": "t-back-cheek",
+   "file": "drum_fill.stl",
+   "how": "add",
+   "mm3": 124.817
+  },
+  {
+   "part": "t_drum",
+   "piece": "t-back-cheek",
+   "file": "drum_cut.stl",
+   "how": "subtract",
+   "mm3": 2430.525
+  },
+  {
+   "part": "t_drum",
+   "piece": "t-back-collar",
+   "file": "drum_cut.stl",
+   "how": "subtract",
+   "mm3": 0.0
+  },
+  {
+   "part": "t_drum",
+   "piece": "t-back-plates",
+   "file": "drum_cut.stl",
+   "how": "subtract",
+   "mm3": 4.927
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-filler",
+   "file": "boss.stl",
+   "how": "add",
+   "mm3": 432.537
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-filler",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 88.881
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-hose",
+   "file": "boss.stl",
+   "how": "add",
+   "mm3": 196.09
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-hose",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 65.405
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-plates",
+   "file": "boss.stl",
+   "how": "add",
+   "mm3": 521.752
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-plates",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 90.958
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-side",
+   "file": "boss.stl",
+   "how": "add",
+   "mm3": 789.497
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-side",
+   "file": "wall_t_abdomen_core.stl",
+   "how": "add",
+   "mm3": 8.198
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-belly-side",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 90.957
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-check",
+   "file": "add_t_abdomen_core.stl",
+   "how": "add",
+   "mm3": 0.014
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-print",
+   "file": "add_t_abdomen_core.stl",
+   "how": "add",
+   "mm3": 1.555
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-print",
+   "file": "cut_t_abdomen_core.stl",
+   "how": "subtract",
+   "mm3": 0.387
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-spine2",
+   "file": "core_bosses.stl",
+   "how": "add",
+   "mm3": 409.921
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-spine2",
+   "file": "core_holes.stl",
+   "how": "subtract",
+   "mm3": 45.503
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-wall",
+   "file": "add_t_abdomen_core.stl",
+   "how": "add",
+   "mm3": 1.728
+  },
+  {
+   "part": "t_abdomen_core",
+   "piece": "t-wall",
+   "file": "cut_t_abdomen_core.stl",
+   "how": "subtract",
+   "mm3": 0.79
+  },
+  {
+   "part": "t_waist_ring",
+   "piece": "t-belly-filler",
+   "file": "wing.stl",
+   "how": "add",
+   "mm3": 666.447
+  },
+  {
+   "part": "t_waist_ring",
+   "piece": "t-belly-filler",
+   "file": "ring_cut.stl",
+   "how": "subtract",
+   "mm3": 1.687
+  },
+  {
+   "part": "t_waist_ring",
+   "piece": "t-belly-low",
+   "file": "bracket.stl",
+   "how": "add",
+   "mm3": 779.541
+  },
+  {
+   "part": "t_waist_ring",
+   "piece": "t-belly-low",
+   "file": "holes.stl",
+   "how": "subtract",
+   "mm3": 45.479
+  },
+  {
+   "part": "t_neck_flange",
+   "piece": "t-check",
+   "file": "add_t_neck_flange.stl",
+   "how": "add",
+   "mm3": 6.312
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "add_t_spine_lower.stl",
+   "how": "add",
+   "mm3": 0.243
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "lower_steel.stl",
+   "how": "add",
+   "mm3": 374.172
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "lower_gold.stl",
+   "how": "add",
+   "mm3": 636.784
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "lower_black.stl",
+   "how": "add",
+   "mm3": 224.028
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "lower_gunmetal.stl",
+   "how": "add",
+   "mm3": 294.573
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-print",
+   "file": "cut_t_spine_lower.stl",
+   "how": "subtract",
+   "mm3": 0.778
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_steel.stl",
+   "how": "add",
+   "mm3": 374.172
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_gold.stl",
+   "how": "add",
+   "mm3": 636.784
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_black.stl",
+   "how": "add",
+   "mm3": 224.028
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_gunmetal.stl",
+   "how": "add",
+   "mm3": 294.573
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_cut_steel.stl",
+   "how": "subtract",
+   "mm3": 0.125
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_cut_gold.stl",
+   "how": "subtract",
+   "mm3": 1.076
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_cut_black.stl",
+   "how": "subtract",
+   "mm3": 3.248
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_cut_gunmetal.stl",
+   "how": "subtract",
+   "mm3": 0.002
+  },
+  {
+   "part": "t_spine_lower",
+   "piece": "t-spine2",
+   "file": "lower_cut.stl",
+   "how": "subtract",
+   "mm3": 639.794
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "add_t_spine_upper.stl",
+   "how": "add",
+   "mm3": 0.392
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "upper_steel.stl",
+   "how": "add",
+   "mm3": 392.501
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "upper_gold.stl",
+   "how": "add",
+   "mm3": 136.53
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "upper_black.stl",
+   "how": "add",
+   "mm3": 380.307
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "upper_gunmetal.stl",
+   "how": "add",
+   "mm3": 328.86
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-print",
+   "file": "cut_t_spine_upper.stl",
+   "how": "subtract",
+   "mm3": 0.067
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_steel.stl",
+   "how": "add",
+   "mm3": 392.501
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_gold.stl",
+   "how": "add",
+   "mm3": 136.53
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_black.stl",
+   "how": "add",
+   "mm3": 380.307
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_gunmetal.stl",
+   "how": "add",
+   "mm3": 328.86
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_cut_steel.stl",
+   "how": "subtract",
+   "mm3": 12.095
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_cut_gold.stl",
+   "how": "subtract",
+   "mm3": 3.266
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_cut_black.stl",
+   "how": "subtract",
+   "mm3": 5.601
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_cut_gunmetal.stl",
+   "how": "subtract",
+   "mm3": 4.566
+  },
+  {
+   "part": "t_spine_upper",
+   "piece": "t-spine2",
+   "file": "upper_cut.stl",
+   "how": "subtract",
+   "mm3": 852.323
+  }
+ ],
+ "files": {
+  "stl/t_chest_core.stl": "d154ef654b0a1cfbd4c0d8c94038efdc09adb8cd3f66b8c422a510e24d9aef1f",
+  "stl/t_drum.stl": "8f5a2ad38ec3f36585eac79f5e43949bc0b11d6c4593595c83f07f2a9ab9287b",
+  "stl/t_abdomen_core.stl": "2eb509978620fed97535f8e1da0f5144e16488de428bb3824944c894930f73f8",
+  "stl/t_waist_ring.stl": "e24db1da2b5d81e6b455d6d2e95d7d806f2681e1595b525b32c03aefde415c4b",
+  "stl/t_neck_flange.stl": "1991aa8f9cd17e44c225f3e2bbb9c5e859758e01476a827ca2a0a69f01926efb",
+  "stl/t_spine_lower.stl": "f0a3690eee82fdff4aad3527d741e3ba8061e3b7d17b7dc507a6170cbfa0dbd1",
+  "stl/t_spine_upper.stl": "a76a7df98ed99c6ccb808505d7e0e535f0dccfa81a54f92d62c23f963cda90ee",
+  "stl/t_neck_sleeve.stl": "1c1a6543d4003d0712bf128e6cd20981fa6f1aa6d235d83f017ae946db1e7abb",
+  "stl/t_neck_strut_l1.stl": "cf823b82ffa76841bc8580c55b2f455df5ab18f2e46021840801145c89071325",
+  "stl/t_neck_strut_r1.stl": "b8b8e2d527afb84ec05cc714939cba1aa2409f9690921b1372567b46a01291cf",
+  "stl/t_neck_strut_l2.stl": "203ccfd11cfb8c5c1755ec5ec5adff1a5c468f4f71ca1f39ed9d9b2b3fe41c80",
+  "stl/t_neck_strut_r2.stl": "b51cbd28959c33902da6cb8fa05c2770b88d597e7c8fda5e666f949dab4e7734",
+  "stl/t_cheek.stl": "3c11e38eb1d4c52bd142bc2d73ab4776eeb73ca277803a178b7d07a04130a0e5",
+  "stl/t_cheek_disc.stl": "ae91134f3683d6456a0649a1d289b2c1b41574b669bb5e4ba6a37b23c572e4a1",
+  "stl/t_collar.stl": "36dadf86497b9a76b7f9409abe6163b18456b577521e53021c6ff82af94ab627",
+  "stl/t_back.stl": "ee4c72e60533cc127c3d82c08f69ad670eded2701c84d62f21958743cb999f33",
+  "stl/t_waist_filler.stl": "33d3398dd58a5e89823d734a145a726554fc7b8921d1b2a623685fb0c0633c5b",
+  "stl/t_waist_hose.stl": "3d3d748621c6cf7400d12d2c21f91cb89007f4780b64f9c66ec2bf0ec4138c1b",
+  "stl/t_hose_sleeve.stl": "8f4de8c266cbe95fdb4e7a03319d57d0de89aaf9c771033fd506136bc7042b9f",
+  "stl/t_belly_3.stl": "51ffef193f24fdf1527f8eba8acdca67e6be5977064f20936d1eaf44f2cd51e8",
+  "stl/t_belly_1.stl": "2b763f390c46a81ae2c2458648acf728401443a148a1186060afd121755af2a0",
+  "stl/t_belly_2.stl": "fd8aa07e9dba3daa7f5972ed1570a320f06cca69c1d7d0546f4216f1e22bbada",
+  "stl/t_abdomen_side.stl": "cc3fcb3173be214a0d9a1ec4dd012a86345e5922e1542241c865e3d960e97a9d",
+  "stl/t_breast.stl": "223e6310a681c5939bee5119462dd6e50ca5a158d79d61e560b30659c2b722f7",
+  "stl/t_shoulder_label.stl": "31de740ae2c735da755919e53223572b3adc13ce2b22f9f79e61935fd8c1954f",
+  "stl/t_arch_lip.stl": "a76040065e76ac4c81411ee95bef52b307fbbdc4f0364b57772c038ac2534af3",
+  "stl/t_lower.stl": "ce6f3d8fabd0f8569c619c195d9dda62094e99d31ef515c1e1eee21089c1a769",
+  "stl/t_side_badge.stl": "bb288a4917f33ab6411bbc5bb5e4883562b9942068d807cd81b6d3b2b18a6dfe",
+  "stl/t_sternum.stl": "c2524ec611bf12b970c5927b49cd71fc00986453d34b5f07d6f77b20782024d3",
+  "stl/t_sternum_pin.stl": "ab62e21e03568d5c571969c71775f4be3454ec9338fe2ba254c9cb70be4665ec",
+  "stl/t_sternum_sleeve.stl": "e4f60c79031df160fadff674469d8a62b2e81ee38f4c82f67bc21ba94195c2dc",
+  "stl/t_sternum_sleeve_low.stl": "60fcd668ac7f4b61b68f8406a93fca0bfb203b3a6a7329e0ecea34220de9d8d3",
+  "stl/t_spine_cover.stl": "5631311eed1e604162f21903cd6ab3e265c0490795bdc08d3c0af041fce62ed7",
+  "stl/t_spine_screen.stl": "76f16d97127982da9f7e5d052b7fd922b3f7ca39d6abf7250e38809a032c3c66",
+  "stl/t_spine_wire.stl": "060fbee46d5ba259a9d9e0941d9901e239d6bca3b582bd62f27057f8861ff5ba",
+  "stl/t_waist_flange.stl": "16a9e3b88701196209eb6b95fc9dfda8e370166a23a9b0d80e96395a7e741583",
+  "stl/t_waist_wires.stl": "dc8a4a4f5891e2332f24f900aa9acbb5675888b344ba07b3311b332294db8173",
+  "stl/t_waist_pin_3.stl": "fb87500908f171d2b33844551e38df3a5cfaae0f5de95fa021b0094ac755f13f",
+  "stl/t_waist_pin_2.stl": "b9ed1844d8c1147ee0888bd5f404eac33d71db8dfa93c6e5227ce0ee77145d2c",
+  "stl/t_waist_lock_ring.stl": "a32465dc27d5541a5896d973cb54f077c1ffc0c29483c8d1850ce68721dae455",
+  "stl/t_waist_cover_disc.stl": "4c18c822250dc215cbcd07b4f1ec80d538a37cef82246d9ff5dec6fbe8dceba3",
+  "stl/t_crunch_flange.stl": "bdbb2606567c45e1733dff1a9f5bb3583e0f3a0eb8d0d9df026a082891b59f2d",
+  "stl/t_crunch_wires.stl": "9e4e157b1bfaf33d52c461697397ab025ad3e5db609059daa1126086773ff8c5",
+  "stl/t_crunch_horn.stl": "71f6823e2a680a1aaefed8688af582343bd4627d76c0304b40921a32b1ecd3cd",
+  "stl/t_crunch_pin_3.stl": "9a50ad80deb8c5f7ec769e73d3dfa8e424dd5d90e99b6edfc1ecf63182728d72",
+  "stl/t_crunch_pin_2.stl": "7dc517d5c78b6ecc0e7d5deaafba38925c0b08e50a1d7c71b4cb65c50d37c6a0",
+  "stl/t_crunch_lock_ring.stl": "ab7bc94ac58864a2958941d299bfbe7391fb122a9a7d6ac1df759f5ea58a8310",
+  "stl/t_crunch_cover_disc.stl": "f9aabc77b5c4ca05f613a8b27fb10054ca1cecbf80f1f8cfadf30c74185bb13e",
+  "stl/t_shoulder_flange.stl": "44241e92be0285ff368096bc2cecfe56c4592abf900eabd9779b9335851781b1",
+  "stl/t_shoulder_wires.stl": "59ee45ea0fc9a38f0c49eecdfec4062fb9006e9e059d6bfd102ccffe992a1ea3",
+  "stl/t_shoulder_horn.stl": "c2498dc4602fc097de0d909c5dae02812137bb068c3c271d46b6175834e4fe82",
+  "stl/t_crunch_servo.stl": "12704650e0ac74c97e7a626ed5c02c24244d484aa3bf63312d262ad58467371c",
+  "stl/t_crunch_key.stl": "3719e2ed3887c58c16f2bb8feca502581eb1af94474309c9d925c92f9c0a8106",
+  "stl/t_crunch_pin.stl": "231cd7c9e59fa5f5dc9f5b56f36bf2f4d14e0b5053684a2d0adc4cf5341c22b9",
+  "stl/t_crunch_pin_key.stl": "d518fb5854d7880a19477121d8d67b39b2472ac56521245a006f8c877ccb4fb1",
+  "stl/t_shoulder_pitch_servo.stl": "9f1066e26572d832f4baac7dc13e1b9f595d396bef64963bb1345e84a9604986",
+  "stl/t_shoulder_key.stl": "07c7435f1ffeba3da73c7377ea04cff56dcaa1a4ebe768b7d4a6d748d6a32134",
+  "stl/t_neck_yaw_servo.stl": "8fed5db3de01b92605a7e2342602b9f01880c158525c99994f5c85183dcc7bf9",
+  "stl/t_neck_key.stl": "0ff5e2595af91c78e16081d5ab226e761f6edadac1410cf2df4294e2dae14744",
+  "stl/t_side_rod.stl": "2f04e3d5862d304be48279e4377cab141bbe830f519ee85befab73b788d848e5",
+  "stl/t_side_piston.stl": "13aa33f39f2db1bb7305ffc44380f598f45756dfdccf551b122503088f8af26e",
+  "stl/waist_horn.stl": "122167f6c8c9a6c59af623a3e15f4e04c2b6778f24099c6db510618368af6b8d",
+  "stl/pelvis_frame.stl": "4c77a611223758e2b222756661523e2b17b4e024eda625e7c684d40d5f653587",
+  "stl/waist_servo.stl": "11feb33a826e127c14afed3d67a4b97eec7310a64aa8c1d204665961a1089fba",
+  "stl/waist_key.stl": "88384982efe1fdca44f0792de01bd1cc717f465dc8687769ad1b6524b0b6e67e",
+  "stl/rear_plate.stl": "8defb8ced11007b8ba443153d6668e152583d46b9f1464fb63cf2741f75c5dd6",
+  "stl/front_cover.stl": "ec6038ab14bdff4416d751eedd390f1b4f8c4cc2677081a66cb49e195220508b",
+  "stl/belt_white.stl": "d14b2cc4830888b1f5764cf886a91eb9225ee7c7c2f0e3d7b1d130242fe05d45",
+  "stl/belt_gold.stl": "1bd4f4ec48e7ebcede055373480b6c0b967672b14ef9bb7110af16ed9dd4de8e",
+  "stl/belt_liner.stl": "70506a19823800a018fe8624d5a0fb616d8bdb46b04e5dbe2f3c2ce55f44ec22",
+  "manifest.json": "e40985454941e6a5e515f34990f7b8cfad0eab176d282fb627dd01c48196acd2",
+  "kinematics.json": "c1fc78051321c3ec3d9e50964ff9c5e1ed542199fcb62c856f269d0aea0f7a2c",
+  "build-order.json": "75d4fe4517f79b5f1bd9374da87cda2646c909ef46c62bbcf2d707e86c747230"
+ }
+}

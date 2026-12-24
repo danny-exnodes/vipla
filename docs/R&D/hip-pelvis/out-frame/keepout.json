@@ -1,0 +1,116 @@
+{
+ "units": "mm, world frame of the leg kit, left x < 0",
+ "what": "keepout.stl = swept room of yokes, flanges and both thighs over pitch -10..45 x roll -5..20 plus 0.45 mm (0.3 gap + grid allowance), joined with the static pelvis frame, servos, roll links (no margin). Cut off at z 203, so below that nothing is shown.",
+ "files": {
+  "keepout_moving_left": "moving parts only, left",
+  "keepout_static": "pelvis frame, servos, covers, both sides; armour may touch it",
+  "volume_hip_side": "yoke side, left, roll 0",
+  "volume_leg_side": "thigh side over pitch -10..45, left, roll 0; both turn together with roll"
+ },
+ "range": {
+  "pitch": [
+   -10,
+   45
+  ],
+  "roll": [
+   -5,
+   20
+  ]
+ },
+ "armour_mounts": {
+  "front_L": {
+   "mouth": [
+    -4.0,
+    31.5,
+    260.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  },
+  "front_R": {
+   "mouth": [
+    4.0,
+    31.5,
+    260.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  },
+  "belt_L": {
+   "mouth": [
+    -14.0,
+    24.6,
+    272.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  },
+  "rear_L": {
+   "mouth": [
+    -11.5,
+    -25.6,
+    261.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    -1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  },
+  "belt_R": {
+   "mouth": [
+    14.0,
+    24.6,
+    272.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  },
+  "rear_R": {
+   "mouth": [
+    11.5,
+    -25.6,
+    261.0
+   ],
+   "hole": "3.1 mm round, 5 deep, runs inward along y",
+   "outward": [
+    0,
+    -1,
+    0
+   ],
+   "peg": "3.0 mm, 4.5 long"
+  }
+ },
+ "service": {
+  "roll_cover": "slides out to the front, needs 20 mm free at x -36..-9, z 280..283 (both sides)",
+  "roll_shaft": "28 mm to the front along y at x -32, z 262, after roll_key (slides out sideways, away from the middle)",
+  "waist_key": "slides out to the front, z 278..280",
+  "leg": "leg moves 4.4 mm outward along the hip axis, then down; hip_disc comes off outward first"
+ },
+ "notes": [
+  "the hinge of any armour on the yoke: yoke turns about y through (-32, 262)",
+  "waist servo ear and its key reach y 30 at z 272..281, x +-8.6"
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_rear_vent",
+   "body": "head",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; clicks over a post of h_rear_panel, two more posts pass through it",
+   "ref": "rear_panel"
+  },
+  {
+   "name": "h_rear_panel",
+   "body": "head",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; three split pegs into h_skull",
+   "ref": "rear_panel"
+  },
+  {
+   "name": "h_rear_band_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg and stub in a boss of h_skull",
+   "ref": "rear_band",
+   "paint": {
+    "h_rear_band_l": [
+     "gold",
+     "rear_band"
+    ],
+    "h_rear_band_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_rear_band_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg and stub in a boss of h_skull",
+   "ref": "rear_band",
+   "paint": {
+    "h_rear_band_r": [
+     "gold",
+     "rear_band"
+    ],
+    "h_rear_band_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "boss_skull.stl",
+    "wall_h_skull.stl"
+   ],
+   "subtract": [
+    "cut_skull.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "vent into the rear panel, from inside, on the bench",
+   "parts": [
+    "h_rear_vent"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "against": [
+    "h_rear_panel"
+   ],
+   "snap": [
+    {
+     "part": "h_rear_vent",
+     "hook": "two legs of the vent over the beads of a post",
+     "bend_mm": 0.1,
+     "strain_percent": 2.12
+    }
+   ]
+  },
+  {
+   "step": "rear panel with its vent, from behind",
+   "parts": [
+    "h_rear_panel",
+    "h_rear_vent"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_rear_panel",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "free_length_mm": [
+      [
+       2.9,
+       2.9
+      ],
+      [
+       2.9,
+       2.9
+      ],
+      [
+       2.9,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_side_panel_l",
+    "h_side_panel_r"
+   ]
+  },
+  {
+   "step": "gold band left",
+   "parts": [
+    "h_rear_band_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_rear_band_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "free_length_mm": [
+      [
+       2.9,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_rear_panel"
+   ]
+  },
+  {
+   "step": "gold band right",
+   "parts": [
+    "h_rear_band_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_rear_band_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "free_length_mm": [
+      [
+       2.9,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_rear_panel"
+   ]
+  }
+ ]
+}

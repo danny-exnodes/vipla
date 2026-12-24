@@ -1,0 +1,128 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_visor",
+   "body": "head",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; four split pegs up into the chin bar of h_skull; carries the jaw and the gold plates",
+   "ref": "visor"
+  },
+  {
+   "name": "h_visor_plate_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg into h_visor, pocket stops turning",
+   "ref": "visor",
+   "paint": {
+    "h_visor_plate_l": [
+     "gold",
+     "visor"
+    ],
+    "h_visor_plate_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_visor_plate_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg into h_visor, pocket stops turning",
+   "ref": "visor",
+   "paint": {
+    "h_visor_plate_r": [
+     "gold",
+     "visor"
+    ],
+    "h_visor_plate_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "visor from below, four pegs into the chin bar",
+   "parts": [
+    "h_visor"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    -1
+   ],
+   "snap": [
+    {
+     "part": "h_visor",
+     "hook": "split pegs (4)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "h_visor",
+       "h_skull"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "gold plate left",
+   "parts": [
+    "h_visor_plate_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_visor_plate_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.37,
+     "overlap_between": [
+      [
+       "h_visor_plate_l",
+       "h_visor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "gold plate right",
+   "parts": [
+    "h_visor_plate_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_visor_plate_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.37,
+     "overlap_between": [
+      [
+       "h_visor_plate_r",
+       "h_visor"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1027 @@
+[
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "collar_half_out": [
+    50.47,
+    0.5,
+    4.7
+   ],
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "collar_half_inn": [
+    30.67,
+    2.0,
+    14.5
+   ],
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {},
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "ankle_cup_lower_foot": [
+    3.29,
+    1.3,
+    9.7
+   ],
+   "ankle_rod_lower": [
+    4.09,
+    1.5,
+    8.5
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "ankle_cup_lower_foot": [
+    3.29,
+    1.3,
+    9.7
+   ],
+   "ankle_rod_lower": [
+    4.09,
+    1.5,
+    8.5
+   ],
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "collar_half_out": [
+    78.71,
+    0.5,
+    4.7
+   ],
+   "shin_front_plate": [
+    8.01,
+    0.8,
+    4.6
+   ],
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "ankle_cup_lower_foot": [
+    3.29,
+    1.3,
+    9.7
+   ],
+   "ankle_rod_lower": [
+    4.09,
+    1.5,
+    8.5
+   ],
+   "collar_half_inn": [
+    74.05,
+    3.5,
+    13.5
+   ],
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ],
+   "shin_front_plate": [
+    4.43,
+    6.4,
+    15.5
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shoe",
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "collar_half_out": [
+    5.64,
+    0.6,
+    4.6
+   ],
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ],
+   "instep_plate": [
+    8.96,
+    1.8,
+    8.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "discs"
+  ],
+  "blocked": {
+   "collar_half_inn": [
+    14.0,
+    0.5,
+    15.5
+   ],
+   "instep_plate": [
+    6.47,
+    5.2,
+    18.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [
+   "shin armour"
+  ],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_out": [
+    0.17,
+    0.2,
+    3.0
+   ]
+  }
+ },
+ {
+  "part": "ankle_disc_in",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": false,
+  "off": [],
+  "blocked": {
+   "ankle_hub_in": [
+    0.17,
+    0.2,
+    3.8
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": -9.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": -9.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    11.68,
+    0.5,
+    16.0
+   ],
+   "foot_riser": [
+    0.02,
+    3.1,
+    3.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": -9.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": -9.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    11.68,
+    0.5,
+    16.0
+   ],
+   "foot_riser": [
+    0.02,
+    3.1,
+    3.1
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 0.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 0.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 0.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    1.74,
+    1.7,
+    7.7
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 0.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 9.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    22.27,
+    0.5,
+    9.9
+   ],
+   "heel_shell": [
+    0.08,
+    6.5,
+    10.6
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 9.0,
+   "ankle_pitch": 0.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ },
+ {
+  "part": "ankle_ring_out",
+  "way": [
+   1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 9.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {
+   "foot_core": [
+    22.27,
+    0.5,
+    9.9
+   ],
+   "heel_shell": [
+    0.08,
+    6.5,
+    10.6
+   ]
+  }
+ },
+ {
+  "part": "ankle_ring_inn",
+  "way": [
+   -1,
+   0,
+   0
+  ],
+  "pose": {
+   "ankle_roll": 9.0,
+   "ankle_pitch": 18.0
+  },
+  "other_half": true,
+  "instep_off": true,
+  "off": [
+   "shin armour",
+   "discs"
+  ],
+  "blocked": {}
+ }
+]

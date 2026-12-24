@@ -1,0 +1,19 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "t_neck_flange",
+   "add": [
+    "add_t_neck_flange.stl"
+   ]
+  },
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "add_t_abdomen_core.stl"
+   ]
+  }
+ ],
+ "steps": []
+}

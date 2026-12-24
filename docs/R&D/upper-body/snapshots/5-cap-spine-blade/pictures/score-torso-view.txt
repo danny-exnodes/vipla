@@ -1,0 +1,13 @@
+--- torso  stance=view   outline %  colour %  dark %  covers as shell %   outline / border / seam mm (mean, p95)
+full     95.3   74.7   79.1   78.5   [4.43, 10.0] [2.11, 7.32] [4.45, 10.0]
+side2    93.8   72.7   77.0   76.3   [3.58, 10.0] [2.29, 7.67] [5.07, 10.0]
+back     96.8   81.2   82.8   82.8   [3.49, 10.0] [1.76, 7.1] [5.11, 10.0]
+mean     95.3   76.2   79.6   79.2
+   wrong   525.5 mm2 at full [692, 451]: want side_piston_body, got nothing
+   wrong   383.2 mm2 at full [647, 342]: want sternum, got chest_upper
+   wrong   359.6 mm2 at side2 [716, 335]: want spine_hose, got armhole_liner
+   wrong   334.4 mm2 at full [574, 491]: want belly_core, got t_waist_filler
+   wrong   292.2 mm2 at side2 [555, 283]: want armhole_liner, got chest_upper
+   wrong   249.8 mm2 at full [567, 556]: want belly_core, got nothing
+   wrong   228.6 mm2 at back [528, 259]: want spine_insert, got spine_hose
+   wrong   227.6 mm2 at back [590, 269]: want spine_column, got spine_hose

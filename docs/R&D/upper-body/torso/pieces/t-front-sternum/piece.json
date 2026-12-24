@@ -1,0 +1,181 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_sternum",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin, carbon-weave surface; two split pegs into t_chest_core, covers the gap between the lower chest halves",
+   "ref": "sternum",
+   "copies": 1
+  },
+  {
+   "name": "t_sternum_pin",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin, gold paint; held by its ends in the two sleeves",
+   "ref": "sternum_pin",
+   "copies": 2,
+   "paint": {
+    "t_sternum_pin": [
+     "gold",
+     "sternum_pin"
+    ],
+    "t_sternum_pin_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "t_sternum_sleeve",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin, metallic paint; upper sleeve, one split peg into t_sternum",
+   "ref": "",
+   "copies": 2,
+   "paint": {
+    "t_sternum_sleeve": [
+     "gunmetal",
+     ""
+    ],
+    "t_sternum_sleeve_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "t_sternum_sleeve_low",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin, metallic paint; lower sleeve, one split peg into t_sternum",
+   "ref": "",
+   "copies": 2,
+   "paint": {
+    "t_sternum_sleeve_low": [
+     "gunmetal",
+     ""
+    ],
+    "t_sternum_sleeve_low_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "frame_add.stl"
+   ],
+   "subtract": [
+    "frame_cut.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "breastbone plate from the front, two split pegs",
+   "parts": [
+    "t_sternum"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "after": [
+    "t_lower",
+    "t_breast"
+   ],
+   "snap": [
+    {
+     "part": "t_sternum",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_sternum",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "gold pin into the upper sleeve, on the bench",
+   "parts": [
+    "t_sternum_pin"
+   ],
+   "way_out_world": [
+    -0.013725557624973437,
+    0.4941200744990503,
+    -0.869285316248317
+   ],
+   "against": [
+    "t_sternum_sleeve"
+   ]
+  },
+  {
+   "step": "lower sleeve onto the gold pin, on the bench",
+   "parts": [
+    "t_sternum_sleeve_low"
+   ],
+   "way_out_world": [
+    -0.013725557624973437,
+    0.4941200744990503,
+    -0.869285316248317
+   ],
+   "against": [
+    "t_sternum_pin",
+    "t_sternum_sleeve"
+   ]
+  },
+  {
+   "step": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+   "parts": [
+    "t_sternum_sleeve",
+    "t_sternum_pin",
+    "t_sternum_sleeve_low"
+   ],
+   "way_out_world": [
+    -0.0,
+    0.8693672105551088,
+    0.4941666249471215
+   ],
+   "snap": [
+    {
+     "part": "t_sternum_sleeve",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.44,
+     "overlap_between": [
+      [
+       "t_sternum_sleeve",
+       "t_sternum"
+      ]
+     ]
+    },
+    {
+     "part": "t_sternum_sleeve_low",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.44,
+     "overlap_between": [
+      [
+       "t_sternum_sleeve_low",
+       "t_sternum"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

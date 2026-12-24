@@ -1,0 +1,73 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_collar",
+   "file": "t_collar.stl",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; shell 1.1, four split pegs into posts of t_chest_core",
+   "ref": "collar",
+   "copies": 1,
+   "paint": {
+    "t_collar": [
+     "white",
+     "collar"
+    ],
+    "t_collar_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "posts.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  },
+  {
+   "part": "t_drum",
+   "subtract": [
+    "drum_cut.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "collar from above until it clicks",
+   "parts": [
+    "t_collar"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    1
+   ],
+   "after": [
+    "t_back",
+    "t_breast"
+   ],
+   "snap": [
+    {
+     "part": "t_collar",
+     "hook": "split pegs (4)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_collar",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "joints": {
+  "neck_yaw": {
+   "parent": "chest",
+   "child": "neck",
+   "point": [
+    0.0,
+    0.0,
+    404.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "once": true
+  },
+  "neck_pitch": {
+   "parent": "neck",
+   "child": "head",
+   "point": [
+    0.0,
+    0.0,
+    436.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "servo": "h_neck_pitch_servo",
+   "once": true
+  }
+ },
+ "bodies": {
+  "chest": {
+   "parts": [
+    "h_stub_chest"
+   ]
+  },
+  "neck": {
+   "parts": [
+    "h_pitch_flange",
+    "h_neck_post",
+    "h_neck_cheek",
+    "h_pitch_ring",
+    "h_pitch_disc",
+    "h_pitch_pin_3",
+    "h_pitch_pin_2",
+    "h_neck_ring",
+    "h_neck_disc",
+    "h_neck_pin_3",
+    "h_neck_pin_2",
+    "h_stub_flange"
+   ]
+  },
+  "head": {
+   "parts": [
+    "h_skull",
+    "h_neck_pitch_servo",
+    "h_pitch_key"
+   ]
+  }
+ },
+ "limits_deg": {
+  "neck_yaw": {
+   "range": [
+    -60,
+    60
+   ]
+  },
+  "neck_pitch": {
+   "range": [
+    -20,
+    20
+   ]
+  }
+ },
+ "sides": {
+  "middle": [
+   "h_skull",
+   "h_neck_pitch_servo",
+   "h_pitch_key",
+   "h_pitch_flange",
+   "h_neck_post",
+   "h_neck_cheek",
+   "h_pitch_ring",
+   "h_pitch_disc",
+   "h_pitch_pin_3",
+   "h_pitch_pin_2",
+   "h_neck_ring",
+   "h_neck_disc",
+   "h_neck_pin_3",
+   "h_neck_pin_2",
+   "h_stub_flange",
+   "h_stub_chest"
+  ]
+ },
+ "least_angle": [
+  {
+   "joint": "neck_pitch",
+   "against": "neck_yaw",
+   "at": [
+    -60,
+    -50,
+    -45,
+    -40,
+    40,
+    45,
+    50,
+    60
+   ],
+   "least": [
+    -14,
+    -15,
+    -16,
+    -18,
+    -18,
+    -16,
+    -16,
+    -15
+   ],
+   "why": "chin group (piece h-face-jaw) keeps 0.3 mm from the neck sleeve of the chest; measured on the real parts, 24 Dec 07:12"
+  }
+ ]
+}

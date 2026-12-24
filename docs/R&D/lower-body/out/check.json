@@ -1,0 +1,463 @@
+{
+ "static": {
+  "plug_instead_of_the_tube": [],
+  "solids": 270,
+  "pairs": 27800,
+  "overlaps": [
+   [
+    "waist_servo",
+    "waist_horn",
+    4.0601,
+    ""
+   ],
+   [
+    "roll_servo",
+    "roll_horn",
+    4.0599,
+    ""
+   ],
+   [
+    "pitch_servo",
+    "pitch_horn",
+    4.0598,
+    ""
+   ],
+   [
+    "pelvis_frame",
+    "rear_plate",
+    0.2839,
+    ""
+   ],
+   [
+    "pelvis_frame",
+    "front_cover",
+    0.2756,
+    ""
+   ],
+   [
+    "pelvis_frame",
+    "crotch_strut",
+    0.1378,
+    ""
+   ],
+   [
+    "pelvis_frame",
+    "R_crotch_strut",
+    0.1378,
+    ""
+   ],
+   [
+    "knee_hub_out",
+    "knee_drum_out",
+    0.0315,
+    ""
+   ],
+   [
+    "front_cover",
+    "crotch_plate",
+    0.009,
+    ""
+   ],
+   [
+    "thigh_shell_outer",
+    "arch_side_out",
+    0.0015,
+    ""
+   ],
+   [
+    "thigh_shell_inner",
+    "arch_side_in",
+    0.0015,
+    ""
+   ]
+  ],
+  "press_fits": [
+   [
+    "front_plate",
+    "slide_rod_1",
+    0.3495
+   ],
+   [
+    "front_plate",
+    "slide_rod_2",
+    0.3368
+   ],
+   [
+    "ankle_horn_lower",
+    "ankle_ball_pin_lower",
+    0.3135
+   ],
+   [
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper",
+    0.3129
+   ],
+   [
+    "thigh_shell_outer",
+    "thigh_bone",
+    0.3117
+   ],
+   [
+    "ankle_pin_roll",
+    "foot_riser",
+    0.2846
+   ],
+   [
+    "foot_riser",
+    "ball_stud_lo",
+    0.2675
+   ],
+   [
+    "foot_riser",
+    "ball_stud_up",
+    0.2657
+   ],
+   [
+    "thigh_carbon_front",
+    "thigh_bone",
+    0.2041
+   ],
+   [
+    "thigh_shell_inner",
+    "thigh_bone",
+    0.2036
+   ],
+   [
+    "thigh_carbon_rear",
+    "thigh_bone",
+    0.2012
+   ],
+   [
+    "knee_cap",
+    "knee_block",
+    0.1325
+   ],
+   [
+    "thigh_gold",
+    "thigh_bone",
+    0.1257
+   ],
+   [
+    "thigh_gap",
+    "thigh_bone",
+    0.1205
+   ],
+   [
+    "knee_hub_in",
+    "knee_block",
+    0.1175
+   ],
+   [
+    "knee_hub_out",
+    "knee_block",
+    0.1169
+   ],
+   [
+    "knee_disc_in",
+    "carrier_in",
+    0.103
+   ],
+   [
+    "knee_disc_out",
+    "carrier_out",
+    0.1026
+   ],
+   [
+    "knee_barrel",
+    "knee_block",
+    0.0961
+   ],
+   [
+    "knee_drum_in",
+    "carrier_in",
+    0.0774
+   ],
+   [
+    "carrier_out",
+    "knee_pin_lower",
+    0.0349
+   ],
+   [
+    "carrier_out",
+    "knee_pin_upper",
+    0.0347
+   ],
+   [
+    "carrier_in",
+    "knee_pin_upper",
+    0.0344
+   ],
+   [
+    "carrier_in",
+    "knee_pin_lower",
+    0.0343
+   ],
+   [
+    "knee_drum_out",
+    "knee_block",
+    0.0323
+   ],
+   [
+    "knee_link_bar",
+    "knee_block",
+    0.0181
+   ],
+   [
+    "thigh_shell_outer",
+    "thigh_slot",
+    0.007
+   ]
+  ]
+ },
+ "hold": {
+  "hip_strut": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "thigh_bone"
+   ],
+   "neighbours": 9
+  },
+  "thigh_inner_black": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_strut",
+    "thigh_bone"
+   ],
+   "neighbours": 35
+  },
+  "hip_well": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_disc",
+    "thigh_bone",
+    "thigh_shell_outer"
+   ],
+   "neighbours": 16
+  },
+  "hip_disc": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_well",
+    "thigh_bone"
+   ],
+   "neighbours": 12
+  },
+  "hip_lock": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_disc",
+    "hip_flange",
+    "thigh_bone"
+   ],
+   "neighbours": 11
+  },
+  "slide_stop": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "front_plate"
+   ],
+   "neighbours": 10
+  },
+  "slide_rod_1": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "front_plate",
+    "slide_stop"
+   ],
+   "neighbours": 11
+  },
+  "slide_rod_2": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "front_plate",
+    "slide_stop"
+   ],
+   "neighbours": 11
+  },
+  "buttock_shell": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "buttock_rim"
+   ],
+   "neighbours": 24
+  },
+  "buttock_rim": {
+   "free_ways": [],
+   "largest_play_mm": 0.1,
+   "stopped_by": [
+    "buttock_shell",
+    "hip_yoke"
+   ],
+   "neighbours": 29
+  },
+  "crotch_plate": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "front_cover"
+   ],
+   "neighbours": 19
+  },
+  "belt_white": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "belt_liner"
+   ],
+   "neighbours": 21
+  },
+  "belt_gold": {
+   "free_ways": [],
+   "largest_play_mm": 0.3,
+   "stopped_by": [
+    "belt_liner",
+    "roll_servo"
+   ],
+   "neighbours": 19
+  },
+  "belt_liner": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "belt_gold",
+    "belt_white",
+    "rear_plate",
+    "roll_servo"
+   ],
+   "neighbours": 42
+  },
+  "front_cover": {
+   "free_ways": [],
+   "largest_play_mm": 0.05,
+   "stopped_by": [
+    "crotch_plate",
+    "pelvis_frame"
+   ],
+   "neighbours": 31
+  },
+  "rear_plate": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "pelvis_frame"
+   ],
+   "neighbours": 36
+  },
+  "crotch_strut": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "belt_liner",
+    "crotch_plate",
+    "pelvis_frame"
+   ],
+   "neighbours": 8
+  },
+  "hip_drum": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "buttock_rim",
+    "hip_yoke"
+   ],
+   "neighbours": 21
+  },
+  "roll_cover": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "pelvis_frame"
+   ],
+   "neighbours": 5
+  },
+  "hip_disc with hip_lock": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_flange",
+    "thigh_bone"
+   ],
+   "neighbours": 11
+  },
+  "both rods with their clip": {
+   "free_ways": [],
+   "largest_play_mm": 0.1,
+   "stopped_by": [
+    "front_plate"
+   ],
+   "neighbours": 10
+  },
+  "gold and white belt with carrier": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "crotch_strut",
+    "rear_plate",
+    "roll_servo"
+   ],
+   "neighbours": 40
+  },
+  "buttock shell with carrier": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "hip_drum",
+    "hip_yoke"
+   ],
+   "neighbours": 29
+  },
+  "outer white shell with hip_well": {
+   "free_ways": [],
+   "largest_play_mm": 0.1,
+   "stopped_by": [
+    "arch_side_out",
+    "thigh_bone",
+    "thigh_spear"
+   ],
+   "neighbours": 63
+  },
+  "thigh_spear": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "thigh_shell_inner",
+    "thigh_shell_outer"
+   ],
+   "neighbours": 7
+  },
+  "both white thigh shells with their spear": {
+   "free_ways": [],
+   "largest_play_mm": 0.1,
+   "stopped_by": [
+    "thigh_bone"
+   ],
+   "neighbours": 61
+  },
+  "stand_plug": {
+   "free_ways": [],
+   "largest_play_mm": 0.1,
+   "stopped_by": [
+    "pelvis_frame"
+   ],
+   "neighbours": 10
+  },
+  "whole left leg against the hip": {
+   "free_ways": [],
+   "largest_play_mm": 0.2,
+   "stopped_by": [
+    "flange_pin_3",
+    "hip_flange"
+   ],
+   "neighbours": 36
+  }
+ }
+}

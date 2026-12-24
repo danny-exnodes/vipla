@@ -1,0 +1,106 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_fore_piston",
+   "body": "forearm",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "resin, painted; two split pegs into the wrist cradle, one plain peg into the lower ring; keeps the two rods",
+   "paint": {
+    "gunmetal": [
+     "gunmetal",
+     "forearm_frame"
+    ],
+    "light": [
+     "light",
+     "forearm_frame"
+    ],
+    "black": [
+     "black",
+     "forearm_frame"
+    ],
+    "copper": [
+     "gold",
+     "arm_hose"
+    ]
+   }
+  },
+  {
+   "name": "a_fore_rod_1",
+   "body": "forearm",
+   "kind": "frame",
+   "colour": "steel",
+   "what": "steel, plain rod 1.6 mm, 21.9 long; lies between the nose of a_fore_piston and the lower ring"
+  },
+  {
+   "name": "a_fore_rod_2",
+   "body": "forearm",
+   "kind": "frame",
+   "colour": "steel",
+   "what": "steel, plain rod 1.6 mm, 21.9 long; lies between the nose of a_fore_piston and the lower ring"
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_forearm",
+   "add": [
+    "bosses.stl"
+   ],
+   "subtract": [
+    "old_seats.stl",
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "two steel rods from below into the grey cylinder (bench)",
+   "parts": [
+    "a_fore_rod_1",
+    "a_fore_rod_2"
+   ],
+   "way_out_world": [
+    -0.3103,
+    0.4355,
+    -0.845
+   ],
+   "against": [
+    "a_fore_piston"
+   ],
+   "before": [
+    "a-fore-shell"
+   ]
+  },
+  {
+   "step": "grey cylinder with rods and hoses into the window of the forearm",
+   "parts": [
+    "a_fore_piston",
+    "a_fore_rod_1",
+    "a_fore_rod_2"
+   ],
+   "way_out_world": [
+    0.4077,
+    0.864,
+    0.2955
+   ],
+   "snap": [
+    {
+     "part": "a_fore_piston",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_fore_piston",
+       "a_forearm"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    "a-fore-shell"
+   ]
+  }
+ ]
+}

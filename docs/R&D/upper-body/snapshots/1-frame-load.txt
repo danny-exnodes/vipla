@@ -1,0 +1,40 @@
+body contract frame light solid
+abdomen 81.8 44.7 49.7 55.3
+chest 151.2 105.3 135.3 168.0
+neck 8.7 10.8 12.7 12.9
+head 54.3 24.6 40.2 51.6
+shoulder 51.4 35.1 40.0 46.5
+upper_arm None 10.5 10.5 10.5
+arm_lower 40.9 23.8 28.2 34.8
+forearm 51.8 24.9 36.6 50.1
+hand 15.1 18.1 19.0 19.8
+one arm 112.5 134.4 161.7
+all above waist 410.4 506.6 611.2
+2562 poses
+frame
+   crunch 1.8 of 1.5 checker says 1.8 {'L.shoulder_pitch': -20, 'L.elbow': -90, 'L.wrist': 90, 'crunch': 15}
+   neck_pitch 0.022 of 0.75 checker says 0.022 {'L.shoulder_pitch': -20, 'L.arm_twist': -45, 'L.elbow': -90, 'L.wrist': -90, 'crunch': -25}
+   neck_yaw 0.002 of 0.75 checker says 0.002 {'L.shoulder_pitch': -20, 'L.arm_twist': -45, 'L.elbow': -90, 'L.wrist': -90, 'crunch': -25}
+   L.shoulder_pitch 0.686 of 1.5 checker says 0.686 {'L.shoulder_pitch': 90, 'L.elbow': -30, 'crunch': 15, 'neck_pitch': -20}
+   L.shoulder_roll 0.636 of 1.5 checker says 0.636 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 90, 'L.arm_twist': -45, 'L.elbow': -2, 'crunch': -25}
+   L.elbow 0.235 of 0.75 checker says 0.235 {'L.shoulder_pitch': 60, 'L.shoulder_roll': 45, 'L.arm_twist': 45, 'L.elbow': -2, 'L.wrist': 90, 'crunch': -25}
+   L.wrist 0.014 of 0.75 checker says 0.014 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 45, 'L.arm_twist': -41, 'L.elbow': 35, 'L.wrist': -90, 'crunch': 15}
+  crunch may be held at arm angle: {-20: (-25, 15), -10: (-25, 15), 0: (-25, 15), 10: (-25, 15), 20: (-25, 15), 30: (-25, 15), 45: (-25, 15), 60: (-25, 15), 75: (-25, 15), 90: (-23, 15)}
+light
+   crunch 2.193 of 1.5 checker says 2.193 {'L.shoulder_pitch': -20, 'L.elbow': -90, 'crunch': 15, 'neck_pitch': 20}
+   neck_pitch 0.045 of 0.75 checker says 0.045 {'L.shoulder_pitch': -20, 'L.elbow': -90, 'neck_pitch': -20}
+   neck_yaw 0.001 of 0.75 checker says 0.001 {'L.shoulder_pitch': -20, 'L.arm_twist': -45, 'L.elbow': -90, 'L.wrist': -90, 'crunch': -25}
+   L.shoulder_pitch 0.833 of 1.5 checker says 0.833 {'L.shoulder_pitch': 90, 'L.arm_twist': 45, 'L.elbow': -30, 'L.wrist': 90, 'crunch': 15}
+   L.shoulder_roll 0.774 of 1.5 checker says 0.774 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 90, 'L.arm_twist': -45, 'L.elbow': -2, 'crunch': -25}
+   L.elbow 0.28 of 0.75 checker says 0.28 {'L.shoulder_pitch': 60, 'L.shoulder_roll': 45, 'L.arm_twist': 45, 'L.elbow': -2, 'L.wrist': 90, 'crunch': -25}
+   L.wrist 0.014 of 0.75 checker says 0.014 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 45, 'L.arm_twist': -41, 'L.elbow': 35, 'L.wrist': -90, 'crunch': 15}
+  crunch may be held at arm angle: {-20: (-25, 15), -10: (-25, 15), 0: (-25, 15), 10: (-25, 15), 20: (-25, 15), 30: (-25, 15), 45: (-25, 15), 60: (-25, 15), 75: (-18, 15), 90: (-13, 15)}
+solid
+   crunch 2.632 of 1.5 checker says 2.632 {'L.shoulder_pitch': -20, 'L.elbow': -90, 'crunch': 15, 'neck_pitch': 20}
+   neck_pitch 0.059 of 0.75 checker says 0.059 {'L.shoulder_pitch': -20, 'L.elbow': -90, 'neck_pitch': -20}
+   neck_yaw 0.0 of 0.75 checker says 0.0 {'L.shoulder_pitch': -20, 'L.arm_twist': -45, 'L.elbow': -90, 'L.wrist': -90, 'crunch': -25}
+   L.shoulder_pitch 1.003 of 1.5 checker says 1.003 {'L.shoulder_pitch': 90, 'L.arm_twist': 45, 'L.elbow': -30, 'L.wrist': 90, 'crunch': 15}
+   L.shoulder_roll 0.932 of 1.5 checker says 0.932 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 90, 'L.arm_twist': -45, 'L.elbow': -2, 'crunch': -25}
+   L.elbow 0.326 of 0.75 checker says 0.326 {'L.shoulder_pitch': 60, 'L.shoulder_roll': 45, 'L.arm_twist': 45, 'L.wrist': 90, 'crunch': -25}
+   L.wrist 0.013 of 0.75 checker says 0.013 {'L.shoulder_pitch': 30, 'L.shoulder_roll': 45, 'L.arm_twist': -41, 'L.elbow': 35, 'L.wrist': -90, 'crunch': 15}
+  crunch may be held at arm angle: {-20: (-25, -2), -10: (-25, 15), 0: (-25, 15), 10: (-25, 15), 20: (-25, 15), 30: (-25, 15), 45: (-25, 15), 60: (-18, 15), 75: (-10, 15), 90: (-6, 15)}

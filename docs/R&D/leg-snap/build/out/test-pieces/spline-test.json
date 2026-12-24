@@ -1,0 +1,37 @@
+{
+ "piece": "spline-test-bar.stl",
+ "clearance_per_flank_mm": {
+  "1 dots": 0.0,
+  "2 dots": 0.03,
+  "3 dots": 0.06,
+  "4 dots": 0.09
+ },
+ "turning_play_deg_each_way": {
+  "0.0": 0.0,
+  "0.03": 1.02,
+  "0.06": 2.04,
+  "0.09": 3.08
+ },
+ "used_in_the_cranks_mm": 0.03,
+ "known": {
+  "teeth": 20,
+  "outside_diameter_mm": 3.95
+ },
+ "ASSUMED": {
+  "depth_mm": 0.25,
+  "tip_width_mm": 0.14,
+  "root_width_mm": 0.42
+ },
+ "teeth_meet": {
+  "turn_beyond_play_deg": 1.0,
+  "overlap_mm2": 0.132,
+  "plain_bore_mm2": 0.0
+ },
+ "stall": {
+  "torque_kgcm": 2.3,
+  "force_at_teeth_N": 122,
+  "pressure_all_teeth_MPa": 8.6,
+  "pressure_if_5_teeth_carry_MPa": 34.3,
+  "shear_at_the_foot_of_the_resin_teeth_MPa": 4.5
+ }
+}

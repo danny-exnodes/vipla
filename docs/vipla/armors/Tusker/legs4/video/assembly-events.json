@@ -1,0 +1,890 @@
+{
+ "fps": 30,
+ "so_manh": 156,
+ "giay": 95.23,
+ "canh": [
+  {
+   "ten": "Nổ tung",
+   "tu": 9.0,
+   "den": 29.93
+  },
+  {
+   "ten": "Ống chân, gối, cổ chân, bàn chân",
+   "tu": 29.93,
+   "den": 61.0
+  },
+  {
+   "ten": "Đùi",
+   "tu": 61.0,
+   "den": 70.87
+  },
+  {
+   "ten": "Ghép gối và giáp ngoài",
+   "tu": 70.87,
+   "den": 86.93
+  },
+  {
+   "ten": "Chân phải",
+   "tu": 86.93,
+   "den": 95.23
+  }
+ ],
+ "may_quay": [
+  {
+   "ten": "Bản vẽ",
+   "di": 29.93,
+   "toi": 29.93
+  },
+  {
+   "ten": "Khung ống chân",
+   "di": 33.0,
+   "toi": 33.7
+  },
+  {
+   "ten": "Vỏ ống chân",
+   "di": 36.77,
+   "toi": 37.8
+  },
+  {
+   "ten": "Vỏ vào khung",
+   "di": 38.33,
+   "toi": 39.53
+  },
+  {
+   "ten": "Khoá vỏ vào khung",
+   "di": 41.1,
+   "toi": 42.23
+  },
+  {
+   "ten": "Gối",
+   "di": 43.4,
+   "toi": 44.67
+  },
+  {
+   "ten": "Cổ chân",
+   "di": 46.93,
+   "toi": 47.97
+  },
+  {
+   "ten": "Bàn chân",
+   "di": 50.3,
+   "toi": 50.97
+  },
+  {
+   "ten": "Mu bàn chân",
+   "di": 52.2,
+   "toi": 53.17
+  },
+  {
+   "ten": "Mặt ngoài, gót và đế",
+   "di": 54.37,
+   "toi": 55.53
+  },
+  {
+   "ten": "Vạt gối",
+   "di": 57.8,
+   "toi": 58.73
+  },
+  {
+   "ten": "Dậm sàn",
+   "di": 59.5,
+   "toi": 60.17
+  },
+  {
+   "ten": "Servo gối",
+   "di": 61.2,
+   "toi": 62.0
+  },
+  {
+   "ten": "Tay quay gối",
+   "di": 63.03,
+   "toi": 64.3
+  },
+  {
+   "ten": "Mặt trước đùi",
+   "di": 65.63,
+   "toi": 66.47
+  },
+  {
+   "ten": "Mặt trong đùi",
+   "di": 68.03,
+   "toi": 68.93
+  },
+  {
+   "ten": "Ghép gối",
+   "di": 70.87,
+   "toi": 72.03
+  },
+  {
+   "ten": "Chốt gối",
+   "di": 73.33,
+   "toi": 74.17
+  },
+  {
+   "ten": "Giáp đùi ngoài",
+   "di": 75.37,
+   "toi": 76.03
+  },
+  {
+   "ten": "Đĩa gối ngoài",
+   "di": 77.4,
+   "toi": 78.07
+  },
+  {
+   "ten": "Đĩa gối trong",
+   "di": 79.37,
+   "toi": 80.73
+  },
+  {
+   "ten": "Nắp gối",
+   "di": 82.43,
+   "toi": 83.53
+  },
+  {
+   "ten": "Chân trái xong",
+   "di": 84.37,
+   "toi": 85.23
+  },
+  {
+   "ten": "Chân phải",
+   "di": 86.73,
+   "toi": 87.87
+  },
+  {
+   "ten": "Hai chân",
+   "di": 91.73,
+   "toi": 93.2
+  }
+ ],
+ "no_tung": 9.83,
+ "dong_bang": 10.5,
+ "servo": [
+  {
+   "khoi": "knee_servo",
+   "toi": 13.17,
+   "roi": 16.9
+  },
+  {
+   "khoi": "ankle_servo_upper",
+   "toi": 17.9,
+   "roi": 21.63
+  },
+  {
+   "khoi": "ankle_servo_lower",
+   "toi": 22.63,
+   "roi": 26.37
+  }
+ ],
+ "chay_lai": 27.7,
+ "cu_lon": [
+  9.83,
+  27.7,
+  39.67,
+  60.23,
+  72.73,
+  84.13,
+  92.73
+ ],
+ "dong": [
+  {
+   "ten": "ankle_servo_lower",
+   "chan": "L",
+   "giay": 34.27
+  },
+  {
+   "ten": "ankle_servo_upper",
+   "chan": "L",
+   "giay": 34.73
+  },
+  {
+   "ten": "ankle_horn_lower",
+   "chan": "L",
+   "giay": 35.2
+  },
+  {
+   "ten": "ankle_rod_lower",
+   "chan": "L",
+   "giay": 35.43
+  },
+  {
+   "ten": "ankle_horn_upper",
+   "chan": "L",
+   "giay": 35.73
+  },
+  {
+   "ten": "ankle_rod_upper",
+   "chan": "L",
+   "giay": 35.97
+  },
+  {
+   "ten": "servo_clamp_mid",
+   "chan": "L",
+   "giay": 36.27
+  },
+  {
+   "ten": "servo_clamp_top",
+   "chan": "L",
+   "giay": 36.57
+  },
+  {
+   "ten": "shin_shell",
+   "chan": "L",
+   "giay": 39.67
+  },
+  {
+   "ten": "calf_strip",
+   "chan": "L",
+   "giay": 39.67
+  },
+  {
+   "ten": "ankle_core",
+   "chan": "L",
+   "giay": 40.77
+  },
+  {
+   "ten": "cup_liner_out",
+   "chan": "L",
+   "giay": 42.8
+  },
+  {
+   "ten": "cup_liner_inn",
+   "chan": "L",
+   "giay": 43.2
+  },
+  {
+   "ten": "knee_post_frame",
+   "chan": "L",
+   "giay": 45.23
+  },
+  {
+   "ten": "knee_post_insert",
+   "chan": "L",
+   "giay": 45.43
+  },
+  {
+   "ten": "knee_block",
+   "chan": "L",
+   "giay": 45.73
+  },
+  {
+   "ten": "knee_barrel_gap",
+   "chan": "L",
+   "giay": 46.03
+  },
+  {
+   "ten": "knee_barrel",
+   "chan": "L",
+   "giay": 46.2
+  },
+  {
+   "ten": "knee_link_bar",
+   "chan": "L",
+   "giay": 46.37
+  },
+  {
+   "ten": "knee_drum_out",
+   "chan": "L",
+   "giay": 46.53
+  },
+  {
+   "ten": "knee_pin_lower",
+   "chan": "L",
+   "giay": 46.73
+  },
+  {
+   "ten": "ankle_cross",
+   "chan": "L",
+   "giay": 48.53
+  },
+  {
+   "ten": "foot_riser",
+   "chan": "L",
+   "giay": 48.93
+  },
+  {
+   "ten": "ankle_pin_roll",
+   "chan": "L",
+   "giay": 49.13
+  },
+  {
+   "ten": "ankle_column",
+   "chan": "L",
+   "giay": 49.3
+  },
+  {
+   "ten": "ankle_pin_pitch",
+   "chan": "L",
+   "giay": 49.5
+  },
+  {
+   "ten": "ankle_hub_in",
+   "chan": "L",
+   "giay": 49.67
+  },
+  {
+   "ten": "ankle_disc_in",
+   "chan": "L",
+   "giay": 50.1
+  },
+  {
+   "ten": "foot_core",
+   "chan": "L",
+   "giay": 51.53
+  },
+  {
+   "ten": "foot_base",
+   "chan": "L",
+   "giay": 51.77
+  },
+  {
+   "ten": "foot_disc_in",
+   "chan": "L",
+   "giay": 52.0
+  },
+  {
+   "ten": "foot_strap",
+   "chan": "L",
+   "giay": 53.73
+  },
+  {
+   "ten": "instep_plate",
+   "chan": "L",
+   "giay": 53.93
+  },
+  {
+   "ten": "toe_cap",
+   "chan": "L",
+   "giay": 54.17
+  },
+  {
+   "ten": "ankle_hub_out",
+   "chan": "L",
+   "giay": 56.1
+  },
+  {
+   "ten": "ankle_disc_out",
+   "chan": "L",
+   "giay": 56.3
+  },
+  {
+   "ten": "foot_disc_out",
+   "chan": "L",
+   "giay": 56.57
+  },
+  {
+   "ten": "heel_shell",
+   "chan": "L",
+   "giay": 56.83
+  },
+  {
+   "ten": "heel_tab",
+   "chan": "L",
+   "giay": 57.1
+  },
+  {
+   "ten": "sole_welt",
+   "chan": "L",
+   "giay": 57.33
+  },
+  {
+   "ten": "sole_outsole",
+   "chan": "L",
+   "giay": 57.6
+  },
+  {
+   "ten": "knee_skirt",
+   "chan": "L",
+   "giay": 59.3
+  },
+  {
+   "ten": "knee_servo",
+   "chan": "L",
+   "giay": 62.83
+  },
+  {
+   "ten": "knee_horn",
+   "chan": "L",
+   "giay": 64.87
+  },
+  {
+   "ten": "knee_link",
+   "chan": "L",
+   "giay": 65.13
+  },
+  {
+   "ten": "thigh_inner_black",
+   "chan": "L",
+   "giay": 65.43
+  },
+  {
+   "ten": "front_plate",
+   "chan": "L",
+   "giay": 67.03
+  },
+  {
+   "ten": "slide_rod_1",
+   "chan": "L",
+   "giay": 67.27
+  },
+  {
+   "ten": "slide_rod_2",
+   "chan": "L",
+   "giay": 67.4
+  },
+  {
+   "ten": "thigh_gap",
+   "chan": "L",
+   "giay": 67.63
+  },
+  {
+   "ten": "thigh_carbon_front",
+   "chan": "L",
+   "giay": 67.83
+  },
+  {
+   "ten": "thigh_carbon_rear",
+   "chan": "L",
+   "giay": 69.5
+  },
+  {
+   "ten": "hip_strut",
+   "chan": "L",
+   "giay": 69.83
+  },
+  {
+   "ten": "thigh_shell_inner",
+   "chan": "L",
+   "giay": 70.1
+  },
+  {
+   "ten": "thigh_gold",
+   "chan": "L",
+   "giay": 70.5
+  },
+  {
+   "ten": "knee_pin_upper",
+   "chan": "L",
+   "giay": 74.73
+  },
+  {
+   "ten": "slide_wire",
+   "chan": "L",
+   "giay": 74.97
+  },
+  {
+   "ten": "wire_stop",
+   "chan": "L",
+   "giay": 75.17
+  },
+  {
+   "ten": "thigh_shell_outer",
+   "chan": "L",
+   "giay": 76.6
+  },
+  {
+   "ten": "hip_disc",
+   "chan": "L",
+   "giay": 77.2
+  },
+  {
+   "ten": "knee_hub_out",
+   "chan": "L",
+   "giay": 78.63
+  },
+  {
+   "ten": "carrier_out",
+   "chan": "L",
+   "giay": 78.9
+  },
+  {
+   "ten": "knee_disc_out",
+   "chan": "L",
+   "giay": 79.17
+  },
+  {
+   "ten": "link_dowel",
+   "chan": "L",
+   "giay": 81.3
+  },
+  {
+   "ten": "knee_hub_in",
+   "chan": "L",
+   "giay": 81.53
+  },
+  {
+   "ten": "carrier_in",
+   "chan": "L",
+   "giay": 81.77
+  },
+  {
+   "ten": "knee_drum_in",
+   "chan": "L",
+   "giay": 82.0
+  },
+  {
+   "ten": "knee_disc_in",
+   "chan": "L",
+   "giay": 82.23
+  },
+  {
+   "ten": "knee_cap",
+   "chan": "L",
+   "giay": 84.1
+  },
+  {
+   "ten": "shin_bone",
+   "chan": "R",
+   "giay": 89.2
+  },
+  {
+   "ten": "thigh_bone",
+   "chan": "R",
+   "giay": 89.23
+  },
+  {
+   "ten": "ankle_servo_lower",
+   "chan": "R",
+   "giay": 89.27
+  },
+  {
+   "ten": "ankle_servo_upper",
+   "chan": "R",
+   "giay": 89.33
+  },
+  {
+   "ten": "ankle_horn_lower",
+   "chan": "R",
+   "giay": 89.37
+  },
+  {
+   "ten": "ankle_rod_lower",
+   "chan": "R",
+   "giay": 89.4
+  },
+  {
+   "ten": "ankle_horn_upper",
+   "chan": "R",
+   "giay": 89.47
+  },
+  {
+   "ten": "ankle_rod_upper",
+   "chan": "R",
+   "giay": 89.5
+  },
+  {
+   "ten": "servo_clamp_mid",
+   "chan": "R",
+   "giay": 89.53
+  },
+  {
+   "ten": "servo_clamp_top",
+   "chan": "R",
+   "giay": 89.6
+  },
+  {
+   "ten": "shin_shell",
+   "chan": "R",
+   "giay": 89.63
+  },
+  {
+   "ten": "calf_strip",
+   "chan": "R",
+   "giay": 89.67
+  },
+  {
+   "ten": "ankle_core",
+   "chan": "R",
+   "giay": 89.73
+  },
+  {
+   "ten": "cup_liner_out",
+   "chan": "R",
+   "giay": 89.77
+  },
+  {
+   "ten": "cup_liner_inn",
+   "chan": "R",
+   "giay": 89.8
+  },
+  {
+   "ten": "knee_post_frame",
+   "chan": "R",
+   "giay": 89.87
+  },
+  {
+   "ten": "knee_post_insert",
+   "chan": "R",
+   "giay": 89.9
+  },
+  {
+   "ten": "knee_block",
+   "chan": "R",
+   "giay": 89.93
+  },
+  {
+   "ten": "knee_barrel_gap",
+   "chan": "R",
+   "giay": 90.0
+  },
+  {
+   "ten": "knee_barrel",
+   "chan": "R",
+   "giay": 90.03
+  },
+  {
+   "ten": "knee_link_bar",
+   "chan": "R",
+   "giay": 90.1
+  },
+  {
+   "ten": "knee_drum_out",
+   "chan": "R",
+   "giay": 90.13
+  },
+  {
+   "ten": "knee_pin_lower",
+   "chan": "R",
+   "giay": 90.17
+  },
+  {
+   "ten": "knee_skirt",
+   "chan": "R",
+   "giay": 90.23
+  },
+  {
+   "ten": "ankle_cross",
+   "chan": "R",
+   "giay": 90.27
+  },
+  {
+   "ten": "foot_riser",
+   "chan": "R",
+   "giay": 90.3
+  },
+  {
+   "ten": "ankle_pin_roll",
+   "chan": "R",
+   "giay": 90.37
+  },
+  {
+   "ten": "ankle_column",
+   "chan": "R",
+   "giay": 90.4
+  },
+  {
+   "ten": "ankle_pin_pitch",
+   "chan": "R",
+   "giay": 90.43
+  },
+  {
+   "ten": "ankle_hub_out",
+   "chan": "R",
+   "giay": 90.5
+  },
+  {
+   "ten": "ankle_hub_in",
+   "chan": "R",
+   "giay": 90.53
+  },
+  {
+   "ten": "ankle_disc_out",
+   "chan": "R",
+   "giay": 90.57
+  },
+  {
+   "ten": "ankle_disc_in",
+   "chan": "R",
+   "giay": 90.63
+  },
+  {
+   "ten": "foot_core",
+   "chan": "R",
+   "giay": 90.67
+  },
+  {
+   "ten": "foot_base",
+   "chan": "R",
+   "giay": 90.7
+  },
+  {
+   "ten": "foot_disc_out",
+   "chan": "R",
+   "giay": 90.77
+  },
+  {
+   "ten": "foot_disc_in",
+   "chan": "R",
+   "giay": 90.8
+  },
+  {
+   "ten": "foot_strap",
+   "chan": "R",
+   "giay": 90.83
+  },
+  {
+   "ten": "heel_shell",
+   "chan": "R",
+   "giay": 90.9
+  },
+  {
+   "ten": "heel_tab",
+   "chan": "R",
+   "giay": 90.93
+  },
+  {
+   "ten": "instep_plate",
+   "chan": "R",
+   "giay": 91.0
+  },
+  {
+   "ten": "sole_welt",
+   "chan": "R",
+   "giay": 91.03
+  },
+  {
+   "ten": "sole_outsole",
+   "chan": "R",
+   "giay": 91.07
+  },
+  {
+   "ten": "toe_cap",
+   "chan": "R",
+   "giay": 91.13
+  },
+  {
+   "ten": "knee_servo",
+   "chan": "R",
+   "giay": 91.17
+  },
+  {
+   "ten": "knee_horn",
+   "chan": "R",
+   "giay": 91.2
+  },
+  {
+   "ten": "knee_link",
+   "chan": "R",
+   "giay": 91.27
+  },
+  {
+   "ten": "thigh_inner_black",
+   "chan": "R",
+   "giay": 91.3
+  },
+  {
+   "ten": "front_plate",
+   "chan": "R",
+   "giay": 91.33
+  },
+  {
+   "ten": "slide_rod_1",
+   "chan": "R",
+   "giay": 91.4
+  },
+  {
+   "ten": "slide_rod_2",
+   "chan": "R",
+   "giay": 91.43
+  },
+  {
+   "ten": "thigh_gap",
+   "chan": "R",
+   "giay": 91.47
+  },
+  {
+   "ten": "thigh_carbon_rear",
+   "chan": "R",
+   "giay": 91.53
+  },
+  {
+   "ten": "thigh_carbon_front",
+   "chan": "R",
+   "giay": 91.57
+  },
+  {
+   "ten": "hip_strut",
+   "chan": "R",
+   "giay": 91.6
+  },
+  {
+   "ten": "thigh_shell_inner",
+   "chan": "R",
+   "giay": 91.67
+  },
+  {
+   "ten": "thigh_gold",
+   "chan": "R",
+   "giay": 91.7
+  },
+  {
+   "ten": "knee_pin_upper",
+   "chan": "R",
+   "giay": 91.73
+  },
+  {
+   "ten": "link_dowel",
+   "chan": "R",
+   "giay": 91.8
+  },
+  {
+   "ten": "slide_wire",
+   "chan": "R",
+   "giay": 91.83
+  },
+  {
+   "ten": "wire_stop",
+   "chan": "R",
+   "giay": 91.9
+  },
+  {
+   "ten": "thigh_shell_outer",
+   "chan": "R",
+   "giay": 91.93
+  },
+  {
+   "ten": "knee_hub_out",
+   "chan": "R",
+   "giay": 91.97
+  },
+  {
+   "ten": "knee_hub_in",
+   "chan": "R",
+   "giay": 92.03
+  },
+  {
+   "ten": "carrier_out",
+   "chan": "R",
+   "giay": 92.07
+  },
+  {
+   "ten": "carrier_in",
+   "chan": "R",
+   "giay": 92.1
+  },
+  {
+   "ten": "knee_drum_in",
+   "chan": "R",
+   "giay": 92.17
+  },
+  {
+   "ten": "knee_disc_out",
+   "chan": "R",
+   "giay": 92.2
+  },
+  {
+   "ten": "knee_disc_in",
+   "chan": "R",
+   "giay": 92.23
+  },
+  {
+   "ten": "hip_disc",
+   "chan": "R",
+   "giay": 92.3
+  },
+  {
+   "ten": "knee_cap",
+   "chan": "R",
+   "giay": 92.33
+  }
+ ]
+}

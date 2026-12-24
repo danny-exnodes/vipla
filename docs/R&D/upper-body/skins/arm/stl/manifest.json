@@ -1,0 +1,285 @@
+{
+ "frame": "world mm, left leg, mean concept stance",
+ "note": "",
+ "parts": [
+  {
+   "file": "shoulder_pad.stl",
+   "name": "shoulder_pad",
+   "colour": "white",
+   "zone": "arm",
+   "link": "shoulder",
+   "ref": "shoulder_pad",
+   "bodies": 1
+  },
+  {
+   "file": "pad_lip.stl",
+   "name": "pad_lip",
+   "colour": "black",
+   "zone": "arm",
+   "link": "shoulder",
+   "ref": "pad_lip",
+   "bodies": 1
+  },
+  {
+   "file": "upper_arm_front.stl",
+   "name": "upper_arm_front",
+   "colour": "white",
+   "zone": "arm",
+   "link": "arm_lower",
+   "ref": "upper_arm_front",
+   "bodies": 1
+  },
+  {
+   "file": "upper_arm_back.stl",
+   "name": "upper_arm_back",
+   "colour": "white",
+   "zone": "arm",
+   "link": "arm_lower",
+   "ref": "upper_arm_front",
+   "bodies": 1
+  },
+  {
+   "file": "upper_arm_rear.stl",
+   "name": "upper_arm_rear",
+   "colour": "gold",
+   "zone": "arm",
+   "link": "arm_lower",
+   "ref": "upper_arm_rear",
+   "bodies": 1
+  },
+  {
+   "file": "upper_arm_cylinder.stl",
+   "name": "upper_arm_cylinder",
+   "colour": "gunmetal",
+   "zone": "arm",
+   "link": "arm_lower",
+   "ref": "upper_arm_cylinder",
+   "bodies": 1
+  },
+  {
+   "file": "forearm_shell_outer.stl",
+   "name": "forearm_shell_outer",
+   "colour": "white",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "forearm_shell",
+   "bodies": 1
+  },
+  {
+   "file": "forearm_shell_inner.stl",
+   "name": "forearm_shell_inner",
+   "colour": "white",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "forearm_shell",
+   "bodies": 1
+  },
+  {
+   "file": "forearm_shell_front.stl",
+   "name": "forearm_shell_front",
+   "colour": "white",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "forearm_shell",
+   "bodies": 1
+  },
+  {
+   "file": "forearm_strip.stl",
+   "name": "forearm_strip",
+   "colour": "gold",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "forearm_strip",
+   "bodies": 1
+  },
+  {
+   "file": "forearm_vent.stl",
+   "name": "forearm_vent",
+   "colour": "carbon",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "forearm_vent",
+   "bodies": 1
+  },
+  {
+   "file": "blade.stl",
+   "name": "blade",
+   "colour": "white",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "blade",
+   "bodies": 1
+  },
+  {
+   "file": "cuff.stl",
+   "name": "cuff",
+   "colour": "gold",
+   "zone": "arm",
+   "link": "forearm",
+   "ref": "cuff",
+   "bodies": 1
+  },
+  {
+   "file": "hand_back.stl",
+   "name": "hand_back",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "knuckle_plate.stl",
+   "name": "knuckle_plate",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_index_1.stl",
+   "name": "finger_index_1",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_index_2.stl",
+   "name": "finger_index_2",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_index_3.stl",
+   "name": "finger_index_3",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_middle_1.stl",
+   "name": "finger_middle_1",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_middle_2.stl",
+   "name": "finger_middle_2",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_middle_3.stl",
+   "name": "finger_middle_3",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_ring_1.stl",
+   "name": "finger_ring_1",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_ring_2.stl",
+   "name": "finger_ring_2",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_ring_3.stl",
+   "name": "finger_ring_3",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_pinky_1.stl",
+   "name": "finger_pinky_1",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_pinky_2.stl",
+   "name": "finger_pinky_2",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_pinky_3.stl",
+   "name": "finger_pinky_3",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_thumb_1.stl",
+   "name": "finger_thumb_1",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_thumb_2.stl",
+   "name": "finger_thumb_2",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "finger_thumb_3.stl",
+   "name": "finger_thumb_3",
+   "colour": "white",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_shell",
+   "bodies": 1
+  },
+  {
+   "file": "hand_core.stl",
+   "name": "hand_core",
+   "colour": "black",
+   "zone": "arm",
+   "link": "hand",
+   "ref": "hand_frame",
+   "bodies": 1
+  }
+ ]
+}

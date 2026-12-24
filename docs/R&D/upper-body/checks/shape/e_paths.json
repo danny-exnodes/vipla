@@ -1,0 +1,443 @@
+[
+{
+"i": 141,
+"step": "neck key from below until it clicks",
+"parts": 1,
+"standing": 3,
+"hits": [
+[
+0.42,
+2,
+"t_neck_key",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_neck_key",
+"two side tongues of the slide key",
+0.22
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.8
+},
+{
+"i": 144,
+"step": "shoulder servo with horn, wires and flange from below into its cradle",
+"parts": 4,
+"standing": 4,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 1.8
+},
+{
+"i": 145,
+"step": "shoulder key from the middle of the chest until it clicks",
+"parts": 1,
+"standing": 13,
+"hits": [
+[
+0.388,
+2,
+"t_shoulder_key",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_shoulder_key",
+"two side tongues of the slide key",
+0.13
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.9
+},
+{
+"i": 149,
+"step": "steel pins 3 and 2 mm into the right arm of the chest",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.6
+},
+{
+"i": 150,
+"step": "crunch servo with horn, wires and flange onto the right arm of the chest",
+"parts": 4,
+"standing": 18,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 1.0
+},
+{
+"i": 151,
+"step": "crunch lock ring in, a quarter turn until it clicks",
+"parts": 1,
+"standing": 22,
+"hits": [
+[
+0.975,
+3,
+"t_crunch_lock_ring",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_crunch_lock_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.6
+},
+{
+"i": 152,
+"step": "crunch cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 23,
+"hits": [
+[
+0.144,
+2,
+"t_crunch_cover_disc",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_crunch_cover_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.5
+},
+{
+"i": 191,
+"step": "waist lock ring in, a quarter turn until it clicks",
+"parts": 1,
+"standing": 40,
+"hits": [
+[
+0.975,
+15,
+"t_waist_lock_ring",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_lock_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.6
+},
+{
+"i": 192,
+"step": "waist cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 41,
+"hits": [
+[
+0.144,
+2,
+"t_waist_cover_disc",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_cover_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 193,
+"step": "lower belly plate from the front onto the bracket of the waist ring, three split pegs",
+"parts": 1,
+"standing": 351,
+"hits": [
+[
+0.186,
+2,
+"t_belly_3",
+"t_waist_ring"
+]
+],
+"snap": [
+[
+"t_belly_3",
+"3 split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-belly-low",
+"s": 2.2
+},
+{
+"i": 200,
+"step": "roll lock ring, a quarter turn until it clicks",
+"parts": 1,
+"standing": 375,
+"hits": [
+[
+0.975,
+15,
+"a_roll_ring",
+"a_upper_arm"
+]
+],
+"snap": [
+[
+"a_roll_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.3
+},
+{
+"i": 208,
+"step": "elbow lock ring, a quarter turn until it clicks",
+"parts": 1,
+"standing": 10,
+"hits": [
+[
+0.976,
+9,
+"a_elbow_ring",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_elbow_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.7
+},
+{
+"i": 235,
+"step": "blade over the T head and 8.2 mm down into the cup until it clicks",
+"parts": 1,
+"standing": 453,
+"hits": [
+[
+0.649,
+22,
+"a_blade",
+"a_cuff"
+]
+],
+"snap": [
+[
+"a_blade",
+"tongue in the cup",
+1.38
+]
+],
+"press": null,
+"group": "arm: armour a-fore-blade",
+"s": 29.7
+},
+{
+"i": 239,
+"step": "shoulder lock ring from below, a quarter turn until it clicks",
+"parts": 1,
+"standing": 459,
+"hits": [
+[
+0.976,
+8,
+"a_shoulder_ring",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_shoulder_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "arm: plug in",
+"s": 5.2
+},
+{
+"i": 240,
+"step": "shoulder cover disc from below; goes in only on a closed lock",
+"parts": 1,
+"standing": 461,
+"hits": [
+[
+0.151,
+4,
+"a_shoulder_disc",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_shoulder_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "arm: plug in",
+"s": 4.1
+},
+{
+"i": 244,
+"step": "lock ring into the left cheek, a quarter turn until it clicks",
+"parts": 1,
+"standing": 472,
+"hits": [
+[
+0.976,
+15,
+"h_pitch_ring",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_pitch_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "head: frame",
+"s": 0.4
+},
+{
+"i": 270,
+"step": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
+"parts": 1,
+"standing": 497,
+"hits": [
+[
+0.976,
+15,
+"h_neck_ring",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "head: plug in",
+"s": 6.4
+},
+{
+"i": 271,
+"step": "cover disc of the neck, same way",
+"parts": 1,
+"standing": 498,
+"hits": [
+[
+0.143,
+1,
+"h_neck_disc",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_disc",
+"two arc fingers of the disc",
+1.25
+]
+],
+"press": null,
+"group": "head: plug in",
+"s": 5.9
+},
+{
+"i": 272,
+"step": "front cover of the neck, last, head nodded up",
+"parts": 1,
+"standing": 499,
+"hits": [
+[
+0.124,
+5,
+"h_neck_front",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_front",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 6.6
+},
+{
+"i": 281,
+"step": "mouth barrel under the chin, by hand, last",
+"parts": 2,
+"standing": 507,
+"hits": [
+[
+0.063,
+6,
+"h_mouth_barrel",
+"h_jaw_lip"
+]
+],
+"snap": [
+[
+"h_mouth_barrel",
+"split pegs (1)",
+2.38
+]
+],
+"press": null,
+"group": "head: armour h-face-mouth",
+"s": 3.0
+}
+]

@@ -1,0 +1,362 @@
+{
+ "ways": [
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "crest_blade"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "shin_crest"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "calf_spear"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "calf_strip"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "shin_front_plate"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0
+   },
+   "off": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "crest_blade"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "shin_crest"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "calf_spear"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "calf_strip"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "shin_front_plate"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {},
+   "off": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "blocked": {
+    "collar_half_inn x instep_plate": [
+     10.94,
+     3.4,
+     14.0
+    ],
+    "collar_half_inn x foot_core": [
+     0.38,
+     6.2,
+     11.0
+    ]
+   }
+  },
+  {
+   "pose": {},
+   "off": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "crest_blade"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "shin_crest"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "calf_spear"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "calf_strip"
+   ],
+   "way": [
+    0,
+    -1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "shin_front_plate"
+   ],
+   "way": [
+    0,
+    1,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way": [
+    -1,
+    0,
+    0
+   ],
+   "blocked": {}
+  },
+  {
+   "pose": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "off": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way": [
+    1,
+    0,
+    0
+   ],
+   "blocked": {}
+  }
+ ],
+ "bent": [
+  [
+   "shin_front_plate -74 out",
+   0.0
+  ],
+  [
+   "shin_front_plate -92 out",
+   0.0
+  ],
+  [
+   "shin_crest -44 out",
+   0.0
+  ],
+  [
+   "calf_strip -90 out",
+   0.0
+  ],
+  [
+   "calf_spear -27 out",
+   0.0
+  ],
+  [
+   "bone upper out",
+   0.0
+  ],
+  [
+   "shin_front_plate -74 inn",
+   0.0
+  ],
+  [
+   "shin_front_plate -92 inn",
+   0.0
+  ],
+  [
+   "shin_crest -44 inn",
+   0.0
+  ],
+  [
+   "calf_strip -90 inn",
+   0.0
+  ],
+  [
+   "calf_spear -27 inn",
+   0.0
+  ],
+  [
+   "bone upper inn",
+   0.0
+  ],
+  [
+   "inlay",
+   0.0
+  ]
+ ]
+}

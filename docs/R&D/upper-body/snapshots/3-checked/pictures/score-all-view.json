@@ -1,0 +1,151 @@
+{
+ "zone": "upper body",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 27102,
+   "sil": 0.9175698177445946,
+   "colour": 0.7057221834288476,
+   "dark": 0.7347896687504907,
+   "covers": 0.730038054234515,
+   "outline": [
+    1.73,
+    6.11
+   ],
+   "border": [
+    1.71,
+    5.47
+   ],
+   "seam": [
+    4.8,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 16712,
+   "sil": 0.9530825327628427,
+   "colour": 0.758120072118619,
+   "dark": 0.7783765237749253,
+   "covers": 0.7744947660181373,
+   "outline": [
+    1.75,
+    9.35
+   ],
+   "border": [
+    1.52,
+    4.75
+   ],
+   "seam": [
+    3.66,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 28563,
+   "sil": 0.8882261529320353,
+   "colour": 0.7118545942075354,
+   "dark": 0.7299655682008623,
+   "covers": 0.7294704206468913,
+   "outline": [
+    2.28,
+    9.78
+   ],
+   "border": [
+    2.03,
+    7.52
+   ],
+   "seam": [
+    5.59,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9196,
+  "colour": 0.7252,
+  "dark": 0.7477,
+  "covers": 0.7447
+ },
+ "spots": [
+  {
+   "view": "side2",
+   "px": [
+    584,
+    241
+   ],
+   "mm2": 949.0,
+   "want": "shoulder_joint",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    812,
+    442
+   ],
+   "mm2": 923.8,
+   "want": "elbow_disc",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    683,
+    424
+   ],
+   "mm2": 904.2,
+   "want": "elbow_disc",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    797,
+    548
+   ],
+   "mm2": 823.8,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    469,
+    345
+   ],
+   "mm2": 630.6,
+   "want": "shoulder_joint",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    304,
+    459
+   ],
+   "mm2": 603.7,
+   "want": "elbow_disc",
+   "got": "a_elbow_ring_out"
+  },
+  {
+   "view": "back",
+   "px": [
+    598,
+    340
+   ],
+   "mm2": 564.3,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "back",
+   "px": [
+    248,
+    623
+   ],
+   "mm2": 509.3,
+   "want": "blade",
+   "got": "nothing"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_abdomen_side",
+   "body": "abdomen",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin, painted black; three split pegs, two of them in a rib of the core",
+   "ref": "belly_core",
+   "copies": 2
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "boss.stl",
+    "wall_t_abdomen_core.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "side panel of the abdomen from the side, three split pegs",
+   "parts": [
+    "t_abdomen_side"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "before": [
+    "t_lower"
+   ],
+   "snap": [
+    {
+     "part": "t_abdomen_side",
+     "hook": "3 split pegs",
+     "bend_mm": 0.1,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_abdomen_side",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

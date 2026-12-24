@@ -1,0 +1,186 @@
+[
+ {
+  "file": "vfx/light/flash-burst_cam_01.mp4",
+  "use": "Chớp cú đập kèm vệt ngang, tông cam",
+  "seconds": 1.2,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/light/flash-burst_xanh_01.mp4",
+  "use": "Chớp cú đập kèm vệt ngang, tông xanh",
+  "seconds": 1.2,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/light/god-rays_loop_01.mp4",
+  "use": "Luồng sáng toả sau vật, lặp được: đặt dưới vật hoặc nhân với mặt nạ nền",
+  "seconds": 4.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/light/glint-star_01.mp4",
+  "use": "Chấm loé bốn cánh ở góc logo, mép kim loại",
+  "seconds": 1.5,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/light/anamorphic-sweep_01.mp4",
+  "use": "Vệt sáng ngang lướt qua khung, chuyển cảnh hoặc quét logo",
+  "seconds": 2.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/ring/shock-ring_cam_01.mp4",
+  "use": "Vành sáng nở ra từ cú đập, tông cam và xanh",
+  "seconds": 1.2,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/particle/ember-burst_01.mp4",
+  "use": "Tàn lửa bung ra từ một điểm, cú khớp",
+  "seconds": 3.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/particle/ember-ring_01.mp4",
+  "use": "Tàn lửa bung từ một vành tròn",
+  "seconds": 2.5,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/particle/ember-rise_loop_01.mp4",
+  "use": "Tàn lửa bay lên chậm khắp khung, nền cho cảnh hùng tráng",
+  "seconds": 8.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/particle/spark-floor_01.mp4",
+  "use": "Tia lửa văng lên khi vật chạm sàn",
+  "seconds": 1.8,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/particle/dust-suck-in_01.mp4",
+  "use": "Bụi sáng xanh bị hút vào tâm, đoạn nạp năng lượng",
+  "seconds": 2.5,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/smoke/ring-burst_01.mp4",
+  "use": "Khói vòng bung ra (mô phỏng chất lỏng); xám trên đen, làm mặt nạ hoặc screen",
+  "seconds": 3.0,
+  "blend": "screen / luma matte",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/smoke/floor-puff_01.mp4",
+  "use": "Bụi khói sát sàn khi vật nặng đáp xuống",
+  "seconds": 2.5,
+  "blend": "screen / luma matte",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/energy/arc-line_loop_01.mp4",
+  "use": "Tia điện nối hai điểm ngang khung, lặp được",
+  "seconds": 2.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/energy/arc-ring_loop_01.mp4",
+  "use": "Tia điện chạy quanh vòng tròn: khớp nối, lõi năng lượng",
+  "seconds": 2.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/ui/scan-beam_01.mp4",
+  "use": "Tia quét ngang chạy từ trên xuống, mở bản vẽ",
+  "seconds": 1.6,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/ui/grid-pulse_01.mp4",
+  "use": "Lưới bản vẽ, vòng sáng lan từ tâm làm nét rực lên",
+  "seconds": 2.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/lens/flare-ghosts_01.mp4",
+  "use": "Bóng ma ống kính khi nguồn sáng trôi ngang",
+  "seconds": 2.0,
+  "blend": "screen",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/lens/film-grain_loop_01.mp4",
+  "use": "Hạt phim trung tính; chồng kiểu overlay hoặc softlight, độ đậm 15–30 %",
+  "seconds": 1.0,
+  "blend": "overlay",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/lens/lens-dirt_01.png",
+  "use": "Bụi bẩn mặt kính, nhân với quầng sáng rồi cộng",
+  "seconds": null,
+  "blend": "xem README",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/distort/shockwave-map-x_01.mp4",
+  "use": "Bản đồ bẻ hình trục x, sóng xung kích 0,5 s",
+  "seconds": null,
+  "blend": "xem README",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/distort/shockwave-map-y_01.mp4",
+  "use": "Bản đồ bẻ hình trục y, dùng cùng tệp x",
+  "seconds": null,
+  "blend": "xem README",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ },
+ {
+  "file": "vfx/lut/agx_hc_64.png",
+  "use": "Bảng màu AgX High Contrast 64³ nướng từ Blender; đọc bằng fx.Look",
+  "seconds": null,
+  "blend": "xem README",
+  "source": "fx.py + vfx_build.py",
+  "licence": "của Vipla (mô phỏng bằng mã)"
+ }
+]

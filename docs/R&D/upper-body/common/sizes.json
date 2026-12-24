@@ -1,0 +1,895 @@
+{
+ "units": "mm, percent",
+ "frame": "local: axis +x outward, x = 0 spline tip of the servo, long side of the servo +z, cradle open to +y; angles from +y to +z",
+ "status": "proved in the computer model",
+ "servo": {
+  "STS3032": {
+   "case_x": [
+    -31.9,
+    -4.4
+   ],
+   "ears_x": [
+    -11.4,
+    -9.9
+   ],
+   "case_y": [
+    -6.0,
+    6.0
+   ],
+   "case_z": [
+    -5.71,
+    17.29
+   ],
+   "ears_z": [
+    -10.21,
+    21.79
+   ],
+   "rated_kgcm": 1.5,
+   "stall_kgcm": 4.5
+  },
+  "SCS0009": {
+   "case_x": [
+    -28.45,
+    -7.0
+   ],
+   "ears_x": [
+    -11.65,
+    -10.05
+   ],
+   "case_y": [
+    -6.05,
+    6.05
+   ],
+   "case_z": [
+    -5.95,
+    17.35
+   ],
+   "ears_z": [
+    -10.55,
+    21.95
+   ],
+   "rated_kgcm": 0.75,
+   "stall_kgcm": 2.3
+  }
+ },
+ "sets": {
+  "flange_sts_horn": {
+   "size": {
+    "contact_x": 2.6,
+    "end_x": 7.0,
+    "length_from_spline_tip": 7.0,
+    "module_thickness": 4.4,
+    "outer_diameter_flange": 24.04,
+    "outer_diameter_in_module": 22.14,
+    "outer_diameter_body_side": 26.74,
+    "back_x": -0.8,
+    "pins": [
+     {
+      "d": 3.0,
+      "radius": 8.9,
+      "angle_deg": 90.0,
+      "yz": [
+       0.0,
+       8.9
+      ],
+      "in_flange_mm": 1.35,
+      "in_module_mm": 2.5
+     },
+     {
+      "d": 2.0,
+      "radius": 8.4,
+      "angle_deg": 270.0,
+      "yz": [
+       -0.0,
+       -8.4
+      ],
+      "in_flange_mm": 1.35,
+      "in_module_mm": 2.5
+     }
+    ],
+    "lock": {
+     "ring_diameter": 13.1,
+     "pocket_diameter": 13.3,
+     "lug_radius": 4.7,
+     "hub_radius": 3.4,
+     "turn_deg": 90
+    },
+    "plug_travel": 3.25,
+    "wall_mm": {
+     "ring_floor": 1.0,
+     "ring_rim": 0.6,
+     "finger": 0.7,
+     "pocket_to_pin": 0.75,
+     "plate_outside_pin": 0.65,
+     "disc_lip": 0.6,
+     "module_floor": 1.0,
+     "hub_around_shaft": 3.4
+    },
+    "strain_percent": {
+     "ring": 0.4,
+     "disc": 1.0
+    }
+   },
+   "snap": [
+    {
+     "part": "lock_ring",
+     "hook": "two arc fingers of the ring",
+     "bend_mm": 0.22,
+     "strain_percent": 0.4,
+     "overlap_between": [
+      "module"
+     ]
+    },
+    {
+     "part": "cover_disc",
+     "hook": "two arc fingers of the disc",
+     "bend_mm": 0.27,
+     "strain_percent": 1.0,
+     "overlap_between": [
+      "module"
+     ]
+    }
+   ],
+   "catch": [
+    {
+     "parts": [
+      "lock_ring",
+      "module"
+     ],
+     "until_deg": 90,
+     "bend_mm": 0.22,
+     "strain_percent": 0.4
+    }
+   ],
+   "proof_ok": true
+  },
+  "flange_sts_spline": {
+   "size": {
+    "contact_x": 0.0,
+    "end_x": 4.4,
+    "length_from_spline_tip": 4.4,
+    "module_thickness": 4.4,
+    "outer_diameter_flange": 24.04,
+    "outer_diameter_in_module": 22.14,
+    "outer_diameter_body_side": 26.74,
+    "back_x": -3.1,
+    "pins": [
+     {
+      "d": 3.0,
+      "radius": 8.9,
+      "angle_deg": 90.0,
+      "yz": [
+       0.0,
+       8.9
+      ],
+      "in_flange_mm": 2.0,
+      "in_module_mm": 2.5
+     },
+     {
+      "d": 2.0,
+      "radius": 8.4,
+      "angle_deg": 270.0,
+      "yz": [
+       -0.0,
+       -8.4
+      ],
+      "in_flange_mm": 2.0,
+      "in_module_mm": 2.5
+     }
+    ],
+    "lock": {
+     "ring_diameter": 13.1,
+     "pocket_diameter": 13.3,
+     "lug_radius": 4.7,
+     "hub_radius": 3.4,
+     "turn_deg": 90
+    },
+    "plug_travel": 3.25,
+    "wall_mm": {
+     "ring_floor": 1.0,
+     "ring_rim": 0.6,
+     "finger": 0.7,
+     "pocket_to_pin": 0.75,
+     "plate_outside_pin": 0.65,
+     "disc_lip": 0.6,
+     "module_floor": 1.0,
+     "hub_around_shaft": 0.89
+    },
+    "strain_percent": {
+     "ring": 0.4,
+     "disc": 1.0
+    }
+   },
+   "snap": [
+    {
+     "part": "lock_ring",
+     "hook": "two arc fingers of the ring",
+     "bend_mm": 0.22,
+     "strain_percent": 0.4,
+     "overlap_between": [
+      "module"
+     ]
+    },
+    {
+     "part": "cover_disc",
+     "hook": "two arc fingers of the disc",
+     "bend_mm": 0.27,
+     "strain_percent": 1.0,
+     "overlap_between": [
+      "module"
+     ]
+    }
+   ],
+   "catch": [
+    {
+     "parts": [
+      "lock_ring",
+      "module"
+     ],
+     "until_deg": 90,
+     "bend_mm": 0.22,
+     "strain_percent": 0.4
+    }
+   ],
+   "proof_ok": true
+  },
+  "flange_scs": {
+   "size": {
+    "contact_x": 0.0,
+    "end_x": 4.4,
+    "length_from_spline_tip": 4.4,
+    "module_thickness": 4.4,
+    "outer_diameter_flange": 23.04,
+    "outer_diameter_in_module": 21.14,
+    "outer_diameter_body_side": 25.74,
+    "back_x": -2.9,
+    "pins": [
+     {
+      "d": 3.0,
+      "radius": 8.4,
+      "angle_deg": 90.0,
+      "yz": [
+       0.0,
+       8.4
+      ],
+      "in_flange_mm": 2.0,
+      "in_module_mm": 2.5
+     },
+     {
+      "d": 2.0,
+      "radius": 7.9,
+      "angle_deg": 270.0,
+      "yz": [
+       -0.0,
+       -7.9
+      ],
+      "in_flange_mm": 2.0,
+      "in_module_mm": 2.5
+     }
+    ],
+    "lock": {
+     "ring_diameter": 12.1,
+     "pocket_diameter": 12.3,
+     "lug_radius": 4.2,
+     "hub_radius": 2.9,
+     "turn_deg": 90
+    },
+    "plug_travel": 3.25,
+    "wall_mm": {
+     "ring_floor": 1.0,
+     "ring_rim": 0.6,
+     "finger": 0.7,
+     "pocket_to_pin": 0.75,
+     "plate_outside_pin": 0.65,
+     "disc_lip": 0.6,
+     "module_floor": 1.0,
+     "hub_around_shaft": 0.89
+    },
+    "strain_percent": {
+     "ring": 0.48,
+     "disc": 1.25
+    }
+   },
+   "snap": [
+    {
+     "part": "lock_ring",
+     "hook": "two arc fingers of the ring",
+     "bend_mm": 0.22,
+     "strain_percent": 0.48,
+     "overlap_between": [
+      "module"
+     ]
+    },
+    {
+     "part": "cover_disc",
+     "hook": "two arc fingers of the disc",
+     "bend_mm": 0.27,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      "module"
+     ]
+    }
+   ],
+   "catch": [
+    {
+     "parts": [
+      "lock_ring",
+      "module"
+     ],
+     "until_deg": 90,
+     "bend_mm": 0.22,
+     "strain_percent": 0.48
+    }
+   ],
+   "proof_ok": true
+  },
+  "cradle_sts_horn": {
+   "size": {
+    "outside_x": [
+     -31.9,
+     2.35
+    ],
+    "outside_y": [
+     -7.1,
+     8.1
+    ],
+    "outside_z": [
+     -7.61,
+     19.19
+    ],
+    "front_ring_diameter": 26.74,
+    "key": {
+     "width": 24.6,
+     "length": 19.7,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 27.2,
+     "free_length": 17.0,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.13
+     }
+    },
+    "wall_mm": {
+     "floor": 1.0,
+     "side_at_key": 1.05,
+     "side_at_click": 0.65,
+     "ring": 1.2,
+     "flange_lip": 1.05,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.13
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.13,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "cradle_sts_spline": {
+   "size": {
+    "outside_x": [
+     -31.9,
+     -0.25
+    ],
+    "outside_y": [
+     -7.1,
+     8.1
+    ],
+    "outside_z": [
+     -7.61,
+     19.19
+    ],
+    "front_ring_diameter": 26.74,
+    "key": {
+     "width": 24.6,
+     "length": 19.7,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 27.2,
+     "free_length": 17.0,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.13
+     }
+    },
+    "wall_mm": {
+     "floor": 1.0,
+     "side_at_key": 1.05,
+     "side_at_click": 0.65,
+     "ring": 1.2,
+     "flange_lip": 1.35,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.13
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.13,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "cradle_scs": {
+   "size": {
+    "outside_x": [
+     -28.45,
+     -0.25
+    ],
+    "outside_y": [
+     -7.15,
+     8.15
+    ],
+    "outside_z": [
+     -7.85,
+     19.25
+    ],
+    "front_ring_diameter": 25.74,
+    "key": {
+     "width": 24.900000000000002,
+     "length": 16.0,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 27.5,
+     "free_length": 13.3,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.22
+     }
+    },
+    "wall_mm": {
+     "floor": 1.0,
+     "side_at_key": 1.05,
+     "side_at_click": 0.65,
+     "ring": 1.2,
+     "flange_lip": 1.15,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.22
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.22,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "cradle_scs_no_ears": {
+   "size": {
+    "outside_x": [
+     -29.75,
+     -0.25
+    ],
+    "outside_y": [
+     -7.15,
+     8.15
+    ],
+    "outside_z": [
+     -7.85,
+     19.25
+    ],
+    "front_ring_diameter": 25.74,
+    "key": {
+     "width": 24.900000000000002,
+     "length": 16.0,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 27.5,
+     "free_length": 13.3,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.22
+     }
+    },
+    "wall_mm": {
+     "floor": 1.0,
+     "side_at_key": 1.05,
+     "side_at_click": 0.65,
+     "ring": 1.2,
+     "flange_lip": 1.15,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.22
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.22,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "cradle_sts_no_ears": {
+   "size": {
+    "outside_x": [
+     -33.2,
+     2.35
+    ],
+    "outside_y": [
+     -7.1,
+     8.1
+    ],
+    "outside_z": [
+     -7.61,
+     19.19
+    ],
+    "front_ring_diameter": 26.74,
+    "key": {
+     "width": 24.6,
+     "length": 19.7,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 27.2,
+     "free_length": 17.0,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.13
+     }
+    },
+    "wall_mm": {
+     "floor": 1.0,
+     "side_at_key": 1.05,
+     "side_at_click": 0.65,
+     "ring": 1.2,
+     "flange_lip": 1.05,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.13
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.13,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "slide_key": {
+   "size": {
+    "width": 8.0,
+    "length": 12.0,
+    "thickness": 1.2,
+    "height_with_lip": 2.05,
+    "body_width": 10.6,
+    "free_length": 9.3,
+    "wall_mm": {
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.44
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.44,
+     "overlap_between": [
+      "body"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "pin_bearing": {
+   "size": {
+    "pin": {
+     "d": 4.0,
+     "length": 10.4
+    },
+    "length": 13.35,
+    "x": [
+     -5.65,
+     7.7
+    ],
+    "lug_width": 5.0,
+    "gap_each_side": 0.15,
+    "outer_diameter": 7.2,
+    "key": {
+     "width": 7.0,
+     "length": 9.0,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 9.6,
+     "free_length": 6.3,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.97
+     }
+    },
+    "wall_mm": {
+     "blind_end": 0.8,
+     "around_pin": 1.58,
+     "lug": 1.4,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.97
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.97,
+     "overlap_between": [
+      "fork"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "pin_bearing_684": {
+   "size": {
+    "pin": {
+     "d": 4.0,
+     "length": 10.4
+    },
+    "length": 13.35,
+    "x": [
+     -5.65,
+     7.7
+    ],
+    "lug_width": 5.0,
+    "gap_each_side": 0.15,
+    "outer_diameter": 7.2,
+    "key": {
+     "width": 7.0,
+     "length": 9.0,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 9.6,
+     "free_length": 6.3,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.97
+     }
+    },
+    "wall_mm": {
+     "blind_end": 0.8,
+     "around_pin": 1.58,
+     "lug": 1.05,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.97
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.97,
+     "overlap_between": [
+      "fork"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "rear_pivot": {
+   "size": {
+    "pin": {
+     "d": 4.0,
+     "length": 7.05
+    },
+    "x": [
+     -4.8,
+     5.2
+    ],
+    "lug_thickness": 5.05,
+    "key": {
+     "width": 7.0,
+     "length": 9.0,
+     "thickness": 1.2,
+     "height_with_lip": 2.05,
+     "body_width": 9.6,
+     "free_length": 6.3,
+     "wall_mm": {
+      "tongue": 0.8,
+      "lip": 0.8,
+      "beside": 0.85
+     },
+     "strain_percent": {
+      "tongue": 0.97
+     }
+    },
+    "wall_mm": {
+     "blind_end": 0.8,
+     "around_pin": 1.55,
+     "tongue": 0.8,
+     "lip": 0.8,
+     "beside": 0.85
+    },
+    "strain_percent": {
+     "tongue": 0.97
+    }
+   },
+   "snap": [
+    {
+     "part": "key",
+     "hook": "two side tongues of the slide key",
+     "bend_mm": 0.32,
+     "strain_percent": 0.97,
+     "overlap_between": [
+      "lug"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "split_pegs": {
+   "size": {
+    "notes": "two lobes catch 0.07 mm behind the hole wall; does not stop turning about its axis; walls are calculated from the parameters, not measured on the mesh",
+    "wall_mm": {
+     "half of the peg": 0.85
+    },
+    "strain_percent": {
+     "pegs": 0.89
+    },
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "spacing": 8.0,
+    "free_length": 3.9,
+    "catch_mm": 0.07
+   },
+   "snap": [
+    {
+     "part": "pegs",
+     "hook": "two split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 0.89,
+     "overlap_between": [
+      "host"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "small_split_pegs": {
+   "size": {
+    "notes": "two lobes catch 0.07 mm behind the hole wall; does not stop turning about its axis; walls are calculated from the parameters, not measured on the mesh",
+    "wall_mm": {
+     "half of the peg": 0.65
+    },
+    "strain_percent": {
+     "pegs": 1.25
+    },
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "spacing": 6.0,
+    "free_length": 2.9,
+    "catch_mm": 0.07
+   },
+   "snap": [
+    {
+     "part": "pegs",
+     "hook": "two split pegs",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      "host"
+     ]
+    }
+   ],
+   "catch": [],
+   "proof_ok": true
+  },
+  "crush_peg": {
+   "size": {
+    "notes": "friction only: crush ribs, no catch; another part must stop it along its axis. Crush of the ribs is not calculated; walls are calculated from the parameters, not measured on the mesh",
+    "wall_mm": {
+     "peg": 2.6
+    },
+    "strain_percent": {
+     "peg": 0.0
+    },
+    "d": 2.6,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "rib": 0.05
+   },
+   "snap": [],
+   "catch": [],
+   "proof_ok": true
+  }
+ }
+}

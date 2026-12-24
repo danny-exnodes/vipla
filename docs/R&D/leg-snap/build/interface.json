@@ -1,0 +1,105 @@
+{
+ "version": 3,
+ "owner": "frame-upper",
+ "status": "version 3, 23 Dec 2026: plane unchanged; shin_bone of frame_lower.py now runs 1.7 mm up into shin_head (JOIN), and below z = -18.3 both plates have a nose forward to y = -1.8 for the snap joints of the top clamp",
+ "frame": "F_leg of kit.py (w outer +, y front, z up, mm). Build world = left leg, mean concept stance. Determinant -1, see README.",
+ "plane_z": -20.0,
+ "joint": "ONE printed solid 'shin_bone': frame-upper models everything above z = -20 (part name shin_head), frame-lower everything below. Both have the same two rectangles at the plane (frame-lower adds the noses, y -5.0 to -1.8), with walls parallel to the F_leg z axis for 1.5 mm on either side. The merge is a plain union; frame-lower overlaps shin_head by 1.7 mm so that no crease is left at the plane.",
+ "cross_section": {
+  "shape": "two side plates, square to w, vertical edges rounded 0.6",
+  "outer_plate": {
+   "w": [
+    7.45,
+    9.75
+   ],
+   "y": [
+    -16.0,
+    -5.0
+   ]
+  },
+  "inner_plate": {
+   "w": [
+    -7.45,
+    -5.15
+   ],
+   "y": [
+    -16.0,
+    -5.0
+   ]
+  },
+  "gap_between_plates": 12.6,
+  "middle_plane_w": 1.15,
+  "why_not_centred_on_w_0": "the wells of the cups (cup_liner_out / _inn) leave a corridor from w -7.8 to +10.3 at z = -20; 0.35 mm clearance on the inner side, 0.5 mm on the outer side"
+ },
+ "reserved": {
+  "frame_upper": "between the plates and in front of / behind them above z = -20.0: cross bridge, post carrier, cable window",
+  "frame_lower": "everything below z = -20.0; the upper ankle servo must stay below z = -20.4",
+  "cable": {
+   "w": [
+    -3.0,
+    5.3
+   ],
+   "y": [
+    -1.0,
+    8.0
+   ],
+   "text": "free window in front of the bridge at z = -20; the servo cable comes down here. Keep it open below."
+  }
+ },
+ "shell_mounts": {
+  "frame_upper": [
+   "knee_post_frame",
+   "cup_liner_out",
+   "cup_liner_inn",
+   "all thigh and knee parts"
+  ],
+  "frame_lower": [
+   "shin_shell",
+   "calf_strip",
+   "shin_lining",
+   "all ankle and foot parts"
+  ]
+ },
+ "info": {
+  "knee_axes": "two, parallel to the w axis of F_knee, at y -8 and z +-6.0 measured in the knee frame (12 mm apart, module 1, 12 teeth, 25 deg); steel pins dia 3",
+  "link_names": "'block' in frame_upper.py is the same rigid body as 'core' in the zone files",
+  "assembly": "the shin shell with strip and cups slides up over the ankle end after skirt and centre post are on. The upper frame lets it pass only on a slanted last stretch: way out (w 0.04, y -0.5, z -1) in the knee frame, i.e. from below and slightly behind. Nothing of the shin bone above z = -30 may be wider than w -7.45 ... +9.75 between y -26 and -4",
+  "shells_need": "frame_upper.studs() returns (studs to join, holes to cut) per shell; 29 studs, holes in hip_well, knee_skirt, knee_cap_seat, knee_barrel_gap, knee_post_frame, cup_liner_out, cup_liner_inn"
+ },
+ "hip": {
+  "assumption": "the hip pitch axis is the axis of the concept hip disc. The leg is held by the metal horn (18 x 2) of an STS3032 in the pelvis: 4 x M2 x 5 through the hip plate, reached after pulling the hip disc",
+  "axis_in_F_leg": {
+   "point_at_w_0": [
+    0,
+    -3.1,
+    98.1
+   ],
+   "direction": [
+    0.993,
+    0.1139,
+    0.0305
+   ]
+  },
+  "axis_in_world_concept_stance": {
+   "point_on_disc_face": [
+    -57.54,
+    6.67,
+    245.8
+   ],
+   "direction": [
+    -0.9753,
+    -0.1356,
+    0.1744
+   ]
+  },
+  "horn_outer_face": "9.7 mm inside the disc face, square to the axis; world [-48.08, 7.98, 244.11]",
+  "free_space_around_the_axis": "radius 18.5 from 14.8 mm behind the disc face inwards, radius 9.6 for the horn",
+  "pelvis_must": [
+   "move the hip pitch axis 20.0 mm up along the leg and 4.2 mm forward (it was at y -7.3, z 78.1)",
+   "put the pitch servo with its horn face at the place above; its case then reaches w -19.6",
+   "find a new place for the hip roll axis or servo: it lies at 246.5 above the floor, now the same height as the pitch axis",
+   "cover the inner side of the hip: without a pelvis the thigh bone is visible there"
+  ],
+  "thigh_must": "notch the upper edge of thigh_inner_black below the hip servo case: 14.4 mm3 overlap with the case pointing backwards, 6.7 mm3 with it pointing up and back"
+ }
+}

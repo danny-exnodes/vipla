@@ -1,0 +1,30 @@
+[
+ {
+  "id": "theme",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score, half-time feel.\nGlobal Emotional Progression: Focused and determined from the start, momentum accumulates like armor being bolted on piece by piece, bursts into a proud heroic main theme with real swagger, and ends on a decisive powerful stop. The energy stays high; there are no long quiet passages.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no choir, no lyrics, no spoken words. The lead melodic role is carried by low French horns and trombones in unison playing a short, memorable, singable heroic motif.\nArrangement\nHarmony: the bass moves clearly every bar through a strong minor progression, D minor, B flat major, F major, C major, then D minor, B flat major, G minor, A major at the end of each eight-bar phrase; the bass always plays the root.\nIntro: short, cellos and double basses chug in eighth notes, deep kick pulse, the motif hinted by solo horn.\nBuild: taikos grow denser, analog bass synth opens up, one beat of silence.\nMain theme: the heroic motif blasted by horns and trombones over pounding half-time taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nSecond theme: the melody climbs higher with counter-melody in cellos, bass gets heavier.\nFinal theme: full low brass, doubled bass weight, giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "engine": "minimax",
+  "bpm": 140,
+  "seconds": 80,
+  "seeds": [
+   21,
+   22,
+   23,
+   24
+  ],
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Outro]"
+ },
+ {
+  "id": "heavy",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Industrial Electronic / Cinematic Hybrid Trailer Score, half-time feel.\nGlobal Emotional Progression: Menacing and mechanical at first, quickly locking into a brutal, swaggering, confident groove, rising into a heroic brass theme over the heavy riff, and finishing with one crushing hit. The energy stays high; there are no long quiet passages.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no choir, no lyrics, no spoken words. The lead melodic role is carried by low French horns and trombones playing a heroic motif above a growling distorted analog bass riff.\nArrangement\nHarmony: the bass moves clearly every bar through a strong minor progression, D minor, B flat major, F major, C major, then D minor, B flat major, G minor, A major at the end of each eight-bar phrase; the bass always plays the root.\nIntro: short, deep sub pulses, filtered distorted bass riff, dull metallic thuds.\nBuild: bass pulse in eighth notes opens its filter, low toms build, one beat of silence.\nMain groove: massive half-time kick and snare, heavy distorted bass riff, long 808-style sub notes, trombone stabs on the downbeats.\nTheme: horns and trombones play the heroic motif over the same riff, low strings chug underneath.\nFinal: everything together, doubled bass weight, taiko ensemble.\nOutro: one crushing D hit, sub bass falls away slowly.",
+  "engine": "minimax",
+  "bpm": 140,
+  "seconds": 80,
+  "seeds": [
+   21,
+   22,
+   23,
+   24
+  ],
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Outro]"
+ }
+]

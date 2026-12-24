@@ -1,0 +1,498 @@
+{
+ "limit_mm3": 0.002,
+ "pegs": [
+  {
+   "hook": "split peg 1 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 2.48,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.45,
+   "half_bent_mm3": 0.0158,
+   "half_bent_at_mm": 1.05,
+   "as_printed_mm3": 0.0315,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "split peg 2 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 2.36,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.35,
+   "half_bent_mm3": 0.0157,
+   "half_bent_at_mm": 0.95,
+   "as_printed_mm3": 0.0357,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "split peg 3 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 2.06,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.05,
+   "half_bent_mm3": 0.0155,
+   "half_bent_at_mm": 0.95,
+   "as_printed_mm3": 0.0581,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "split peg 4 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 3.12,
+   "bent_mm3": 0.0004,
+   "bent_at_mm": 0.0,
+   "half_bent_mm3": 0.0084,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.0291,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "split peg 5 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 3.01,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.0,
+   "half_bent_mm3": 0.0098,
+   "half_bent_at_mm": 1.3,
+   "as_printed_mm3": 0.0293,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "split peg 6 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "bend_mm": 0.127,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.6,
+   "half_bent_mm3": 0.0137,
+   "half_bent_at_mm": 1.1,
+   "as_printed_mm3": 0.0292,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg 1 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "bend_mm": 0.15,
+   "free_length_mm": 2.55,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.9,
+   "half_bent_mm3": 0.023,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1054,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg 2 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "bend_mm": 0.15,
+   "free_length_mm": 2.74,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.05,
+   "half_bent_mm3": 0.0231,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1055,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg 3 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "bend_mm": 0.186,
+   "free_length_mm": 3.38,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.7,
+   "half_bent_mm3": 0.0304,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1414,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg 4 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "bend_mm": 0.186,
+   "free_length_mm": 3.38,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.7,
+   "half_bent_mm3": 0.0314,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1409,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg 5 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "bend_mm": 0.186,
+   "free_length_mm": 3.12,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.45,
+   "half_bent_mm3": 0.0309,
+   "half_bent_at_mm": 0.65,
+   "as_printed_mm3": 0.1425,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg of ankle disc out",
+   "part": "ankle_disc_out",
+   "holes": [
+    "ankle_hub_out"
+   ],
+   "bend_mm": 0.186,
+   "free_length_mm": 3.05,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.5,
+   "half_bent_mm3": 0.0295,
+   "half_bent_at_mm": 0.65,
+   "as_printed_mm3": 0.139,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "peg of ankle disc in",
+   "part": "ankle_disc_in",
+   "holes": [
+    "ankle_hub_in"
+   ],
+   "bend_mm": 0.186,
+   "free_length_mm": 3.81,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 5.25,
+   "half_bent_mm3": 0.03,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1398,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "push plug of the out cup",
+   "part": "cup_plug_out",
+   "holes": [
+    "shin_bone"
+   ],
+   "bend_mm": 0.247,
+   "free_length_mm": 4.8,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 6.35,
+   "half_bent_mm3": 0.0398,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.1776,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "prong of the out cup",
+   "part": "cup_liner_out",
+   "holes": [
+    "shin_shell"
+   ],
+   "bend_mm": 0.309,
+   "free_length_mm": 5.25,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 6.75,
+   "half_bent_mm3": 0.0505,
+   "half_bent_at_mm": 0.75,
+   "as_printed_mm3": 0.1354,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "push plug of the in cup",
+   "part": "cup_plug_in",
+   "holes": [
+    "shin_bone"
+   ],
+   "bend_mm": 0.247,
+   "free_length_mm": 4.8,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 6.35,
+   "half_bent_mm3": 0.0331,
+   "half_bent_at_mm": 0.75,
+   "as_printed_mm3": 0.1468,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "prong of the in cup",
+   "part": "cup_liner_inn",
+   "holes": [
+    "shin_shell"
+   ],
+   "bend_mm": 0.309,
+   "free_length_mm": 5.25,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 6.75,
+   "half_bent_mm3": 0.0504,
+   "half_bent_at_mm": 0.75,
+   "as_printed_mm3": 0.1354,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of toe_cap (toe)",
+   "part": "toe_cap",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.0101,
+   "half_bent_at_mm": 0.65,
+   "as_printed_mm3": 0.0649,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of heel_shell (heel)",
+   "part": "heel_shell",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.0103,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.0654,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of instep_plate (instep_in)",
+   "part": "instep_plate",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.0105,
+   "half_bent_at_mm": 1.2,
+   "as_printed_mm3": 0.0651,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of instep_plate (instep_out)",
+   "part": "instep_plate",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.0107,
+   "half_bent_at_mm": 1.3,
+   "as_printed_mm3": 0.0653,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of foot_strap (strap)",
+   "part": "foot_strap",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.188,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.027,
+   "half_bent_at_mm": 0.85,
+   "as_printed_mm3": 0.105,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of foot_disc_out (disc_out)",
+   "part": "foot_disc_out",
+   "holes": [
+    "foot_base"
+   ],
+   "bend_mm": 0.115,
+   "free_length_mm": 1.7,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 2.65,
+   "half_bent_mm3": 0.0122,
+   "half_bent_at_mm": 1.35,
+   "as_printed_mm3": 0.0516,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of foot_disc_in (disc_in)",
+   "part": "foot_disc_in",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.151,
+   "free_length_mm": 2.1,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.35,
+   "half_bent_mm3": 0.0207,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.08,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of heel_tab (tab)",
+   "part": "heel_tab",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "bend_mm": 0.188,
+   "free_length_mm": 2.6,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 3.85,
+   "half_bent_mm3": 0.0261,
+   "half_bent_at_mm": 1.35,
+   "as_printed_mm3": 0.1042,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of thigh_inner_black (suit)",
+   "part": "thigh_inner_black",
+   "holes": [
+    "thigh_bone"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 5.1,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 6.35,
+   "half_bent_mm3": 0.01,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.0652,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of hip_strut (strut)",
+   "part": "hip_strut",
+   "holes": [
+    "thigh_bone"
+   ],
+   "bend_mm": 0.188,
+   "free_length_mm": 4.1,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 5.35,
+   "half_bent_mm3": 0.027,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.104,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of knee_post_insert (post)",
+   "part": "knee_post_insert",
+   "holes": [
+    "shin_bone",
+    "knee_post_frame"
+   ],
+   "bend_mm": 0.16,
+   "free_length_mm": 3.1,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.35,
+   "half_bent_mm3": 0.0101,
+   "half_bent_at_mm": 0.7,
+   "as_printed_mm3": 0.0642,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of hip_disc (front)",
+   "part": "hip_disc",
+   "holes": [
+    "thigh_bone"
+   ],
+   "bend_mm": 0.188,
+   "free_length_mm": 3.25,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.55,
+   "half_bent_mm3": 0.0211,
+   "half_bent_at_mm": 0.65,
+   "as_printed_mm3": 0.0979,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  },
+  {
+   "hook": "stud of hip_disc (rear)",
+   "part": "hip_disc",
+   "holes": [
+    "thigh_bone"
+   ],
+   "bend_mm": 0.188,
+   "free_length_mm": 3.25,
+   "bent_mm3": 0.0,
+   "bent_at_mm": 4.5,
+   "half_bent_mm3": 0.021,
+   "half_bent_at_mm": 1.45,
+   "as_printed_mm3": 0.0969,
+   "as_printed_at_mm": 0.55,
+   "ok": true
+  }
+ ]
+}

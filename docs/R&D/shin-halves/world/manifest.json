@@ -1,0 +1,96 @@
+{
+ "frame": "world mm, left leg, mean concept stance",
+ "note": "joined proposal, clips are a first version",
+ "parts": [
+  {
+   "file": "shin_half_out.stl",
+   "name": "shin_half_out",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "shin_half_inn.stl",
+   "name": "shin_half_inn",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "crest_blade.stl",
+   "name": "crest_blade",
+   "colour": "gunmetal",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "shin_crest.stl",
+   "name": "shin_crest",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "calf_spear.stl",
+   "name": "calf_spear",
+   "colour": "gunmetal",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "calf_strip.stl",
+   "name": "calf_strip",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "calf_strip",
+   "bodies": 1
+  },
+  {
+   "file": "shin_front_plate.stl",
+   "name": "shin_front_plate",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "collar_half_out.stl",
+   "name": "collar_half_out",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "ankle_core",
+   "bodies": 1
+  },
+  {
+   "file": "collar_half_inn.stl",
+   "name": "collar_half_inn",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "ankle_core",
+   "bodies": 1
+  },
+  {
+   "file": "shin_bone.stl",
+   "name": "shin_bone",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  }
+ ]
+}

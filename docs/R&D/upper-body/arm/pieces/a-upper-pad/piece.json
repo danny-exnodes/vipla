@@ -1,0 +1,126 @@
+{
+ "finished": false,
+ "parts": [
+  {
+   "name": "a_pad_lip",
+   "body": "shoulder",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; ring under the rim of the pad, two split pegs into the yoke",
+   "ref": "pad_lip"
+  },
+  {
+   "name": "a_shoulder_pad",
+   "body": "shoulder",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; one cap, three split pegs into the yoke",
+   "ref": "shoulder_pad"
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_yoke",
+   "add": [
+    "yoke_bosses.stl"
+   ],
+   "subtract": [
+    "yoke_holes.stl"
+   ]
+  },
+  {
+   "part": "a_upper_arm",
+   "subtract": [
+    "cheek_chamfer.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "black lip under the pad, two split pegs into the yoke",
+   "parts": [
+    "a_pad_lip"
+   ],
+   "way_out_world": [
+    -0.8,
+    0.0,
+    0.6
+   ],
+   "snap": [
+    {
+     "part": "a_pad_lip",
+     "hook": "split peg lip y 0.3",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_pad_lip",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_pad_lip",
+     "hook": "split peg lip y -27.5",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_pad_lip",
+       "a_yoke"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "shoulder pad over the lip, three split pegs into the yoke",
+   "parts": [
+    "a_shoulder_pad"
+   ],
+   "way_out_world": [
+    -0.7904585990197377,
+    0.1480859147530648,
+    0.5943448200224357
+   ],
+   "snap": [
+    {
+     "part": "a_shoulder_pad",
+     "hook": "split peg pad_front",
+     "bend_mm": 0.09,
+     "strain_percent": 0.9,
+     "overlap_between": [
+      [
+       "a_shoulder_pad",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_shoulder_pad",
+     "hook": "split peg pad_rear",
+     "bend_mm": 0.09,
+     "strain_percent": 0.9,
+     "overlap_between": [
+      [
+       "a_shoulder_pad",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_shoulder_pad",
+     "hook": "split peg pad_low",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_shoulder_pad",
+       "a_yoke"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

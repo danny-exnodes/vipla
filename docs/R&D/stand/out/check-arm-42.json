@@ -1,0 +1,71 @@
+{
+ "rules_added_for_the_stand": [
+  {
+   "pose": {
+    "waist_yaw": [
+     15,
+     30
+    ],
+    "arm_twist": [
+     0,
+     45
+    ],
+    "elbow": [
+     -90,
+     -15
+    ]
+   },
+   "why": "stand: waist turned, upper arm turned out and elbow bent backward: forearm or hand meets the arm or the elbow of the stand"
+  },
+  {
+   "pose": {
+    "waist_yaw": [
+     -30,
+     -15
+    ],
+    "arm_twist": [
+     0,
+     45
+    ],
+    "elbow": [
+     -90,
+     -15
+    ]
+   },
+   "why": "stand: waist turned, upper arm turned out and elbow bent backward: forearm or hand meets the arm or the elbow of the stand"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     10,
+     50
+    ],
+    "shoulder_roll": [
+     0,
+     25
+    ],
+    "elbow": [
+     -90,
+     -55
+    ]
+   },
+   "why": "stand: elbow bent far backward beside the body: hand or forearm meets the arm of the stand"
+  }
+ ],
+ "robot": "snapshots/5-cap-spine-blade",
+ "poses": 1500,
+ "not_tried_because_forbidden": 4275,
+ "smallest_gap_mm": {
+  "stand_arm": 19.9,
+  "post_fork (arm)": 14.8,
+  "post_fork (post)": 47.6,
+  "post_fork (brace)": 20.9,
+  "post_tube": 85.8,
+  "socket": 99.0,
+  "base_lid": 99.0,
+  "base_lid (front)": 99.0,
+  "base_deck": 99.0
+ },
+ "touching": 0,
+ "touches": []
+}

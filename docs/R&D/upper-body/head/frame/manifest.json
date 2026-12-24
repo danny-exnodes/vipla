@@ -1,0 +1,150 @@
+{
+ "parts": [
+  {
+   "name": "h_skull",
+   "file": "h_skull.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; skull frame: cradle of the pitch servo, crown arch, cross tubes, chin bar"
+  },
+  {
+   "name": "h_neck_pitch_servo",
+   "file": "h_neck_pitch_servo.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "Feetech SCS0009, uncut; held by h_pitch_key"
+  },
+  {
+   "name": "h_pitch_key",
+   "file": "h_pitch_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; slide key over the servo"
+  },
+  {
+   "name": "h_pitch_flange",
+   "file": "h_pitch_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; on the spline of the pitch servo"
+  },
+  {
+   "name": "h_neck_post",
+   "file": "h_neck_post.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; neck base with left cheek and right stub"
+  },
+  {
+   "name": "h_neck_cheek",
+   "file": "h_neck_cheek.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; right cheek with the bearing trunnion"
+  },
+  {
+   "name": "h_pitch_ring",
+   "file": "h_pitch_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; quarter-turn lock"
+  },
+  {
+   "name": "h_pitch_disc",
+   "file": "h_pitch_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; keeps the lock closed"
+  },
+  {
+   "name": "h_pitch_pin_3",
+   "file": "h_pitch_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 3 mm"
+  },
+  {
+   "name": "h_pitch_pin_2",
+   "file": "h_pitch_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 2 mm"
+  },
+  {
+   "name": "h_neck_ring",
+   "file": "h_neck_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; quarter-turn lock"
+  },
+  {
+   "name": "h_neck_disc",
+   "file": "h_neck_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; keeps the lock closed"
+  },
+  {
+   "name": "h_neck_pin_3",
+   "file": "h_neck_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 3 mm"
+  },
+  {
+   "name": "h_neck_pin_2",
+   "file": "h_neck_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 2 mm"
+  },
+  {
+   "name": "h_stub_flange",
+   "file": "h_stub_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; stand-in for the flange of the torso",
+   "stub": true
+  },
+  {
+   "name": "h_stub_chest",
+   "file": "h_stub_chest.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; stand-in for collar and front ring of the torso",
+   "stub": true
+  }
+ ]
+}

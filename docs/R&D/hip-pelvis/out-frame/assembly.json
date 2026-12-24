@@ -1,0 +1,361 @@
+[
+ {
+  "step": "waist servo with horn, down",
+  "moving": [
+   "waist_servo",
+   "waist_horn"
+  ],
+  "neighbours": 1,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "waist key, from the front",
+  "moving": [
+   "waist_key"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0.6,
+  "contact": {}
+ },
+ {
+  "step": "roll servo with horn, pin and link, down",
+  "moving": [
+   "roll_servo",
+   "roll_horn",
+   "roll_crank_pin",
+   "roll_link"
+  ],
+  "neighbours": 3,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "roll cover, from the front",
+  "moving": [
+   "roll_cover"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "bearing_pitch_out, from the inner end",
+  "moving": [
+   "bearing_pitch_out"
+  ],
+  "neighbours": 1,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "spacer_pitch, from the inner end",
+  "moving": [
+   "spacer_pitch"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "bearing_pitch_in, from the inner end",
+  "moving": [
+   "bearing_pitch_in"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "bearing_roll_rear, from the front",
+  "moving": [
+   "bearing_roll_rear"
+  ],
+  "neighbours": 1,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "spacer_roll, from the front",
+  "moving": [
+   "spacer_roll"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "bearing_roll_front, from the front",
+  "moving": [
+   "bearing_roll_front"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "flange, from below",
+  "moving": [
+   "hip_flange"
+  ],
+  "neighbours": 4,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "flange_pin_3, from outside",
+  "moving": [
+   "flange_pin_3"
+  ],
+  "neighbours": 3,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "flange_pin_2, from outside",
+  "moving": [
+   "flange_pin_2"
+  ],
+  "neighbours": 1,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "pitch_shaft, from outside",
+  "moving": [
+   "pitch_shaft"
+  ],
+  "neighbours": 7,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "pitch servo with horn, pin and link, from the rear",
+  "moving": [
+   "pitch_servo",
+   "pitch_horn",
+   "pitch_crank_pin",
+   "pitch_link"
+  ],
+  "neighbours": 8,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "pitch_arm_pin, from outside",
+  "moving": [
+   "pitch_arm_pin"
+  ],
+  "neighbours": 5,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "pitch cover, from the inner end",
+  "moving": [
+   "pitch_cover"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0.6,
+  "contact": {}
+ },
+ {
+  "step": "yoke set, from below",
+  "moving": [
+   "hip_yoke",
+   "bearing_pitch_out",
+   "spacer_pitch",
+   "bearing_pitch_in",
+   "bearing_roll_rear",
+   "spacer_roll",
+   "bearing_roll_front",
+   "hip_flange",
+   "flange_pin_3",
+   "flange_pin_2",
+   "pitch_shaft",
+   "pitch_servo",
+   "pitch_horn",
+   "pitch_crank_pin",
+   "pitch_link",
+   "pitch_arm_pin",
+   "pitch_cover"
+  ],
+  "neighbours": 4,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "roll shaft, from the front",
+  "moving": [
+   "roll_shaft"
+  ],
+  "neighbours": 5,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "roll key, from outside",
+  "moving": [
+   "roll_key"
+  ],
+  "neighbours": 2,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0.6,
+  "contact": {}
+ },
+ {
+  "step": "roll arm pin at 26 deg outward, from the rear",
+  "moving": [
+   "roll_arm_pin"
+  ],
+  "neighbours": 3,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "leg: up, then 4.9 mm inward onto the pins",
+  "moving": [
+   "thigh_bone",
+   "thigh_inner_black",
+   "hip_well",
+   "thigh_shell_outer",
+   "thigh_shell_inner",
+   "thigh_gold",
+   "thigh_carbon_rear",
+   "thigh_carbon_front",
+   "thigh_gap",
+   "thigh_slot",
+   "hip_strut",
+   "screw_ear_1",
+   "screw_ear_2",
+   "screw_ear_3",
+   "screw_ear_4",
+   "arch_side_in",
+   "arch_side_out",
+   "knee_servo",
+   "front_plate",
+   "slide_rod_1",
+   "slide_rod_2",
+   "knee_horn",
+   "link_sleeve",
+   "screw_link",
+   "screw_horn"
+  ],
+  "neighbours": 26,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "lock ring, from outside, turned 90 deg",
+  "moving": [
+   "hip_lock"
+  ],
+  "neighbours": 8,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "lock ring quarter turn",
+  "clear": true,
+  "contact": []
+ },
+ {
+  "step": "hip disc blocks an open lock",
+  "overlap_mm3": [
+   [
+    0,
+    0.0
+   ],
+   [
+    15,
+    6.02
+   ],
+   [
+    45,
+    6.63
+   ],
+   [
+    90,
+    6.63
+   ]
+  ]
+ },
+ {
+  "step": "hip disc, from outside",
+  "moving": [
+   "hip_disc"
+  ],
+  "neighbours": 11,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "SERVICE pitch servo: leg off, arm pin out",
+  "moving": [
+   "pitch_arm_pin"
+  ],
+  "neighbours": 5,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "SERVICE pitch cover out with the yoke at 15 deg",
+  "moving": [
+   "pitch_cover"
+  ],
+  "neighbours": 4,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0.6,
+  "contact": {}
+ },
+ {
+  "step": "SERVICE pitch servo out to the rear with the yoke at 15 deg",
+  "moving": [
+   "pitch_servo",
+   "pitch_horn",
+   "pitch_crank_pin",
+   "pitch_link"
+  ],
+  "neighbours": 11,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ },
+ {
+  "step": "SERVICE roll servo out upward, yoke in place, arm pin out",
+  "moving": [
+   "roll_servo",
+   "roll_horn",
+   "roll_link",
+   "roll_crank_pin"
+  ],
+  "neighbours": 10,
+  "clear": true,
+  "snap_bump_mm3_allowed": 0,
+  "contact": {}
+ }
+]

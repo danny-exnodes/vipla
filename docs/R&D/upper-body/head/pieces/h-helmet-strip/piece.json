@@ -1,0 +1,69 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_crown_strip",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; two split pegs through the helmet into the arch of h_skull",
+   "ref": "crown_strip",
+   "paint": {
+    "h_crown_strip": [
+     "gold",
+     "crown_strip"
+    ],
+    "h_crown_strip_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "fill_skull.stl"
+   ],
+   "subtract": [
+    "cut_skull.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "crown strip over the pegs of the helmet",
+   "parts": [
+    "h_crown_strip"
+   ],
+   "way_out_world": [
+    0.0,
+    0.31019,
+    0.95067
+   ],
+   "snap": [
+    {
+     "part": "h_crown_strip",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "free_length_mm": [
+      [
+       2.87,
+       2.87
+      ],
+      [
+       2.87,
+       2.9
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_helmet"
+   ]
+  }
+ ]
+}

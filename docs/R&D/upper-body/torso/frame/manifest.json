@@ -1,0 +1,418 @@
+{
+ "parts": [
+  {
+   "name": "t_waist_ring",
+   "file": "t_waist_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; holds horn and flange on the waist servo, two legs snap under pelvis_frame"
+  },
+  {
+   "name": "t_waist_flange",
+   "file": "t_waist_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; turns with the servo, held by the front ring behind a lip"
+  },
+  {
+   "name": "t_waist_wires",
+   "file": "t_waist_wires.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; four pins 1.6 mm through horn and flange"
+  },
+  {
+   "name": "t_waist_pin_3",
+   "file": "t_waist_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; plain pin 3 mm, sits in the module"
+  },
+  {
+   "name": "t_waist_pin_2",
+   "file": "t_waist_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; plain pin 2 mm, sits in the module"
+  },
+  {
+   "name": "t_waist_lock_ring",
+   "file": "t_waist_lock_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; quarter-turn lock with click"
+  },
+  {
+   "name": "t_waist_cover_disc",
+   "file": "t_waist_cover_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; seats only on a closed lock"
+  },
+  {
+   "name": "t_crunch_flange",
+   "file": "t_crunch_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; turns with the servo, held by the front ring behind a lip"
+  },
+  {
+   "name": "t_crunch_wires",
+   "file": "t_crunch_wires.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; four pins 1.6 mm through horn and flange"
+  },
+  {
+   "name": "t_crunch_horn",
+   "file": "t_crunch_horn.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "aluminium; metal horn 18 x 2 of the servo"
+  },
+  {
+   "name": "t_crunch_pin_3",
+   "file": "t_crunch_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; plain pin 3 mm, sits in the module"
+  },
+  {
+   "name": "t_crunch_pin_2",
+   "file": "t_crunch_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; plain pin 2 mm, sits in the module"
+  },
+  {
+   "name": "t_crunch_lock_ring",
+   "file": "t_crunch_lock_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; quarter-turn lock with click"
+  },
+  {
+   "name": "t_crunch_cover_disc",
+   "file": "t_crunch_cover_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; seats only on a closed lock"
+  },
+  {
+   "name": "t_shoulder_flange",
+   "file": "t_shoulder_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; turns with the servo, held by the front ring behind a lip"
+  },
+  {
+   "name": "t_shoulder_wires",
+   "file": "t_shoulder_wires.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; four pins 1.6 mm through horn and flange"
+  },
+  {
+   "name": "t_shoulder_horn",
+   "file": "t_shoulder_horn.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "aluminium; metal horn 18 x 2 of the servo"
+  },
+  {
+   "name": "t_neck_flange",
+   "file": "t_neck_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; turns with the servo, held by the front ring behind a lip"
+  },
+  {
+   "name": "t_abdomen_core",
+   "file": "t_abdomen_core.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin, one piece; cradle of the crunch servo, keel for the belly plates, side plates for panels and rods",
+   "ref": "belly_core"
+  },
+  {
+   "name": "t_chest_core",
+   "file": "t_chest_core.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin, one piece; two shoulder cradles, neck cradle, two arms to the crunch axis, sternum, rear rails"
+  },
+  {
+   "name": "t_crunch_servo",
+   "file": "t_crunch_servo.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "Feetech STS3032, uncut"
+  },
+  {
+   "name": "t_crunch_key",
+   "file": "t_crunch_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; slide key over the case, clicks"
+  },
+  {
+   "name": "t_crunch_pin",
+   "file": "t_crunch_pin.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "steel; plain pin 4 x 7, rear end of the crunch axis"
+  },
+  {
+   "name": "t_crunch_pin_key",
+   "file": "t_crunch_pin_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; slide key over the pin, clicks"
+  },
+  {
+   "name": "t_shoulder_pitch_servo",
+   "file": "t_shoulder_pitch_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "Feetech STS3032, uncut"
+  },
+  {
+   "name": "t_shoulder_key",
+   "file": "t_shoulder_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; slide key over the case, clicks"
+  },
+  {
+   "name": "t_neck_yaw_servo",
+   "file": "t_neck_yaw_servo.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "Feetech SCS0009, uncut"
+  },
+  {
+   "name": "t_neck_key",
+   "file": "t_neck_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; slide key in front of the case, clicks"
+  },
+  {
+   "name": "t_drum",
+   "file": "t_drum.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "black",
+   "what": "resin; ribbed disc round the shoulder axis, visible behind the shoulder; four split pegs",
+   "ref": "armhole_liner"
+  },
+  {
+   "name": "t_spine_upper",
+   "file": "t_spine_upper.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; column with vertebrae, visible between the back plates; four split pegs",
+   "ref": "spine_column"
+  },
+  {
+   "name": "t_spine_lower",
+   "file": "t_spine_lower.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; lower end of the spine; two split pegs",
+   "ref": "spine_column"
+  },
+  {
+   "name": "t_side_rod",
+   "file": "t_side_rod.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; visible rod on the side plate; two split pegs",
+   "ref": "side_rod"
+  },
+  {
+   "name": "t_side_piston",
+   "file": "t_side_piston.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "torso",
+   "colour": "gunmetal",
+   "what": "resin; visible piston on the side plate; two split pegs",
+   "ref": "side_piston_body"
+  },
+  {
+   "name": "waist_horn",
+   "file": "waist_horn.stl",
+   "copies": 1,
+   "kind": "frame",
+   "colour": "black",
+   "what": "metal horn 18 x 2 of the servo, pushed on the spline; held by the abdomen above it",
+   "module": "hip"
+  },
+  {
+   "name": "pelvis_frame",
+   "file": "pelvis_frame.stl",
+   "copies": 1,
+   "kind": "frame",
+   "colour": "black",
+   "what": "resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "waist_servo",
+   "file": "waist_servo.stl",
+   "copies": 1,
+   "kind": "frame",
+   "colour": "black",
+   "what": "Feetech STS3032, uncut; ears lie in slots of pelvis_frame, held down by waist_key",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "waist_key",
+   "file": "waist_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "colour": "black",
+   "what": "resin; slides over the front ear of the waist servo from the front, two side tongues click into the rails of pelvis_frame; to take it out squeeze both tongues",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "rear_plate",
+   "file": "rear_plate.stl",
+   "copies": 1,
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two 3 mm pegs with crush ribs in pelvis_frame, through both belt_liner wings; spring arm at the neckline hooks over the block of pelvis_frame",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "front_cover",
+   "file": "front_cover.stl",
+   "copies": 1,
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; two 3 mm pegs with crush ribs in pelvis_frame; hose and piston are raised details to paint",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "belt_white",
+   "file": "belt_white.stl",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; three split studs with a catch snap into belt_liner",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "belt_gold",
+   "file": "belt_gold.stl",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; three split studs with a catch snap into belt_liner",
+   "module": "hip",
+   "stub": true
+  },
+  {
+   "name": "belt_liner",
+   "file": "belt_liner.stl",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; slides on from the side, held by the pegs of crotch_strut and rear_plate; rail to paint",
+   "module": "hip",
+   "stub": true
+  }
+ ],
+ "press_fits": [
+  [
+   "waist_horn",
+   "t_waist_wires",
+   16.5
+  ],
+  [
+   "waist_horn",
+   "waist_servo",
+   4.1
+  ],
+  [
+   "pelvis_frame",
+   "rear_plate",
+   0.3
+  ],
+  [
+   "pelvis_frame",
+   "front_cover",
+   0.3
+  ]
+ ]
+}

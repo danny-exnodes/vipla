@@ -1,0 +1,3290 @@
+[
+{
+"i": 139,
+"step": "neck flange onto the spline of the servo",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.0
+},
+{
+"i": 140,
+"step": "neck servo with flange from the front into its cradle",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 141,
+"step": "neck key from below until it clicks",
+"parts": 1,
+"standing": 3,
+"hits": [],
+"snap": [
+[
+"t_neck_key",
+"two side tongues of the slide key",
+0.22
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 142,
+"step": "shoulder horn and four wires into the flange",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.1
+},
+{
+"i": 143,
+"step": "shoulder flange onto the spline of the servo",
+"parts": 3,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.0
+},
+{
+"i": 144,
+"step": "shoulder servo with horn, wires and flange from below into its cradle",
+"parts": 4,
+"standing": 4,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.3
+},
+{
+"i": 145,
+"step": "shoulder key from the middle of the chest until it clicks",
+"parts": 1,
+"standing": 13,
+"hits": [],
+"snap": [
+[
+"t_shoulder_key",
+"two side tongues of the slide key",
+0.13
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 146,
+"step": "ribbed disc over the front ring, four split pegs",
+"parts": 1,
+"standing": 14,
+"hits": [
+[
+0.248,
+2,
+"t_drum",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_drum",
+"four split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.3
+},
+{
+"i": 147,
+"step": "crunch horn and four wires into the flange",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.1
+},
+{
+"i": 148,
+"step": "crunch flange onto the spline of the servo",
+"parts": 3,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.0
+},
+{
+"i": 149,
+"step": "steel pins 3 and 2 mm into the right arm of the chest",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 150,
+"step": "crunch servo with horn, wires and flange onto the right arm of the chest",
+"parts": 4,
+"standing": 18,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 151,
+"step": "crunch lock ring in, a quarter turn until it clicks",
+"parts": 1,
+"standing": 22,
+"hits": [
+[
+0.975,
+3,
+"t_crunch_lock_ring",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_crunch_lock_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 152,
+"step": "crunch cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 23,
+"hits": [],
+"snap": [
+[
+"t_crunch_cover_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 153,
+"step": "steel pins 3 and 2 mm into the abdomen",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.3
+},
+{
+"i": 154,
+"step": "side rod onto the side plate, two split pegs",
+"parts": 1,
+"standing": 1,
+"hits": [
+[
+0.124,
+2,
+"t_side_rod",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_side_rod",
+"two split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 155,
+"step": "side piston onto the side plate, two split pegs",
+"parts": 1,
+"standing": 3,
+"hits": [
+[
+0.124,
+2,
+"t_side_piston",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_side_piston",
+"two split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.2
+},
+{
+"i": 156,
+"step": "abdomen from the front over the crunch servo",
+"parts": 5,
+"standing": 24,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 1.5
+},
+{
+"i": 157,
+"step": "steel pin into the rear end of the crunch axis",
+"parts": 1,
+"standing": 31,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.5
+},
+{
+"i": 158,
+"step": "key over the pin from the rear until it clicks",
+"parts": 1,
+"standing": 32,
+"hits": [
+[
+0.411,
+0.9,
+"t_crunch_pin_key",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_crunch_pin_key",
+"two side tongues of the slide key",
+0.97
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 159,
+"step": "key over the crunch servo from the left until it clicks",
+"parts": 1,
+"standing": 33,
+"hits": [
+[
+0.41,
+0.9,
+"t_crunch_key",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_crunch_key",
+"two side tongues of the slide key",
+0.13
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.5
+},
+{
+"i": 160,
+"step": "lower spine onto the abdomen, two split pegs",
+"parts": 1,
+"standing": 34,
+"hits": [
+[
+0.124,
+2,
+"t_spine_lower",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_spine_lower",
+"two split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.5
+},
+{
+"i": 161,
+"step": "dark screen between the rear rails until it clicks, before the upper spine",
+"parts": 1,
+"standing": 305,
+"hits": [
+[
+0.188,
+3,
+"t_spine_screen",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_spine_screen",
+"split pegs (3)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-back-spine",
+"s": 0.3
+},
+{
+"i": 162,
+"step": "upper spine onto the rear rails, four split pegs",
+"parts": 1,
+"standing": 35,
+"hits": [
+[
+0.249,
+0.9,
+"t_spine_upper",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_spine_upper",
+"four split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 163,
+"step": "waist horn and four wires into the flange",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.0
+},
+{
+"i": 164,
+"step": "waist flange with horn from the rear into the waist ring",
+"parts": 3,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 0.1
+},
+{
+"i": 165,
+"step": "waist ring with horn and flange down onto the waist servo, two legs snap under the ledge",
+"parts": 4,
+"standing": 305,
+"hits": [
+[
+1098.994,
+9,
+"t_waist_ring",
+"t_abdomen_core"
+],
+[
+678.019,
+4.5,
+"t_waist_flange",
+"t_abdomen_core"
+],
+[
+640.377,
+38,
+"t_waist_ring",
+"t_crunch_servo"
+],
+[
+576.945,
+28,
+"t_waist_flange",
+"t_crunch_servo"
+],
+[
+396.748,
+38,
+"waist_horn",
+"t_crunch_servo"
+],
+[
+265.193,
+16,
+"waist_horn",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_ring",
+"two legs",
+2.15
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 2.9
+},
+{
+"i": 166,
+"step": "steel strut from below into the neck sleeve, on the bench: l1",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour h-neckbase",
+"s": 0.3
+},
+{
+"i": 167,
+"step": "steel strut from below into the neck sleeve, on the bench: r1",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour h-neckbase",
+"s": 0.3
+},
+{
+"i": 168,
+"step": "steel strut from below into the neck sleeve, on the bench: l2",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour h-neckbase",
+"s": 0.5
+},
+{
+"i": 169,
+"step": "steel strut from below into the neck sleeve, on the bench: r2",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour h-neckbase",
+"s": 0.5
+},
+{
+"i": 170,
+"step": "neck sleeve with its struts from above until it clicks",
+"parts": 5,
+"standing": 310,
+"hits": [
+[
+0.123,
+2,
+"t_neck_sleeve",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_neck_sleeve",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour h-neckbase",
+"s": 1.3
+},
+{
+"i": 171,
+"step": "pair of hoses beside the column until it clicks",
+"parts": 1,
+"standing": 315,
+"hits": [
+[
+0.124,
+2,
+"t_spine_hose",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_spine_hose",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-back-spine",
+"s": 0.4
+},
+{
+"i": 172,
+"step": "side panel of the abdomen from the side, three split pegs",
+"parts": 1,
+"standing": 317,
+"hits": [
+[
+0.157,
+2,
+"t_abdomen_side",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_abdomen_side",
+"3 split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-belly-side",
+"s": 1.1
+},
+{
+"i": 173,
+"step": "dark panel beside the belly, three split pegs, before the armour of the chest",
+"parts": 1,
+"standing": 319,
+"hits": [
+[
+0.186,
+2,
+"t_waist_filler",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_filler",
+"3 split pegs",
+1.28
+]
+],
+"press": null,
+"group": "torso: armour t-belly-filler",
+"s": 0.8
+},
+{
+"i": 174,
+"step": "hose beside the belly, two split pegs",
+"parts": 1,
+"standing": 321,
+"hits": [
+[
+0.124,
+0.9,
+"t_waist_hose",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_hose",
+"2 split pegs",
+1.28
+]
+],
+"press": null,
+"group": "torso: armour t-belly-hose",
+"s": 0.5
+},
+{
+"i": 175,
+"step": "sleeve onto the hose from the front, its slit opens",
+"parts": 1,
+"standing": 323,
+"hits": [
+[
+2.577,
+1.4,
+"t_hose_sleeve",
+"t_waist_hose"
+]
+],
+"snap": [
+[
+"t_hose_sleeve",
+"open ring",
+1.57
+]
+],
+"press": null,
+"group": "torso: armour t-belly-hose",
+"s": 0.2
+},
+{
+"i": 176,
+"step": "dark lip from the front, two split pegs",
+"parts": 1,
+"standing": 325,
+"hits": [
+[
+0.124,
+2,
+"t_arch_lip",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_arch_lip",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-front-lower",
+"s": 1.4
+},
+{
+"i": 177,
+"step": "lower chest halves from both sides, three split pegs each",
+"parts": 1,
+"standing": 326,
+"hits": [
+[
+0.186,
+0.9,
+"t_lower",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_lower",
+"split pegs (3)",
+1.28
+]
+],
+"press": null,
+"group": "torso: armour t-front-lower",
+"s": 3.2
+},
+{
+"i": 178,
+"step": "back plate from behind onto three posts until it clicks",
+"parts": 1,
+"standing": 328,
+"hits": [
+[
+0.186,
+0.9,
+"t_back",
+"t_chest_core"
+],
+[
+0.026,
+0.9,
+"t_back",
+"t_lower"
+]
+],
+"snap": [
+[
+"t_back",
+"split pegs (3)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-back-plates",
+"s": 2.4
+},
+{
+"i": 179,
+"step": "breast plates from the front, 20 degrees from outside, three split pegs each",
+"parts": 1,
+"standing": 330,
+"hits": [
+[
+0.186,
+0.9,
+"t_breast",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_breast",
+"split pegs (3)",
+1.28
+]
+],
+"press": null,
+"group": "torso: armour t-front-breast",
+"s": 1.8
+},
+{
+"i": 180,
+"step": "collar from above until it clicks",
+"parts": 1,
+"standing": 332,
+"hits": [
+[
+0.248,
+0.9,
+"t_collar",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_collar",
+"split pegs (4)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-back-collar",
+"s": 2.3
+},
+{
+"i": 181,
+"step": "cheek from outside until it clicks, before the arm",
+"parts": 1,
+"standing": 333,
+"hits": [
+[
+0.186,
+3,
+"t_cheek",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_cheek",
+"split pegs (3)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-back-cheek",
+"s": 2.0
+},
+{
+"i": 182,
+"step": "gold disc into the cheek until it clicks",
+"parts": 1,
+"standing": 335,
+"hits": [
+[
+0.062,
+0.9,
+"t_cheek_disc",
+"t_cheek"
+]
+],
+"snap": [
+[
+"t_cheek_disc",
+"split pegs (1)",
+1.68
+]
+],
+"press": null,
+"group": "torso: armour t-back-cheek",
+"s": 0.9
+},
+{
+"i": 183,
+"step": "upper belly plate from the front, three split pegs",
+"parts": 1,
+"standing": 337,
+"hits": [
+[
+0.186,
+0.9,
+"t_belly_1",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_belly_1",
+"3 split pegs",
+1.28
+]
+],
+"press": null,
+"group": "torso: armour t-belly-plates",
+"s": 2.1
+},
+{
+"i": 184,
+"step": "label into the pocket on the shoulder, two split pegs",
+"parts": 1,
+"standing": 338,
+"hits": [
+[
+0.124,
+1.4,
+"t_shoulder_label",
+"t_breast"
+]
+],
+"snap": [
+[
+"t_shoulder_label",
+"split pegs (2)",
+2.5
+]
+],
+"press": null,
+"group": "torso: armour t-front-breast",
+"s": 0.7
+},
+{
+"i": 185,
+"step": "badge into the pocket of the lower chest, two split pegs",
+"parts": 1,
+"standing": 340,
+"hits": [
+[
+0.124,
+1.4,
+"t_side_badge",
+"t_lower"
+]
+],
+"snap": [
+[
+"t_side_badge",
+"split pegs (2)",
+3.0
+]
+],
+"press": null,
+"group": "torso: armour t-front-lower",
+"s": 1.1
+},
+{
+"i": 186,
+"step": "breastbone plate from the front, two split pegs",
+"parts": 1,
+"standing": 342,
+"hits": [
+[
+0.124,
+2,
+"t_sternum",
+"t_chest_core"
+]
+],
+"snap": [
+[
+"t_sternum",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-front-sternum",
+"s": 2.7
+},
+{
+"i": 187,
+"step": "gold pin into the upper sleeve, on the bench",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour t-front-sternum",
+"s": 0.0
+},
+{
+"i": 188,
+"step": "lower sleeve onto the gold pin, on the bench",
+"parts": 1,
+"standing": 2,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: armour t-front-sternum",
+"s": 0.0
+},
+{
+"i": 189,
+"step": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+"parts": 3,
+"standing": 343,
+"hits": [
+[
+0.05,
+1.4,
+"t_sternum_sleeve_low",
+"t_sternum"
+],
+[
+0.05,
+1.4,
+"t_sternum_sleeve",
+"t_sternum"
+]
+],
+"snap": [
+[
+"t_sternum_sleeve",
+"split pegs (1)",
+2.44
+],
+[
+"t_sternum_sleeve_low",
+"split pegs (1)",
+2.44
+]
+],
+"press": null,
+"group": "torso: armour t-front-sternum",
+"s": 1.3
+},
+{
+"i": 190,
+"step": "torso down onto the waist flange",
+"parts": 53,
+"standing": 4,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "torso: frame",
+"s": 3.9
+},
+{
+"i": 191,
+"step": "waist lock ring in, a quarter turn until it clicks",
+"parts": 1,
+"standing": 40,
+"hits": [
+[
+0.975,
+15,
+"t_waist_lock_ring",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_waist_lock_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.4
+},
+{
+"i": 192,
+"step": "waist cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 41,
+"hits": [],
+"snap": [
+[
+"t_waist_cover_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "torso: frame",
+"s": 0.1
+},
+{
+"i": 193,
+"step": "lower belly plate from the front onto the bracket of the waist ring, three split pegs",
+"parts": 1,
+"standing": 351,
+"hits": [
+[
+0.185,
+2,
+"t_belly_3",
+"t_waist_ring"
+]
+],
+"snap": [
+[
+"t_belly_3",
+"3 split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-belly-low",
+"s": 1.8
+},
+{
+"i": 194,
+"step": "middle belly plate from the front over the waist lock, three split pegs",
+"parts": 1,
+"standing": 352,
+"hits": [
+[
+0.186,
+2,
+"t_belly_2",
+"t_abdomen_core"
+]
+],
+"snap": [
+[
+"t_belly_2",
+"3 split pegs",
+1.25
+]
+],
+"press": null,
+"group": "torso: armour t-belly-plates",
+"s": 1.9
+},
+{
+"i": 195,
+"step": "two steel pins into the yoke",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.0
+},
+{
+"i": 196,
+"step": "roll servo with horn, wires and flange into the yoke",
+"parts": 4,
+"standing": 359,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.1
+},
+{
+"i": 197,
+"step": "roll key with the bearing stub, until it clicks",
+"parts": 1,
+"standing": 367,
+"hits": [
+[
+0.41,
+0.9,
+"a_roll_key",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_roll_key",
+"two side tongues of the slide key",
+0.13
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.1
+},
+{
+"i": 198,
+"step": "two steel pins into the upper arm",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.1
+},
+{
+"i": 199,
+"step": "upper arm onto the roll flange",
+"parts": 3,
+"standing": 369,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 200,
+"step": "roll lock ring, a quarter turn until it clicks",
+"parts": 1,
+"standing": 375,
+"hits": [
+[
+0.975,
+15,
+"a_roll_ring",
+"a_upper_arm"
+]
+],
+"snap": [
+[
+"a_roll_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.4
+},
+{
+"i": 201,
+"step": "roll cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 377,
+"hits": [
+[
+0.152,
+0.5,
+"a_roll_disc",
+"a_upper_arm"
+]
+],
+"snap": [
+[
+"a_roll_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.0
+},
+{
+"i": 202,
+"step": "elbow servo and flange into the cradle",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 203,
+"step": "elbow key with the bearing stub, until it clicks",
+"parts": 1,
+"standing": 3,
+"hits": [
+[
+0.41,
+0.9,
+"a_elbow_key",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_elbow_key",
+"two side tongues of the slide key",
+0.22
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 204,
+"step": "wrist servo and wrist post into the forearm",
+"parts": 2,
+"standing": 1,
+"hits": [
+[
+3.968,
+3,
+"a_wrist_post",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_wrist_post",
+"post into the open lower ring",
+1.6
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.5
+},
+{
+"i": 205,
+"step": "wrist key, until it clicks",
+"parts": 1,
+"standing": 3,
+"hits": [
+[
+0.445,
+0.9,
+"a_wrist_key",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_wrist_key",
+"two side tongues of the slide key",
+0.22
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 206,
+"step": "two steel pins into the forearm",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 207,
+"step": "forearm onto the elbow flange",
+"parts": 6,
+"standing": 4,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.5
+},
+{
+"i": 208,
+"step": "elbow lock ring, a quarter turn until it clicks",
+"parts": 1,
+"standing": 10,
+"hits": [
+[
+0.976,
+9,
+"a_elbow_ring",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_elbow_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 1.3
+},
+{
+"i": 209,
+"step": "elbow cover disc; goes in only on a closed lock",
+"parts": 1,
+"standing": 11,
+"hits": [
+[
+0.152,
+0.5,
+"a_elbow_disc",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_elbow_disc",
+"two arc fingers of the disc",
+1.25
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 210,
+"step": "inner elbow cheek onto the stub, two split pegs into the forearm",
+"parts": 1,
+"standing": 12,
+"hits": [
+[
+0.124,
+2,
+"a_elbow_cheek",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_elbow_cheek",
+"two split pegs",
+1.25
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.5
+},
+{
+"i": 211,
+"step": "lower arm with its spigot into the collar from below",
+"parts": 13,
+"standing": 379,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: frame",
+"s": 0.3
+},
+{
+"i": 212,
+"step": "fork clip from behind into the groove of the spigot",
+"parts": 1,
+"standing": 405,
+"hits": [
+[
+0.057,
+0.5,
+"a_twist_clip",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_twist_clip",
+"two bumps of the fork",
+1.59
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.2
+},
+{
+"i": 213,
+"step": "rear cheek onto the stub, two split pegs into the upper arm; closes the way of the fork",
+"parts": 1,
+"standing": 407,
+"hits": [
+[
+0.157,
+0.9,
+"a_upper_rear",
+"a_upper_arm"
+]
+],
+"snap": [
+[
+"a_upper_rear",
+"two split pegs",
+0.89
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 0.3
+},
+{
+"i": 214,
+"step": "hand onto the wrist post until it clicks",
+"parts": 1,
+"standing": 409,
+"hits": [
+[
+2.253,
+3,
+"a_hand",
+"a_wrist_post"
+]
+],
+"snap": [
+[
+"a_wrist_post",
+"two halves of the post end",
+1.88
+]
+],
+"press": null,
+"group": "arm: frame",
+"s": 1.3
+},
+{
+"i": 215,
+"step": "dark cover onto the front edge of the yoke, two split pegs",
+"parts": 1,
+"standing": 411,
+"hits": [
+[
+0.124,
+0.9,
+"a_shoulder_cover",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_shoulder_cover",
+"split peg upper",
+1.28
+],
+[
+"a_shoulder_cover",
+"split peg lower",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-cover2",
+"s": 0.5
+},
+{
+"i": 216,
+"step": "half drum onto the front of the elbow cradle, elbow bent back",
+"parts": 1,
+"standing": 413,
+"hits": [
+[
+0.124,
+1.4,
+"a_elbow_drum",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_elbow_drum",
+"split pegs (2)",
+2.45
+]
+],
+"press": null,
+"group": "arm: armour a-elbow-disc",
+"s": 4.0
+},
+{
+"i": 217,
+"step": "ringed disc onto the outer elbow cheek",
+"parts": 1,
+"standing": 415,
+"hits": [
+[
+0.125,
+0.9,
+"a_elbow_ring_out",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_elbow_ring_out",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "arm: armour a-elbow-disc",
+"s": 0.5
+},
+{
+"i": 218,
+"step": "rear cover onto the cradle of the elbow servo",
+"parts": 1,
+"standing": 417,
+"hits": [
+[
+0.185,
+2,
+"a_elbow_back",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_elbow_back",
+"split pegs (3)",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-elbow-disc",
+"s": 0.7
+},
+{
+"i": 219,
+"step": "cylinder and hoses behind the elbow disc",
+"parts": 1,
+"standing": 419,
+"hits": [
+[
+0.123,
+2,
+"a_elbow_hose",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_elbow_hose",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-hand-hose",
+"s": 0.6
+},
+{
+"i": 220,
+"step": "front half of the upper arm shell",
+"parts": 1,
+"standing": 421,
+"hits": [
+[
+294.659,
+75,
+"a_uarm_front",
+"t_abdomen_core"
+],
+[
+292.839,
+52,
+"a_uarm_front",
+"t_crunch_servo"
+],
+[
+111.421,
+21,
+"a_uarm_front",
+"t_lower"
+],
+[
+78.399,
+75,
+"a_uarm_front",
+"t_waist_flange"
+],
+[
+76.185,
+38,
+"a_uarm_front",
+"t_abdomen_side"
+],
+[
+60.21,
+110,
+"a_uarm_front",
+"R_roll_servo"
+]
+],
+"snap": [
+[
+"a_uarm_front",
+"split peg front_top",
+1.25
+],
+[
+"a_uarm_front",
+"split peg front_low",
+1.28
+],
+[
+"a_uarm_front",
+"split peg front_in",
+1.25
+]
+],
+"press": null,
+"group": "arm: armour a-upper-arm",
+"s": 9.3
+},
+{
+"i": 221,
+"step": "rear half of the upper arm shell",
+"parts": 1,
+"standing": 423,
+"hits": [
+[
+0.123,
+3,
+"a_uarm_rear",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_uarm_rear",
+"split peg rear_low",
+1.28
+],
+[
+"a_uarm_rear",
+"split peg rear_top",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-upper-arm",
+"s": 1.4
+},
+{
+"i": 222,
+"step": "upper part of the shoulder cap, three split pegs into the yoke",
+"parts": 1,
+"standing": 425,
+"hits": [
+[
+0.218,
+3,
+"a_pad_top",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_pad_top",
+"split peg front",
+0.9
+],
+[
+"a_pad_top",
+"split peg rear",
+0.9
+],
+[
+"a_pad_top",
+"split peg low",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-pad2",
+"s": 3.3
+},
+{
+"i": 223,
+"step": "swinging part of the shoulder cap from outside, two split pegs and a pin into the front cheek",
+"parts": 1,
+"standing": 427,
+"hits": [
+[
+0.123,
+3,
+"a_pad_swing",
+"a_upper_arm"
+]
+],
+"snap": [
+[
+"a_pad_swing",
+"split peg neck",
+1.25
+],
+[
+"a_pad_swing",
+"split peg collar",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-pad2",
+"s": 3.1
+},
+{
+"i": 224,
+"step": "gold plate of the upper arm",
+"parts": 1,
+"standing": 429,
+"hits": [
+[
+0.123,
+3,
+"a_uarm_gold",
+"a_arm_lower"
+]
+],
+"snap": [
+[
+"a_uarm_gold",
+"split peg gold_low",
+1.28
+],
+[
+"a_uarm_gold",
+"split peg gold_top",
+1.25
+]
+],
+"press": null,
+"group": "arm: armour a-upper-arm",
+"s": 1.5
+},
+{
+"i": 225,
+"step": "cylinder onto the gold plate",
+"parts": 1,
+"standing": 431,
+"hits": [
+[
+0.125,
+0.9,
+"a_uarm_cylinder",
+"a_uarm_gold"
+]
+],
+"snap": [
+[
+"a_uarm_cylinder",
+"split peg cyl_top",
+2.23
+],
+[
+"a_uarm_cylinder",
+"split peg cyl_low",
+2.23
+]
+],
+"press": null,
+"group": "arm: armour a-upper-arm",
+"s": 0.8
+},
+{
+"i": 226,
+"step": "ringed disc onto the inner elbow cheek",
+"parts": 1,
+"standing": 433,
+"hits": [
+[
+78.131,
+170,
+"a_elbow_ring_in",
+"R_a_wrist_post"
+],
+[
+31.302,
+110,
+"a_elbow_ring_in",
+"R_hip_yoke"
+],
+[
+27.417,
+75,
+"a_elbow_ring_in",
+"pelvis_frame"
+],
+[
+14.028,
+110,
+"a_elbow_ring_in",
+"R_spacer_roll"
+],
+[
+13.842,
+75,
+"a_elbow_ring_in",
+"rear_plate"
+],
+[
+13.763,
+52,
+"a_elbow_ring_in",
+"roll_horn"
+]
+],
+"snap": [
+[
+"a_elbow_ring_in",
+"split pegs (2)",
+2.38
+]
+],
+"press": null,
+"group": "arm: armour a-elbow-disc",
+"s": 3.6
+},
+{
+"i": 227,
+"step": "two steel rods from below into the grey cylinder (bench)",
+"parts": 2,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: armour a-hand-rods",
+"s": 1.1
+},
+{
+"i": 228,
+"step": "grey cylinder with rods and hoses into the window of the forearm",
+"parts": 3,
+"standing": 435,
+"hits": [
+[
+0.124,
+2,
+"a_fore_piston",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_fore_piston",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-hand-rods",
+"s": 2.1
+},
+{
+"i": 229,
+"step": "inner half of the forearm shell",
+"parts": 1,
+"standing": 441,
+"hits": [
+[
+153.458,
+38,
+"a_fore_inner",
+"thigh_shell_outer"
+],
+[
+50.085,
+52,
+"a_fore_inner",
+"buttock_shell"
+],
+[
+39.464,
+52,
+"a_fore_inner",
+"buttock_rim"
+],
+[
+33.573,
+75,
+"a_fore_inner",
+"thigh_carbon_rear"
+],
+[
+27.542,
+75,
+"a_fore_inner",
+"thigh_inner_black"
+],
+[
+23.312,
+52,
+"a_fore_inner",
+"pelvis_frame"
+]
+],
+"snap": [
+[
+"a_fore_inner",
+"split peg",
+1.82
+],
+[
+"a_fore_inner",
+"split peg",
+1.82
+]
+],
+"press": null,
+"group": "arm: armour a-fore-shell",
+"s": 9.2
+},
+{
+"i": 230,
+"step": "outer half of the forearm shell",
+"parts": 1,
+"standing": 443,
+"hits": [
+[
+0.124,
+0.9,
+"a_fore_outer",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_fore_outer",
+"split peg",
+1.25
+],
+[
+"a_fore_outer",
+"split peg",
+1.25
+]
+],
+"press": null,
+"group": "arm: armour a-fore-shell",
+"s": 3.0
+},
+{
+"i": 231,
+"step": "cuff onto the bar of the lower ring",
+"parts": 1,
+"standing": 445,
+"hits": [
+[
+0.062,
+2,
+"a_cuff",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_cuff",
+"split peg",
+1.98
+]
+],
+"press": null,
+"group": "arm: armour a-fore-blade",
+"s": 2.0
+},
+{
+"i": 232,
+"step": "front plate",
+"parts": 1,
+"standing": 447,
+"hits": [
+[
+0.125,
+3,
+"a_fore_front",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_fore_front",
+"split peg",
+1.25
+],
+[
+"a_fore_front",
+"split peg",
+1.25
+]
+],
+"press": null,
+"group": "arm: armour a-fore-shell",
+"s": 3.2
+},
+{
+"i": 233,
+"step": "strip over the front joints",
+"parts": 1,
+"standing": 449,
+"hits": [
+[
+0.186,
+0.9,
+"a_fore_strip",
+"a_forearm"
+]
+],
+"snap": [
+[
+"a_fore_strip",
+"split peg",
+1.25
+],
+[
+"a_fore_strip",
+"split peg",
+1.25
+],
+[
+"a_fore_strip",
+"split peg",
+1.82
+]
+],
+"press": null,
+"group": "arm: armour a-fore-shell",
+"s": 5.4
+},
+{
+"i": 234,
+"step": "insert in the window of the strip",
+"parts": 1,
+"standing": 451,
+"hits": [
+[
+0.124,
+2,
+"a_fore_vent",
+"a_fore_strip"
+]
+],
+"snap": [
+[
+"a_fore_vent",
+"split peg",
+1.82
+],
+[
+"a_fore_vent",
+"split peg",
+1.82
+]
+],
+"press": null,
+"group": "arm: armour a-fore-shell",
+"s": 1.9
+},
+{
+"i": 235,
+"step": "blade over the T head and 8.2 mm down into the cup until it clicks",
+"parts": 1,
+"standing": 453,
+"hits": [
+[
+0.649,
+22,
+"a_blade",
+"a_cuff"
+]
+],
+"snap": [
+[
+"a_blade",
+"tongue in the cup",
+1.38
+]
+],
+"press": null,
+"group": "arm: armour a-fore-blade",
+"s": 34.3
+},
+{
+"i": 236,
+"step": "hand back onto the hand",
+"parts": 1,
+"standing": 455,
+"hits": [
+[
+0.137,
+0.9,
+"a_hand_back",
+"a_hand"
+]
+],
+"snap": [
+[
+"a_hand_back",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-hand-hand",
+"s": 5.2
+},
+{
+"i": 237,
+"step": "knuckle plate onto the hand",
+"parts": 1,
+"standing": 457,
+"hits": [
+[
+0.125,
+0.9,
+"a_knuckle_plate",
+"a_hand"
+]
+],
+"snap": [
+[
+"a_knuckle_plate",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "arm: armour a-hand-hand",
+"s": 2.4
+},
+{
+"i": 238,
+"step": "arm onto the shoulder flange of the chest",
+"parts": 53,
+"standing": 353,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "arm: plug in",
+"s": 7.1
+},
+{
+"i": 239,
+"step": "shoulder lock ring from below, a quarter turn until it clicks",
+"parts": 1,
+"standing": 459,
+"hits": [
+[
+0.976,
+8,
+"a_shoulder_ring",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_shoulder_ring",
+"two arc fingers of the ring",
+0.4
+]
+],
+"press": null,
+"group": "arm: plug in",
+"s": 3.7
+},
+{
+"i": 240,
+"step": "shoulder cover disc from below; goes in only on a closed lock",
+"parts": 1,
+"standing": 461,
+"hits": [
+[
+0.151,
+4,
+"a_shoulder_disc",
+"a_yoke"
+]
+],
+"snap": [
+[
+"a_shoulder_disc",
+"two arc fingers of the disc",
+1.0
+]
+],
+"press": null,
+"group": "arm: plug in",
+"s": 2.7
+},
+{
+"i": 241,
+"step": "pitch servo with its flange into the skull, from below and in front",
+"parts": 2,
+"standing": 464,
+"hits": [
+[
+270.645,
+75,
+"h_neck_pitch_servo",
+"t_chest_core"
+],
+[
+170.743,
+75,
+"h_neck_pitch_servo",
+"R_t_breast"
+],
+[
+146.894,
+38,
+"h_neck_pitch_servo",
+"t_neck_sleeve"
+],
+[
+136.764,
+75,
+"h_neck_pitch_servo",
+"t_sternum"
+],
+[
+127.838,
+110,
+"h_neck_pitch_servo",
+"t_arch_lip"
+],
+[
+80.257,
+75,
+"h_pitch_flange",
+"t_breast"
+]
+],
+"snap": [],
+"press": null,
+"group": "head: frame",
+"s": 2.4
+},
+{
+"i": 242,
+"step": "slide key over the servo, from the right, until it clicks",
+"parts": 1,
+"standing": 466,
+"hits": [
+[
+0.41,
+0.9,
+"h_pitch_key",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_pitch_key",
+"two side tongues of the slide key",
+0.22
+]
+],
+"press": null,
+"group": "head: frame",
+"s": 0.2
+},
+{
+"i": 243,
+"step": "neck post from the left onto the pitch flange",
+"parts": 5,
+"standing": 467,
+"hits": [
+[
+79.059,
+9,
+"h_neck_post",
+"t_neck_flange"
+],
+[
+61.981,
+28,
+"h_neck_post",
+"t_collar"
+],
+[
+13.939,
+3,
+"h_neck_pin_3",
+"t_neck_flange"
+],
+[
+9.103,
+28,
+"h_neck_pin_3",
+"t_collar"
+],
+[
+7.893,
+9,
+"h_neck_pin_3",
+"t_chest_core"
+],
+[
+6.159,
+4.5,
+"h_neck_pin_2",
+"t_neck_flange"
+]
+],
+"snap": [],
+"press": null,
+"group": "head: frame",
+"s": 3.5
+},
+{
+"i": 244,
+"step": "lock ring into the left cheek, a quarter turn until it clicks",
+"parts": 1,
+"standing": 472,
+"hits": [
+[
+0.976,
+15,
+"h_pitch_ring",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_pitch_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "head: frame",
+"s": 0.4
+},
+{
+"i": 245,
+"step": "cover disc over the lock",
+"parts": 1,
+"standing": 473,
+"hits": [
+[
+0.152,
+0.5,
+"h_pitch_disc",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_pitch_disc",
+"two arc fingers of the disc",
+1.25
+]
+],
+"press": null,
+"group": "head: frame",
+"s": 0.1
+},
+{
+"i": 246,
+"step": "right cheek: trunnion into the skull, pegs into the stub",
+"parts": 1,
+"standing": 474,
+"hits": [
+[
+0.124,
+0.9,
+"h_neck_cheek",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_cheek",
+"two split pegs",
+1.25
+]
+],
+"press": null,
+"group": "head: frame",
+"s": 1.8
+},
+{
+"i": 247,
+"step": "vent into the rear panel, from inside, on the bench",
+"parts": 1,
+"standing": 1,
+"hits": [
+[
+0.048,
+0.9,
+"h_rear_vent",
+"h_rear_panel"
+]
+],
+"snap": [
+[
+"h_rear_vent",
+"two legs of the vent over the beads of a post",
+2.12
+]
+],
+"press": null,
+"group": "head: armour h-helmet-rear",
+"s": 0.2
+},
+{
+"i": 248,
+"step": "rear cover of the neck from behind",
+"parts": 1,
+"standing": 476,
+"hits": [
+[
+47.774,
+16,
+"h_neck_rear",
+"t_collar"
+],
+[
+0.124,
+0.5,
+"h_neck_rear",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_rear",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 0.5
+},
+{
+"i": 249,
+"step": "copper hose left, from behind",
+"parts": 1,
+"standing": 477,
+"hits": [
+[
+4.778,
+16,
+"h_neck_hose_l",
+"t_collar"
+],
+[
+0.049,
+0.5,
+"h_neck_hose_l",
+"h_neck_post"
+],
+[
+0.025,
+2,
+"h_neck_hose_l",
+"h_neck_rear"
+]
+],
+"snap": [
+[
+"h_neck_hose_l",
+"split pegs (1)",
+2.21
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 0.6
+},
+{
+"i": 250,
+"step": "copper hose right, from behind",
+"parts": 1,
+"standing": 478,
+"hits": [
+[
+4.778,
+16,
+"h_neck_hose_r",
+"t_collar"
+],
+[
+0.049,
+0.5,
+"h_neck_hose_r",
+"h_neck_post"
+],
+[
+0.025,
+2,
+"h_neck_hose_r",
+"h_neck_rear"
+]
+],
+"snap": [
+[
+"h_neck_hose_r",
+"split pegs (1)",
+2.21
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 0.8
+},
+{
+"i": 251,
+"step": "rod left into the side of the neck",
+"parts": 1,
+"standing": 479,
+"hits": [
+[
+0.045,
+2,
+"h_neck_rod_l",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_rod_l",
+"split pegs (1)",
+2.07
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 1.9
+},
+{
+"i": 252,
+"step": "rod right into the side of the neck",
+"parts": 1,
+"standing": 480,
+"hits": [
+[
+0.044,
+2,
+"h_neck_rod_r",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_rod_r",
+"split pegs (1)",
+2.07
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 1.6
+},
+{
+"i": 253,
+"step": "visor from below, four pegs into the chin bar",
+"parts": 1,
+"standing": 481,
+"hits": [
+[
+345.143,
+110,
+"h_visor",
+"t_abdomen_core"
+],
+[
+264.717,
+75,
+"h_visor",
+"t_chest_core"
+],
+[
+229.593,
+170,
+"h_visor",
+"front_cover"
+],
+[
+53.882,
+38,
+"h_visor",
+"R_t_breast"
+],
+[
+53.243,
+38,
+"h_visor",
+"t_breast"
+],
+[
+49.939,
+52,
+"h_visor",
+"t_sternum"
+]
+],
+"snap": [
+[
+"h_visor",
+"split pegs (4)",
+1.28
+]
+],
+"press": null,
+"group": "head: armour h-face-visor",
+"s": 5.2
+},
+{
+"i": 254,
+"step": "helmet in one piece, from the front and above",
+"parts": 1,
+"standing": 482,
+"hits": [
+[
+0.176,
+2,
+"h_helmet",
+"h_visor"
+],
+[
+0.158,
+0.9,
+"h_helmet",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_helmet",
+"split pegs (2)",
+0.9
+]
+],
+"press": null,
+"group": "head: armour h-helmet-cap",
+"s": 2.9
+},
+{
+"i": 255,
+"step": "side panel left",
+"parts": 1,
+"standing": 483,
+"hits": [
+[
+0.124,
+3,
+"h_side_panel_l",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_side_panel_l",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-helmet-side",
+"s": 1.7
+},
+{
+"i": 256,
+"step": "side panel right",
+"parts": 1,
+"standing": 484,
+"hits": [
+[
+0.124,
+3,
+"h_side_panel_r",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_side_panel_r",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-helmet-side",
+"s": 1.7
+},
+{
+"i": 257,
+"step": "rear panel with its vent, from behind",
+"parts": 2,
+"standing": 484,
+"hits": [
+[
+0.186,
+3,
+"h_rear_panel",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_rear_panel",
+"split pegs (3)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-helmet-rear",
+"s": 1.3
+},
+{
+"i": 258,
+"step": "gold band left",
+"parts": 1,
+"standing": 486,
+"hits": [
+[
+0.062,
+3,
+"h_rear_band_l",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_rear_band_l",
+"split pegs (1)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-helmet-rear",
+"s": 1.0
+},
+{
+"i": 259,
+"step": "gold band right",
+"parts": 1,
+"standing": 487,
+"hits": [
+[
+0.062,
+3,
+"h_rear_band_r",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_rear_band_r",
+"split pegs (1)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-helmet-rear",
+"s": 1.0
+},
+{
+"i": 260,
+"step": "knuckle left",
+"parts": 1,
+"standing": 488,
+"hits": [
+[
+0.062,
+2,
+"h_ear_barrel_joint_l",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_ear_barrel_joint_l",
+"split pegs (1)",
+1.28
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-barrel",
+"s": 1.1
+},
+{
+"i": 261,
+"step": "knuckle right",
+"parts": 1,
+"standing": 489,
+"hits": [
+[
+0.062,
+2,
+"h_ear_barrel_joint_r",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_ear_barrel_joint_r",
+"split pegs (1)",
+1.28
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-barrel",
+"s": 0.9
+},
+{
+"i": 262,
+"step": "short barrel into the left knuckle",
+"parts": 1,
+"standing": 490,
+"hits": [
+[
+0.063,
+0.9,
+"h_ear_barrel",
+"h_ear_barrel_joint_l"
+]
+],
+"snap": [
+[
+"h_ear_barrel",
+"split pegs (1)",
+1.02
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-barrel",
+"s": 0.9
+},
+{
+"i": 263,
+"step": "cap into the short barrel",
+"parts": 1,
+"standing": 491,
+"hits": [
+[
+0.081,
+3,
+"h_ear_barrel_cap",
+"h_ear_barrel"
+]
+],
+"snap": [
+[
+"h_ear_barrel_cap",
+"split pegs (1)",
+0.73
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-barrel",
+"s": 0.3
+},
+{
+"i": 264,
+"step": "ear disc left",
+"parts": 1,
+"standing": 492,
+"hits": [
+[
+0.124,
+2,
+"h_ear_disc_l",
+"h_side_panel_l"
+]
+],
+"snap": [
+[
+"h_ear_disc_l",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-discs",
+"s": 1.2
+},
+{
+"i": 265,
+"step": "ear disc right",
+"parts": 1,
+"standing": 493,
+"hits": [
+[
+0.124,
+0.5,
+"h_ear_disc_r",
+"h_side_panel_r"
+]
+],
+"snap": [
+[
+"h_ear_disc_r",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-ear-discs",
+"s": 1.3
+},
+{
+"i": 266,
+"step": "gold plate left",
+"parts": 1,
+"standing": 494,
+"hits": [
+[
+0.062,
+1.4,
+"h_visor_plate_l",
+"h_visor"
+]
+],
+"snap": [
+[
+"h_visor_plate_l",
+"split pegs (1)",
+1.98
+]
+],
+"press": null,
+"group": "head: armour h-face-visor",
+"s": 0.1
+},
+{
+"i": 267,
+"step": "gold plate right",
+"parts": 1,
+"standing": 495,
+"hits": [
+[
+0.062,
+0.9,
+"h_visor_plate_r",
+"h_visor"
+]
+],
+"snap": [
+[
+"h_visor_plate_r",
+"split pegs (1)",
+1.98
+]
+],
+"press": null,
+"group": "head: armour h-face-visor",
+"s": 0.2
+},
+{
+"i": 268,
+"step": "crown strip over the pegs of the helmet",
+"parts": 1,
+"standing": 496,
+"hits": [
+[
+0.124,
+1.4,
+"h_crown_strip",
+"h_skull"
+]
+],
+"snap": [
+[
+"h_crown_strip",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "head: armour h-helmet-strip",
+"s": 0.8
+},
+{
+"i": 269,
+"step": "head onto the neck flange, straight down",
+"parts": 34,
+"standing": 463,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "head: plug in",
+"s": 4.5
+},
+{
+"i": 270,
+"step": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
+"parts": 1,
+"standing": 497,
+"hits": [
+[
+0.976,
+15,
+"h_neck_ring",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_ring",
+"two arc fingers of the ring",
+0.48
+]
+],
+"press": null,
+"group": "head: plug in",
+"s": 5.6
+},
+{
+"i": 271,
+"step": "cover disc of the neck, same way",
+"parts": 1,
+"standing": 498,
+"hits": [
+[
+0.143,
+1,
+"h_neck_disc",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_disc",
+"two arc fingers of the disc",
+1.25
+]
+],
+"press": null,
+"group": "head: plug in",
+"s": 4.7
+},
+{
+"i": 272,
+"step": "front cover of the neck, last, head nodded up",
+"parts": 1,
+"standing": 499,
+"hits": [
+[
+0.124,
+5,
+"h_neck_front",
+"h_neck_post"
+]
+],
+"snap": [
+[
+"h_neck_front",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-neck",
+"s": 6.0
+},
+{
+"i": 273,
+"step": "steel strut from below into the jaw, on the bench: left",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 0.3
+},
+{
+"i": 274,
+"step": "steel strut from below into the jaw, on the bench: right",
+"parts": 1,
+"standing": 1,
+"hits": [],
+"snap": [],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 0.3
+},
+{
+"i": 275,
+"step": "lip from below into the jaw, on the bench",
+"parts": 1,
+"standing": 3,
+"hits": [
+[
+0.273,
+0.9,
+"h_jaw_lip",
+"h_jaw"
+]
+],
+"snap": [
+[
+"h_jaw_lip",
+"split pegs (4)",
+2.03
+]
+],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 0.5
+},
+{
+"i": 276,
+"step": "chin plate from the front into the lip, on the bench",
+"parts": 1,
+"standing": 4,
+"hits": [
+[
+0.129,
+0.9,
+"h_chin_plate",
+"h_jaw_lip"
+]
+],
+"snap": [
+[
+"h_chin_plate",
+"split pegs (2)",
+1.25
+]
+],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 0.4
+},
+{
+"i": 277,
+"step": "jaw group onto the visor, up and back",
+"parts": 5,
+"standing": 500,
+"hits": [
+[
+0.124,
+0.9,
+"h_jaw",
+"h_visor"
+]
+],
+"snap": [
+[
+"h_jaw",
+"split pegs (2)",
+1.28
+]
+],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 5.1
+},
+{
+"i": 278,
+"step": "round cover left through the jaw into the visor",
+"parts": 1,
+"standing": 505,
+"hits": [
+[
+0.06,
+0.5,
+"h_jaw_cap_l",
+"h_visor"
+]
+],
+"snap": [
+[
+"h_jaw_cap_l",
+"split pegs (1)",
+2.08
+]
+],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 1.1
+},
+{
+"i": 279,
+"step": "round cover right through the jaw into the visor",
+"parts": 1,
+"standing": 506,
+"hits": [
+[
+0.06,
+0.5,
+"h_jaw_cap_r",
+"h_visor"
+]
+],
+"snap": [
+[
+"h_jaw_cap_r",
+"split pegs (1)",
+2.08
+]
+],
+"press": null,
+"group": "head: armour h-face-jaw",
+"s": 1.1
+},
+{
+"i": 280,
+"step": "gold tip into the barrel, on the bench",
+"parts": 1,
+"standing": 1,
+"hits": [
+[
+0.081,
+3,
+"h_mouth_barrel_tip",
+"h_mouth_barrel"
+]
+],
+"snap": [
+[
+"h_mouth_barrel_tip",
+"split pegs (1)",
+1.03
+]
+],
+"press": null,
+"group": "head: armour h-face-mouth",
+"s": 0.0
+},
+{
+"i": 281,
+"step": "mouth barrel under the chin, by hand, last",
+"parts": 2,
+"standing": 507,
+"hits": [
+[
+0.063,
+6,
+"h_mouth_barrel",
+"h_jaw_lip"
+]
+],
+"snap": [
+[
+"h_mouth_barrel",
+"split pegs (1)",
+2.38
+]
+],
+"press": null,
+"group": "head: armour h-face-mouth",
+"s": 1.6
+}
+]

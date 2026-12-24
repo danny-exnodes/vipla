@@ -1,0 +1,1133 @@
+{
+ "frame": "world mm, left leg, mean concept stance; the right side is its mirror image",
+ "note": "hip module and the leg parts it changes. Every other leg part: docs/R&D/leg-snap/build/out/stl; everything together: docs/R&D/lower-body/out",
+ "leg_parts_changed": [
+  "thigh_bone",
+  "thigh_inner_black",
+  "hip_well",
+  "hip_disc"
+ ],
+ "leg_parts_new": [
+  "hip_lock"
+ ],
+ "leg_parts_removed": [
+  "screw_hip_1",
+  "screw_hip_2",
+  "screw_hip_3",
+  "screw_hip_4"
+ ],
+ "parts": [
+  {
+   "file": "pelvis_frame.stl",
+   "name": "pelvis_frame",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand",
+   "volume_mm3": 21067.8,
+   "triangles": 6060,
+   "paint": {
+    "pelvis_frame": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "waist_servo.stl",
+   "name": "waist_servo",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech STS3032, uncut; ears lie in slots of pelvis_frame, held down by waist_key",
+   "volume_mm3": 7927.3,
+   "triangles": 428,
+   "paint": {
+    "waist_servo": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "waist_horn.stl",
+   "name": "waist_horn",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 18 x 2 of the servo, pushed on the spline; held by the abdomen above it",
+   "volume_mm3": 507.5,
+   "triangles": 188,
+   "paint": {
+    "waist_horn": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_servo.stl",
+   "name": "roll_servo",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech STS3032, uncut; ears lie in slots of pelvis_frame, held down by roll_cover",
+   "volume_mm3": 7927.3,
+   "triangles": 428,
+   "paint": {
+    "roll_servo": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "waist_key.stl",
+   "name": "waist_key",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; slides over the front ear of the waist servo from the front, two side tongues click into the rails of pelvis_frame; to take it out squeeze both tongues",
+   "volume_mm3": 91.6,
+   "triangles": 92,
+   "paint": {
+    "waist_key": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "stand_tube.stl",
+   "name": "stand_tube",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "square metal tube 10 x 10 x 1 of the display stand with a 3 mm hole; plugs in, spring tongue of pelvis_frame clicks into the hole",
+   "volume_mm3": 2077.4,
+   "triangles": 164,
+   "paint": {
+    "stand_tube": [
+     "black",
+     ""
+    ]
+   },
+   "module": "stand",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_cover.stl",
+   "name": "roll_cover",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; slides in from the front over the roll servo",
+   "volume_mm3": 577.5,
+   "triangles": 12,
+   "paint": {
+    "roll_cover": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_shaft.stl",
+   "name": "roll_shaft",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 4 mm, 31 long, light press fit in pelvis_frame, stopped by roll_key",
+   "volume_mm3": 388.4,
+   "triangles": 188,
+   "paint": {
+    "roll_shaft": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_key.stl",
+   "name": "roll_key",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; slides in from outside in front of the roll shaft, spring tongue clicks",
+   "volume_mm3": 52.7,
+   "triangles": 44,
+   "paint": {
+    "roll_key": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_horn.stl",
+   "name": "roll_horn",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "roll_horn",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 18 x 2 of the servo, pushed on the spline, held by a fixed lip of pelvis_frame; one hole 1.6 for the crank pin",
+   "volume_mm3": 503.5,
+   "triangles": 384,
+   "paint": {
+    "roll_horn": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_crank_pin.stl",
+   "name": "roll_crank_pin",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "roll_horn",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "hardened steel pin 1.6 x 7.3, pressed into the horn, caught by the rear wall of pelvis_frame",
+   "volume_mm3": 14.6,
+   "triangles": 188,
+   "paint": {
+    "roll_crank_pin": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_link.stl",
+   "name": "roll_link",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "roll_link",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel strip 2.4 thick, two holes 16.62 apart",
+   "volume_mm3": 199.3,
+   "triangles": 588,
+   "paint": {
+    "roll_link": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "hip_yoke.stl",
+   "name": "hip_yoke",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one piece; turns on the roll shaft, holds pitch servo and both bearing pairs",
+   "volume_mm3": 5329.5,
+   "triangles": 2524,
+   "paint": {
+    "hip_yoke": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_cover.stl",
+   "name": "pitch_cover",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin; slides on rails over the pitch servo, spring tongue clicks",
+   "volume_mm3": 957.1,
+   "triangles": 44,
+   "paint": {
+    "pitch_cover": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_servo.stl",
+   "name": "pitch_servo",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "Feetech STS3032, uncut; ears lie in slots of hip_yoke, held by pitch_cover",
+   "volume_mm3": 7927.3,
+   "triangles": 428,
+   "paint": {
+    "pitch_servo": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "bearing_pitch_out.stl",
+   "name": "bearing_pitch_out",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "ball bearing 684ZZ 4 x 9 x 4",
+   "volume_mm3": 203.6,
+   "triangles": 384,
+   "paint": {
+    "bearing_pitch_out": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "bearing_pitch_in.stl",
+   "name": "bearing_pitch_in",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "ball bearing 684ZZ 4 x 9 x 4",
+   "volume_mm3": 203.6,
+   "triangles": 384,
+   "paint": {
+    "bearing_pitch_in": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "spacer_pitch.stl",
+   "name": "spacer_pitch",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin sleeve between the bearings",
+   "volume_mm3": 282.8,
+   "triangles": 384,
+   "paint": {
+    "spacer_pitch": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "bearing_roll_rear.stl",
+   "name": "bearing_roll_rear",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "ball bearing 684ZZ 4 x 9 x 4",
+   "volume_mm3": 203.6,
+   "triangles": 384,
+   "paint": {
+    "bearing_roll_rear": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "bearing_roll_front.stl",
+   "name": "bearing_roll_front",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "ball bearing 684ZZ 4 x 9 x 4",
+   "volume_mm3": 203.6,
+   "triangles": 384,
+   "paint": {
+    "bearing_roll_front": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "spacer_roll.stl",
+   "name": "spacer_roll",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin sleeve between the bearings",
+   "volume_mm3": 374.3,
+   "triangles": 384,
+   "paint": {
+    "spacer_roll": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "roll_arm_pin.stl",
+   "name": "roll_arm_pin",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 2 x 5.6, pressed into the yoke arm, caught by the rear wall of pelvis_frame",
+   "volume_mm3": 17.5,
+   "triangles": 188,
+   "paint": {
+    "roll_arm_pin": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_horn.stl",
+   "name": "pitch_horn",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pitch_horn",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "metal horn 18 x 2 of the servo, pushed on the spline, held by a fixed lip of hip_yoke; one hole 1.6 for the crank pin",
+   "volume_mm3": 503.5,
+   "triangles": 384,
+   "paint": {
+    "pitch_horn": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_crank_pin.stl",
+   "name": "pitch_crank_pin",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "pitch_horn",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "hardened steel pin 1.6 x 6.9, pressed into the horn, caught by hip_flange",
+   "volume_mm3": 13.8,
+   "triangles": 188,
+   "paint": {
+    "pitch_crank_pin": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_link.stl",
+   "name": "pitch_link",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "pitch_link",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel strip 2.4 thick, two holes 15.04 apart",
+   "volume_mm3": 182.9,
+   "triangles": 588,
+   "paint": {
+    "pitch_link": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "hip_flange.stl",
+   "name": "hip_flange",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "flange",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "resin, one piece; output of the hip module, holds pitch shaft and the two pins of the leg",
+   "volume_mm3": 2532.2,
+   "triangles": 2164,
+   "paint": {
+    "hip_flange": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_shaft.stl",
+   "name": "pitch_shaft",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "flange",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 4 mm, 32 long, pressed into hip_flange",
+   "volume_mm3": 401.0,
+   "triangles": 188,
+   "paint": {
+    "pitch_shaft": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "flange_pin_3.stl",
+   "name": "flange_pin_3",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "flange",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 3 x 10, pressed into hip_flange; plugs into thigh_bone",
+   "volume_mm3": 70.5,
+   "triangles": 188,
+   "paint": {
+    "flange_pin_3": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "flange_pin_2.stl",
+   "name": "flange_pin_2",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "flange",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 2 x 6.2, pressed into hip_flange; plugs into thigh_bone",
+   "volume_mm3": 19.4,
+   "triangles": 188,
+   "paint": {
+    "flange_pin_2": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "pitch_arm_pin.stl",
+   "name": "pitch_arm_pin",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "flange",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "steel pin 2 x 5.5, pressed into hip_flange, caught by the plate of thigh_bone",
+   "volume_mm3": 17.1,
+   "triangles": 188,
+   "paint": {
+    "pitch_arm_pin": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "thigh_bone.stl",
+   "name": "thigh_bone",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; one piece; hip plate plugs onto the two steel pins of hip_flange, closed by hip_lock; four lips for servo_lock, rails for the hooks of horn_cap, sockets for the pegs of the covers",
+   "volume_mm3": 19385.9,
+   "triangles": 87826,
+   "paint": {
+    "thigh_bone": [
+     "black",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": "changed"
+  },
+  {
+   "file": "thigh_inner_black.stl",
+   "name": "thigh_inner_black",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_inner_black",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; slit hexagonal stud with a catch, snaps into thigh_bone; hidden edge cut for the yoke",
+   "volume_mm3": 2601.1,
+   "triangles": 22502,
+   "paint": {
+    "thigh_inner_black": [
+     "black",
+     "thigh_inner_black"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": "changed"
+  },
+  {
+   "file": "hip_well.stl",
+   "name": "hip_well",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "hip_well",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; collar in the hip hole of thigh_shell_outer from inside; trapped between that shell and the hip plate of thigh_bone",
+   "volume_mm3": 957.1,
+   "triangles": 14544,
+   "paint": {
+    "hip_well": [
+     "black",
+     "hip_well"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": "changed"
+  },
+  {
+   "file": "hip_disc.stl",
+   "name": "hip_disc",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "hip_disc",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; two split pegs snap into the hip plate of thigh_bone; two keys behind it hold hip_lock closed",
+   "volume_mm3": 1435.6,
+   "triangles": 10904,
+   "paint": {
+    "hip_disc": [
+     "gunmetal",
+     "hip_disc"
+    ],
+    "hip_disc_centre": [
+     "gunmetal",
+     "hip_disc"
+    ],
+    "hip_disc_valley": [
+     "gunmetal",
+     "hip_disc"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": "changed"
+  },
+  {
+   "file": "hip_lock.stl",
+   "name": "hip_lock",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; bayonet ring, quarter turn on the hub of hip_flange, clicks into the hip plate; keeps the leg on, trapped by hip_disc",
+   "volume_mm3": 230.3,
+   "triangles": 662,
+   "paint": {
+    "hip_lock": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": "new"
+  },
+  {
+   "file": "hip_drum.stl",
+   "name": "hip_drum",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; hangs on hip_yoke with a fork, locked by a peg of buttock_rim; rod light, arc light, rest black",
+   "volume_mm3": 1084.3,
+   "triangles": 46904,
+   "paint": {
+    "hip_drum": [
+     "light",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "buttock_rim.stl",
+   "name": "buttock_rim",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; two hooks over the rail of hip_yoke, spring tongue between them catches 0.65 mm under the rail",
+   "volume_mm3": 1800.0,
+   "triangles": 84660,
+   "paint": {
+    "buttock_rim": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "buttock_shell.stl",
+   "name": "buttock_shell",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; three split studs with a catch snap into buttock_rim",
+   "volume_mm3": 1969.9,
+   "triangles": 82662,
+   "paint": {
+    "buttock_shell": [
+     "white",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "front_cover.stl",
+   "name": "front_cover",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; two 3 mm pegs with crush ribs in pelvis_frame; hose and piston are raised details to paint",
+   "volume_mm3": 4216.0,
+   "triangles": 125124,
+   "paint": {
+    "front_cover": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "belt_liner.stl",
+   "name": "belt_liner",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; slides on from the side, held by the pegs of crotch_strut and rear_plate; rail to paint",
+   "volume_mm3": 1895.9,
+   "triangles": 128968,
+   "paint": {
+    "belt_liner": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "rear_plate.stl",
+   "name": "rear_plate",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; two 3 mm pegs with crush ribs in pelvis_frame, through both belt_liner wings",
+   "volume_mm3": 1899.7,
+   "triangles": 77018,
+   "paint": {
+    "rear_plate": [
+     "white",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "crotch_strut.stl",
+   "name": "crotch_strut",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; one 3 mm peg with crush ribs in pelvis_frame, through belt_liner",
+   "volume_mm3": 391.0,
+   "triangles": 19712,
+   "paint": {
+    "crotch_strut": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "crotch_plate.stl",
+   "name": "crotch_plate",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; four split studs with a catch snap into front_cover",
+   "volume_mm3": 1570.9,
+   "triangles": 65188,
+   "paint": {
+    "crotch_plate": [
+     "white",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "belt_white.stl",
+   "name": "belt_white",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; three split studs with a catch snap into belt_liner",
+   "volume_mm3": 797.6,
+   "triangles": 50434,
+   "paint": {
+    "belt_white": [
+     "white",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "belt_gold.stl",
+   "name": "belt_gold",
+   "colour": "gold",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; three split studs with a catch snap into belt_liner",
+   "volume_mm3": 759.3,
+   "triangles": 54040,
+   "paint": {
+    "belt_gold": [
+     "gold",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "change": ""
+  },
+  {
+   "file": "stand_plug.stl",
+   "name": "stand_plug",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; closes the stand socket when the robot is off the stand, clicks",
+   "volume_mm3": 553.5,
+   "triangles": 5740,
+   "paint": {
+    "stand_plug": [
+     "white",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "change": ""
+  }
+ ]
+}

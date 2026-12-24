@@ -1,0 +1,91 @@
+knee_servo 2 leg bought: Feetech STS3032, uncut; case in the window of thigh_
+ankle_servo_upper 2 leg bought: Feetech SCS0009, both ears cut off flush; in the poc
+ankle_servo_lower 2 leg bought: Feetech SCS0009, upper ear cut off flush; peg in the
+waist_servo 1 hip Feetech STS3032, uncut; ears lie in slots of pelvis_frame, h
+roll_servo 2 hip Feetech STS3032, uncut; ears lie in slots of pelvis_frame, h
+pitch_servo 2 hip Feetech STS3032, uncut; ears lie in slots of hip_yoke, held 
+t_crunch_servo 1 torso Feetech STS3032, uncut
+t_shoulder_pitch_servo 2 torso Feetech STS3032, uncut
+t_neck_yaw_servo 1 torso Feetech SCS0009, uncut
+a_shoulder_roll_servo 2 arm Feetech STS3032, uncut
+a_elbow_servo 2 arm Feetech SCS0009, uncut
+a_wrist_servo 2 arm Feetech SCS0009, ears cut off flush
+h_neck_pitch_servo 1 head Feetech SCS0009, uncut; held by h_pitch_key
+{('leg', 'STS3032'): 2, ('leg', 'SCS0009'): 4, ('hip', 'STS3032'): 5, ('torso', 'STS3032'): 3, ('torso', 'SCS0009'): 1, ('arm', 'STS3032'): 2, ('arm', 'SCS0009'): 4, ('head', 'SCS0009'): 1} {'STS3032': 12, 'SCS0009': 10} total 22
+-- manifest.json
+-- kinematics.json
+-- build-order.json
+-- merge.json
+-- check.json
+no step: ['R_a_arm_lower', 'R_a_blade', 'R_a_cuff', 'R_a_elbow_back', 'R_a_elbow_cheek', 'R_a_elbow_disc', 'R_a_elbow_drum', 'R_a_elbow_flange', 'R_a_elbow_hose', 'R_a_elbow_key', 'R_a_elbow_pin_2', 'R_a_elbow_pin_3', 'R_a_elbow_ring', 'R_a_elbow_ring_in', 'R_a_elbow_ring_out', 'R_a_elbow_servo', 'R_a_fore_front', 'R_a_fore_inner', 'R_a_fore_outer', 'R_a_fore_piston', 'R_a_fore_rod_1', 'R_a_fore_rod_2', 'R_a_fore_strip', 'R_a_fore_vent', 'R_a_forearm', 'R_a_hand', 'R_a_hand_back', 'R_a_knuckle_plate', 'R_a_pad_swing', 'R_a_pad_top', 'R_a_roll_disc', 'R_a_roll_flange', 'R_a_roll_horn', 'R_a_roll_key', 'R_a_roll_pin_2', 'R_a_roll_pin_3', 'R_a_roll_ring', 'R_a_roll_wires', 'R_a_shoulder_cover', 'R_a_shoulder_disc', 'R_a_shoulder_pin_2', 'R_a_shoulder_pin_3', 'R_a_shoulder_ring', 'R_a_shoulder_roll_servo', 'R_a_twist_clip', 'R_a_uarm_cylinder', 'R_a_uarm_front', 'R_a_uarm_gold', 'R_a_uarm_rear', 'R_a_upper_arm', 'R_a_upper_rear', 'R_a_wrist_key', 'R_a_wrist_post', 'R_a_wrist_servo', 'R_a_yoke', 'R_ankle_ball_pin_lower', 'R_ankle_ball_pin_upper', 'R_ankle_cross', 'R_ankle_cup_lower_foot', 'R_ankle_cup_lower_horn', 'R_ankle_cup_upper_foot', 'R_ankle_cup_upper_horn', 'R_ankle_disc_in', 'R_ankle_disc_out', 'R_ankle_horn_lower', 'R_ankle_horn_upper', 'R_ankle_hub_in', 'R_ankle_hub_out', 'R_ankle_pin_pitch', 'R_ankle_pin_roll', 'R_ankle_ring_inn', 'R_ankle_ring_out', 'R_ankle_rod_lower', 'R_ankle_rod_upper', 'R_ankle_servo_lower', 'R_ankle_servo_upper', 'R_arch_side_in', 'R_arch_side_out', 'R_ball_stud_lo', 'R_ball_stud_up', 'R_bearing_pitch_in', 'R_bearing_pitch_out', 'R_bearing_roll_front', 'R_bearing_roll_rear', 'R_belt_gold', 'R_belt_liner', 'R_belt_white', 'R_buttock_rim', 'R_buttock_shell', 'R_calf_spear', 'R_calf_strip', 'R_carrier_in', 'R_carrier_out', 'R_collar_half_inn', 'R_collar_half_out', 'R_crotch_strut', 'R_cup_liner_inn', 'R_cup_liner_out', 'R_cup_plug_in', 'R_cup_plug_out', 'R_flange_pin_2', 'R_flange_pin_3', 'R_foot_base', 'R_foot_core', 'R_foot_disc_in', 'R_foot_disc_out', 'R_foot_riser', 'R_foot_strap', 'R_front_plate', 'R_heel_shell', 'R_heel_tab', 'R_hip_disc', 'R_hip_drum', 'R_hip_flange', 'R_hip_lock', 'R_hip_strut', 'R_hip_well', 'R_hip_yoke', 'R_horn_cap', 'R_instep_plate', 'R_knee_barrel', 'R_knee_barrel_gap', 'R_knee_block', 'R_knee_cap', 'R_knee_disc_in', 'R_knee_disc_out', 'R_knee_drum_in', 'R_knee_drum_out', 'R_knee_horn', 'R_knee_hub_in', 'R_knee_hub_out', 'R_knee_link', 'R_knee_link_bar', 'R_knee_pin_lower', 'R_knee_pin_upper', 'R_knee_post_frame', 'R_knee_post_insert', 'R_knee_servo', 'R_knee_skirt', 'R_link_dowel', 'R_link_pin', 'R_pitch_arm_pin', 'R_pitch_cover', 'R_pitch_crank_pin', 'R_pitch_horn', 'R_pitch_link', 'R_pitch_servo', 'R_pitch_shaft', 'R_roll_arm_pin', 'R_roll_cover', 'R_roll_crank_pin', 'R_roll_horn', 'R_roll_key', 'R_roll_link', 'R_roll_servo', 'R_roll_shaft', 'R_servo_clamp_mid', 'R_servo_clamp_top', 'R_servo_lock', 'R_shin_bone', 'R_shin_crest', 'R_shin_front_plate', 'R_shin_half_inn', 'R_shin_half_out', 'R_slide_rod_1', 'R_slide_rod_2', 'R_slide_stop', 'R_slide_wire', 'R_sole_outsole', 'R_sole_pin_1', 'R_sole_pin_2', 'R_sole_pin_3', 'R_sole_welt', 'R_spacer_pitch', 'R_spacer_roll', 'R_t_abdomen_side', 'R_t_back', 'R_t_breast', 'R_t_cheek', 'R_t_cheek_disc', 'R_t_drum', 'R_t_hose_sleeve', 'R_t_lower', 'R_t_shoulder_flange', 'R_t_shoulder_horn', 'R_t_shoulder_key', 'R_t_shoulder_label', 'R_t_shoulder_pitch_servo', 'R_t_shoulder_wires', 'R_t_side_badge', 'R_t_side_piston', 'R_t_side_rod', 'R_t_spine_hose', 'R_t_sternum_pin', 'R_t_sternum_sleeve', 'R_t_sternum_sleeve_low', 'R_t_waist_filler', 'R_t_waist_hose', 'R_thigh_bone', 'R_thigh_carbon_front', 'R_thigh_carbon_rear', 'R_thigh_gap', 'R_thigh_gold', 'R_thigh_inner_black', 'R_thigh_shell_inner', 'R_thigh_shell_outer', 'R_thigh_slot', 'R_thigh_spear', 'R_toe_cap', 'pelvis_frame', 'stand_plug']
+step without part: []
+no body: []
+copies arm: Counter({('arm', 2): 55, ('head', 1): 46, ('torso', 1): 37, ('torso', 2): 23})
+stl without manifest: []
+arm single: []
+middle part not symmetric: t_waist_lock_ring 3.6 of 126.5 mm3 [ -6.6   1.  292. ] [  6.6  14.1 294. ]
+middle part not symmetric: t_waist_cover_disc 8.7 of 159.2 mm3 [ -6.6   1.  293.1] [  6.6  14.1 295.3]
+middle part not symmetric: t_crunch_flange 1030.9 of 1030.9 mm3 [ 13.7  -4.4 311.5] [ 20.2  19.6 335.5]
+middle part not symmetric: t_crunch_wires 53.0 of 53.0 mm3 [ 10.4   2.5 318.5] [ 17.   12.6 328.5]
+middle part not symmetric: t_crunch_horn 542.9 of 542.9 mm3 [ 11.2  -1.4 314.5] [ 15.7  16.6 332.5]
+middle part not symmetric: t_crunch_pin_3 27.0 of 27.0 mm3 [ 15.8   6.1 313.1] [ 19.6   9.1 316.1]
+middle part not symmetric: t_crunch_pin_2 12.0 of 12.0 mm3 [ 15.8   6.6 330.9] [ 19.6   8.6 332.9]
+middle part not symmetric: t_crunch_lock_ring 126.5 of 126.5 mm3 [ 18.2   1.  317. ] [ 20.2  14.1 330. ]
+middle part not symmetric: t_crunch_cover_disc 159.2 of 159.2 mm3 [ 19.4   1.  317. ] [ 21.5  14.1 330. ]
+middle part not symmetric: t_abdomen_core 2214.9 of 15033.4 mm3 [-33.  -19.8 291. ] [ 33.   39.  336.9]
+middle part not symmetric: t_chest_core 2513.0 of 34260.9 mm3 [-44.  -46.4 312.4] [ 44.   42.  406.6]
+middle part not symmetric: t_crunch_servo 2060.4 of 7868.4 mm3 [-17.4   1.6 301.7] [ 14.5  13.6 333.7]
+middle part not symmetric: t_crunch_key 427.0 of 556.2 mm3 [-1.740e+01  3.000e-01  3.051e+02] [  2.3   1.5 330.4]
+middle part not symmetric: t_crunch_pin 88.3 of 88.3 mm3 [-26.3   5.6 321.5] [-19.2   9.6 325.5]
+middle part not symmetric: t_crunch_pin_key 65.6 of 65.6 mm3 [-27.5   2.6 319.6] [-26.4  11.6 327.4]
+middle part not symmetric: t_neck_strut_l1 21.8 of 21.8 mm3 [-20.7   0.7 383.2] [-14.8   2.4 402.2]
+middle part not symmetric: t_neck_strut_r1 21.8 of 21.8 mm3 [ 14.8   0.7 383.2] [ 20.7   2.4 402.2]
+middle part not symmetric: t_neck_strut_l2 21.8 of 21.8 mm3 [-19.8  -6.8 383.2] [-14.1  -4.2 402.2]
+middle part not symmetric: t_neck_strut_r2 21.8 of 21.8 mm3 [ 14.1  -6.8 383.2] [ 19.8  -4.2 402.2]
+middle part not symmetric: h_skull 1910.1 of 9771.3 mm3 [-16.9 -15.1 423.1] [ 17.6  39.7 464.5]
+middle part not symmetric: h_neck_pitch_servo 2473.5 of 6732.0 mm3 [-12.7 -11.9 426.4] [ 15.8  22.1 450.6]
+middle part not symmetric: h_pitch_key 443.1 of 458.0 mm3 [-2.000e-01 -3.700e+00  4.263e+02] [ 15.8  19.8 438.6]
+middle part not symmetric: h_pitch_flange 1137.6 of 1137.6 mm3 [-15.9 -11.5 424.5] [ -9.8  11.5 447.5]
+middle part not symmetric: h_neck_post 1671.7 of 4350.6 mm3 [-17.1 -13.  404.8] [ 13.   13.  446.6]
+middle part not symmetric: h_neck_cheek 1560.8 of 1560.8 mm3 [  6.5 -10.6 409.2] [ 20.5  10.6 446.6]
+middle part not symmetric: h_pitch_ring 114.0 of 114.0 mm3 [-15.9  -6.  430. ] [-13.8   6.  442. ]
+middle part not symmetric: h_pitch_disc 136.1 of 136.1 mm3 [-17.1  -6.4 430. ] [-14.9   6.4 442. ]
+middle part not symmetric: h_pitch_pin_3 31.6 of 31.6 mm3 [-15.2   6.  438.2] [-10.7   9.  441.2]
+middle part not symmetric: h_pitch_pin_2 14.0 of 14.0 mm3 [-15.2  -8.1 431.5] [-10.7  -6.1 433.5]
+middle part not symmetric: h_neck_ring 3.6 of 114.0 mm3 [ -6.1  -6.1 405.6] [  6.1   6.1 407.6]
+middle part not symmetric: h_neck_disc 8.1 of 136.1 mm3 [ -6.1  -6.1 406.8] [  6.1   6.1 408.9]
+middle part not symmetric: h_ear_barrel_joint_l 389.2 of 389.2 mm3 [-20.8 -11.7 447.5] [-10.6  -1.2 458.6]
+middle part not symmetric: h_ear_barrel_joint_r 434.1 of 434.1 mm3 [ 10.6 -11.6 449. ] [ 20.9  -1.2 459.6]
+middle part not symmetric: h_ear_barrel 431.3 of 431.3 mm3 [-20.9 -20.7 448. ] [-11.5  -6.9 458.8]
+middle part not symmetric: h_ear_barrel_cap 383.8 of 383.8 mm3 [-21.  -26.8 449.5] [-11.4 -14.9 459.9]
+middle part not symmetric: h_ear_disc_l 828.3 of 828.3 mm3 [-23.6  -3.  426.4] [-16.1  17.6 447. ]
+middle part not symmetric: h_ear_disc_r 755.6 of 755.6 mm3 [ 16.1  -3.  426.4] [ 23.6  17.6 447. ]
+middle part not symmetric: h_jaw_lip 41.0 of 616.0 mm3 [-18.5   8.5 401.9] [ 18.5  34.5 418.4]
+middle part not symmetric: h_chin_plate 11.8 of 332.6 mm3 [ -8.6  30.5 400. ] [  8.7  38.3 406.6]
+middle part not symmetric: h_jaw_cap_l 34.6 of 34.6 mm3 [-20.   13.3 419.3] [-14.6  19.3 425.3]
+middle part not symmetric: h_jaw_cap_r 34.6 of 34.6 mm3 [ 14.6  13.3 419.3] [ 20.   19.3 425.3]
+middle part not symmetric: h_visor_strut_l 14.2 of 14.2 mm3 [ -6.9  32.9 405.5] [ -5.5  37.1 418.1]
+middle part not symmetric: h_visor_strut_r 14.2 of 14.2 mm3 [  5.5  32.9 405.5] [  6.9  37.1 418.1]
+middle part not symmetric: h_mouth_barrel 858.7 of 858.7 mm3 [-11.9  26.  394.5] [ -1.7  50.4 405.4]
+middle part not symmetric: h_mouth_barrel_tip 113.1 of 113.1 mm3 [ -9.8  45.3 394.8] [ -3.8  56.3 400.8]
+middle part not symmetric: h_neck_hose_l 39.3 of 39.3 mm3 [ -9.9 -10.9 409. ] [ -6.6  -5.9 423.7]
+middle part not symmetric: h_neck_hose_r 39.3 of 39.3 mm3 [  6.6 -10.9 409. ] [  9.9  -5.9 423.7]
+middle part not symmetric: h_neck_rod_l 18.4 of 18.4 mm3 [-12.2   3.7 409. ] [ -7.7   5.9 419.8]
+middle part not symmetric: h_neck_rod_r 18.4 of 18.4 mm3 [  7.7   3.7 409. ] [ 12.2   5.9 419.8]
+middle part not symmetric: h_visor_plate_l 20.1 of 20.1 mm3 [ -8.7  30.8 413.9] [ -2.7  34.4 417.8]
+middle part not symmetric: h_visor_plate_r 20.1 of 20.1 mm3 [  2.7  30.8 413.9] [  8.7  34.4 417.8]
+middle part not symmetric: h_rear_panel 38.2 of 1319.6 mm3 [-17.1 -19.8 427.1] [ 17.1  -8.6 457.6]
+middle part not symmetric: h_rear_band_l 99.0 of 99.0 mm3 [-21.2 -10.1 435. ] [-12.9  -1.4 447.4]
+middle part not symmetric: h_rear_band_r 39.6 of 39.6 mm3 [ 12.9 -10.2 440.8] [ 21.2  -1.4 447.4]
+middle part not symmetric: h_side_panel_l 1130.3 of 1130.3 mm3 [-23.5  -9.2 415.5] [-12.4  30.5 457.7]
+middle part not symmetric: h_side_panel_r 959.6 of 959.6 mm3 [ 12.4  -9.9 415.5] [ 23.5  30.5 457.7]
+pair h_ear_barrel_joint_l diff 51.459 / 96.358 of 434.1
+pair h_ear_disc_l diff 72.752 / 0.128 of 755.6
+pair h_jaw_cap_l diff 0.086 / 0.103 of 34.6
+pair h_visor_strut_l diff 0.000 / 0.000 of 14.2
+pair h_neck_hose_l diff 0.000 / 0.000 of 39.3
+pair h_neck_rod_l diff 0.000 / 0.000 of 18.4
+pair h_visor_plate_l diff 0.034 / 0.075 of 20.1
+pair h_rear_band_l diff 59.644 / 0.204 of 39.6
+pair h_side_panel_l diff 172.037 / 1.294 of 959.6
+Thu Dec 24 05:44:51 SEAST 2026

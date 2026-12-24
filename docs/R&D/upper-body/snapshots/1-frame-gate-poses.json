@@ -1,0 +1,59 @@
+{
+ "torso-arm": {
+  "poses": 430,
+  "contacts": {
+   "a_twist_clip x a_arm_lower": [
+    0.13,
+    91,
+    {
+     "L.shoulder_pitch": 7.9,
+     "R.shoulder_pitch": 7.9,
+     "L.shoulder_roll": 81.0,
+     "R.shoulder_roll": 81.0,
+     "L.arm_twist": 7.9,
+     "R.arm_twist": 7.9,
+     "L.elbow": -51.0,
+     "R.elbow": -51.0,
+     "L.wrist": 35.8,
+     "R.wrist": 35.8
+    }
+   ],
+   "R_a_twist_clip x R_a_arm_lower": [
+    0.13,
+    91,
+    {
+     "L.shoulder_pitch": 7.9,
+     "R.shoulder_pitch": 7.9,
+     "L.shoulder_roll": 81.0,
+     "R.shoulder_roll": 81.0,
+     "L.arm_twist": 7.9,
+     "R.arm_twist": 7.9,
+     "L.elbow": -51.0,
+     "R.elbow": -51.0,
+     "L.wrist": 35.8,
+     "R.wrist": 35.8
+    }
+   ]
+  }
+ },
+ "torso-head": {
+  "poses": 374,
+  "contacts": {}
+ },
+ "torso-pelvis": {
+  "poses": 21,
+  "contacts": {}
+ },
+ "arm-lower body": {
+  "poses": 216,
+  "contacts": {}
+ },
+ "arm-head": {
+  "poses": 81,
+  "contacts": {}
+ },
+ "arm-spread leg": {
+  "poses": 144,
+  "contacts": {}
+ }
+}

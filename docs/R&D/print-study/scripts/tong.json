@@ -1,0 +1,134 @@
+{
+ "R1": {
+  "loai": 24,
+  "manh": 46,
+  "cm3": 38.2
+ },
+ "R2": {
+  "loai": 197,
+  "manh": 329,
+  "cm3": 596.9
+ },
+ "F": {
+  "loai": 0,
+  "manh": 0,
+  "cm3": 0
+ },
+ "M1": {
+  "loai": 17,
+  "manh": 32,
+  "cm3": 8.8
+ },
+ "M2": {
+  "loai": 54,
+  "manh": 90,
+  "cm3": 7.4
+ },
+ "S": {
+  "loai": 13,
+  "manh": 22,
+  "cm3": 161.0
+ },
+ "nhua": {
+  "loai": 221,
+  "manh": 375,
+  "cm3": 635.1,
+  "ml_them_30": 826,
+  "ml_them_40": 889
+ },
+ "mau_cm3": {
+  "đen (black)": 361.1,
+  "trắng bóng (white)": 138.9,
+  "xám kim loại (gunmetal)": 45.6,
+  "xám đen nhám (mesh)": 45.2,
+  "carbon tối (carbon)": 30.0,
+  "vàng kim (gold)": 9.5,
+  "kim loại sáng (light)": 3.0,
+  "màu thép (steel)": 1.8
+ },
+ "mot_chan": {
+  "loai_nhua": 76,
+  "manh_nhua": 76,
+  "cm3": 132.5,
+  "kim_loai": 20,
+  "servo": 3
+ },
+ "doi_nhom": [
+  [
+   "sole_welt",
+   "F",
+   "R2"
+  ],
+  [
+   "foot_core",
+   "F",
+   "R2"
+  ],
+  [
+   "hip_well",
+   "F",
+   "R1"
+  ],
+  [
+   "belt_liner",
+   "R1",
+   "R2"
+  ],
+  [
+   "thigh_carbon_front",
+   "R1",
+   "R2"
+  ],
+  [
+   "arch_side_in",
+   "R1",
+   "R2"
+  ],
+  [
+   "arch_side_out",
+   "R1",
+   "R2"
+  ],
+  [
+   "collar_half_out",
+   "R1",
+   "R2"
+  ],
+  [
+   "collar_half_inn",
+   "R1",
+   "R2"
+  ],
+  [
+   "hip_drum",
+   "R1",
+   "R2"
+  ]
+ ],
+ "khe_hep_mm2": {},
+ "fdm_nhung_kem": [
+  "thigh_carbon_rear",
+  "thigh_slot",
+  "knee_cap",
+  "knee_skirt",
+  "knee_hub_out",
+  "ankle_ring_out",
+  "front_cover"
+ ],
+ "chi_thu_hinh": [
+  "thigh_bone",
+  "shin_bone",
+  "foot_base",
+  "pelvis_frame",
+  "hip_yoke",
+  "t_waist_ring",
+  "t_abdomen_core",
+  "t_chest_core",
+  "a_yoke",
+  "a_upper_arm",
+  "a_arm_lower",
+  "a_forearm",
+  "a_hand",
+  "h_skull"
+ ]
+}

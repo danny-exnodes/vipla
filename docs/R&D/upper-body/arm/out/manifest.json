@@ -1,0 +1,897 @@
+{
+ "parts": [
+  {
+   "name": "a_stub_chest",
+   "file": "a_stub_chest.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; stand-in for the chest",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "t_shoulder_pitch_servo",
+   "file": "t_shoulder_pitch_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech STS3032, uncut",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_horn",
+   "file": "a_stub_horn.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "aluminium horn of the servo",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_wires",
+   "file": "a_stub_wires.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, four pins 1.6 mm",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_flange",
+   "file": "a_stub_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange of the chest",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_shoulder_pin_3",
+   "file": "a_shoulder_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_shoulder_pin_2",
+   "file": "a_shoulder_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_shoulder_ring",
+   "file": "a_shoulder_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_shoulder_disc",
+   "file": "a_shoulder_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "steel"
+  },
+  {
+   "name": "a_yoke",
+   "file": "a_yoke.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; yoke, carries the roll servo and the shoulder pad",
+   "colour": "black"
+  },
+  {
+   "name": "a_shoulder_roll_servo",
+   "file": "a_shoulder_roll_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech STS3032, uncut",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_key",
+   "file": "a_roll_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with the rear bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_horn",
+   "file": "a_roll_horn.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "aluminium horn of the servo",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_wires",
+   "file": "a_roll_wires.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, four pins 1.6 mm",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_flange",
+   "file": "a_roll_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange on the horn",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_pin_3",
+   "file": "a_roll_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_roll_pin_2",
+   "file": "a_roll_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_roll_ring",
+   "file": "a_roll_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_disc",
+   "file": "a_roll_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "black"
+  },
+  {
+   "name": "a_upper_arm",
+   "file": "a_upper_arm.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; front cheek and collar of the twist ring",
+   "colour": "black"
+  },
+  {
+   "name": "a_upper_rear",
+   "file": "a_upper_rear.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; rear cheek on the bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_twist_clip",
+   "file": "a_twist_clip.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; fork that holds the twist ring and clicks",
+   "colour": "black"
+  },
+  {
+   "name": "a_arm_lower",
+   "file": "a_arm_lower.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; spigot, column and cradle of the elbow servo",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_servo",
+   "file": "a_elbow_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech SCS0009, uncut",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_key",
+   "file": "a_elbow_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with the inner bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_flange",
+   "file": "a_elbow_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange on the spline",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_pin_3",
+   "file": "a_elbow_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_elbow_pin_2",
+   "file": "a_elbow_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_elbow_ring",
+   "file": "a_elbow_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_disc",
+   "file": "a_elbow_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "steel"
+  },
+  {
+   "name": "a_forearm",
+   "file": "a_forearm.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; outer elbow cheek, wrist cradle, two rods and lower ring",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_cheek",
+   "file": "a_elbow_cheek.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; inner elbow cheek on the bearing stub",
+   "colour": "steel",
+   "paint": {
+    "a_elbow_cheek": [
+     "steel",
+     ""
+    ],
+    "black_a_elbow_cheek": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_wrist_servo",
+   "file": "a_wrist_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech SCS0009, ears cut off flush",
+   "colour": "black"
+  },
+  {
+   "name": "a_wrist_key",
+   "file": "a_wrist_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with heel",
+   "colour": "black"
+  },
+  {
+   "name": "a_wrist_post",
+   "file": "a_wrist_post.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; wrist post on the spline",
+   "colour": "black"
+  },
+  {
+   "name": "a_hand",
+   "file": "a_hand.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; palm core and posed fingers, one piece",
+   "colour": "black",
+   "paint": {
+    "a_hand": [
+     "black",
+     ""
+    ],
+    "finger_plates": [
+     "white",
+     "hand_shell"
+    ]
+   }
+  },
+  {
+   "name": "a_cuff",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; cup of the blade with stud and foot; the foot lies under the strip, split peg and locating peg into the bar",
+   "ref": "cuff",
+   "paint": {
+    "a_cuff": [
+     "gold",
+     "cuff"
+    ],
+    "a_cuff_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_cuff.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-blade2"
+  },
+  {
+   "name": "a_blade_low",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; lower part of the blade, hollow, open at both ends; root, T slot and tongue in the cup as before; socket for the tip",
+   "ref": "blade",
+   "paint": {
+    "a_blade_low": [
+     "white",
+     "blade"
+    ],
+    "a_blade_low_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_blade_low.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-blade2"
+  },
+  {
+   "name": "a_blade_tip",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; upper part of the blade, hollow; spigot 11.5 mm long with a flat as key and a tongue that clicks into the lower part; can be replaced alone",
+   "ref": "blade",
+   "paint": {
+    "a_blade_tip": [
+     "white",
+     "blade"
+    ],
+    "a_blade_tip_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_blade_tip.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-blade2"
+  },
+  {
+   "name": "a_shoulder_cover",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark cover between pad and chest with a raised buckle, two split pegs into the yoke",
+   "paint": {
+    "cover": [
+     "black",
+     null
+    ],
+    "buckle": [
+     "gold",
+     null
+    ]
+   },
+   "file": "a_shoulder_cover.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-cover2"
+  },
+  {
+   "name": "a_elbow_ring_out",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; ringed disc over the cover disc of the elbow lock, two split pegs into the outer cheek",
+   "cover": "hides the lock of the elbow",
+   "file": "a_elbow_ring_out.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-elbow-disc"
+  },
+  {
+   "name": "a_elbow_ring_in",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; ringed disc over the bearing stub, two split pegs into posts of the inner cheek",
+   "cover": "hides the bearing stub",
+   "file": "a_elbow_ring_in.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-elbow-disc"
+  },
+  {
+   "name": "a_elbow_back",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; rear cover of the elbow servo with a ringed disc, three split pegs into the cradle",
+   "cover": "hides servo and key",
+   "paint": {
+    "a_elbow_back": [
+     "black",
+     "a_elbow_back"
+    ],
+    "a_elbow_back_disc": [
+     "gunmetal",
+     "a_elbow_back"
+    ]
+   },
+   "file": "a_elbow_back.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-elbow-disc"
+  },
+  {
+   "name": "a_elbow_drum",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; half drum in front of the elbow servo, two split pegs into posts of the cradle",
+   "cover": "hides the cradle",
+   "paint": {
+    "a_elbow_drum": [
+     "black",
+     "a_elbow_drum"
+    ],
+    "a_elbow_drum_rings": [
+     "gunmetal",
+     "a_elbow_drum"
+    ],
+    "a_elbow_drum_line": [
+     "gold",
+     "arm_hose"
+    ]
+   },
+   "file": "a_elbow_drum.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-elbow-disc"
+  },
+  {
+   "name": "a_fore_inner",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; inner half of the forearm shell; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_inner": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_inner_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_fore_inner.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-fore-shell"
+  },
+  {
+   "name": "a_fore_outer",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; outer half of the forearm shell; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_outer": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_outer_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_fore_outer.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-fore-shell"
+  },
+  {
+   "name": "a_fore_front",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; front plate; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_front": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_front_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_fore_front.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-fore-shell"
+  },
+  {
+   "name": "a_fore_strip",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; strip over the front joints; three split pegs",
+   "ref": "forearm_strip",
+   "paint": {
+    "a_fore_strip": [
+     "gold",
+     "forearm_strip"
+    ],
+    "a_fore_strip_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_fore_strip.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-fore-shell"
+  },
+  {
+   "name": "a_fore_vent",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; insert in the window of the strip; two split pegs into the strip",
+   "ref": "forearm_vent",
+   "file": "a_fore_vent.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-fore-shell"
+  },
+  {
+   "name": "a_hand_back",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs and one plain peg into a_hand",
+   "ref": "hand_shell",
+   "paint": {
+    "a_hand_back": [
+     "white",
+     "hand_shell"
+    ],
+    "a_hand_back_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_hand_back.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-hand"
+  },
+  {
+   "name": "a_knuckle_plate",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs and one plain peg into a_hand",
+   "ref": "hand_shell",
+   "paint": {
+    "a_knuckle_plate": [
+     "white",
+     "hand_shell"
+    ],
+    "a_knuckle_plate_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_knuckle_plate.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-hand"
+  },
+  {
+   "name": "a_elbow_hose",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "resin, painted; cylinder with two hoses, two split pegs into the pillar of a_arm_lower; the hoses end free beside the elbow",
+   "paint": {
+    "gunmetal": [
+     "gunmetal",
+     "arm_piston"
+    ],
+    "light": [
+     "light",
+     "arm_piston"
+    ],
+    "copper": [
+     "gold",
+     "arm_hose"
+    ],
+    "carbon": [
+     "carbon",
+     "arm_hose"
+    ],
+    "black": [
+     "black",
+     "arm_piston"
+    ]
+   },
+   "file": "a_elbow_hose.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-hose"
+  },
+  {
+   "name": "a_fore_piston",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "resin, painted; two split pegs into the wrist cradle, one plain peg into the lower ring; keeps the two rods",
+   "paint": {
+    "gunmetal": [
+     "gunmetal",
+     "forearm_frame"
+    ],
+    "light": [
+     "light",
+     "forearm_frame"
+    ],
+    "black": [
+     "black",
+     "forearm_frame"
+    ],
+    "copper": [
+     "gold",
+     "arm_hose"
+    ]
+   },
+   "file": "a_fore_piston.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-rods"
+  },
+  {
+   "name": "a_fore_rod_1",
+   "kind": "frame",
+   "colour": "steel",
+   "what": "steel, plain rod 1.6 mm, 21.9 long; lies between the nose of a_fore_piston and the lower ring",
+   "file": "a_fore_rod_1.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-rods"
+  },
+  {
+   "name": "a_fore_rod_2",
+   "kind": "frame",
+   "colour": "steel",
+   "what": "steel, plain rod 1.6 mm, 21.9 long; lies between the nose of a_fore_piston and the lower ring",
+   "file": "a_fore_rod_2.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-hand-rods"
+  },
+  {
+   "name": "a_cap",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; one-piece dome of the shoulder cap, turns on two steel pins in the lid, moved by the pin of the arm in its groove; lip and block painted",
+   "paint": {
+    "cap": [
+     "white",
+     "shoulder_pad"
+    ],
+    "lip": [
+     "black",
+     "pad_lip"
+    ]
+   },
+   "file": "a_cap.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_cap_lid",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; lid under the dome with the hinge barrel, three split pegs into the yoke; hidden at rest",
+   "file": "a_cap_lid.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_cap_roller",
+   "kind": "frame",
+   "colour": "black",
+   "what": "resin; roller 2.4 x 0.63 with a hole of 1.1, turns on the pin of the groove, so that the drive cannot lock itself",
+   "file": "a_cap_roller.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_cap_pin_front",
+   "what": "steel; hinge pin 1.2 x 4.85, held by three crush ribs in the front ear of the dome, 0.95 stands out for the pliers",
+   "kind": "frame",
+   "colour": "steel",
+   "file": "a_cap_pin_front.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_cap_pin_rear",
+   "what": "steel; hinge pin 1.2 x 4.85, held by three crush ribs in the rear ear of the dome, 0.95 stands out for the pliers",
+   "kind": "frame",
+   "colour": "steel",
+   "file": "a_cap_pin_rear.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_cap_groove_pin",
+   "what": "steel; pin 1.0 x 4.3, held by three crush ribs in the front cheek of the upper arm, carries the roller that runs in the groove of the dome; pushed in by 1 mm it sets the dome free",
+   "kind": "frame",
+   "colour": "steel",
+   "file": "a_cap_groove_pin.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-pad5"
+  },
+  {
+   "name": "a_uarm_front",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; front and inner half, three split pegs into a_arm_lower",
+   "ref": "upper_arm_front",
+   "paint": {
+    "a_uarm_front": [
+     "white",
+     "upper_arm_front"
+    ],
+    "a_uarm_front_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_uarm_front.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-upper-arm"
+  },
+  {
+   "name": "a_uarm_rear",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; rear half, two split pegs into a_arm_lower, lies on the ledge of the front half",
+   "ref": "upper_arm_front",
+   "paint": {
+    "a_uarm_rear": [
+     "white",
+     "upper_arm_front"
+    ],
+    "a_uarm_rear_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_uarm_rear.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-upper-arm"
+  },
+  {
+   "name": "a_uarm_gold",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; gold plate, two split pegs into a_arm_lower",
+   "ref": "upper_arm_rear",
+   "paint": {
+    "a_uarm_gold": [
+     "gold",
+     "upper_arm_rear"
+    ],
+    "a_uarm_gold_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_uarm_gold.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-upper-arm"
+  },
+  {
+   "name": "a_uarm_cylinder",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; cylinder detail, two split pegs into a_uarm_gold",
+   "ref": "upper_arm_cylinder",
+   "paint": {
+    "a_uarm_cylinder": [
+     "gunmetal",
+     "upper_arm_cylinder"
+    ],
+    "a_uarm_cylinder_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "a_uarm_cylinder.stl",
+   "copies": 2,
+   "module": "arm",
+   "piece": "a-upper-arm"
+  }
+ ],
+ "press_fits": [
+  [
+   "a_blade_tip",
+   "a_blade_low",
+   0.07
+  ],
+  [
+   "a_cap_pin_front",
+   "a_cap",
+   0.0311
+  ],
+  [
+   "a_cap_pin_rear",
+   "a_cap",
+   0.0311
+  ],
+  [
+   "a_cap_groove_pin",
+   "a_upper_arm",
+   0.0411
+  ]
+ ]
+}

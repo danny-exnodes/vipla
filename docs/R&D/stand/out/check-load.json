@@ -1,0 +1,139 @@
+{
+ "robot_g": 1195.9,
+ "stand_g_without_battery": 794,
+ "battery_g": 280,
+ "tubes_g": 125,
+ "straight": {
+  "weight_g": 2269,
+  "centre": [
+   -3.8,
+   -63.5,
+   136.7
+  ],
+  "behind": {
+   "mm_to_edge": 126.5,
+   "tilt_deg": 34.8,
+   "push_at_chest_N": 6.6
+  },
+  "right side": {
+   "mm_to_edge": 91.9,
+   "tilt_deg": 26.8,
+   "push_at_chest_N": 4.8
+  },
+  "front": {
+   "mm_to_edge": 93.5,
+   "tilt_deg": 27.2,
+   "push_at_chest_N": 4.9
+  },
+  "left side": {
+   "mm_to_edge": 84.3,
+   "tilt_deg": 24.9,
+   "push_at_chest_N": 4.4
+  }
+ },
+ "leaning_forward": {
+  "weight_g": 2269,
+  "centre": [
+   -3.8,
+   -47.4,
+   147.2
+  ],
+  "behind": {
+   "mm_to_edge": 142.6,
+   "tilt_deg": 36.6,
+   "push_at_chest_N": 7.5
+  },
+  "right side": {
+   "mm_to_edge": 91.5,
+   "tilt_deg": 25.5,
+   "push_at_chest_N": 4.8
+  },
+  "front": {
+   "mm_to_edge": 77.4,
+   "tilt_deg": 21.9,
+   "push_at_chest_N": 4.1
+  },
+  "left side": {
+   "mm_to_edge": 84.0,
+   "tilt_deg": 23.6,
+   "push_at_chest_N": 4.4
+  }
+ },
+ "leaning_forward_no_battery": {
+  "weight_g": 1989,
+  "centre": [
+   3.0,
+   -29.2,
+   170.9
+  ],
+  "behind": {
+   "mm_to_edge": 160.8,
+   "tilt_deg": 36.7,
+   "push_at_chest_N": 7.4
+  },
+  "right side": {
+   "mm_to_edge": 84.3,
+   "tilt_deg": 21.3,
+   "push_at_chest_N": 3.9
+  },
+  "front": {
+   "mm_to_edge": 59.2,
+   "tilt_deg": 15.3,
+   "push_at_chest_N": 2.7
+  },
+  "left side": {
+   "mm_to_edge": 90.3,
+   "tilt_deg": 22.7,
+   "push_at_chest_N": 4.1
+  }
+ },
+ "leaning_back_no_battery": {
+  "weight_g": 1989,
+  "centre": [
+   3.0,
+   -58.6,
+   170.9
+  ],
+  "behind": {
+   "mm_to_edge": 131.4,
+   "tilt_deg": 31.3,
+   "push_at_chest_N": 6.0
+  },
+  "right side": {
+   "mm_to_edge": 85.0,
+   "tilt_deg": 21.5,
+   "push_at_chest_N": 3.9
+  },
+  "front": {
+   "mm_to_edge": 88.6,
+   "tilt_deg": 22.3,
+   "push_at_chest_N": 4.1
+  },
+  "left side": {
+   "mm_to_edge": 91.0,
+   "tilt_deg": 22.9,
+   "push_at_chest_N": 4.2
+  }
+ },
+ "tube": {
+  "moment_Nmm": 2542,
+  "stress_MPa": 25.8,
+  "robot_sinks_mm": 0.74,
+  "sideways_mm_per_N": 0.101,
+  "sway_Hz": 14.5
+ },
+ "post_fork": {
+  "brace_force_N": 44.9,
+  "brace_stress_MPa": 0.3,
+  "press_on_sleeve_MPa": 0.23,
+  "same_corner_without_brace_MPa": 3.42
+ },
+ "socket_in_tub": {
+  "press_MPa": 0.53
+ },
+ "deck_beams": {
+  "front_feet_N": 14.4,
+  "moment_Nmm": 1529,
+  "stress_MPa": 1.87
+ }
+}

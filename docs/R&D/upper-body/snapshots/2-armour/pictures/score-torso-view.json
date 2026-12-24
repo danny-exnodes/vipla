@@ -1,0 +1,151 @@
+{
+ "zone": "torso",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 9787,
+   "sil": 0.9502852581410091,
+   "colour": 0.7409081304439696,
+   "dark": 0.7848590143920362,
+   "covers": 0.7787312469185077,
+   "outline": [
+    4.25,
+    10.0
+   ],
+   "border": [
+    2.1,
+    7.29
+   ],
+   "seam": [
+    4.16,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 5210,
+   "sil": 0.9377371360361513,
+   "colour": 0.7243040457006438,
+   "dark": 0.766444984439613,
+   "covers": 0.7603060919981243,
+   "outline": [
+    3.58,
+    10.0
+   ],
+   "border": [
+    2.29,
+    7.67
+   ],
+   "seam": [
+    5.07,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 11281,
+   "sil": 0.9669948942377826,
+   "colour": 0.7746981116784181,
+   "dark": 0.7907042710106167,
+   "covers": 0.7812525326201475,
+   "outline": [
+    3.62,
+    10.0
+   ],
+   "border": [
+    1.93,
+    6.47
+   ],
+   "seam": [
+    5.03,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9517,
+  "colour": 0.7466,
+  "dark": 0.7807,
+  "covers": 0.7734
+ },
+ "spots": [
+  {
+   "view": "back",
+   "px": [
+    598,
+    340
+   ],
+   "mm2": 566.4,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "full",
+   "px": [
+    692,
+    450
+   ],
+   "mm2": 525.1,
+   "want": "side_piston_body",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    534,
+    303
+   ],
+   "mm2": 507.8,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "full",
+   "px": [
+    647,
+    342
+   ],
+   "mm2": 383.2,
+   "want": "sternum",
+   "got": "chest_upper"
+  },
+  {
+   "view": "side2",
+   "px": [
+    716,
+    335
+   ],
+   "mm2": 359.6,
+   "want": "spine_hose",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    574,
+    491
+   ],
+   "mm2": 334.4,
+   "want": "belly_core",
+   "got": "t_waist_filler"
+  },
+  {
+   "view": "side2",
+   "px": [
+    555,
+    283
+   ],
+   "mm2": 292.2,
+   "want": "armhole_liner",
+   "got": "chest_upper"
+  },
+  {
+   "view": "full",
+   "px": [
+    569,
+    558
+   ],
+   "mm2": 241.3,
+   "want": "belly_core",
+   "got": "nothing"
+  }
+ ]
+}

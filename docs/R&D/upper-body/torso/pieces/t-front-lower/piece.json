@@ -1,0 +1,140 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_arch_lip",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark lip under the arch with a band behind t_lower, two split pegs into t_chest_core",
+   "ref": "chest_rim",
+   "copies": 1
+  },
+  {
+   "name": "t_lower",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; shell 1.1 mm, three split pegs into t_chest_core, ledges under t_back, t_breast, t_sternum and t_cheek",
+   "ref": "chest_lower",
+   "copies": 2,
+   "paint": {
+    "t_lower": [
+     "white",
+     "chest_lower"
+    ],
+    "t_lower_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "t_side_badge",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin, metallic paint; two split pegs into t_lower",
+   "ref": "side_badge",
+   "copies": 2,
+   "paint": {
+    "t_side_badge": [
+     "gunmetal",
+     "side_badge"
+    ],
+    "t_side_badge_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "frame_add.stl"
+   ],
+   "subtract": [
+    "frame_cut.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "dark lip from the front, two split pegs",
+   "parts": [
+    "t_arch_lip"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_arch_lip",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_arch_lip",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "lower chest halves from both sides, three split pegs each",
+   "parts": [
+    "t_lower"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_lower",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "t_lower",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "badge into the pocket of the lower chest, two split pegs",
+   "parts": [
+    "t_side_badge"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "t_side_badge",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 3.0,
+     "overlap_between": [
+      [
+       "t_side_badge",
+       "t_lower"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

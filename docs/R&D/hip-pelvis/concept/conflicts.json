@@ -1,0 +1,41 @@
+[
+ {
+  "id": "C1",
+  "what": "Pelvis position in full against side2/back",
+  "size_mm": "11.6 sideways (or 17 deg yaw, or 14 fore-aft)",
+  "detail": "Taken literally with the leg cameras, the symmetric crotch plate, struts and belt caps lie 14 mm further back in full (plate face y 28) than in side2 (y 42-43). A sideways shift of the pelvis of 11.6 mm to the robot's right and 2.1 mm down in full removes it: 7 features in 3 pictures, rms 0.6 mm instead of 4.8. A yaw of -17 deg fits as well (rms 0.63); the pictures cannot tell the two apart. The solid concept.stl has the plate at y 41-44, on the side2 side.",
+  "proposal": "Build at the side2 depth (y about 42 at the plate) and score with stance 'view'. Consequence: seen from the true camera of full, the pelvis front appears about 9 mm (26 px) further to the viewer's right (robot's left) than in the picture. Needs Danny's word because full is the reference picture."
+ },
+ {
+  "id": "C2",
+  "what": "Right and left hip mechanism differ in full",
+  "detail": "Right: short piston to a small eye at the thigh carbon, thin hose and lever. Left: two bars to the big hip_strut pivot. LR triangulation misses 1.6-1.7 mm. The robot must be symmetric: one of them has to be chosen; the frozen leg reference carries the left one (hip_strut)."
+ },
+ {
+  "id": "C3",
+  "what": "Front rod: full against side2",
+  "size_mm": "1.6 top, 3.4 bottom",
+  "detail": "The upright rod in full and the thin line in side2 are not the same line; position from full left/right only: (-30.3, 18.6, 261) at the top."
+ },
+ {
+  "id": "C4",
+  "what": "Belt on the two sides of full",
+  "detail": "On the left the front cap ends higher and is narrower than on the right; explained by the shift of C1."
+ },
+ {
+  "id": "C5",
+  "what": "Side of the buttock shell",
+  "size_mm": "about 7",
+  "detail": "At x = -45, z = 250 full allows the rear only to y = -14, the solid concept body reaches -21. Full wins: keep the outer rear corner inside the envelope."
+ },
+ {
+  "id": "C6",
+  "what": "Rear of belt and rear plate is not seen from the side",
+  "detail": "side2 hides it behind forearm and blade. Depth there is taken from concept.stl plus 1 mm (rear plate y -24 to -32): an assumption, not a measurement."
+ },
+ {
+  "id": "C7",
+  "what": "Thin bright stripes behind the buttock in side2 (px 674-681, 625-660)",
+  "detail": "Could be the far forearm or a belt edge: ignored."
+ }
+]

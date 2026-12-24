@@ -1,0 +1,516 @@
+{
+ "unit": "mm, world, LEFT arm, rest pose",
+ "gap_between_parts": 0.35,
+ "order": [
+  "pad_lip",
+  "shoulder_pad",
+  "upper_arm_front",
+  "upper_arm_back",
+  "upper_arm_rear",
+  "upper_arm_cylinder",
+  "forearm_shell_inner",
+  "forearm_shell_outer",
+  "forearm_shell_front",
+  "forearm_strip",
+  "forearm_vent",
+  "cuff",
+  "blade",
+  "hand_back",
+  "knuckle_plate",
+  "finger_index_1",
+  "finger_index_2",
+  "finger_index_3",
+  "finger_middle_1",
+  "finger_middle_2",
+  "finger_middle_3",
+  "finger_ring_1",
+  "finger_ring_2",
+  "finger_ring_3",
+  "finger_pinky_1",
+  "finger_pinky_2",
+  "finger_pinky_3",
+  "finger_thumb_1",
+  "finger_thumb_2",
+  "finger_thumb_3"
+ ],
+ "lines": {
+  "FOLDU": {
+   "frame": [
+    [
+     -0.94773,
+     0.0,
+     0.31906,
+     -69.3
+    ],
+    [
+     0.05127,
+     0.98701,
+     0.15228,
+     -17.1
+    ],
+    [
+     0.31491,
+     -0.16068,
+     0.93542,
+     345.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    3.0,
+    -1.5
+   ],
+   "points_angle_height": [
+    [
+     240,
+     12
+    ],
+    [
+     243,
+     0
+    ],
+    [
+     246,
+     -12
+    ],
+    [
+     247.5,
+     -30
+    ]
+   ]
+  },
+  "FOLDF": {
+   "frame": [
+    [
+     -0.96368,
+     0.0,
+     0.26708,
+     -82.5
+    ],
+    [
+     -0.10517,
+     0.91921,
+     -0.37946,
+     -23.4
+    ],
+    [
+     0.2455,
+     0.39377,
+     0.88582,
+     306.3
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    1.0,
+    -2.5
+   ],
+   "points_angle_height": [
+    [
+     -84,
+     -20
+    ],
+    [
+     -81,
+     -36
+    ],
+    [
+     -81.5,
+     -45
+    ],
+    [
+     -89,
+     -57
+    ],
+    [
+     -99,
+     -69
+    ],
+    [
+     -104,
+     -86
+    ]
+   ]
+  }
+ },
+ "parts": {
+  "pad_lip": {
+   "body": "shoulder",
+   "colour": "black",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.8,
+    0.0,
+    0.6
+   ],
+   "division": "one ring, no seam",
+   "note": "black ring under the rim of the pad, with the raised block in the notch; goes on before the pad"
+  },
+  "shoulder_pad": {
+   "body": "shoulder",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.8,
+    0.0,
+    0.6
+   ],
+   "division": "one cap, no seam (the concept draws none)",
+   "note": "drops into the ring of the lip from outside"
+  },
+  "upper_arm_front": {
+   "body": "arm_lower",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    0.821,
+    0.449,
+    -0.353
+   ],
+   "division": "half 1 of the white upper-arm shell",
+   "note": "front and chest side; meets half 2 on the line rear_fold of the concept (FOLDU), its front edge ends beside the gold plate"
+  },
+  "upper_arm_back": {
+   "body": "arm_lower",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.083,
+    -0.979,
+    0.188
+   ],
+   "division": "half 2 of the white upper-arm shell",
+   "note": "rear side; line rear_fold (FOLDU) from the top edge to the tip of the elbow notch"
+  },
+  "upper_arm_rear": {
+   "body": "arm_lower",
+   "colour": "gold",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.891,
+    0.386,
+    0.241
+   ],
+   "division": "cover piece",
+   "note": "gold plate, last on the upper arm, closes the front edge of half 1"
+  },
+  "upper_arm_cylinder": {
+   "body": "arm_lower",
+   "colour": "gunmetal",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.804,
+    0.567,
+    0.182
+   ],
+   "division": "cover piece",
+   "note": "grey cylinder detail, lies on the gold plate"
+  },
+  "forearm_shell_inner": {
+   "body": "forearm",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    0.931,
+    -0.136,
+    -0.339
+   ],
+   "division": "half 1 of the white forearm shell",
+   "note": "body side; line rear_fold of the concept (FOLDF) from the elbow notch to the wrist"
+  },
+  "forearm_shell_outer": {
+   "body": "forearm",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.716,
+    -0.693,
+    -0.081
+   ],
+   "division": "half 2 of the white forearm shell",
+   "note": "outer rear side; line rear_fold (FOLDF); its front edge ends beside the strip"
+  },
+  "forearm_shell_front": {
+   "body": "forearm",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.452,
+    0.762,
+    0.463
+   ],
+   "division": "own plate",
+   "note": "front panel, borders are the panel lines of the concept"
+  },
+  "forearm_strip": {
+   "body": "forearm",
+   "colour": "gold",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.789,
+    0.441,
+    0.427
+   ],
+   "division": "cover piece",
+   "note": "gold strip, closes the border between front panel and half 2"
+  },
+  "forearm_vent": {
+   "body": "forearm",
+   "colour": "carbon",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.906,
+    0.216,
+    0.365
+   ],
+   "division": "insert",
+   "note": "carbon insert in the window of the strip",
+   "paint": "rim grey, mesh carbon"
+  },
+  "cuff": {
+   "body": "forearm",
+   "colour": "gold",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.88,
+    0.278,
+    0.384
+   ],
+   "division": "one piece with its bolt",
+   "note": "gold cuff; the bolt sits in the dish of the strip and carries the blade"
+  },
+  "blade": {
+   "body": "forearm",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    0.02,
+    -0.411,
+    0.912
+   ],
+   "division": "one piece",
+   "note": "root stands 7 mm deep in the cup of the cuff, comes from above along the cuff axis"
+  },
+  "hand_back": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.977,
+    0.149,
+    0.151
+   ],
+   "division": "one plate",
+   "note": "back of the hand"
+  },
+  "knuckle_plate": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.088,
+    -0.108
+   ],
+   "division": "one plate",
+   "note": "knuckles, three grooves, no cut"
+  },
+  "finger_index_1": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_index_2": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_index_3": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_middle_1": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_middle_2": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_middle_3": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_ring_1": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_ring_2": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_ring_3": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_pinky_1": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_pinky_2": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_pinky_3": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.99,
+    0.099,
+    -0.099
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_thumb_1": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.553,
+    0.755,
+    0.352
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_thumb_2": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.553,
+    0.755,
+    0.352
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "finger_thumb_3": {
+   "body": "hand",
+   "colour": "white",
+   "material": "resin, painted",
+   "comes_from": [
+    -0.553,
+    0.755,
+    0.352
+   ],
+   "division": "one plate",
+   "note": "cap on the back of one finger link, may be one piece with it"
+  },
+  "hand_core": {
+   "body": "hand",
+   "colour": "black",
+   "material": "-",
+   "division": "-",
+   "note": "NOT armour: proposal for the shape of the hand under the plates, stand-in for pictures"
+  }
+ }
+}

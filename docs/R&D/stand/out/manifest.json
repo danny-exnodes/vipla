@@ -1,0 +1,235 @@
+{
+ "frame": "robot, mm",
+ "parts": [
+  {
+   "file": "base_tub.stl",
+   "name": "base_tub",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; box behind the robot: bays for battery and converter, socket of the post, two sleeves for the deck",
+   "copies": 1,
+   "volume_mm3": 167229.2,
+   "size_mm": [
+    200.0,
+    134.0,
+    58.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "base_lid.stl",
+   "name": "base_lid",
+   "colour": "gunmetal",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; lid with slots above the converter, opening above the battery, four hooks",
+   "copies": 1,
+   "volume_mm3": 50464.7,
+   "size_mm": [
+    200.0,
+    134.0,
+    27.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "battery_hatch.stl",
+   "name": "battery_hatch",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; hatch above the battery: two tabs behind, one spring in front, air slots",
+   "copies": 1,
+   "volume_mm3": 13332.1,
+   "size_mm": [
+    79.4,
+    76.8,
+    12.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "base_deck.stl",
+   "name": "base_deck",
+   "colour": "gunmetal",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; floor under the robot, two hollow beams go 40 mm into base_tub; engraved official mark",
+   "copies": 1,
+   "volume_mm3": 126858.2,
+   "size_mm": [
+    200.0,
+    182.0,
+    15.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "logo_paint.stl",
+   "name": "logo_paint",
+   "colour": "white",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "paint",
+   "module": "stand",
+   "what": "paint in the engraved mark, not a printed part",
+   "copies": 1,
+   "volume_mm3": 204.1,
+   "size_mm": [
+    50.0,
+    34.5,
+    0.2
+   ],
+   "bodies": 2
+  },
+  {
+   "file": "foot_riser.stl",
+   "name": "foot_riser",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; under each foot while the robot stands still; take away before it moves",
+   "copies": 2,
+   "volume_mm3": 19643.7,
+   "size_mm": [
+    44.2,
+    85.6,
+    27.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "post_fork.stl",
+   "name": "post_fork",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "frame",
+   "module": "stand",
+   "what": "tough resin or printed plastic, one piece, printed lying on its side; three-way fork: sleeve on the post, sleeve on the arm, slanting brace between them; wires turn inside",
+   "copies": 1,
+   "volume_mm3": 48438.7,
+   "size_mm": [
+    17.2,
+    102.6,
+    102.6
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "stand_arm.stl",
+   "name": "stand_arm",
+   "colour": "steel",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "bought",
+   "module": "stand",
+   "what": "square steel tube 10 x 10 x 1, takes the place of stand_tube: longer, the hole for the pelvis stays; one more 3 mm hole",
+   "copies": 1,
+   "volume_mm3": 6419.1,
+   "size_mm": [
+    10.0,
+    178.7,
+    10.0
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "post_tube.stl",
+   "name": "post_tube",
+   "colour": "steel",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "bought",
+   "module": "stand",
+   "what": "square steel tube 10 x 10 x 1 with two 3 mm holes",
+   "copies": 1,
+   "volume_mm3": 9518.7,
+   "size_mm": [
+    10.0,
+    10.0,
+    264.8
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "tray_power.stl",
+   "name": "tray_power",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; holds the 6 V converter; print only after the real board has been measured",
+   "copies": 1,
+   "volume_mm3": 7667.4,
+   "size_mm": [
+    69.8,
+    58.0,
+    14.5
+   ],
+   "bodies": 1
+  },
+  {
+   "file": "tray_control.stl",
+   "name": "tray_control",
+   "colour": "black",
+   "zone": "stand",
+   "link": "stand",
+   "kind": "shell",
+   "module": "stand",
+   "what": "resin or printed plastic; holds servo adapter and ESP32 board; print only after the real boards have been measured",
+   "copies": 1,
+   "volume_mm3": 13216.9,
+   "size_mm": [
+    104.0,
+    66.4,
+    14.5
+   ],
+   "bodies": 1
+  }
+ ],
+ "clicks": [
+  {
+   "part": "base_tub",
+   "what": "tongue into the 3 mm hole of post_tube",
+   "bend_mm": 1.0,
+   "strain_percent": 0.93
+  },
+  {
+   "part": "base_lid",
+   "what": "four hooks into windows of base_tub",
+   "bend_mm": 0.9,
+   "strain_percent": 1.89
+  },
+  {
+   "part": "battery_hatch",
+   "what": "U-shaped spring at the finger notch, nose under the front edge of the opening",
+   "bend_mm": 0.8,
+   "strain_percent": 0.66
+  },
+  {
+   "part": "base_deck",
+   "what": "one latch per beam, pressed down through the window of the sleeve",
+   "bend_mm": 1.2,
+   "strain_percent": 0.95
+  },
+  {
+   "part": "post_fork",
+   "what": "tongues into the 3 mm holes of post_tube and stand_arm",
+   "bend_mm": 1.0,
+   "strain_percent": 0.93
+  }
+ ]
+}

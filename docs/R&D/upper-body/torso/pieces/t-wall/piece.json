@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "add_t_abdomen_core.stl"
+   ],
+   "subtract": [
+    "cut_t_abdomen_core.stl"
+   ]
+  }
+ ],
+ "steps": []
+}

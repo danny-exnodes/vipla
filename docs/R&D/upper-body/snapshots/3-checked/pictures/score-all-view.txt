@@ -1,0 +1,13 @@
+--- upper body  stance=view   outline %  colour %  dark %  covers as shell %   outline / border / seam mm (mean, p95)
+full     91.8   70.6   73.5   73.0   [1.73, 6.11] [1.71, 5.47] [4.8, 10.0]
+side2    95.3   75.8   77.8   77.4   [1.75, 9.35] [1.52, 4.75] [3.66, 10.0]
+back     88.8   71.2   73.0   72.9   [2.28, 9.78] [2.03, 7.52] [5.59, 10.0]
+mean     92.0   72.5   74.8   74.5
+   wrong   949.0 mm2 at side2 [584, 241]: want shoulder_joint, got armhole_liner
+   wrong   923.8 mm2 at back [812, 442]: want elbow_disc, got nothing
+   wrong   904.2 mm2 at side2 [683, 424]: want elbow_disc, got armhole_liner
+   wrong   823.8 mm2 at full [797, 548]: want blade, got nothing
+   wrong   630.6 mm2 at full [469, 345]: want shoulder_joint, got armhole_liner
+   wrong   603.7 mm2 at full [304, 459]: want elbow_disc, got a_elbow_ring_out
+   wrong   564.3 mm2 at back [598, 340]: want spine_insert, got spine_hose
+   wrong   509.3 mm2 at back [248, 623]: want blade, got nothing

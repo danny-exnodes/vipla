@@ -1,0 +1,379 @@
+[
+ {
+  "hook": "split stud 1 of buttock_shell",
+  "part": "buttock_shell",
+  "holes": [
+   "buttock_rim"
+  ],
+  "p": [
+   -13.7,
+   -27.3512,
+   229.9
+  ],
+  "d": [
+   0.07975,
+   0.99682,
+   0.0
+  ],
+  "side": [
+   0.9968149287667905,
+   -0.07974959427895863,
+   0.0
+  ],
+  "root": 1.395,
+  "L": 2.261,
+  "end": 4.7559,
+  "reach": 1.16,
+  "bend": 0.1155,
+  "catch": 0.16,
+  "strain": 2.58
+ },
+ {
+  "hook": "split stud 2 of buttock_shell",
+  "part": "buttock_shell",
+  "holes": [
+   "buttock_rim"
+  ],
+  "p": [
+   -42.7091,
+   -18.2,
+   267.1
+  ],
+  "d": [
+   0.07975,
+   0.99682,
+   0.0
+  ],
+  "side": [
+   0.9968149287667905,
+   -0.07974959427895863,
+   0.0
+  ],
+  "root": 2.423,
+  "L": 2.515,
+  "end": 6.0383,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 2.73
+ },
+ {
+  "hook": "split stud 3 of buttock_shell",
+  "part": "buttock_shell",
+  "holes": [
+   "buttock_rim"
+  ],
+  "p": [
+   -24.5,
+   -29.3434,
+   253.3
+  ],
+  "d": [
+   0.07975,
+   0.99682,
+   0.0
+  ],
+  "side": [
+   0.9968149287667905,
+   -0.07974959427895863,
+   0.0
+  ],
+  "root": 1.1,
+  "L": 2.365,
+  "end": 4.5649999999999995,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 3.09
+ },
+ {
+  "hook": "split stud 1 of crotch_plate",
+  "part": "crotch_plate",
+  "holes": [
+   "front_cover"
+  ],
+  "p": [
+   -4.8,
+   36.57,
+   235.8
+  ],
+  "d": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "side": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "root": 1.64,
+  "L": 2.314,
+  "end": 5.053799999999999,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 3.23
+ },
+ {
+  "hook": "split stud 2 of crotch_plate",
+  "part": "crotch_plate",
+  "holes": [
+   "front_cover"
+  ],
+  "p": [
+   4.8,
+   36.57,
+   235.8
+  ],
+  "d": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "side": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "root": 1.64,
+  "L": 2.314,
+  "end": 5.053799999999999,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 3.23
+ },
+ {
+  "hook": "split stud 3 of crotch_plate",
+  "part": "crotch_plate",
+  "holes": [
+   "front_cover"
+  ],
+  "p": [
+   -8.2137,
+   42.3,
+   260.4
+  ],
+  "d": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "side": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "root": 1.154,
+  "L": 2.463,
+  "end": 4.7174,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 2.85
+ },
+ {
+  "hook": "split stud 4 of crotch_plate",
+  "part": "crotch_plate",
+  "holes": [
+   "front_cover"
+  ],
+  "p": [
+   8.2137,
+   42.3,
+   260.4
+  ],
+  "d": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "side": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "root": 1.154,
+  "L": 2.463,
+  "end": 4.7174,
+  "reach": 1.19,
+  "bend": 0.1514,
+  "catch": 0.19,
+  "strain": 2.85
+ },
+ {
+  "hook": "split stud 1 of belt_white",
+  "part": "belt_white",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -38.3425,
+   11.3,
+   289.4
+  ],
+  "d": [
+   0.93121,
+   0.10013,
+   -0.35046
+  ],
+  "side": [
+   0.10691049262099563,
+   -0.9942686490921535,
+   0.0
+  ],
+  "root": 1.1,
+  "L": 2.122,
+  "end": 4.3218,
+  "reach": 1.16,
+  "bend": 0.1155,
+  "catch": 0.16,
+  "strain": 2.93
+ },
+ {
+  "hook": "split stud 2 of belt_white",
+  "part": "belt_white",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -28.1,
+   -17.8211,
+   282.2
+  ],
+  "d": [
+   0.93121,
+   0.10013,
+   -0.35046
+  ],
+  "side": [
+   0.10691049262099563,
+   -0.9942686490921535,
+   0.0
+  ],
+  "root": 2.849,
+  "L": 1.901,
+  "end": 5.850399999999999,
+  "reach": 1.14,
+  "bend": 0.0918,
+  "catch": 0.14,
+  "strain": 2.9
+ },
+ {
+  "hook": "split stud 3 of belt_white",
+  "part": "belt_white",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -34.7,
+   -4.132,
+   287.0
+  ],
+  "d": [
+   0.93121,
+   0.10013,
+   -0.35046
+  ],
+  "side": [
+   0.10691049262099563,
+   -0.9942686490921535,
+   0.0
+  ],
+  "root": 1.599,
+  "L": 1.982,
+  "end": 4.6812,
+  "reach": 1.14,
+  "bend": 0.0918,
+  "catch": 0.14,
+  "strain": 2.67
+ },
+ {
+  "hook": "split stud 1 of belt_gold",
+  "part": "belt_gold",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -30.8344,
+   -19.6,
+   274.1
+  ],
+  "d": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "side": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "root": 2.458,
+  "L": 1.82,
+  "end": 5.3774999999999995,
+  "reach": 1.14,
+  "bend": 0.0918,
+  "catch": 0.14,
+  "strain": 3.16
+ },
+ {
+  "hook": "split stud 2 of belt_gold",
+  "part": "belt_gold",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -32.9,
+   33.0111,
+   272.0
+  ],
+  "d": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "side": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "root": 1.923,
+  "L": 1.902,
+  "end": 4.924899999999999,
+  "reach": 1.14,
+  "bend": 0.0918,
+  "catch": 0.14,
+  "strain": 2.9
+ },
+ {
+  "hook": "split stud 3 of belt_gold",
+  "part": "belt_gold",
+  "holes": [
+   "belt_liner"
+  ],
+  "p": [
+   -40.0932,
+   6.8,
+   285.2
+  ],
+  "d": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "side": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "root": 1.536,
+  "L": 1.983,
+  "end": 4.6190999999999995,
+  "reach": 1.14,
+  "bend": 0.0918,
+  "catch": 0.14,
+  "strain": 2.67
+ }
+]

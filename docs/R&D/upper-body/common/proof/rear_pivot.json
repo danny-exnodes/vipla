@@ -1,0 +1,97 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 1.9,
+ "tests": {
+  "pin goes in": {
+   "ok": true,
+   "worst_mm3": 0.0
+  },
+  "key": {
+   "goes_in": true,
+   "holds": true,
+   "play_mm": 0.12,
+   "worst_mm3": 0.0,
+   "strain_percent": 0.97,
+   "problems": []
+  },
+  "control: pin comes out without the key": {
+   "ok": true,
+   "came_out": true
+  },
+  "pin holds in lug and body": {
+   "play_mm": 0.05,
+   "ok": true,
+   "search_complete": true
+  },
+  "lug turns free": {
+   "ok": true,
+   "worst_mm3": 0.0
+  },
+  "one body: pin": {
+   "ok": true,
+   "volumes": [
+    88.29
+   ]
+  },
+  "one body: key": {
+   "ok": true,
+   "volumes": [
+    65.63
+   ]
+  },
+  "one body: body": {
+   "ok": true,
+   "volumes": [
+    142.52
+   ]
+  },
+  "one body: lug": {
+   "ok": true,
+   "volumes": [
+    279.85
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "pin": [
+     4.0,
+     0,
+     [
+      -3.58,
+      -0.73,
+      -1.86
+     ]
+    ],
+    "key": [
+     0.8,
+     0,
+     [
+      3.74,
+      3.5,
+      1.48
+     ]
+    ],
+    "body": [
+     0.8,
+     0,
+     [
+      -4.8,
+      -0.79,
+      1.79
+     ]
+    ],
+    "lug": [
+     0.6,
+     0,
+     [
+      3.28,
+      -3.84,
+      -5.0
+     ]
+    ]
+   }
+  }
+ }
+}

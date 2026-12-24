@@ -1,0 +1,506 @@
+{
+ "approved": [
+  [
+   "thigh_shell_outer",
+   {
+    "new_to_approved": {
+     "largest_mm": 0.394,
+     "share_over_003": 0.0002,
+     "over_006_near": [
+      [
+       -42,
+       -18,
+       174,
+       8
+      ]
+     ]
+    },
+    "approved_to_new": {
+     "largest_mm": 1.615,
+     "share_over_003": 0.0007,
+     "over_006_near": [
+      [
+       -42,
+       -18,
+       174,
+       30
+      ],
+      [
+       -39,
+       -18,
+       174,
+       10
+      ]
+     ]
+    }
+   }
+  ],
+  [
+   "thigh_shell_inner",
+   {
+    "new_to_approved": {
+     "largest_mm": 0.701,
+     "share_over_003": 0.001,
+     "over_006_near": [
+      [
+       -39,
+       -18,
+       174,
+       57
+      ]
+     ]
+    },
+    "approved_to_new": {
+     "largest_mm": 0.901,
+     "share_over_003": 0.0015,
+     "over_006_near": [
+      [
+       -39,
+       -18,
+       174,
+       83
+      ]
+     ]
+    }
+   }
+  ],
+  [
+   "rear_plate",
+   {
+    "new_to_approved": {
+     "largest_mm": 15.306,
+     "share_over_003": 0.1007,
+     "over_006_near": [
+      [
+       0,
+       -9,
+       273,
+       426
+      ],
+      [
+       3,
+       -9,
+       273,
+       400
+      ],
+      [
+       3,
+       -21,
+       273,
+       399
+      ],
+      [
+       0,
+       -21,
+       273,
+       391
+      ],
+      [
+       -3,
+       -21,
+       273,
+       389
+      ],
+      [
+       -3,
+       -9,
+       273,
+       376
+      ],
+      [
+       0,
+       -18,
+       273,
+       375
+      ],
+      [
+       0,
+       -15,
+       273,
+       371
+      ],
+      [
+       0,
+       -12,
+       273,
+       370
+      ],
+      [
+       -3,
+       -15,
+       273,
+       362
+      ]
+     ]
+    },
+    "approved_to_new": {
+     "largest_mm": 1.079,
+     "share_over_003": 0.0067,
+     "over_006_near": [
+      [
+       0,
+       -24,
+       273,
+       148
+      ],
+      [
+       3,
+       -24,
+       273,
+       130
+      ],
+      [
+       -3,
+       -24,
+       273,
+       123
+      ]
+     ]
+    }
+   }
+  ],
+  [
+   "stand_plug",
+   {
+    "new_to_approved": {
+     "largest_mm": 0.067,
+     "share_over_003": 0.0,
+     "over_006_near": [
+      [
+       -6,
+       -30,
+       255,
+       1
+      ]
+     ]
+    },
+    "approved_to_new": {
+     "largest_mm": 1.089,
+     "share_over_003": 0.1003,
+     "over_006_near": [
+      [
+       0,
+       -30,
+       252,
+       779
+      ],
+      [
+       0,
+       -30,
+       249,
+       762
+      ],
+      [
+       3,
+       -30,
+       249,
+       761
+      ],
+      [
+       -3,
+       -30,
+       249,
+       746
+      ],
+      [
+       3,
+       -30,
+       252,
+       715
+      ],
+      [
+       -3,
+       -30,
+       252,
+       649
+      ],
+      [
+       0,
+       -30,
+       246,
+       411
+      ],
+      [
+       3,
+       -30,
+       246,
+       367
+      ],
+      [
+       -3,
+       -30,
+       246,
+       309
+      ],
+      [
+       0,
+       -30,
+       255,
+       201
+      ]
+     ]
+    }
+   }
+  ],
+  [
+   "thigh_spear",
+   {
+    "new_to_approved": {
+     "largest_mm": 0.0,
+     "share_over_003": 0.0,
+     "over_006_near": []
+    },
+    "approved_to_new": {
+     "largest_mm": 0.0,
+     "share_over_003": 0.0,
+     "over_006_near": []
+    }
+   }
+  ]
+ ],
+ "thin": [
+  [
+   "thigh_shell_outer",
+   "new",
+   [
+    [
+     [
+      14.0,
+      -22.4,
+      22.2
+     ],
+     0.38,
+     0.003
+    ]
+   ]
+  ],
+  [
+   "thigh_shell_outer",
+   "before",
+   [
+    [
+     [
+      13.9,
+      -22.5,
+      22.4
+     ],
+     0.45,
+     0.011
+    ],
+    [
+     [
+      13.9,
+      -22.8,
+      24.0
+     ],
+     0.38,
+     0.005
+    ],
+    [
+     [
+      13.9,
+      -23.4,
+      26.5
+     ],
+     0.36,
+     0.003
+    ]
+   ]
+  ],
+  [
+   "thigh_shell_inner",
+   "new",
+   [
+    [
+     [
+      -9.0,
+      -27.5,
+      26.4
+     ],
+     3.06,
+     0.116
+    ],
+    [
+     [
+      -9.0,
+      -29.9,
+      26.1
+     ],
+     0.53,
+     0.01
+    ]
+   ]
+  ],
+  [
+   "thigh_shell_inner",
+   "before",
+   [
+    [
+     [
+      -9.0,
+      -27.5,
+      26.4
+     ],
+     3.06,
+     0.116
+    ],
+    [
+     [
+      -9.0,
+      -29.9,
+      26.1
+     ],
+     0.53,
+     0.01
+    ]
+   ]
+  ],
+  [
+   "rear_plate",
+   "new",
+   []
+  ],
+  [
+   "rear_plate",
+   "before",
+   []
+  ],
+  [
+   "stand_plug",
+   "new",
+   []
+  ],
+  [
+   "stand_plug",
+   "before",
+   []
+  ],
+  [
+   "thigh_spear",
+   "new",
+   []
+  ]
+ ],
+ "pry": {
+  "place": "notch in the pocket floor of both thigh shells behind the tip of the spear, blade from below out of the knee recess",
+  "pose": "straight",
+  "tip_F_leg": [
+   2.63,
+   -30.15,
+   30.44
+  ],
+  "blade_comes_along": [
+   -0.09,
+   0.17,
+   -0.98
+  ],
+  "tip_behind_the_spear_mm": 1.72,
+  "gap_to_spear_mm": 0.03,
+  "blade_overlap_mm3": 0.0001,
+  "ok": true
+ },
+ "hidden": {
+  "pry notch": {
+   "points": 761,
+   "eye -60 deg": [
+    0.62,
+    "from 210 deg (270 = rear)"
+   ],
+   "eye -45 deg": [
+    0.595,
+    "from 180 deg (270 = rear)"
+   ],
+   "eye -30 deg": [
+    0.364,
+    "from 180 deg (270 = rear)"
+   ],
+   "eye -20 deg": [
+    0.159,
+    "from 210 deg (270 = rear)"
+   ],
+   "eye -10 deg": [
+    0.045,
+    "from 210 deg (270 = rear)"
+   ],
+   "eye +0 deg": [
+    0.029,
+    "from 240 deg (270 = rear)"
+   ],
+   "eye +10 deg": [
+    0.021,
+    "from 240 deg (270 = rear)"
+   ],
+   "eye +20 deg": [
+    0.014,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +30 deg": [
+    0.013,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +45 deg": [
+    0.013,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +60 deg": [
+    0.003,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +80 deg": [
+    0.0,
+    "from 330 deg (270 = rear)"
+   ]
+  },
+  "spring arm": {
+   "points": 39120,
+   "eye -60 deg": [
+    0.0,
+    "from 330 deg (270 = rear)"
+   ],
+   "eye -45 deg": [
+    0.0,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye -30 deg": [
+    0.001,
+    "from 180 deg (270 = rear)"
+   ],
+   "eye -20 deg": [
+    0.0,
+    "from 240 deg (270 = rear)"
+   ],
+   "eye -10 deg": [
+    0.0,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +0 deg": [
+    0.001,
+    "from 300 deg (270 = rear)"
+   ],
+   "eye +10 deg": [
+    0.126,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +20 deg": [
+    0.281,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +30 deg": [
+    0.395,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +45 deg": [
+    0.43,
+    "from 270 deg (270 = rear)"
+   ],
+   "eye +60 deg": [
+    0.456,
+    "from 300 deg (270 = rear)"
+   ],
+   "eye +80 deg": [
+    0.394,
+    "from 330 deg (270 = rear)"
+   ]
+  }
+ }
+}

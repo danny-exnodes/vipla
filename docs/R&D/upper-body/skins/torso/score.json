@@ -1,0 +1,766 @@
+{
+ "alone, picture poses": {
+  "zone": "torso",
+  "stance": "view",
+  "views": {
+   "full": {
+    "area_mm2": 9752,
+    "sil": 0.8808463514054805,
+    "colour": 0.6574774392686318,
+    "dark": 0.715075045357084,
+    "covers": 0.6574774392686318,
+    "outline": [
+     5.63,
+     10.0
+    ],
+    "border": [
+     3.3,
+     10.0
+    ],
+    "seam": [
+     5.68,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 5162,
+    "sil": 0.8486484161630933,
+    "colour": 0.6842433496053848,
+    "dark": 0.7220919980215479,
+    "covers": 0.6842433496053848,
+    "outline": [
+     3.75,
+     10.0
+    ],
+    "border": [
+     3.76,
+     10.0
+    ],
+    "seam": [
+     5.49,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 11278,
+    "sil": 0.8733774458641969,
+    "colour": 0.5869567420227588,
+    "dark": 0.7046723479282986,
+    "covers": 0.5869567420227588,
+    "outline": [
+     5.97,
+     10.0
+    ],
+    "border": [
+     4.73,
+     10.0
+    ],
+    "seam": [
+     7.07,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.8676,
+   "colour": 0.6429,
+   "dark": 0.7139,
+   "covers": 0.6429
+  },
+  "spots": [
+   {
+    "view": "back",
+    "px": [
+     562,
+     419
+    ],
+    "mm2": 4142.0,
+    "want": "spine_insert",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     608,
+     492
+    ],
+    "mm2": 1738.5,
+    "want": "belly_core",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     615,
+     278
+    ],
+    "mm2": 940.3,
+    "want": "neck",
+    "got": "collar"
+   },
+   {
+    "view": "side2",
+    "px": [
+     503,
+     497
+    ],
+    "mm2": 596.8,
+    "want": "belly_core",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     716,
+     335
+    ],
+    "mm2": 359.6,
+    "want": "spine_hose",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     555,
+     283
+    ],
+    "mm2": 286.5,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     492,
+     326
+    ],
+    "mm2": 211.0,
+    "want": "shoulder_joint",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "back",
+    "px": [
+     698,
+     323
+    ],
+    "mm2": 192.7,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     561,
+     339
+    ],
+    "mm2": 162.0,
+    "want": "shoulder_joint",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "full",
+    "px": [
+     519,
+     292
+    ],
+    "mm2": 122.7,
+    "want": "chest_upper",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "back",
+    "px": [
+     427,
+     327
+    ],
+    "mm2": 62.7,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     440,
+     254
+    ],
+    "mm2": 62.2,
+    "want": "shoulder_joint",
+    "got": "armhole_liner"
+   }
+  ]
+ },
+ "alone, fixed cameras": {
+  "zone": "torso",
+  "stance": "mean",
+  "views": {
+   "full": {
+    "area_mm2": 9766,
+    "sil": 0.8739807872539831,
+    "colour": 0.5466611996251172,
+    "dark": 0.603549671977507,
+    "covers": 0.5466611996251172,
+    "outline": [
+     6.7,
+     10.0
+    ],
+    "border": [
+     4.66,
+     10.0
+    ],
+    "seam": [
+     6.39,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 5449,
+    "sil": 0.8432908912830558,
+    "colour": 0.6271425073457395,
+    "dark": 0.6639324191968659,
+    "covers": 0.6271425073457395,
+    "outline": [
+     3.91,
+     10.0
+    ],
+    "border": [
+     4.03,
+     10.0
+    ],
+    "seam": [
+     4.84,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 11285,
+    "sil": 0.8731891388798964,
+    "colour": 0.5802241825833603,
+    "dark": 0.6948446099061185,
+    "covers": 0.5802241825833603,
+    "outline": [
+     6.07,
+     10.0
+    ],
+    "border": [
+     4.8,
+     10.0
+    ],
+    "seam": [
+     7.14,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.8635,
+   "colour": 0.5847,
+   "dark": 0.6541,
+   "covers": 0.5847
+  },
+  "spots": [
+   {
+    "view": "back",
+    "px": [
+     561,
+     418
+    ],
+    "mm2": 4085.1,
+    "want": "spine_insert",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     604,
+     427
+    ],
+    "mm2": 3509.6,
+    "want": "belly_core",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     557,
+     295
+    ],
+    "mm2": 778.4,
+    "want": "armhole_liner",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     503,
+     495
+    ],
+    "mm2": 551.8,
+    "want": "belly_core",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     522,
+     305
+    ],
+    "mm2": 472.3,
+    "want": "chest_upper",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     717,
+     338
+    ],
+    "mm2": 414.7,
+    "want": "spine_hose",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "full",
+    "px": [
+     704,
+     299
+    ],
+    "mm2": 137.9,
+    "want": "armhole_liner",
+    "got": "chest_upper"
+   },
+   {
+    "view": "back",
+    "px": [
+     429,
+     333
+    ],
+    "mm2": 120.5,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     625,
+     495
+    ],
+    "mm2": 112.8,
+    "want": "forearm_shell",
+    "got": "belly_core"
+   },
+   {
+    "view": "full",
+    "px": [
+     506,
+     437
+    ],
+    "mm2": 110.4,
+    "want": "chest_lower",
+    "got": "side_badge"
+   },
+   {
+    "view": "back",
+    "px": [
+     702,
+     336
+    ],
+    "mm2": 96.9,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     443,
+     257
+    ],
+    "mm2": 70.6,
+    "want": "pad_lip",
+    "got": "armhole_liner"
+   }
+  ]
+ },
+ "with stand-ins, picture poses": {
+  "zone": "torso",
+  "stance": "view",
+  "views": {
+   "full": {
+    "area_mm2": 9990,
+    "sil": 0.9653938493197668,
+    "colour": 0.7447925002858122,
+    "dark": 0.7973019320910026,
+    "covers": 0.7447925002858122,
+    "outline": [
+     5.46,
+     10.0
+    ],
+    "border": [
+     2.55,
+     9.22
+    ],
+    "seam": [
+     4.89,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 5347,
+    "sil": 0.9421199875660553,
+    "colour": 0.7105584913480468,
+    "dark": 0.761392601802922,
+    "covers": 0.7105584913480468,
+    "outline": [
+     3.45,
+     10.0
+    ],
+    "border": [
+     2.81,
+     9.64
+    ],
+    "seam": [
+     5.89,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 11278,
+    "sil": 0.9581012082301198,
+    "colour": 0.833587786259542,
+    "dark": 0.8471462514534149,
+    "covers": 0.833587786259542,
+    "outline": [
+     3.41,
+     10.0
+    ],
+    "border": [
+     2.29,
+     9.21
+    ],
+    "seam": [
+     6.19,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.9552,
+   "colour": 0.763,
+   "dark": 0.8019,
+   "covers": 0.763
+  },
+  "spots": [
+   {
+    "view": "full",
+    "px": [
+     693,
+     467
+    ],
+    "mm2": 626.9,
+    "want": "chest_rim",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     498,
+     491
+    ],
+    "mm2": 470.8,
+    "want": "belly_plate_1",
+    "got": "belly_core"
+   },
+   {
+    "view": "full",
+    "px": [
+     647,
+     341
+    ],
+    "mm2": 375.6,
+    "want": "sternum",
+    "got": "chest_upper"
+   },
+   {
+    "view": "side2",
+    "px": [
+     716,
+     334
+    ],
+    "mm2": 365.1,
+    "want": "spine_hose",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     555,
+     284
+    ],
+    "mm2": 287.7,
+    "want": "armhole_liner",
+    "got": "standin_neck"
+   },
+   {
+    "view": "full",
+    "px": [
+     530,
+     536
+    ],
+    "mm2": 259.5,
+    "want": "side_rod",
+    "got": "belly_core"
+   },
+   {
+    "view": "full",
+    "px": [
+     578,
+     513
+    ],
+    "mm2": 219.0,
+    "want": "side_piston_body",
+    "got": "belly_core"
+   },
+   {
+    "view": "full",
+    "px": [
+     492,
+     326
+    ],
+    "mm2": 211.0,
+    "want": "shoulder_joint",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "back",
+    "px": [
+     698,
+     323
+    ],
+    "mm2": 192.7,
+    "want": "armhole_liner",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     457,
+     516
+    ],
+    "mm2": 176.6,
+    "want": "side_rod",
+    "got": "belly_core"
+   },
+   {
+    "view": "side2",
+    "px": [
+     561,
+     339
+    ],
+    "mm2": 162.0,
+    "want": "shoulder_joint",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "back",
+    "px": [
+     562,
+     568
+    ],
+    "mm2": 144.1,
+    "want": "spine_column",
+    "got": "belly_plate_3"
+   }
+  ]
+ },
+ "with stand-ins, fixed cameras": {
+  "zone": "torso",
+  "stance": "mean",
+  "views": {
+   "full": {
+    "area_mm2": 10099,
+    "sil": 0.9610970606418254,
+    "colour": 0.6069465520148373,
+    "dark": 0.6740965548249311,
+    "covers": 0.6069465520148373,
+    "outline": [
+     6.36,
+     10.0
+    ],
+    "border": [
+     3.86,
+     10.0
+    ],
+    "seam": [
+     5.7,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 5748,
+    "sil": 0.9300011614851523,
+    "colour": 0.6449920631847923,
+    "dark": 0.6901738356111348,
+    "covers": 0.6449920631847923,
+    "outline": [
+     3.62,
+     10.0
+    ],
+    "border": [
+     3.11,
+     10.0
+    ],
+    "seam": [
+     5.45,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 11285,
+    "sil": 0.9591337404456667,
+    "colour": 0.8227039268815465,
+    "dark": 0.8365248513770372,
+    "covers": 0.8227039268815465,
+    "outline": [
+     3.34,
+     10.0
+    ],
+    "border": [
+     2.44,
+     8.98
+    ],
+    "seam": [
+     6.21,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.9501,
+   "colour": 0.6915,
+   "dark": 0.7336,
+   "covers": 0.6915
+  },
+  "spots": [
+   {
+    "view": "full",
+    "px": [
+     669,
+     425
+    ],
+    "mm2": 1414.0,
+    "want": "chest_upper",
+    "got": "chest_upper"
+   },
+   {
+    "view": "full",
+    "px": [
+     563,
+     515
+    ],
+    "mm2": 1352.7,
+    "want": "belly_core",
+    "got": "belly_core"
+   },
+   {
+    "view": "side2",
+    "px": [
+     557,
+     294
+    ],
+    "mm2": 786.7,
+    "want": "armhole_liner",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "full",
+    "px": [
+     522,
+     305
+    ],
+    "mm2": 473.0,
+    "want": "chest_upper",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     717,
+     337
+    ],
+    "mm2": 417.2,
+    "want": "background",
+    "got": "armhole_liner"
+   },
+   {
+    "view": "side2",
+    "px": [
+     496,
+     486
+    ],
+    "mm2": 407.5,
+    "want": "side_rod",
+    "got": "belly_core"
+   },
+   {
+    "view": "back",
+    "px": [
+     557,
+     519
+    ],
+    "mm2": 296.7,
+    "want": "spine_column",
+    "got": "belly_core"
+   },
+   {
+    "view": "back",
+    "px": [
+     483,
+     468
+    ],
+    "mm2": 251.1,
+    "want": "belly_core",
+    "got": "chest_lower"
+   },
+   {
+    "view": "full",
+    "px": [
+     537,
+     212
+    ],
+    "mm2": 139.8,
+    "want": "neck",
+    "got": "collar"
+   },
+   {
+    "view": "full",
+    "px": [
+     704,
+     299
+    ],
+    "mm2": 137.9,
+    "want": "armhole_liner",
+    "got": "chest_upper"
+   },
+   {
+    "view": "full",
+    "px": [
+     609,
+     201
+    ],
+    "mm2": 134.8,
+    "want": "jaw",
+    "got": "standin_neck"
+   },
+   {
+    "view": "back",
+    "px": [
+     635,
+     548
+    ],
+    "mm2": 128.2,
+    "want": "belly_core",
+    "got": "nothing"
+   }
+  ]
+ }
+}

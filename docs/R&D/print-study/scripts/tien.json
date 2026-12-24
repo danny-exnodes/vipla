@@ -1,0 +1,31 @@
+{
+ "so_dong": 61,
+ "goi_chot": 516510,
+ "kim_loai_da_co_gia": 616510,
+ "dien_da_co_gia": 1656192,
+ "scs": 7670000,
+ "sts": 9213750,
+ "chua_co_gia": [
+  "servo Feetech HL-3606-C001 cho khớp gập bụng cùng kích thước STS3032",
+  "đĩa kim loại 25 răng của STS3032 Ø18 x 2, cao 4.5, tám lỗ M2 trên vòng Ø12",
+  "dây hoặc thanh thép cứng Ø1.6 cắt thẳng, chốt ngắn cần thép tôi",
+  "dây inox lò xo Ø1.2 cho 4 thanh kéo cổ chân và 10 chốt nhỏ",
+  "dây inox lò xo Ø1.0 cho 2 dây kéo nhỏ và 2 chốt nắp vai",
+  "thanh truyền thép không gỉ 46.3 x 6.0 x 1.5",
+  "thanh truyền thép không gỉ 21.0 x 4.4 x 2.4",
+  "thanh truyền thép không gỉ 19.4 x 4.4 x 2.4",
+  "chốt bi, bi Ø3.0, chân trơn Ø1.6 bi Ø3.0, chân Ø1.6, dài 5.9",
+  "chốt bi, bi Ø3.0, chân trơn Ø1.6 bi Ø3.0, chân Ø1.6, dài 5.8",
+  "chốt bi, bi Ø3.0, chân trơn Ø1.6 bi Ø3.0, chân Ø1.6, dài 5.7",
+  "chốt bi, bi Ø3.0, chân trơn Ø1.6 bi Ø3.0, chân Ø1.6, dài 5.7",
+  "chốt bậc Ø3.0 / Ø1.56 x 3.76",
+  "dây silicon 18 AWG, phích 5264, hộp cầu chì, công tắc, mạch chặn quá áp "
+ ],
+ "cay_dung": {
+  "3.0": 11,
+  "2.0": 22,
+  "4.0": 5,
+  "1.5": 4
+ },
+ "dot1": 4603460
+}

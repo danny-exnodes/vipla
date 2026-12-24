@@ -1,0 +1,77 @@
+{
+ "belt_liner": {
+  "why": "thin skin beside a hidden peg hole removed",
+  "membrane_only": true,
+  "taken_off_mm3": 1.022,
+  "added_mm3": 0.0,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "buttock_rim": {
+  "why": "thin skin beside a hidden peg hole removed",
+  "membrane_only": true,
+  "taken_off_mm3": 0.957,
+  "added_mm3": 0.0,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "front_cover": {
+  "why": "thin skin beside a hidden peg hole removed",
+  "membrane_only": true,
+  "taken_off_mm3": 0.538,
+  "added_mm3": 0.0,
+  "crumbs_dropped_mm3": [
+   0.0017,
+   0.0016
+  ],
+  "needles_merged_within_mm": 0
+ },
+ "shin_bone": {
+  "why": "paper-thin web beside the hole of knee_post_insert removed",
+  "membrane_only": true,
+  "taken_off_mm3": 0.32,
+  "added_mm3": -0.0,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_block": {
+  "why": "paper-thin lip at a peg hole removed",
+  "membrane_only": true,
+  "taken_off_mm3": 0.104,
+  "added_mm3": -0.0,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "roll_cover": {
+  "why": "spring arm with a tooth behind the rail and two ledges in front: before it could slide 7 mm forward and 5 mm to the rear",
+  "membrane_only": false,
+  "taken_off_mm3": 19.5,
+  "added_mm3": 7.018,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_barrel_gap": {
+  "why": "two membranes of about 0.1 mm at the slots opened, inner slot ends filled: the plate no longer hangs together by 0.35 mm; slots 0.12 mm wider than the arms on the whole way in (step 'barrel' had a snag)",
+  "membrane_only": false,
+  "taken_off_mm3": 2.507,
+  "added_mm3": 11.947,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_barrel": {
+  "why": "the inner ends of its arms stop at knee_barrel_gap instead of reaching through it",
+  "membrane_only": false,
+  "taken_off_mm3": 9.628,
+  "added_mm3": 0.0,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "link_dowel": {
+  "why": "length 7.6 mm as in the manifest, before 7.45",
+  "membrane_only": false,
+  "taken_off_mm3": 0.016,
+  "added_mm3": 1.26,
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "zone": "upper body",
+ "stance": "mean",
+ "views": {
+  "full": {
+   "area_mm2": 27102,
+   "sil": 0.8100442096395123,
+   "colour": 0.5205281536275131,
+   "dark": 0.5479160843565588,
+   "covers": 0.5438927315888307,
+   "outline": [
+    3.55,
+    7.29
+   ],
+   "border": [
+    2.47,
+    7.05
+   ],
+   "seam": [
+    5.4,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 16712,
+   "sil": 0.8900657055996862,
+   "colour": 0.648661370991468,
+   "dark": 0.666947795103135,
+   "covers": 0.6715700696283221,
+   "outline": [
+    2.8,
+    10.0
+   ],
+   "border": [
+    1.83,
+    4.78
+   ],
+   "seam": [
+    4.4,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 28563,
+   "sil": 0.703483710612823,
+   "colour": 0.5307246706042708,
+   "dark": 0.546750140310554,
+   "covers": 0.5522723628297298,
+   "outline": [
+    4.95,
+    10.0
+   ],
+   "border": [
+    3.15,
+    10.0
+   ],
+   "seam": [
+    6.52,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.8012,
+  "colour": 0.5666,
+  "dark": 0.5872,
+  "covers": 0.5892
+ },
+ "spots": [
+  {
+   "view": "back",
+   "px": [
+    833,
+    522
+   ],
+   "mm2": 6912.4,
+   "want": "background",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    330,
+    553
+   ],
+   "mm2": 6187.8,
+   "want": "background",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    287,
+    573
+   ],
+   "mm2": 4585.7,
+   "want": "background",
+   "got": "blade"
+  },
+  {
+   "view": "full",
+   "px": [
+    735,
+    523
+   ],
+   "mm2": 2987.3,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    680,
+    465
+   ],
+   "mm2": 2739.3,
+   "want": "background",
+   "got": "blade"
+  },
+  {
+   "view": "back",
+   "px": [
+    313,
+    380
+   ],
+   "mm2": 1732.7,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    562,
+    246
+   ],
+   "mm2": 1583.7,
+   "want": "armhole_liner",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    614,
+    158
+   ],
+   "mm2": 1227.7,
+   "want": "background",
+   "got": "jaw"
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+{
+ "units": "mm, world frame, straight pose; x to the right of the robot, y front, z up",
+ "note": "outer skins of step 7; material is a proposal, the documents name no print material; pegs and inner faces come from the armour step; pull-off directions of the head parts were tested without the frame (checks.json, way_on_overlap_mm3), the neck parts were not tested",
+ "order": [
+  [
+   [
+    "h_visor"
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   [
+    "h_visor_plate_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_visor_plate_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_jaw",
+    "h_visor_strut_l",
+    "h_visor_strut_r"
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   [
+    "h_side_panel_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_side_panel_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_rear_panel",
+    "h_rear_vent"
+   ],
+   [
+    0,
+    -1,
+    0
+   ]
+  ],
+  [
+   [
+    "h_helmet_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_helmet_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_rear_band_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_rear_band_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_ear_barrel_joint_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_ear_barrel_joint_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_ear_barrel"
+   ],
+   [
+    0,
+    -0.985,
+    0.17
+   ]
+  ],
+  [
+   [
+    "h_ear_barrel_cap"
+   ],
+   [
+    0,
+    -0.985,
+    0.17
+   ]
+  ],
+  [
+   [
+    "h_jaw_lip"
+   ],
+   [
+    0,
+    0,
+    -1
+   ]
+  ],
+  [
+   [
+    "h_jaw_bolt_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_jaw_bolt_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_chin_plate"
+   ],
+   [
+    0,
+    0.87,
+    -0.5
+   ]
+  ],
+  [
+   [
+    "h_mouth_barrel"
+   ],
+   [
+    0,
+    0,
+    -1
+   ]
+  ],
+  [
+   [
+    "h_mouth_barrel_tip"
+   ],
+   [
+    0,
+    0.974,
+    -0.228
+   ]
+  ],
+  [
+   [
+    "h_ear_disc_l"
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_ear_disc_r"
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  [
+   [
+    "h_brow_plate"
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   [
+    "h_tail_plate"
+   ],
+   [
+    0,
+    -0.6,
+    0.8
+   ]
+  ],
+  [
+   [
+    "h_crown_strip"
+   ],
+   [
+    0,
+    0.3,
+    0.95
+   ]
+  ]
+ ],
+ "parts": {
+  "h_helmet_l": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 8,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "left half of the white helmet, split on the middle plane x = 0; seam lies under h_brow_plate, h_crown_strip and h_tail_plate; no seam shows",
+   "cover": false
+  },
+  "h_helmet_r": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 9,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "right half, mirror of h_helmet_l",
+   "cover": false
+  },
+  "h_crown_strip": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 26,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    0.3,
+    0.95
+   ],
+   "seam": "cover: hides the middle seam of the helmet on the crown, y -4 to 36",
+   "cover": true
+  },
+  "h_brow_plate": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 24,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "cover, not in the concept: hides the middle seam from the front end of the crown strip down to the mouth edge; its two side lines run on from the edges of the gold strip",
+   "cover": true
+  },
+  "h_tail_plate": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 25,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    -0.6,
+    0.8
+   ],
+   "seam": "cover, not in the concept: hides the middle seam between the rear end of the crown strip and the rear panel",
+   "cover": true
+  },
+  "h_side_panel_l": {
+   "colour": "carbon",
+   "material": "carbon-look, printed and wrapped or painted",
+   "body": "head",
+   "step": 5,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "one piece per side; edges: helmet border in front and above, visor border and jaw below, rear panel behind; middle hole under the ear disc",
+   "cover": false
+  },
+  "h_side_panel_r": {
+   "colour": "carbon",
+   "material": "carbon-look, printed and wrapped or painted",
+   "body": "head",
+   "step": 6,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "one piece per side; edges: helmet border in front and above, visor border and jaw below, rear panel behind; middle hole under the ear disc",
+   "cover": false
+  },
+  "h_rear_band_l": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 10,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "one piece per side between ear disc and rear panel",
+   "cover": false
+  },
+  "h_rear_band_r": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 11,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "one piece per side between ear disc and rear panel",
+   "cover": false
+  },
+  "h_rear_panel": {
+   "colour": "carbon",
+   "material": "carbon-look, printed and wrapped or painted",
+   "body": "head",
+   "step": 7,
+   "goes_on": "from behind, along +y",
+   "pull_off_direction": [
+    0,
+    -1,
+    0
+   ],
+   "seam": "one piece over the middle, no seam; edges are the borders to the helmet, bands and side panels",
+   "cover": false
+  },
+  "h_jaw": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 4,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "one open U, no seam; goes over the visor from the front together with the two pins",
+   "cover": false
+  },
+  "h_jaw_lip": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 16,
+   "goes_on": "from below, straight up",
+   "pull_off_direction": [
+    0,
+    0,
+    -1
+   ],
+   "seam": "three pieces for now: the lower lip (one open U) and two round pins that show in the jaw slots; the pins are joined to the lip by the inner work, or stay plain pins",
+   "cover": false
+  },
+  "h_chin_plate": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 19,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    0.87,
+    -0.5
+   ],
+   "seam": "cover: closes the front of jaw and lip",
+   "cover": true
+  },
+  "h_jaw_bolt_l": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 17,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "round cover in the jaw, hides a peg",
+   "cover": true
+  },
+  "h_jaw_bolt_r": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 18,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "round cover in the jaw, hides a peg",
+   "cover": true
+  },
+  "h_visor_strut_l": {
+   "colour": "gunmetal",
+   "material": "plain steel pin",
+   "body": "head",
+   "step": 4,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "straight round pin 1.2 mm; its lower end sits in the jaw",
+   "cover": false
+  },
+  "h_visor_strut_r": {
+   "colour": "gunmetal",
+   "material": "plain steel pin",
+   "body": "head",
+   "step": 4,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "straight round pin 1.2 mm; its lower end sits in the jaw",
+   "cover": false
+  },
+  "h_visor": {
+   "colour": "black",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 1,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "one piece, dark; carries the mouth grille and two lenses per side",
+   "cover": false
+  },
+  "h_ear_disc_l": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 22,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "cover: closes the hole of the side panel, hides the peg",
+   "cover": true
+  },
+  "h_ear_barrel_joint_l": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 12,
+   "goes_on": "from the left, along +x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "knuckle, hides the corner where helmet, side panel, band and rear panel meet",
+   "cover": false
+  },
+  "h_ear_disc_r": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 23,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "cover: closes the hole of the side panel, hides the peg",
+   "cover": true
+  },
+  "h_ear_barrel_joint_r": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 13,
+   "goes_on": "from the right, along -x",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "knuckle, hides the corner where helmet, side panel, band and rear panel meet",
+   "cover": false
+  },
+  "h_ear_barrel": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 14,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    -0.985,
+    0.17
+   ],
+   "seam": "turned part, left side only, plugs into the knuckle along its axis",
+   "cover": false
+  },
+  "h_ear_barrel_cap": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 15,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    -0.985,
+    0.17
+   ],
+   "seam": "turned part, left side only, plugs into the barrel",
+   "cover": false
+  },
+  "h_mouth_barrel": {
+   "colour": "white",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 20,
+   "goes_on": "from below, straight up",
+   "pull_off_direction": [
+    0,
+    0,
+    -1
+   ],
+   "seam": "turned part with a saddle under the chin, left side only",
+   "cover": false
+  },
+  "h_mouth_barrel_tip": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 21,
+   "goes_on": "against the pull-off direction",
+   "pull_off_direction": [
+    0,
+    0.974,
+    -0.228
+   ],
+   "seam": "turned part, plugs into the mouth barrel",
+   "cover": false
+  },
+  "h_neck_front": {
+   "colour": "black",
+   "material": "printed resin, painted",
+   "body": "neck",
+   "step": 27,
+   "goes_on": "from the front, along -y",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "front half of the neck sleeve; both seams lie under h_neck_rods",
+   "cover": false
+  },
+  "h_neck_rear": {
+   "colour": "carbon",
+   "material": "carbon-look, printed and wrapped or painted",
+   "body": "neck",
+   "step": 28,
+   "goes_on": "from behind, along +y",
+   "pull_off_direction": [
+    0,
+    -1,
+    0
+   ],
+   "seam": "rear half of the neck sleeve; both seams lie under h_neck_rods",
+   "cover": false
+  },
+  "h_neck_rods": {
+   "colour": "gunmetal",
+   "material": "printed resin, painted",
+   "body": "neck",
+   "step": 29,
+   "goes_on": "from left and right, along x",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "two covers, left and right: hide the seams of the neck sleeve",
+   "cover": true
+  },
+  "h_neck_hoses": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "neck",
+   "step": 30,
+   "goes_on": "from behind, along +y",
+   "pull_off_direction": [
+    0,
+    -1,
+    0
+   ],
+   "seam": "two hoses in grooves of the rear neck half",
+   "cover": false
+  },
+  "h_visor_plate_l": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 2,
+   "goes_on": "from the left, along +x, into its pocket in the visor",
+   "pull_off_direction": [
+    -1,
+    0,
+    0
+   ],
+   "seam": "small inlay beside the mouth grille, as in full and side2",
+   "cover": false
+  },
+  "h_visor_plate_r": {
+   "colour": "gold",
+   "material": "printed resin, painted",
+   "body": "head",
+   "step": 3,
+   "goes_on": "from the right, along -x, into its pocket in the visor",
+   "pull_off_direction": [
+    1,
+    0,
+    0
+   ],
+   "seam": "small inlay beside the mouth grille, as in full and side2",
+   "cover": false
+  },
+  "h_rear_vent": {
+   "colour": "black",
+   "material": "printed resin",
+   "body": "head",
+   "step": 7,
+   "goes_on": "into the rear panel from inside, before the panel goes on",
+   "pull_off_direction": [
+    0,
+    1,
+    0
+   ],
+   "seam": "inlay that shows dark in the two slots of the rear panel",
+   "cover": false
+  }
+ },
+ "alternative": {
+  "folder": "alt",
+  "what": "helmet in one piece without h_brow_plate and h_tail_plate, as in the concept",
+  "pull_off_direction": "30 to 65 degrees up from the front",
+  "tested": "helmet against visor, jaw, pins, rear panel, pitch servo and the h_skull of head/out: no new contact at 30 to 65 degrees; side panels after the helmet and before the rear panel: no contact",
+  "order": "visor, jaw, one-piece helmet, side panels, rear panel, then as in order"
+ }
+}

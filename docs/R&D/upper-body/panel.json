@@ -1,0 +1,360 @@
+{
+ "props": [
+  {
+   "name": "contracts",
+   "approach": "Spend about 40 minutes fixing a contract with numbers, then build torso, arm and head in parallel, each in its own folder, and join them at the end.\n\nWhy it works here: I swept the concept solid, one joint at a time. The modules hardly meet.\n- Head against chest: at most 4 mm3 up to 60 deg yaw.\n- Arms against pelvis and thighs: at most 2 mm3 in shoulder pitch, crunch and 30 deg waist yaw.\n- Arm raised outward against chest: 0.\n\nOnly the shoulder forward swing really crosses a border, so that is where the contract needs care. The other large conflicts (elbow, belly fold, pauldron over upper arm) lie inside one module, where a single agent can solve them.\n\nEvery servo has a place in the solid, but not where the generated frame puts all of them. If three agents found that out separately, they would move shared joints against each other. The contract settles it once:\n- Neck axis goes back from y 12.07 to y 6.\n- Head shell goes back 6 mm.\n- Shoulder is cut at x = 44.\n- Elbow is driven directly.\n- Wrist axis is tilted or offset.\n\nParallel work is also the only way I see to fit the night. The two comparable modules took 152 and 154 minutes, joining took 93, and halves with checks took 219. Three modules in a row would pass 07:00.\n\nEach builder works outline, frame, halves, pegs, and runs `wb.py check` after each stage. At 05:00 the shapes freeze. A module that is behind is delivered at its last clean stage and labelled as such.",
+   "steps": [
+    "Contract, one agent (00:05-00:45): write contract.json with flange centres, axes, pin positions, cut planes, joint limits, territory solids (STL) for torso, arm and head, and the loads. Remove the cut-off blade stub from the forearm solid and move the head solid back 6 mm first.",
+    "In the same 40 minutes a second agent makes the colour and outline reference for the upper body in the three pictures (existing masks and part maps cover only the lower body) and models the blade from the pictures.",
+    "Contract gate, by script, before anyone builds: dummy servos, flanges and territory solids are swept in the workbench. Pass = no servo overlap, at least 1.95 mm from servo to outside where a moving shell covers it (0.85 shell + 0.3 gap + 0.8 wall), and a table of how far the arm must be rolled out for each forward angle.",
+    "Three builders start together. Stage A (about 40 min): outline split into visible parts, scored against the three pictures. Stage B (about 60 min): frame with servo trays, keys, bearings and flange; overlap and motion check.",
+    "Stage C (about 50 min): shells in halves, seams under outermost pieces, insertion path tested against the real frame. Stage D (about 40 min): pegs and snaps from the workbench library, strain measured on the saved STL, build-order.json with 'against' filled in.",
+    "The contract agent stays on as the only one who may change the contract. A builder asks for a change in writing; it is accepted only if the script of the gate still passes, and both neighbours are told.",
+    "Trial join every hour from 02:00 with whatever STL files exist, so that a wrong border shows up early and not at 05:00.",
+    "05:00 freeze and join: mirror the arm, put all modules on lower-body/out, check only pairs across the borders plus combined poses (forward swing with outward roll, crunch with arms forward, waist yaw).",
+    "05:40 independent check by an agent that built nothing: escape paths, thin walls around peg holes, real spring lengths, forbidden words, plug-in path of each module. Then repairs and one re-check.",
+    "06:40 RESULT.md per module, pictures against the concept, OPEN-FOR-SLIDING.md, list of everything not checked."
+   ],
+   "module_design": {
+    "torso": "Servos: crunch and two shoulder pitch STS3032, neck yaw SCS0009. The waist servo is already in the pelvis.\nFrame: (1) abdomen_frame sits on the waist horn with two pins and a quarter-turn ring, and holds the crunch servo lying across, shaft on x at z 323.5 (19.8 mm to the outside). (2) chest_core is one block with two trays back to back. Each shoulder servo has its shaft outward at y -8.3, z 374.4, spline tip at x 41.7, case hanging down. The cases start at x 9.8, so a 19.6 mm slot stays free in the middle for spine and wires. (3) The neck servo hangs in the top of chest_core, shaft up at (0, 6, 404.5). Each servo is held by its ears in slots plus a slide-in key with click tongues, as in the pelvis.\nArmour: chest shell in front and back halves put on along y, seam down the flank under the arm and over the shoulder line. Outermost pieces that lock it: collar, the grey label plate on the flank, two pectoral plates over the centre line with the carbon and gold insert. Back: left and right plates with the open spine insert between them, as in the picture. A dark round shoulder drum fills the space inside x 44.\nBelly: overlapping carbon plates carried half by abdomen and half by chest, side rods as fixed detail. In the solid the fold costs 14 cm3 at -25 deg and 34 cm3 at +30, so I plan about -25 to +15 and report it.",
+    "arm": "Servos: shoulder roll STS3032, elbow and wrist SCS0009. Built once, mirrored.\nshoulder_yoke plugs on the pitch flange and holds the roll servo, shaft pointing forward, case between z 366 and 410 and outside x 46.\nPauldron: front and back halves, seam over the crown under one added narrow strip; the dark lower lip of the concept locks the bottom edge.\nupper_arm bracket is held at two ends: roll horn in front, 4 mm steel pin behind. The passive twist ring sits between z 351 and 365, in the free height between roll case and elbow case.\nelbow_housing holds the elbow servo with its shaft directly on the elbow axis, no gears. Its horn plate and rear bearing come out as the two metal discs of the concept, so they are visible frame without a shell. Upper-arm shell: white front half and gold rear half, seam on the existing colour border.\nForearm: frame with the wrist servo lengthwise near (92, -14, 280). A straight shaft does not fit; its axis lies 4 to 6 mm beside the forearm axis, so either tilt the wrist axis roughly 10 deg or use one offset coupling; the contract decides. Shell: inner white half and outer half with gold panel and carbon insert, seam on the gold edge. The gold cuff is the outermost ring and locks both halves and the foot of the blade; the blade has a keyed foot and two pegs.\nHand: palm in two halves, posed fingers plugged in, no finger joints.",
+    "head": "Servo: neck pitch SCS0009 inside the head. The yaw servo stays in the chest.\nneck_post plugs on the yaw flange at z 404.5 with two pins of different size and a quarter-turn ring, and carries the pitch axis at (0, 6, 436). It is visible frame with rods and wires as fixed detail.\nskull_frame turns on the pitch axis; the servo case sits crosswise in it, shaft on x, held by a slide-in key; the horn side drives neck_post and the other side runs on a steel pin.\nArmour: helmet in left and right halves put on along x. The crown seam lies under the gold top strip, which already exists in the concept, and is the lock piece. The rear seam lies under the carbon back plate, the front seam ends in the dark visor. Ear discs are press-in pieces over the pitch axis and hide the pin. Jaw is a separate piece with two pegs; the mouth barrel and the short side barrel are single plug-in parts with a flat so that they cannot turn.\nLimits planned: yaw 60 each way, pitch -20 to +20. At -30 (nodding) the chin runs 1.4 cm3 into the chest; at -20 it is 0.09 cm3, which is trimmed at the hidden inner edge of the collar.\nThis is the smallest module, so its builder should finish first and then take over the pictures and the trial joins.",
+    "interfaces": "World mm; right side given, left is x -> -x.\nWaist (fixed, not ours to change): (0, 7.58, 289.5), vertical, 30 deg each way.\nShoulder: cut plane x = 44. Flange centre (43.7, -8.3, 374.4), axis x. Spline tip at x 41.7 plus 2 mm horn. Chest owns x < 44 near the shoulder, arm owns x > 44. This moves 26 of 81 cm3 of the generated yoke to the chest as a dark drum and leaves a hidden round pocket of 4.5 cm3 in the chest instead of 22.7. Pitch -20 to 90 forward, roll 0 to 90 outward, 0 inward (5 deg inward already costs 2.7 cm3 of chest).\nForward swing with the arm straight down needs up to 9.2 cm3 of the chest flank (x 44-51 mostly, z 324-387). Choice in the contract: a table of least outward roll per pitch angle, as for the knees, plus a small hidden cut. How much roll is enough: not yet measured.\nNeck: flange (0, 6, 404.5), axis z; head module is everything above; yaw 60 each way.\nConnector, same for all three: steel pins 3 and 2 mm standing out 2 mm, holes 3.04 and 2.04, quarter-turn lock ring with click, cover disc that seats only on a closed lock (copy of the hip). Plug-in: arm about 5 mm along x, head straight down, torso straight down.\nCables: one 3-wire plug per joint, 40 mm slack; space reserved, plug type open.\nTerritory solids keep 0.3 mm from each other over the whole range. Nobody edits a neighbour's folder."
+   },
+   "risks": [
+    "A wrong contract is the main risk: an error at the shoulder found at 05:00 costs two modules. Counter: scripted gate at 00:45 and trial joins every hour.",
+    "The shoulder is not fully solved. Forward swing meets the chest flank by up to 9.2 cm3 and I did not measure how much outward roll clears it. If the answer is poor, forward range at roll 0 will be small.",
+    "The arm is by far the hardest module: three servos, a twist ring, a wrist offset and the blade. It may not finish in the same time as the head. The head builder is planned as help from about 03:30.",
+    "Elbow is tight: 2.8 to 3.0 mm around the case at the present centre, but with horn plate and rear bearing at most 1.05 mm, and that only with the centre raised 3 mm. It works only if the discs stay visible frame, as in the picture. One millimetre along the axis changes the result.",
+    "My fit test looked at each servo in the solid, plus the distance between chest and neck servos. Horn cranks, cables, trays with keys and finger access are not checked.",
+    "The concept solid alone does not reach the outline goal: 0.89, 0.84 and 0.85 above the waist, with the blades and barrels missing from the solid. Each builder must fit its outline to the pictures; a colour score of 90 % for the head and the arm tonight is doubtful.",
+    "No colour reference exists above the waist. If the 40-minute job for it slips, only the outline can be scored.",
+    "Three builders with 5 processes each plus checkers compete with three other sessions for 24 threads. A check of one changed part took up to 244 s on a busy machine instead of 15 to 31 s.",
+    "Seams between modules may look less even than if one hand had drawn the whole body. The territory solids come from one common outline to limit this.",
+    "The 75-minute target per module in the workbench plan is unproven; I plan with about 190 minutes. Likely result at 07:00: head and torso complete, arm complete or at the stage before final snaps, all clearly labelled."
+   ],
+   "time_table": [
+    "Basis: measured agent times in docs/R&D (hip 152 min, leg without screws 154, joining 93, shin halves with checks 219). The clock times below are estimates.",
+    "00:05-00:45 contract, territory solids, gate script; in parallel colour reference and blade model (2 agents)",
+    "00:45-01:25 stage A, outlines of all three modules (3 builders)",
+    "01:25-02:25 stage B, frames, servos, flanges; first trial join at 02:00",
+    "02:25-03:15 stage C, armour halves, seams, insertion paths; trial join at 03:00",
+    "03:15-03:55 stage D, pegs, snaps, build order; full workbench check per module",
+    "03:55-05:00 reserve of 65 min, expected to be used by the arm; the head builder helps from about 03:30",
+    "05:00-05:40 freeze, mirror, join with lower-body/out, border pairs and combined poses",
+    "05:40-06:10 independent check",
+    "06:10-06:40 repairs and re-check",
+    "06:40-07:00 results, pictures, open points",
+    "Cut rule: at 05:00 an unfinished module goes in at its last stage without errors. If the arm is not through stage B by 03:00, the hand stays one plain piece and the pauldron strip is dropped."
+   ],
+   "facts_checked": [
+    "Method: concept.stl on a 0.5 mm grid; servo sizes from docs/R&D/hip-pelvis/packing.py (STS3032 23 x 12 x 31.9 with spline, SCS0009 23.3 x 12.1 x 28.45, both with ears). 'Clear' = smallest distance from servo to the outer surface.",
+    "Crunch STS3032 on its axis: 19.8 mm clear. Shoulder pitch at (43.7, -8.3, 374.4) with spline tip at x 41.7: 16.8 mm clear; case starts at x 9.8.",
+    "Neck yaw SCS0009 with spline tip at z 404.5: 1.6 mm clear at y 12, 4.5 at y 8, 6.0 at y 6, 7.7 at y 4 (docs/vipla/frames/VPII/joints.json has y 12.07).",
+    "Neck pitch servo in the head with axis at z 436: 7.5 mm clear.",
+    "Best distance between shoulder servos and neck servo in the tested positions: 5.75 mm; those used shoulder z 370 and neck z 408.5, so the exact contract positions still have to be run in the gate.",
+    "Shoulder roll STS3032 with case above z 366 and outside x 46: 3.5 mm clear; with 5 mm output plate and 4 mm rear bearing 2.2 mm at the present joint centre.",
+    "Elbow SCS0009 directly on the elbow axis: 2.8 to 3.0 mm clear at the present centre, case z 316-350; with output plate and rear bearing at most 1.05 mm.",
+    "Wrist SCS0009: coaxial with the forearm axis it does not fit (-1.4 mm at best); lengthwise beside it 3.8 mm clear at (92.2, -14.3, 280); shaft offset 4 mm for 2.4 mm clear, 6.3 mm for 3.2 mm.",
+    "Sweeps on the 1 mm label grid (docs/vipla/frames/VPII/labels.npz cut with concept.stl): head against chest at most 4 mm3 to 60 deg yaw, and 0 with the head 6 mm back and the axis at y 4 to 12.",
+    "Arm against lower body: at most 1 mm3 in shoulder pitch and in 30 deg waist yaw, 2 mm3 in crunch. Arm outward 0-90 against chest: 0. Arm 5 deg inward: 2.7 cm3 of chest.",
+    "Shoulder yoke, pitch -20 to 90: takes 22.7 cm3 of the chest; trimmed at x 44 only 4.5 cm3, the yoke then gives up 25.9 cm3. Upper arm, forearm and hand in the same swing: 9.2 cm3 of chest.",
+    "Inside modules: elbow bent 90 deg overlaps the upper arm by up to 15.5 cm3; crunch overlaps the abdomen by 14.1 cm3 at -25 and 34.4 at +30.",
+    "Head pitch against chest with the head 6 mm back (axis at y 8, z 436): 0 from -10 to +20, 85 mm3 at -20, 1,369 mm3 at -30.",
+    "Outline of the concept solid above the waist against concept_rgba_full/side2/back.png through hip-pelvis/cameras.json (blades and barrels missing in the solid): IoU 0.89, 0.84, 0.85.",
+    "Head alone: mean outline IoU 0.81 as it stands, 0.87 when moved 6 mm back.",
+    "concept.stl still carries a thin stub of the blade on the forearm up to about z 305 (x reaches 123 at z 303, 103 at z 307); it must be cut off. Removing it does not change the wrist servo result.",
+    "Blade traced from back and side2 pictures (left arm, error up to about 4 mm at the tip): cuff (-107, 5, 235), tip (-72, -53, 415). When the elbow bends the hand forward by 30 deg, the blade moves away from the shoulder armour (16 to 37 mm).",
+    "docs/R&D/16 and 17, workbench/SPEC.md and RESULT.md: joining 93 min, shin halves 219 min, hip 152, leg 154; one changed part re-checked in 15 to 31 s on a quiet machine, up to 244 s on a busy one."
+   ]
+  },
+  {
+   "name": "skin-first",
+   "approach": "Fix the outside first, because the only solid we have is wrong where it matters. I projected concept.stl through the fitted cameras. In side2 the helmet sits about 7 mm too far forward and ends about 5 mm short at the back. In the full view it overhangs by about 10 mm. Shoulder and chest front are 2-4 mm too small. Any frame packed against that solid gets re-packed later.\n\nSo: first one closed upper-body surface, fitted to the pictures with the leg tools (kit.py, score.py, project.py). The full picture wins, then side2, then back. Score it for outline and colour before any clip exists. Then divide it along concept lines into halves and outermost covers, and offset inwards: 0.95 cover, 0.1 gap, 0.85 under-shell, 0.3 moving gap.\n\nThe usual objection is that the servos may not fit behind a finished skin. Measured in the concept solid, they do. The clearance needed from outer surface to servo is 1.15 mm under a single shell, 2.2 mm under a cover, and about 2.8 mm with a 0.6 mm cradle wall. The tightest place found is 3.2 mm (elbow servo below the twist ring), provided elbow and wrist servos are not both in the forearm, where only 2.5 mm remains.\n\nTo avoid a late surprise, the same fit test runs on every skin version as a gate. If a servo fails, its shaft position moves before the skin does.\n\nAfter the freeze, torso, arm and head are independent: three agents build frame, clips and checks in parallel behind an agreed boundary. This is the order that gave the leg 96.9 % outline and 91.5 % colour.",
+   "steps": [
+    "1. Draw upper-body colour and part masks for full, side2 and back (the existing masks cover only the lower body). Blades, barrels and hands get their own classes. Agree one table of joint centres; the waist interface stays fixed.",
+    "2. Move the concept parts to the pictures before modelling: helmet about 6 mm back, shoulder and chest front out by 2-4 mm. Record where the pictures contradict each other (back view shows the arms 8-11 mm closer to the body than the solid, while the full view agrees within 1 mm at the elbow); full wins.",
+    "3. Three agents build the skin at the same time (torso, arm, head) as closed surfaces, 0.2 mm grid on visible pieces. Score each version. Run the servo-fit script on each version with limits 1.15 / 2.2 / 2.8 mm.",
+    "4. Gate A, skin freeze: outline and colour at least 90 %, all 12 remaining servos fit, joint covers clear a rough sweep of each joint. A missed score after the time box is frozen as is and reported; a missed servo fit is not allowed through.",
+    "5. Divide the skin: seam plan per module, halves, covers, pull direction of every piece. Test straight insertion with simple servo and frame blocks before making details.",
+    "6. Three agents build frames from the inside of the frozen skin: servo cradles, shafts, steel pins, plug connectors, cable channel. Cut only hidden armour, and log each cut in OPEN-FOR-SLIDING.md.",
+    "7. Add pegs, snaps and keys with pegs.py. Measure spring length on the saved STL (peg_length.py), walls at least 0.6 mm, strain under 4 %.",
+    "8. Write stl, manifest, kinematics and build order in the lower-body format. Run the workbench check per module, then --full on all modules together with lower-body/out.",
+    "9. Independent checker looks for escape paths, thin walls and motion clashes; fix; check again.",
+    "10. Pictures against the concept, with a real score and a score that counts added covers as shell colour; RESULT.md per module with everything not checked listed."
+   ],
+   "module_design": {
+    "torso": "Servos: crunch STS3032 at the given centre (0, 7.58, 323.5), axis x, margin 19.4 mm. Two shoulder-pitch STS3032 lying on axis x with body centres at x = +/-23.7 (bodies from 9.5 to 38), 17.4 mm margin in the whole solid and about 19 mm free between them for spine, cables and connectors. Neck-yaw SCS0009 upright below the collar, long side pointing back, top 3 mm under the neck joint, margin 4.0 mm; its box is 3.4 mm clear of the shoulder servos.\nFrame: abdomen block that plugs onto the waist output; chest box in front and rear parts closed around the servos with keys; steel pins as shafts.\nSkin: chest in front and back halves. Seam runs under the armpit and over the shoulder in the black gap beside the pauldron. The two breast plates are separate outer covers over the front seams; the grey side badge covers the lower side seam. Back: two white shoulder-blade plates left and right of the open spine; the spine is a separate metal insert that locks both. Collar is a ring in two halves, locked by the neck piece. Abdomen: three carbon plates on a dark core, stepped so they slide over each other in the crunch; side rods are decoration on the abdomen link.\nThe old chest segment is cut away beyond about x = 30, so the shoulder servo end shows 0-2.9 mm there. The seam between chest and shoulder must be drawn again around the servo.",
+    "arm": "Servos: shoulder-roll STS3032 in the pauldron, shaft fore-aft, body slid about 11.5 mm forward, margin 7.6 mm. Elbow SCS0009 in the upper arm below the twist ring, long side fore-aft, shaft parallel to the elbow, centre about (69.8, -20.3, 337.5) on the right arm, margin 3.2 mm; it drives the elbow about 11 mm lower by a short rod or a 1:1 gear pair. Wrist SCS0009 in mid-forearm, shaft along the forearm, centre about (92.9, -11.2, 276.9), margin 4.6 mm, with a straight shaft to the wrist.\nNot both small servos in the forearm: that leaves 2.5 mm.\nSkin: pauldron as front and rear halves with the white cap as outer cover. Upper arm: white front half, gold rear half, seam on the colour border; passive twist ring hidden under the pauldron rim. Elbow stays an open dark joint with the round discs, as in the concept. Forearm: inner and outer halves; the gold strip with its carbon window covers the outer seam, a thin carbon strip covers the inner one. The gold cuff closes over both halves at the wrist.\nBlade: separate piece, foot keyed into the cuff, runs outside the forearm. Hand: fixed pose, palm and back in two halves, fingers in one or two pieces.",
+    "head": "Servo: neck-pitch SCS0009 inside the helmet, shaft across, long side fore-aft, margin 9.0 mm in the head alone (centre z about 445). It moves back with the corrected helmet. The joint stays near z 429.5, so a short link about 15 mm long joins servo and neck. If the link gets in the way, direct drive at the joint still has 4.5 mm.\nFrame: neck post that plugs onto the neck-yaw output; a small cradle in the helmet that closes around the servo from two sides.\nSkin: helmet in left and right halves, seam on the centre line. The gold crown strip covers and locks it on top; the carbon rear panel covers it at the back; the face mask covers it in front. White face shell, dark visor, white jaw and gold mouth piece are separate colours and parts. The round side discs are outer caps over the helmet pegs. Short barrel on one side of the helmet and one at the mouth: separate plug-in pieces with a flat side against turning. Neck: dark ribbed sleeve in two halves with cable rods as detail, kept short so it turns under the collar.",
+    "interfaces": "Agreed before step 3 and then fixed. Every joint: cut right after the servo, body side keeps servo and bearing; two steel pins of different size (3 and 2 mm) against wrong insertion, a quarter-turn lock with click, a cover that only closes when locked, as on the hip.\n- Waist: centre (0, 7.58, 289.5), vertical, 30 degrees each way, given by the pelvis. The pin and lock on this joint do not exist yet and belong to the torso agent.\n- Chest to arm: shoulder-pitch output at about (+/-43.7, -8.3, 374.4), axis x. Arm goes on sideways and turns to lock.\n- Chest to head: neck-yaw output at (0, 12.07, 404.5), vertical. Lock reached under the collar, head put on from above.\n- Space contract: one keep-out volume per side of each joint, 0.3 mm gap, saved as STL by the skin agent at the freeze.\n- Cables: 3 wires per joint and about 40 mm spare; connector type is still open, as at the hip."
+   },
+   "risks": [
+    "Largest risk: all modules wait for the skin. If the skin freeze slips past 02:00, frames and checks are squeezed. Answer: hard time box, freeze the best version, frame agents start with servo blocks from 01:15.",
+    "The skin may freeze at 90 % and then be cut again for motion. Shoulder and crunch are the likely places. I have not swept any joint, so the reachable angles are not checked.",
+    "My fit test covers bare servo boxes in the old concept solid only: no horns, mounting ears, cables, gears or shafts. The solid itself is off by 2-10 mm against the pictures, so every margin must be measured again on the new skin. The elbow (3.2 mm) has the least reserve.",
+    "The pictures contradict each other: in the back view the arms are 8-11 mm closer to the body than in the solid that matches the front view. The back view may stay under 90 % outline without a pose correction per picture; report both numbers.",
+    "Row comparison used one depth plane and brightness limits, so the offsets are good to roughly 1-2 mm, less on dark parts.",
+    "Chest-to-shoulder seam: the shoulder servo ends inside the gap that the old segment cut removed. Yoke, servo end and pauldron compete for the same space.",
+    "Shoulder and elbow load with blade, covers and hand was not calculated. The earlier figures (0.94 and 0.40 kg cm) are for the older parts.",
+    "Long thin blade on a small cuff: snap and strength are untested, and it may hit pauldron or thigh when the arm moves.",
+    "Colour score may fall by one or two points because of added covers, as on the shin (89.4 % against 90.8 % when covers count as shell).",
+    "Seven hours for three modules is tight. If time runs out, the order of sacrifice is: finger detail, cable channels, extra covers on hidden seams. No-screw rule, servo fit, overlap and escape checks are not sacrificed."
+   ],
+   "time_table": [
+    "Basis: the hip-pelvis module took 152 minutes in total (frame 43, armour 53 in parallel, joining 36, independent check 10, fixes 9, later armour change 25). The split shin took 219 minutes of work, 94 of them fixing after checks.",
+    "00:15-00:40 masks, picture corrections, joint table, space contracts (1 agent, 25 min)",
+    "00:40-01:55 skin of torso, arm and head with score and servo-fit test on every version (3 agents, 75 min)",
+    "01:15-01:55 in parallel: servo, horn and shaft blocks placed, rough joint sweep (1 agent)",
+    "01:55-02:05 gate A: skin frozen",
+    "02:05-02:30 seams, halves, covers, straight-insertion test (3 agents, 25 min)",
+    "02:30-03:50 frames, shafts, joint plugs (3 agents, 80 min)",
+    "03:50-04:40 pegs, snaps, keys, wall and strain measurement (3 agents, 50 min)",
+    "04:40-05:15 module files, workbench check per module, first fixes (3 agents, 35 min)",
+    "05:15-05:40 whole robot with lower body: overlap, motion, escape, order, load",
+    "05:40-06:35 independent check, fixes, second check (55 min)",
+    "06:35-07:00 pictures, scores, RESULT.md (25 min)",
+    "Slack is about zero after 04:40. If a module is more than 30 minutes late at 03:50, it is delivered with simpler hidden clips and an open list. Realistic expectation: all three skins and frames done, at least one module with open points at 07:00."
+   ],
+   "facts_checked": [
+    "Concept solid (docs/vipla/frames/VPII/concept.stl): closed, 620,498 triangles, 468 mm high; read on a 0.5 mm grid from z 215 to 470.",
+    "Servo sizes (docs/vipla/tools/frame/modules.py): STS3032 23.2 x 12.1 x 28.5 mm, SCS0009 23.2 x 12.1 x 25.25 mm, shaft offset 5.8 mm.",
+    "Smallest distance from bare servo box to concept surface, measured with skin_fit.py and skin_fit2.py in the scratch folder panel: crunch 19.4 mm; shoulder pitch 17.4 mm in the whole solid, 0-2.9 mm in the old chest segment; shoulder roll 7.6 mm; neck pitch in the head 9.0 mm, at the joint 4.5 mm.",
+    "Neck yaw with its top 3 mm below the joint: 4.0 mm with the long side pointing back, 0 mm pointing forward.",
+    "Elbow servo below the twist ring (segments/uarm2_R.stl): 3.2 mm with shaft parallel to the elbow, 4.1 mm in any direction.",
+    "Wrist servo alone in the forearm: 4.6 mm with the shaft along the forearm. With the elbow servo also in the forearm: 2.5 mm (elbow servo itself 3.6 mm).",
+    "Largest inside radius: upper arm 16.2-23.6 mm, forearm 15.5-19.2 mm in the upper half, 7.1 mm at the wrist.",
+    "Helmet against picture at z 440-450 (skin_rows.py): side2 front edge of the solid 6.6-7.0 mm too far forward, rear edge 5.2-5.6 mm short; full view 10.5-10.8 mm overhang on the picture's right.",
+    "Shoulder at z 380 in the full view: solid 4.2 mm too small. Chest front at z 365-380 in side2: 2.1-2.4 mm too small.",
+    "Arm outer edge at z 335: full view differs by 0.7 mm; back view 9.3 mm at the left edge and 11.3 mm at the right edge, solid wider than picture.",
+    "Bright picture area (white, gold, blades, barrels) inside the solid's outline above the waist: 88 % full, 90 % side2, 87 % back. This is not an outline score.",
+    "Joint centres and axes: docs/vipla/frames/VPII/joints.json; same as in the brief.",
+    "Cover stack 0.95 + 0.1 + 0.85 = 1.9 mm, overlap at least 3 mm, shin colour 89.4 % / 90.8 %: docs/R&D/17-split-armour-and-cover-pieces.md.",
+    "Leg skin made before the frame: 96.9 % outline and 91.5 % colour with a small pose correction per picture, 90.3 % / 78.9 % with one pose: docs/R&D/09-leg-straight-concept-match.md.",
+    "Times: docs/R&D/14-hip-pelvis-module.md (152 min) and docs/R&D/16-lower-body-merged.md (219 min for the split shin).",
+    "Static load and servo rating: shoulder roll 0.94 of 1.5 kg cm, elbow 0.40 of 0.75 kg cm: docs/R&D/06-inner-frame-mechanics-and-servo-layout.md section 5.1.",
+    "Not checked: joint sweeps, load with blades, cable space, assembly paths, snap strain for any new part."
+   ]
+  },
+  {
+   "name": "frame-first",
+   "approach": "Build the whole moving skeleton above the waist first: 12 servos, bearings, steel pins, module locks. Prove it as one assembly over the pose set, freeze it, then hang armour halves on it part by part.\n\nWhy this order:\n1. Rule 2 demands it. Halves go on after the frame is finished, so their pegs need final frame faces. The leg shells were made in one piece and split later; that took 219 machine minutes.\n2. Space is not the limit, drive geometry is. With real case sizes, every servo place I propose leaves at least 3.6 mm to the concept surface. The full stack (1.2 frame wall, 0.3 gap, 0.85 shell, 0.1 gap, 0.95 cover) needs 3.4 mm. But a wrist servo placed exactly on the wrist axis leaves only 0.97 mm, so it needs a 6 mm offset gear pair. Such facts move joints and must surface before any shell exists.\n3. Shoulder, neck and waist cross module borders. One early whole-frame check settles all three connections, and the modules become independent.\n\nTo avoid idle time, one agent per module prepares outer skins, colour zones and seam lines from the pictures while the frame is built. These depend only on the concept. Pegs, inner faces and cut-outs wait for the freeze at 02:30.\n\nArmour goes on in order of visible area: chest, shoulder pad, helmet, forearm with blade, upper arm, abdomen, hand. Each piece is checked with the workbench before the next. If time runs out, the result is still a complete moving robot with the largest shells on, and missing pieces are named.",
+   "steps": [
+    "1. Layout contract (one agent): fix servo places, axes, angle limits, one common flange and the space volume of each module in one JSON file. Start from the places measured here. Decide the angle targets: crunch -25/+30, shoulder roll 0 to 90 first (sample poses ask for 150), elbow -90/+70, neck yaw 60, neck pitch -30/+10.",
+    "2. Common parts once, used everywhere: flange with 3 mm and 2 mm steel pins, quarter-turn lock ring and cover disc (principle of hip_flange / hip_lock / hip_disc); 4x9x4 bearing seat; 16.7 mm gear pair for elbow and neck pitch; servo cradle with clip-on cover (principle of hip_yoke / pitch_cover).",
+    "3. Three frame agents in parallel: torso, left arm, head. Each writes STL, manifest, kinematics and frame build order, and runs wb.py check after each larger change.",
+    "4. In parallel, one skin agent per module: outer surfaces on a 0.2 mm grid from the concept, colour zones, seam lines, list of halves and covers. No pegs, no inner faces.",
+    "5. Gate G1: join the frames with lower-body/out, run single-joint sweeps and the 134 sample poses, check overlaps, frame assembly order and servo load. Repair, then freeze the frame. Later frame changes only for a proven clash.",
+    "6. Armour part by part: cut the skin into halves, subtract the swept frame plus 0.3 mm, add pegs and snaps, test the straight push-on path, measure snap strain on the saved STL, then make the cover piece that locks both halves.",
+    "7. Per module: full workbench check, pictures from the three concept cameras, outline and colour score. The colour masks cover only the lower body, so upper-body masks must be made in step 4.",
+    "8. Join the whole robot; test only neighbours at the connections: arm with chest and pelvis, blade with shoulder pad and thigh, head with collar.",
+    "9. An independent agent that built nothing looks for loose parts, thin walls, wrong strain and blocked assembly. Repair, second check, RESULT.md, OPEN-FOR-SLIDING.md."
+   ],
+   "module_design": {
+    "torso": "FRAME. Waist hub: a disc on waist_horn (18 mm, top at z 289.5), keyed by steel pins into the horn holes and held by a quarter-turn ring; it must also hold the horn on its spline, because that horn has no lip of its own. Abdomen frame: left and right halves clamped around the crunch STS3032, shaft along x at about y 9, z 322.6, output on the left, a 4 mm steel stub in a 4x9x4 bearing on the other side. Chest frame: a central spine box in the 15 mm channel between the two shoulder-pitch servos, a cradle on each side with clip-on cover, and an end plate at |x| 41-47 with the flange bearing. Shoulder-pitch STS3032 back to back: case bottoms at |x| 7.5, horn faces at |x| 40.6, axis at y -12.9, z 381.8 (moved 4.6 mm back and 7.4 mm up from the generated joint). Neck-yaw SCS0009 upright in front of them, horn face at z 398.\n\nARMOUR. Chest shell in left and right halves pushed on along x, the shoulder flange passing through the open armhole. Front seam under the carbon breastbone strip of the concept, rear seam in the open spine channel. Locks: breastbone strip in front, spine piece behind, collar ring on top. Chest plates, side badge and black armhole rings are separate outer pieces. Abdomen: left and right carbon halves, front seam under the three stacked belly plates, rear seam under the lower spine; the side struts are separate pieces. The belly plates sit one by one on the abdomen frame, so the crunch gap opens between dark parts.",
+    "arm": "FRAME (left, right is the mirror image). Shoulder-pitch flange, then a yoke with the shoulder-roll STS3032 lying front to back in the pad: shaft at x -62.8, z 381.4, horn to the front, ears cut flush as on the ankle servos, 4 mm rear stub in a bearing. Upper-arm lug on the roll axis, then the passive twist ring with friction clicks. Elbow SCS0009 lies across the upper arm below the ring, shaft at about (-54.4, -21.7, 338.4), and drives the elbow by one 1:1 gear pair with 16.7 mm centre distance; the gears hide behind the round elbow discs. The 10.7 mm between the two servo cases must hold lug and ring. Forearm bone in two clamped halves around the wrist SCS0009, which lies lengthwise; its shaft is about 6 mm beside the wrist axis, so a small gear pair drives the wrist.\n\nARMOUR. Shoulder pad: front and rear halves, seam over the top under one added slim outer ridge piece, dark lower lip separate; the pad sits on the yoke. Upper arm: inner and outer white halves, outer seam under the gold panel, inner seam under the dark strut. Forearm: inner and outer halves, outer seam under the gold strip with carbon window, inner seam under the dark rods. The gold cuff goes on last from the hand end, turns to lock, holds both halves together and grips the root of the blade. Hand: one posed hand in few pieces on the wrist flange; fingers do not move.",
+    "head": "FRAME. Neck base on the neck-yaw horn with the common small flange and lock: the head comes off there, the yaw servo stays in the chest. Neck column in two clamped halves; pitch axis at z 429.5 on a 3 mm steel pin with both ends supported. Neck-pitch SCS0009 lies across inside the helmet, 16.7 mm above the pitch axis, using the same gear pair as the elbow, 7.96 mm to the concept surface. Skull frame: a cradle with clip-on cover, side bosses for the round discs and pegs for the shells.\n\nARMOUR. White helmet in left and right halves pushed on along x. Seam on the crown under the gold crown panel, at the back under the carbon rear panel. The round side discs press into the skull frame through both layers and lock each half. Face: black visor, white jaw and dark mouth part as front pieces on the skull frame. The short barrels are separate pegged pieces, placed as in the pictures. The neck stays visible frame, with thin dark tubes as clip-on pieces.",
+    "interfaces": "Same principle at every border: the body side keeps servo and bearing; the other side has a flange with one 3 mm and one 2 mm steel pin (cannot be put on wrongly), a quarter-turn lock ring with click, and a cover disc that seats only when the lock is closed.\n- Pelvis to torso: at waist_horn, z 289.5, 30 degrees each way. Side load must not hang on the servo spline: a plain support ring on the pelvis frame is proposed, not checked.\n- Torso to arm: flange at |x| about 41-47 on the pitch axis; the arm goes on sideways along x through the armhole, chest armour stays on.\n- Torso to head: flange at z about 398, straight down; the collar stays on.\n- Each side keeps to its own volume with a 0.3 mm gap, saved as STL.\n- Cables: 3 wires per connection, only a channel reserved in the frame; plugs and wires are not modelled."
+   },
+   "risks": [
+    "Nothing looks like the concept until about 03:15. A bad proportion is seen late. Countermeasure: the skins are drawn over the frame in the concept cameras at gate G1.",
+    "Schedule: the leg motion and frame redesign took 413 minutes; the hip module 152. Three modules in about 6.5 hours works only in parallel. I expect moving frames and the main shells by 07:00. 90 % colour on every zone and a perfect assembly order for every small part are not certain.",
+    "Measured margins are for servo cases and horns against the concept solid, with coarse sample points (about 5.5 mm on the servo, about 1 mm on the surface), so they may be a few tenths of a mm too high. The solid is soft in detail, and arm and chest are fused in it between z 328 and 394; I limited the arm servos to x below -51, read roughly from the back picture.",
+    "Frame walls, gears, bearings, lock rings and cables were not placed in my test. The shoulder is tightest: flange, bearing and lock ring share about 6 mm between horn face and armhole edge.",
+    "Shoulder roll was tested only from 0 to 90 degrees and only servo against servo. Sample poses ask for up to 150. The pad will probably hit the collar earlier; that goes into the limits and OPEN-FOR-SLIDING.md.",
+    "The long blade reaches up beside the shoulder pad and is not in the concept solid. Elbow and wrist motion against pad and thigh must be swept separately. I did not check whether the old arm load (0.94 kg cm against 1.5 rated) includes the blade.",
+    "Moving the shoulder axis 4.6 mm back and 7.4 mm up changes the arm motion. Near the original joints the smallest gap is 3.33 mm instead of 5.56, so the old position remains a fallback.",
+    "Freezing the frame at 02:30 can be wrong: a later armour peg may need a new boss. Allowed change: add bosses, move no axis.",
+    "Three other sessions share the computer. A full check of the lower body took 84 to 120 seconds when free, far longer when busy."
+   ],
+   "time_table": [
+    "Basis: measured agent times of this project. Hip module: frame 43 min, armour 53, joining 36, independent check 10, repair 9. Leg without screws: 154 min. Merging the lower body: 93 min. Shin halves: 219 machine minutes including two checks.",
+    "00:15-00:35 layout contract, common flange, lock, gear pair (1 agent)",
+    "00:35-02:00 three frames in parallel (3 agents); at the same time skins, colour masks and seam lines (up to 3 agents)",
+    "02:00-02:30 gate G1: whole frame joined to the lower body, poses, load, frame assembly order; repair; freeze",
+    "02:30-04:30 armour halves in parallel, one agent per module: chest, shoulder pad and helmet first (until about 03:15), then forearm with blade and cuff, upper arm, abdomen, hand",
+    "04:30-05:10 join the modules, full check, pictures and scores",
+    "05:10-05:40 independent check by agents that built nothing",
+    "05:40-06:30 repair and second check",
+    "06:30-07:00 RESULT.md, OPEN-FOR-SLIDING.md, whole-robot pictures, reserve",
+    "Cut line at 04:30: pieces not started become one posed hand block, fewer struts and painted detail instead of separate parts. Frame, locks and the independent check are never cut."
+   ],
+   "facts_checked": [
+    "Servo sizes used (hip-pelvis/build/frame_upper.py and frame_lower.py): STS3032 23 x 12 x 27.5 mm, horn face at 33.1; SCS0009 23.3 x 12.1 x 21.45 mm, dome to 25.25, spline end 28.45.",
+    "concept.stl measured: closed, z 1 to 468; at z 424-454 the head is about 45-50 mm wide and 55-60 mm deep; at z 418 the neck is about 41 x 71 mm; between z 328 and 394 arm and chest are one solid.",
+    "Own fit test against concept.stl, torso with both shoulder-pitch servos, neck yaw and crunch, ears on: smallest value 5.56 mm over servo-to-surface and the tested servo pairs. Single distances to the surface: shoulder pitch 7.12, neck yaw 5.38, crunch 9.74 mm (rechecked at rounded positions). Channel between the shoulder servos 15.0 mm, horn faces at |x| 40.6.",
+    "Same test with axes within 3 mm of the generated shoulder joint: 3.33 mm.",
+    "Own fit test, arm, both servos kept at x below -51, ears off: shoulder roll 3.83 mm, elbow servo in the upper arm 3.62 mm to the surface; 10.7 mm between the two cases over 0-90 degrees roll in 15 degree steps.",
+    "Own fit test, wrist servo lengthwise in the forearm: 4.71 mm with the shaft about 6 mm beside the elbow-wrist line, only 0.97 mm with the shaft exactly on it.",
+    "Own fit test, neck pitch: 7.96 mm in the helmet with a 16.7 mm gear pair; 5.88 mm if placed at the joint itself.",
+    "joints.json: generated elbow and wrist servos both sat in the forearm with gear trains; fit 0.939 and 0.941 at 3.5 mm margin.",
+    "poses.json: 134 poses; crunch -25 to 30, shoulder pitch right -20 to 90, shoulder roll right -150 to 0, elbow right -90 to 70, neck yaw about 60 each way, neck pitch -30 to 10, waist about 12 each way.",
+    "06-inner-frame-mechanics-and-servo-layout.md section 5.1: static load shoulder roll 0.94, elbow 0.40, neck and wrist below 0.15 kg cm; rated 1.5 and 0.75.",
+    "lower-body/out/stl/waist_horn.stl: z 287.5 to 289.5, 18 mm wide, centre (0, 7.6). hip-pelvis/RESULT.md: the horn has no lip, the abdomen must hold it; 30 degrees each way is clear.",
+    "Step times read in 12-leg-complete-motion.md (413 min), 14-hip-pelvis-module.md (152), 15-leg-no-screws.md (154), 16-lower-body-merged.md (93 and 219); workbench/RESULT.md: full check 83.5 to 120.1 s.",
+    "Not checked: frame walls, bearings, gears, lock rings, cables, blade motion, crunch gap, shoulder roll beyond 90 degrees, strength."
+   ]
+  }
+ ],
+ "verdict": {
+  "winner": "contracts",
+  "tie": false,
+  "scores": [
+   {
+    "name": "contracts",
+    "simplicity": 7,
+    "fit": 8,
+    "reversibility": 8,
+    "testability": 9,
+    "total": 32
+   },
+   {
+    "name": "skin-first",
+    "simplicity": 6,
+    "fit": 7,
+    "reversibility": 5,
+    "testability": 6,
+    "total": 24
+   },
+   {
+    "name": "frame-first",
+    "simplicity": 6,
+    "fit": 7,
+    "reversibility": 6,
+    "testability": 8,
+    "total": 27
+   }
+  ],
+  "verdict": "Not a tie: contracts wins, 32 against 27 and 24. It is the only proposal that swept the joints. Its servo positions also held when I measured them again with my own script (sample points on concept.stl, real servo sizes, spline and, where stated, ears; horns, cradles and cables not included).\n\nCONFIRMED FOR CONTRACTS\n- Shoulder pitch at (43.7, -8.3, 374.4), tip x 41.7: 16.5 mm to the skin.\n- Neck yaw, tip z 404.5: 1.5 mm to the skin at y 12.07, 5.9 at y 6. The generated position is bad and the move is right.\n- Both shoulder servos and the neck servo fit together, ears on: 3.77 mm between cases, neck 5.7 and shoulder 8.7 mm to the skin. This needs the long side of all three pointing back. Contracts had left this open.\n- Shoulder roll: 6.3 mm without ears. Neck pitch in the head at z 436: 7.1 mm once the head is 6 mm back, 4.6 mm if it is not.\n\nWHERE THE PROPOSALS DISAGREE\n- Wrist: a shaft exactly on the forearm axis leaves 0.4 mm, so skin-first's 'straight shaft to the wrist' does not work. Beside the axis it leaves 3.1 mm at 4 mm offset and 3.9 mm at 6 mm. Move or tilt the wrist axis to the servo; frame-first's gear pair is not needed.\n- Elbow: direct drive leaves 3.0 mm for the bare servo (shaft inward) and 2.5 mm (shaft outward). Contracts reports at most 1.05 mm with horn plate and rear bearing. That works only if the round discs stay visible frame, as in the pictures. Frame-first's servo in the upper arm (3.6 mm, one gear pair) is the fallback.\n- Shoulder axis: frame-first's move (4.6 mm back, 7.4 mm up) is not needed.\n\nFORWARD ARM SWING, open in all three (1 mm grid)\n- With the chest as drawn, the arm must also go outward: about 25 deg at 20 forward and 40 deg at 45 forward. At 90 forward, 45 deg outward still leaves 0.09 cm3.\n- With the chest cut at x 48, 10 deg outward is enough for every forward angle, with 1 mm of air. Cut at x 46, 5 deg is enough.\n- That region (7.7 cm3 beyond x 48) is partly visible front flank, so the picture score must decide how deep the cut goes.\n\nMISSED BY ALL THREE: the frozen checker cannot yet judge an upper body. I ran a small torso and shoulder chain through its kinematics.\n- Crunch appears twice, as separate left and right joints, and the chest gets a second mirrored copy.\n- At 30 deg waist yaw the right shoulder turns the wrong way and ends about 46 mm from the chest it belongs to.\n- From reading the code: extra pose combinations and servo load exist for the legs only.\nWithout a repair, every motion result above the waist would be worthless, so this is step 1. Also, kit.py and score.py know only leg zones, and kit.py writes its cache to drive C unless LSB_CACHE is set.\n\nWHY NOT THE OTHERS\n- skin-first freezes three skins before any joint is swept; its own text says no sweep was made. All frames then wait on that freeze.\n- frame-first is sound and close, but shows nothing like the concept until about 03:15 and adds three gear pairs, two of which look avoidable.\n\nNOT CHECKED BY ME: colour scores, blade motion, horns, cradles and cables in the servo fit, strength, and the head offset (two proposals measured it separately: 6 and 6.6 to 7 mm too far forward).",
+  "take_from_others": [
+   "skin-first: correct the solid against the pictures before modelling: helmet about 6 mm back, shoulder about 4 mm out, chest front about 2 mm out. Where pictures disagree, full wins, then side2, then back. The back view shows the arms 8 to 11 mm closer to the body: report it, do not average it.",
+   "skin-first: run the servo-fit script on every new version of an outer surface, not only once. Limits to the servo: 1.15 mm under a single shell, 2.2 mm under a cover, 2.8 mm with a cradle wall.",
+   "skin-first: fixed order of sacrifice. Finger detail, cable channels and extra covers on hidden seams go first. The no-screw rule, servo fit, overlap and escape checks are never sacrificed.",
+   "frame-first: build the common parts once (flange with 3 and 2 mm steel pins, quarter-turn ring, cover disc, servo cradle with key) and use them in every module.",
+   "frame-first: join the bare moving skeleton with the legs before any shell is made. After that, bosses may be added but no axis may move.",
+   "frame-first: draw outer skins, colour zones and seam lines in parallel with the frame, because they depend only on the pictures. Pegs and inner faces wait for the frame.",
+   "frame-first: finish armour piece by piece in order of visible area, each with its pegs and checks before the next one starts. This replaces the stages C and D of contracts, which would leave every piece half finished if time runs out.",
+   "frame-first: elbow servo in the upper arm with one 16.7 mm gear pair, as the ready fallback if direct drive fails the gate."
+  ],
+  "plan": [
+   {
+    "step": "1. Repair the checker (integrator agent), 00:15-00:55. Work in a copy, docs/R&D/upper-body/tools/; leave the frozen wb untouched. Make crunch, neck yaw and neck pitch joints that exist once. Turn the right side the correct way under waist and neck yaw. Add arm poses (forward x outward, elbow, wrist, crunch, waist yaw), a table of least outward roll per forward angle, and load for the upper servos. Write merge.py, which joins lower-body/out with any module folders that exist. Set LSB_CACHE to env/cache/upper-body.",
+    "parallel_with": "2, 3, 4",
+    "output": "tools/wb copy, tools/merge.py, tools/selftest.py",
+    "done_when": "At waist yaw 30 and neck yaw 30 both shoulder points stay within 0.001 mm of the chest. Crunch is listed once. lower-body/out gives the same verdict and pose count as the frozen checker. Two planted clashes are reported: arm into chest at 45 deg forward, and right arm only at yaw 20.",
+    "minutes": 40
+   },
+   {
+    "step": "2. Contract with numbers (contract agent), 00:15-01:00. Start values: waist (0, 7.58, 289.5) fixed; shoulder pitch (43.7, -8.3, 374.4), tip x 41.7; neck yaw (0, 6, 404.5); long side of these three servos pointing back; neck pitch axis z 436; shoulder border x 44; elbow direct, shaft inward; wrist axis moved or tilted to the servo shaft 4-6 mm beside the forearm axis. Planned limits: shoulder pitch -20 to 90, roll 0 to 90, elbow -90 to 70 as the target, neck yaw 60 each way, neck pitch -20 to 20, crunch -25 to 15. Territory solids use the corrected solid from step 3, due at 00:35.",
+    "parallel_with": "1, 3, 4",
+    "output": "contract/contract.json, contract/territory-torso.stl, territory-arm.stl, territory-head.stl, contract/gate.py, least-roll table",
+    "done_when": "contract.json holds every axis, flange, pin position, limit and load. gate.py runs from one command and prints pass or fail for each servo, border and joint.",
+    "minutes": 45
+   },
+   {
+    "step": "3. Picture reference and corrected outside (skin agent), 00:15-01:00. First 20 minutes: corrected solid (helmet 6 mm back, shoulder and chest front out, blade stub cut off the forearm). Then colour and part masks above the waist for full, side2 and back, a blade solid traced from back and side2, and upper-body zones in copies of kit.py and score.py.",
+    "parallel_with": "1, 2, 4",
+    "output": "ref/outer.stl, ref/blade.stl, ref/class-*.png, ref/part-*.png, ref/parts-ref.json, tools/kit.py, tools/score.py",
+    "done_when": "The masks scored against themselves give 100 %. The old solid gives outline 0.89, 0.84 and 0.85 (within 0.01). The corrected solid with blades is higher in all three pictures. The blade outline lies within 2 mm on average in back and side2.",
+    "minutes": 45
+   },
+   {
+    "step": "4. Common joints (fourth agent), 00:15-00:50. One flange with 3 and 2 mm steel pins, quarter-turn ring with click and cover disc, in a size for STS3032 outputs and one for SCS0009. Cradle with slide-in key for both servos. Base: wb/joints.py and the hip parts. Keep the shoulder set as short as possible along x.",
+    "parallel_with": "1, 2, 3",
+    "output": "common/joints.py, common/stl, common/sizes.json",
+    "done_when": "The library proof passes for every joint: goes in, holds, cannot go in reversed, strain under 4 %, walls at least 0.6 mm. Axial length and outer diameter of each set are sent to the contract agent by 00:45.",
+    "minutes": 35
+   },
+   {
+    "step": "5. Gate G0 (contract agent and integrator), 01:00-01:10. Run gate.py with dummy servos, common flanges and territory solids. Decide three points from its numbers: elbow direct or gear pair; wrist shift or tilt; depth of the armpit cut (start at x 48) against the least-roll table. Repair once if needed, then lock the contract. Later changes go through the contract agent only, and only if the gate still passes.",
+    "parallel_with": "nothing, all builders wait for it",
+    "output": "contract/gate-result.json, locked contract.json",
+    "done_when": "No servo or flange overlaps another. Servo to outer surface is at least 1.95 mm where a moving shell covers it and 1.15 mm under a fixed single shell; visible frame is listed by name. Borders keep 0.3 mm over the whole range with the least-roll table. A failed point has its fallback written in.",
+    "minutes": 10
+   },
+   {
+    "step": "6. Three frames, 01:10-02:15, one builder each with 3 worker processes. Torso: abdomen on the waist horn (it must also hold the horn, which has no lip), crunch, two shoulder pitch cradles, neck yaw. Arm: yoke with roll servo, twist ring with clicks, elbow, forearm bone with wrist servo, hand flange. Head: neck post, skull frame with pitch servo. The head frame should be ready first; its builder then starts the helmet halves.",
+    "parallel_with": "7",
+    "output": "torso/out, arm/out, head/out, each with stl, manifest.json, kinematics.json and build-order.json for the frame",
+    "done_when": "The repaired checker reports no problems for each module: no overlap at rest, motion clear to the contract limits or within 10 % of them, a build order in which every step has a free path, and servo load below the rated value. No screw, thread, nut or glue words.",
+    "minutes": 65
+   },
+   {
+    "step": "7. Outer skins, colour zones and seam lines (skin agent), 01:10-02:15, in this order: chest, shoulder pad, helmet, forearm with cuff and blade, upper arm, abdomen, hand. Seams on concept lines or under a named cover piece. No pegs and no inner faces yet. Servo-fit script on every version.",
+    "parallel_with": "6",
+    "output": "skins/<part>.stl on a 0.2 mm grid, skins/seams.json, score sheets for the three pictures",
+    "done_when": "Outline is at least 90 % for chest, shoulder pad and helmet, or the best value after two rounds is written down. Every servo passes its limit. Each seam has a line of the concept or a cover piece named for it.",
+    "minutes": 65
+   },
+   {
+    "step": "8. Gate G1 and first usable result (integrator), 02:15-02:30. Join the three frames with lower-body/out, right arm mirrored. Quick check, border pairs, combined poses. Freeze the frame: bosses may still be added, no axis may move. Save as snapshot 1.",
+    "parallel_with": "nothing; skin agent finishes open skins",
+    "output": "snapshots/1-frame/ (whole robot, bare skeleton above the waist), list of problems per module",
+    "done_when": "The joined robot has no overlap at rest. Neck, crunch, waist and both arms move correctly in the checker. Any remaining clash has an owner and a deadline of 03:15.",
+    "minutes": 15
+   },
+   {
+    "step": "9a. Armour, first group, 02:30-03:30, one agent per line: chest front and back halves with collar and side badge (torso builder); helmet halves with crown strip, rear panel, visor and jaw (head builder); shoulder pad halves with top strip (arm builder); forearm halves with gold strip, cuff and blade (skin agent). Each piece is finished completely: halves, pegs, cover, prying place, build step. Then it is copied to the module.",
+    "parallel_with": "the four agents run together; 10a",
+    "output": "finished armour pieces in the three module folders",
+    "done_when": "For each piece: straight path onto the real frame is free, no overlap over the joint range, the checker finds a positive catch, strain on the saved STL is under 4 %, walls around peg holes at least 0.6 mm. A piece that fails stays out of the module folder.",
+    "minutes": 60
+   },
+   {
+    "step": "9b. Armour, second group, 03:30-04:35: carbon belly plates and back plates with spine insert (torso builder); upper arm white and gold halves (arm builder); hand in a fixed pose with palm halves (skin agent); ear discs, both short barrels and neck sleeve (head builder, who then helps the arm). Cut rule: if the arm frame is not clean by 03:00, the hand becomes one posed block and the shoulder pad keeps a plain seam on a concept line.",
+    "parallel_with": "the four agents run together; 10b",
+    "output": "remaining armour pieces; OPEN-FOR-SLIDING.md per module with every hidden cut",
+    "done_when": "Same test per piece as 9a. Pieces not started by 04:35 are named in missing.json with the reason.",
+    "minutes": 65
+   },
+   {
+    "step": "10. Trial joins by the integrator at 03:30 (10a) and 04:10 (10b), 15 minutes each. Join whatever finished pieces exist, check only changed parts and border pairs, make the three concept pictures. Save snapshots 2 and 3. A snapshot replaces the earlier one as the usable result only if it has no new problem.",
+    "parallel_with": "9a, 9b",
+    "output": "snapshots/2/, snapshots/3/, picture and score sheets, problem list per builder",
+    "done_when": "Each snapshot has a checker file and a score file. Builders have their problems in writing within 15 minutes of the join.",
+    "minutes": 30
+   },
+   {
+    "step": "11. Freeze and joined whole-robot check (integrator), 04:35-05:10. Mirror the arm, join with lower-body/out, run the check with --full. Add border pairs: arm with chest, pelvis and thigh; blade with shoulder pad and thigh; head with collar. Combined poses: forward with outward roll, crunch with arms forward, waist yaw with arms down. Test the plug-in path of arm, head and torso with armour on.",
+    "parallel_with": "builders repair reported problems only, no new pieces",
+    "output": "whole/out, whole/check.json, whole/score.json, pictures full, side2, back and exploded",
+    "done_when": "The full check ran to the end on the whole robot with a verdict. Every problem is repaired, or its piece is removed, or its angle limit is reduced and written down. Angle losses over 10 % are named.",
+    "minutes": 35
+   },
+   {
+    "step": "12. Independent check by two agents that built nothing, 05:10-05:45. One: escape paths including small turns, thin walls, spring length on the saved STL, build order, forbidden words, servo count and types. Other: motion between modules with its own script, blade sweep, outline and colour scores from the pictures, comparison of mirrored parts.",
+    "parallel_with": "the two checkers run together; builders write their RESULT.md drafts",
+    "output": "checks/independent-shape.md, checks/independent-motion.md, with scripts",
+    "done_when": "Each finding has a part name, a number and a way to repeat it. Everything not tested is listed as not checked.",
+    "minutes": 35
+   },
+   {
+    "step": "13. Repairs and second check, 05:45-06:30. Most serious first: overlaps and parts that fall off, then assembly paths, then strain and walls, then looks. At 06:15 stop repairing: a piece that still fails is removed or marked, and the last snapshot without that problem is used for its module.",
+    "parallel_with": "one repair agent per module; the integrator re-joins; checkers repeat only what changed",
+    "output": "final torso/out, arm/out, head/out, whole/out",
+    "done_when": "The last full check of whole/out was run after the last change to any file. The checkers confirm each repair or keep the finding open in writing.",
+    "minutes": 45
+   },
+   {
+    "step": "14. Results, 06:30-06:50; ten minutes reserve until 07:00. RESULT.md per module and for the whole robot, OPEN-FOR-SLIDING.md, pictures against the concept, two colour scores (real, and with added covers counted as shell), step times, and a short summary for Danny.",
+    "parallel_with": "nothing",
+    "output": "torso, arm, head and whole RESULT.md, picture sheet, missing.json, open points",
+    "done_when": "Every number in the summary comes from a file made after the last change. The first lines say what is finished, what is missing and what was not checked. It states that nothing was printed.",
+    "minutes": 20
+   }
+  ],
+  "success_criteria": [
+   "whole/out exists at 07:00: lower-body/out plus torso, two arms and head. A full run of the repaired checker, made after the last file change, reports no problems, or each remaining problem is named in the first lines of the result.",
+   "The checker proves itself first: both shoulders stay on the chest within 0.001 mm at 30 deg waist yaw, crunch exists once, lower-body/out keeps its old verdict, and both planted clashes are found.",
+   "At any time after 02:30 the newest snapshot without new problems is a joined robot that can be shown: first the bare moving skeleton, then with chest, helmet, shoulder pads and forearms with blades.",
+   "All 12 servos above the waist outside the pelvis are placed (4 STS3032 for the shoulders, 1 for the crunch; 6 SCS0009 for neck, elbows and wrists make 11, plus the neck pitch SCS0009 in the head only if it is not already counted among the two neck servos). The final list must agree with the BRIEF: 13 above the waist including the waist servo in the pelvis, 22 in total, no other type.",
+   "No screw, thread, nut or glue in any part, name or step.",
+   "Every shell around a frame part is in halves that go on in a straight line after the frame is finished. Each seam lies on a concept line or under a cover piece that locks it.",
+   "Joint limits reach the contract values within 10 %, or the loss is named: shoulder pitch -20 to 90 with the least-roll table, roll 0 to 90, elbow -90 to 70, wrist as set at gate G0, neck yaw 60 each way, neck pitch -20 to 20, crunch -25 to 15, waist 30 each way.",
+   "Snap strain under 4 % measured on the saved STL, walls at least 0.6 mm, 0.3 mm to moving parts, and a positive catch for every armour piece or its name on the friction-only list.",
+   "Outline and colour scores above the waist for full, side2 and back, target 90 % each. The real score is reported even when it is lower, and the score with added covers counted as shell stands beside it.",
+   "Arm, head and torso each plug into their neighbour with the armour on, and cannot go on reversed.",
+   "Two agents that built nothing repeated the shape and motion checks. Their open findings and everything not checked are listed in RESULT.md."
+  ]
+ }
+}

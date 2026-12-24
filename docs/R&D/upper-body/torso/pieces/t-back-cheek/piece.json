@@ -1,0 +1,112 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_cheek",
+   "file": "t_cheek.stl",
+   "body": "chest",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; shell 1.15 round the ribbed disc, three split pegs into t_chest_core",
+   "ref": "armhole_liner"
+  },
+  {
+   "name": "t_cheek_disc",
+   "file": "t_cheek_disc.stl",
+   "body": "chest",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg and round key into t_cheek",
+   "paint": {
+    "t_cheek_disc": [
+     "gold",
+     ""
+    ],
+    "t_cheek_disc_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_drum",
+   "add": [
+    "drum_fill.stl"
+   ],
+   "subtract": [
+    "drum_cut.stl"
+   ]
+  },
+  {
+   "part": "t_chest_core",
+   "add": [
+    "bosses.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "cheek from outside until it clicks, before the arm",
+   "parts": [
+    "t_cheek"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "after": [
+    "t_back",
+    "t_lower",
+    "t_breast",
+    "t_collar"
+   ],
+   "snap": [
+    {
+     "part": "t_cheek",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_cheek",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "gold disc into the cheek until it clicks",
+   "parts": [
+    "t_cheek_disc"
+   ],
+   "way_out_world": [
+    -0.520672,
+    -0.807966,
+    0.275847
+   ],
+   "snap": [
+    {
+     "part": "t_cheek_disc",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.68,
+     "overlap_between": [
+      [
+       "t_cheek_disc",
+       "t_cheek"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

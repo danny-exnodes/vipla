@@ -1,0 +1,703 @@
+{
+ "parts": [
+  {
+   "name": "h_skull",
+   "file": "h_skull.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; skull frame: cradle of the pitch servo, crown arch, cross tubes, chin bar"
+  },
+  {
+   "name": "h_neck_pitch_servo",
+   "file": "h_neck_pitch_servo.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "Feetech SCS0009, uncut; held by h_pitch_key"
+  },
+  {
+   "name": "h_pitch_key",
+   "file": "h_pitch_key.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; slide key over the servo"
+  },
+  {
+   "name": "h_pitch_flange",
+   "file": "h_pitch_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; on the spline of the pitch servo"
+  },
+  {
+   "name": "h_neck_post",
+   "file": "h_neck_post.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; neck base with left cheek and right stub"
+  },
+  {
+   "name": "h_neck_cheek",
+   "file": "h_neck_cheek.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; right cheek with the bearing trunnion"
+  },
+  {
+   "name": "h_pitch_ring",
+   "file": "h_pitch_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; quarter-turn lock"
+  },
+  {
+   "name": "h_pitch_disc",
+   "file": "h_pitch_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; keeps the lock closed"
+  },
+  {
+   "name": "h_pitch_pin_3",
+   "file": "h_pitch_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 3 mm"
+  },
+  {
+   "name": "h_pitch_pin_2",
+   "file": "h_pitch_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 2 mm"
+  },
+  {
+   "name": "h_neck_ring",
+   "file": "h_neck_ring.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; quarter-turn lock"
+  },
+  {
+   "name": "h_neck_disc",
+   "file": "h_neck_disc.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; keeps the lock closed"
+  },
+  {
+   "name": "h_neck_pin_3",
+   "file": "h_neck_pin_3.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 3 mm"
+  },
+  {
+   "name": "h_neck_pin_2",
+   "file": "h_neck_pin_2.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "steel, plain pin 2 mm"
+  },
+  {
+   "name": "h_stub_flange",
+   "file": "h_stub_flange.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; stand-in for the flange of the torso",
+   "stub": true
+  },
+  {
+   "name": "h_stub_chest",
+   "file": "h_stub_chest.stl",
+   "copies": 1,
+   "kind": "frame",
+   "module": "head",
+   "colour": "black",
+   "what": "resin; stand-in for collar and front ring of the torso",
+   "stub": true
+  },
+  {
+   "name": "h_ear_barrel_joint_l",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_skull",
+   "ref": "ear_barrel_joint",
+   "paint": {
+    "h_ear_barrel_joint_l": [
+     "gunmetal",
+     "ear_barrel_joint"
+    ],
+    "h_ear_barrel_joint_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_barrel_joint_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-barrel"
+  },
+  {
+   "name": "h_ear_barrel_joint_r",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_skull",
+   "ref": "ear_barrel_joint",
+   "paint": {
+    "h_ear_barrel_joint_r": [
+     "gunmetal",
+     "ear_barrel_joint"
+    ],
+    "h_ear_barrel_joint_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_barrel_joint_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-barrel"
+  },
+  {
+   "name": "h_ear_barrel",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; six-sided split peg beside the axis into the left knuckle",
+   "ref": "ear_barrel",
+   "paint": {
+    "h_ear_barrel": [
+     "white",
+     "ear_barrel"
+    ],
+    "h_ear_barrel_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_barrel.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-barrel"
+  },
+  {
+   "name": "h_ear_barrel_cap",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; six-sided split peg into h_ear_barrel",
+   "ref": "ear_barrel",
+   "paint": {
+    "h_ear_barrel_cap": [
+     "gunmetal",
+     "ear_barrel"
+    ],
+    "h_ear_barrel_cap_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_barrel_cap.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-barrel"
+  },
+  {
+   "name": "h_ear_disc_l",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; two split pegs into h_side_panel_l; off before the pitch lock is opened",
+   "ref": "ear_disc",
+   "paint": {
+    "h_ear_disc_l": [
+     "gunmetal",
+     "ear_disc"
+    ],
+    "h_ear_disc_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_disc_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-discs"
+  },
+  {
+   "name": "h_ear_disc_r",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; two split pegs into h_side_panel_r; off before the pitch lock is opened",
+   "ref": "ear_disc",
+   "paint": {
+    "h_ear_disc_r": [
+     "gunmetal",
+     "ear_disc"
+    ],
+    "h_ear_disc_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_ear_disc_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-ear-discs"
+  },
+  {
+   "name": "h_jaw",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs into h_visor, the round covers hold its arms",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw": [
+     "white",
+     "jaw"
+    ],
+    "h_jaw_window": [
+     "gunmetal",
+     "jaw"
+    ],
+    "h_jaw_back": [
+     "black",
+     ""
+    ],
+    "h_jaw_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_jaw.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_jaw_lip",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; four split pegs up into h_jaw",
+   "ref": "jaw_lip",
+   "paint": {
+    "h_jaw_lip": [
+     "gunmetal",
+     "jaw_lip"
+    ],
+    "h_jaw_lip_block": [
+     "black",
+     ""
+    ],
+    "h_jaw_lip_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_jaw_lip.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_chin_plate",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; two split pegs into h_jaw_lip; closes the holes of the struts",
+   "ref": "chin_plate",
+   "paint": {
+    "h_chin_plate": [
+     "gold",
+     "chin_plate"
+    ],
+    "h_chin_plate_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_chin_plate.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_jaw_cap_l",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_jaw into h_visor",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw_cap_l": [
+     "gold",
+     "jaw"
+    ],
+    "h_jaw_cap_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_jaw_cap_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_jaw_cap_r",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_jaw into h_visor",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw_cap_r": [
+     "gold",
+     "jaw"
+    ],
+    "h_jaw_cap_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_jaw_cap_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_visor_strut_l",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
+   "ref": "",
+   "paint": {
+    "h_visor_strut_l": [
+     "gunmetal",
+     ""
+    ],
+    "h_visor_strut_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_visor_strut_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_visor_strut_r",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
+   "ref": "",
+   "paint": {
+    "h_visor_strut_r": [
+     "gunmetal",
+     ""
+    ],
+    "h_visor_strut_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_visor_strut_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-jaw"
+  },
+  {
+   "name": "h_neck_front",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; two split pegs into h_neck_post; comes off for the neck lock",
+   "ref": "neck",
+   "file": "h_neck_front.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_neck_rear",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; two split pegs into h_neck_post",
+   "ref": "neck",
+   "file": "h_neck_rear.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_neck_hose_l",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_neck_rear into h_neck_post, stub into h_neck_rear",
+   "ref": "neck_hose",
+   "paint": {
+    "h_neck_hose_l": [
+     "gold",
+     "neck_hose"
+    ],
+    "h_neck_hose_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_neck_hose_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_neck_hose_r",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_neck_rear into h_neck_post, stub into h_neck_rear",
+   "ref": "neck_hose",
+   "paint": {
+    "h_neck_hose_r": [
+     "gold",
+     "neck_hose"
+    ],
+    "h_neck_hose_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_neck_hose_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_neck_rod_l",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_neck_post",
+   "ref": "neck",
+   "file": "h_neck_rod_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_neck_rod_r",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_neck_post",
+   "ref": "neck",
+   "file": "h_neck_rod_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-neck"
+  },
+  {
+   "name": "h_visor",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; four split pegs up into the chin bar of h_skull; carries the jaw and the gold plates",
+   "ref": "visor",
+   "file": "h_visor.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-visor"
+  },
+  {
+   "name": "h_visor_plate_l",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg into h_visor, pocket stops turning",
+   "ref": "visor",
+   "paint": {
+    "h_visor_plate_l": [
+     "gold",
+     "visor"
+    ],
+    "h_visor_plate_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_visor_plate_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-visor"
+  },
+  {
+   "name": "h_visor_plate_r",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg into h_visor, pocket stops turning",
+   "ref": "visor",
+   "paint": {
+    "h_visor_plate_r": [
+     "gold",
+     "visor"
+    ],
+    "h_visor_plate_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_visor_plate_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-face-visor"
+  },
+  {
+   "name": "h_helmet",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs into the arch of h_skull, two stubs into its cross tube",
+   "ref": "helmet",
+   "paint": {
+    "h_helmet": [
+     "white",
+     "helmet"
+    ],
+    "h_helmet_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_helmet.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-cap"
+  },
+  {
+   "name": "h_rear_vent",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; clicks over a post of h_rear_panel, two more posts pass through it",
+   "ref": "rear_panel",
+   "file": "h_rear_vent.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-rear"
+  },
+  {
+   "name": "h_rear_panel",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; three split pegs into h_skull",
+   "ref": "rear_panel",
+   "file": "h_rear_panel.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-rear"
+  },
+  {
+   "name": "h_rear_band_l",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg and stub in a boss of h_skull",
+   "ref": "rear_band",
+   "paint": {
+    "h_rear_band_l": [
+     "gold",
+     "rear_band"
+    ],
+    "h_rear_band_l_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_rear_band_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-rear"
+  },
+  {
+   "name": "h_rear_band_r",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg and stub in a boss of h_skull",
+   "ref": "rear_band",
+   "paint": {
+    "h_rear_band_r": [
+     "gold",
+     "rear_band"
+    ],
+    "h_rear_band_r_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_rear_band_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-rear"
+  },
+  {
+   "name": "h_side_panel_l",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; two split pegs and a stub in bosses of h_skull",
+   "ref": "side_panel",
+   "file": "h_side_panel_l.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-side"
+  },
+  {
+   "name": "h_side_panel_r",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; two split pegs and a stub in bosses of h_skull",
+   "ref": "side_panel",
+   "file": "h_side_panel_r.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-side"
+  },
+  {
+   "name": "h_crown_strip",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; two split pegs through the helmet into the arch of h_skull",
+   "ref": "crown_strip",
+   "paint": {
+    "h_crown_strip": [
+     "gold",
+     "crown_strip"
+    ],
+    "h_crown_strip_inside": [
+     "black",
+     ""
+    ]
+   },
+   "file": "h_crown_strip.stl",
+   "copies": 1,
+   "module": "head",
+   "piece": "h-helmet-strip"
+  }
+ ],
+ "press_fits": []
+}

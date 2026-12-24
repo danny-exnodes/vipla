@@ -1,0 +1,1786 @@
+{
+ "thigh_shell_outer": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "arch_side_out"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_bone",
+     "arch_side_out"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_slot",
+     "thigh_bone",
+     "arch_side_out"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone",
+     "arch_side_out"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone",
+   "thigh_slot"
+  ]
+ },
+ "thigh_shell_inner": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "thigh_bone",
+     "arch_side_in"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "thigh_bone",
+     "arch_side_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_bone",
+     "arch_side_in"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone",
+     "arch_side_in"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone"
+  ]
+ },
+ "thigh_gold": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "thigh_carbon_front"
+    ]
+   ],
+   "-x in": [
+    0.25,
+    [
+     "thigh_carbon_front"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone"
+  ]
+ },
+ "thigh_carbon_rear": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone"
+  ]
+ },
+ "thigh_carbon_front": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone"
+  ]
+ },
+ "thigh_gap": {
+  "stops": {
+   "+x out": [
+    0.3,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.3,
+    [
+     "thigh_carbon_rear"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_bone"
+  ]
+ },
+ "thigh_slot": {
+  "stops": {
+   "+x out": [
+    0.3,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "knee_servo"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-y rear": [
+    0.4,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "+z up": [
+    0.4,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-z down": [
+    0.4,
+    [
+     "thigh_shell_outer"
+    ]
+   ]
+  },
+  "press": [
+   "thigh_shell_outer"
+  ]
+ },
+ "knee_cap": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+y front": [
+    "-",
+    []
+   ],
+   "-y rear": [
+    0.15,
+    [
+     "knee_skirt"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_skirt": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "knee_cap"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "knee_cap"
+    ]
+   ],
+   "+y front": [
+    0.15,
+    [
+     "knee_cap"
+    ]
+   ],
+   "-y rear": [
+    0.2,
+    [
+     "knee_hub_in"
+    ]
+   ],
+   "+z up": [
+    0.2,
+    [
+     "knee_cap",
+     "knee_hub_out"
+    ]
+   ],
+   "-z down": [
+    0.2,
+    [
+     "knee_cap"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_disc_out": {
+  "stops": {
+   "+x out": [
+    "-",
+    []
+   ],
+   "-x in": [
+    0.4,
+    [
+     "knee_hub_out",
+     "carrier_out"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "carrier_out"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "carrier_out"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "carrier_out"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "carrier_out"
+    ]
+   ]
+  },
+  "press": [
+   "carrier_out"
+  ]
+ },
+ "knee_disc_in": {
+  "stops": {
+   "+x out": [
+    0.3,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-x in": [
+    "-",
+    []
+   ],
+   "+y front": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ]
+  },
+  "press": [
+   "carrier_in"
+  ]
+ },
+ "knee_hub_out": {
+  "stops": {
+   "+x out": [
+    0.4,
+    [
+     "knee_skirt",
+     "knee_disc_out"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "knee_drum_out"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_hub_in": {
+  "stops": {
+   "+x out": [
+    0.15,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "knee_block"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_drum_out": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_hub_out",
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    "-",
+    []
+   ],
+   "+z up": [
+    0.1,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_drum_in": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ],
+   "+y front": [
+    0.4,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-y rear": [
+    "-",
+    []
+   ],
+   "+z up": [
+    0.05,
+    [
+     "carrier_in"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "carrier_in"
+    ]
+   ]
+  },
+  "press": [
+   "carrier_in"
+  ]
+ },
+ "knee_barrel": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    0.5,
+    [
+     "knee_barrel_gap"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_link_bar": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "knee_block"
+    ]
+   ],
+   "+y front": [
+    0.3,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    "-",
+    []
+   ],
+   "+z up": [
+    0.15,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": [
+   "knee_block"
+  ]
+ },
+ "knee_barrel_gap": {
+  "stops": {
+   "+x out": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ],
+   "-x in": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ],
+   "+y front": [
+    0.5,
+    [
+     "knee_barrel",
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ],
+   "+z up": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ],
+   "-z down": [
+    0.15,
+    [
+     "knee_barrel"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_post_frame": {
+  "stops": {
+   "+x out": [
+    0.15,
+    [
+     "knee_post_insert"
+    ]
+   ],
+   "-x in": [
+    0.15,
+    [
+     "knee_post_insert"
+    ]
+   ],
+   "+y front": [
+    0.25,
+    [
+     "knee_post_insert"
+    ]
+   ],
+   "-y rear": [
+    0.15,
+    [
+     "knee_post_insert",
+     "shin_shell"
+    ]
+   ],
+   "+z up": [
+    0.15,
+    [
+     "knee_post_insert"
+    ]
+   ],
+   "-z down": [
+    0.15,
+    [
+     "knee_post_insert"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_post_insert": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "shin_bone"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "cup_liner_out": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_out"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "shin_shell",
+     "shin_bone"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_out"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_out"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "cup_plug_out"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "cup_plug_out"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "cup_liner_inn": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "shin_shell"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_in"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_in"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "shin_shell",
+     "cup_plug_in"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "cup_plug_in"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "cup_plug_in"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_block": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_cap",
+     "knee_barrel",
+     "carrier_out"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "knee_cap",
+     "knee_drum_out",
+     "knee_barrel",
+     "carrier_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_hub_out",
+     "knee_hub_in",
+     "knee_pin_upper",
+     "knee_pin_lower",
+     "link_dowel"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_hub_out",
+     "knee_hub_in",
+     "knee_drum_out",
+     "knee_barrel",
+     "knee_pin_upper",
+     "knee_pin_lower",
+     "link_dowel"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_cap",
+     "knee_hub_out",
+     "knee_hub_in",
+     "knee_drum_out",
+     "knee_barrel",
+     "knee_pin_upper",
+     "knee_pin_lower",
+     "link_dowel"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_cap",
+     "knee_hub_out",
+     "knee_hub_in",
+     "knee_barrel",
+     "knee_pin_upper",
+     "knee_pin_lower",
+     "link_dowel"
+    ]
+   ]
+  },
+  "press": [
+   "knee_cap",
+   "knee_barrel",
+   "knee_link_bar",
+   "knee_drum_out",
+   "knee_hub_out",
+   "knee_hub_in"
+  ]
+ },
+ "carrier_out": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_disc_out",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_disc_out",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_disc_out",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_disc_out",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ]
+  },
+  "press": [
+   "knee_pin_upper",
+   "knee_pin_lower",
+   "knee_disc_out"
+  ]
+ },
+ "carrier_in": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_drum_in",
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "knee_drum_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_disc_in",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_disc_in",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_disc_in",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_disc_in",
+     "knee_drum_in",
+     "knee_pin_upper",
+     "knee_pin_lower"
+    ]
+   ]
+  },
+  "press": [
+   "knee_pin_upper",
+   "knee_pin_lower",
+   "knee_drum_in",
+   "knee_disc_in"
+  ]
+ },
+ "knee_servo": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "servo_lock"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "knee_horn"
+    ]
+   ],
+   "+y front": [
+    0.15,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-y rear": [
+    0.15,
+    [
+     "knee_horn"
+    ]
+   ],
+   "+z up": [
+    0.15,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-z down": [
+    0.15,
+    [
+     "knee_horn"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_horn": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "knee_servo"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "link_pin"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "link_pin"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "link_pin"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "link_pin"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "link_pin"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_link": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-x in": [
+    0.3,
+    [
+     "horn_cap"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "link_dowel",
+     "link_pin"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "link_dowel",
+     "link_pin"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "link_dowel",
+     "link_pin"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "link_dowel",
+     "link_pin"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "knee_pin_upper": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "carrier_out"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "carrier_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ]
+  },
+  "press": [
+   "carrier_out",
+   "carrier_in"
+  ]
+ },
+ "knee_pin_lower": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "carrier_out"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "carrier_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block",
+     "carrier_out",
+     "carrier_in"
+    ]
+   ]
+  },
+  "press": [
+   "carrier_out",
+   "carrier_in"
+  ]
+ },
+ "link_dowel": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.25,
+    [
+     "knee_hub_in"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_block"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "front_plate": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "slide_rod_1",
+     "slide_rod_2"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "slide_rod_1",
+     "slide_rod_2"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "slide_rod_1",
+     "slide_rod_2"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "slide_rod_1",
+     "slide_rod_2"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "slide_wire"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "slide_rod_1",
+     "slide_rod_2",
+     "slide_wire"
+    ]
+   ]
+  },
+  "press": [
+   "slide_rod_1",
+   "slide_rod_2"
+  ]
+ },
+ "slide_rod_1": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "front_plate"
+    ]
+   ],
+   "-z down": [
+    "-",
+    []
+   ]
+  },
+  "press": [
+   "front_plate"
+  ]
+ },
+ "slide_rod_2": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "front_plate"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "front_plate"
+    ]
+   ],
+   "-z down": [
+    "-",
+    []
+   ]
+  },
+  "press": [
+   "front_plate"
+  ]
+ },
+ "slide_wire": {
+  "stops": {
+   "+x out": [
+    0.2,
+    [
+     "knee_block"
+    ]
+   ],
+   "-x in": [
+    0.3,
+    [
+     "knee_block",
+     "front_plate"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "knee_block",
+     "front_plate"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "front_plate"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "knee_block",
+     "front_plate"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "knee_block",
+     "front_plate"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "arch_side_in": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "thigh_shell_inner"
+    ]
+   ],
+   "-x in": [
+    0.05,
+    [
+     "thigh_shell_inner"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "thigh_shell_inner"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_shell_inner"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_shell_inner"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "thigh_shell_inner"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "arch_side_out": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-x in": [
+    0.15,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "thigh_shell_outer"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "thigh_shell_outer"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "servo_lock": {
+  "stops": {
+   "+x out": [
+    0.15,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.1,
+    [
+     "knee_servo"
+    ]
+   ],
+   "+y front": [
+    0.25,
+    [
+     "thigh_bone",
+     "knee_servo"
+    ]
+   ],
+   "-y rear": [
+    0.25,
+    [
+     "knee_servo"
+    ]
+   ],
+   "+z up": [
+    0.2,
+    [
+     "knee_servo"
+    ]
+   ],
+   "-z down": [
+    0.15,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "horn_cap": {
+  "stops": {
+   "+x out": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-x in": [
+    0.15,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+y front": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-y rear": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "+z up": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ],
+   "-z down": [
+    0.1,
+    [
+     "thigh_bone"
+    ]
+   ]
+  },
+  "press": []
+ },
+ "link_pin": {
+  "stops": {
+   "+x out": [
+    0.05,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-x in": [
+    0.2,
+    [
+     "horn_cap"
+    ]
+   ],
+   "+y front": [
+    0.05,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-y rear": [
+    0.05,
+    [
+     "knee_horn"
+    ]
+   ],
+   "+z up": [
+    0.05,
+    [
+     "knee_horn"
+    ]
+   ],
+   "-z down": [
+    0.05,
+    [
+     "knee_horn"
+    ]
+   ]
+  },
+  "press": []
+ }
+}

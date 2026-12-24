@@ -1,0 +1,151 @@
+{
+ "zone": "torso",
+ "stance": "mean",
+ "views": {
+  "full": {
+   "area_mm2": 9823,
+   "sil": 0.9395594795755535,
+   "colour": 0.6145504525176756,
+   "dark": 0.6704366766449629,
+   "covers": 0.6609437061022911,
+   "outline": [
+    5.52,
+    10.0
+   ],
+   "border": [
+    3.1,
+    8.79
+   ],
+   "seam": [
+    4.72,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 5482,
+   "sil": 0.9171940928270043,
+   "colour": 0.6449204803635183,
+   "dark": 0.686222005842259,
+   "covers": 0.6852888672508926,
+   "outline": [
+    3.71,
+    10.0
+   ],
+   "border": [
+    2.53,
+    8.43
+   ],
+   "seam": [
+    4.93,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 11287,
+   "sil": 0.9675429103156702,
+   "colour": 0.7640716503656353,
+   "dark": 0.7800018205908829,
+   "covers": 0.7709190949640433,
+   "outline": [
+    3.69,
+    10.0
+   ],
+   "border": [
+    2.04,
+    6.52
+   ],
+   "seam": [
+    5.07,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9414,
+  "colour": 0.6745,
+  "dark": 0.7122,
+  "covers": 0.7057
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    561,
+    509
+   ],
+   "mm2": 1354.2,
+   "want": "belly_core",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    665,
+    410
+   ],
+   "mm2": 1299.2,
+   "want": "chest_upper",
+   "got": "chest_upper"
+  },
+  {
+   "view": "side2",
+   "px": [
+    557,
+    295
+   ],
+   "mm2": 787.5,
+   "want": "armhole_liner",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    517,
+    359
+   ],
+   "mm2": 714.7,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "full",
+   "px": [
+    516,
+    302
+   ],
+   "mm2": 573.6,
+   "want": "chest_upper",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    590,
+    315
+   ],
+   "mm2": 467.9,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "side2",
+   "px": [
+    717,
+    338
+   ],
+   "mm2": 414.7,
+   "want": "spine_hose",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "side2",
+   "px": [
+    521,
+    518
+   ],
+   "mm2": 238.8,
+   "want": "belly_core",
+   "got": "belly_core"
+  }
+ ]
+}

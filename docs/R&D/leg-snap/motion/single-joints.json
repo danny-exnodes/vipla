@@ -1,0 +1,3907 @@
+{
+ "what": "Largest angle of every single joint, all other joints straight. Left leg, geometry build/out after the redesign of knee frame and ankle drive. Computer model only.",
+ "geometry_newest_file": "2026-12-23 17:10",
+ "signs": "degrees from the straight pose; knee + flex, ankle_pitch + toe up, ankle_roll + outward (sole faces outward), hip + forward",
+ "method": {
+  "tool": "motion/sim.py",
+  "touch": "overlap grew by more than 0.000001 mm3 over the straight pose",
+  "clearance_0_3": "first angle at which a pair has less than 0.3 mm, or has lost more than 0.01 mm of a designed gap below that; gap_to_keep_mm gives the value used. Bearings (closer than 0.06 mm) are tested for contact only",
+  "groups": "frame = bones, servos, pins, rods; inner = black, bead, gunmetal, light covers; outer = white, gold, carbon shells"
+ },
+ "pairs_closer_than_0_32_at_0_deg": [
+  {
+   "pair": [
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn"
+   ],
+   "gap_mm": 0.028
+  },
+  {
+   "pair": [
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn"
+   ],
+   "gap_mm": 0.029
+  },
+  {
+   "pair": [
+    "ankle_cross",
+    "ankle_pin_roll"
+   ],
+   "gap_mm": 0.028
+  },
+  {
+   "pair": [
+    "ankle_cross",
+    "foot_riser"
+   ],
+   "gap_mm": 0.225
+  },
+  {
+   "pair": [
+    "ankle_cross",
+    "shin_bone"
+   ],
+   "gap_mm": 0.293
+  },
+  {
+   "pair": [
+    "ankle_cup_lower_foot",
+    "ball_stud_lo"
+   ],
+   "gap_mm": 0.029
+  },
+  {
+   "pair": [
+    "ankle_cup_upper_foot",
+    "ball_stud_up"
+   ],
+   "gap_mm": 0.028
+  },
+  {
+   "pair": [
+    "ankle_cup_upper_horn",
+    "ankle_horn_upper"
+   ],
+   "gap_mm": 0.202
+  },
+  {
+   "pair": [
+    "ankle_horn_lower",
+    "ankle_servo_lower"
+   ],
+   "gap_mm": 0.025
+  },
+  {
+   "pair": [
+    "ankle_horn_lower",
+    "servo_clamp_mid"
+   ],
+   "gap_mm": 0.147
+  },
+  {
+   "pair": [
+    "ankle_horn_upper",
+    "ankle_servo_upper"
+   ],
+   "gap_mm": 0.027
+  },
+  {
+   "pair": [
+    "ankle_horn_upper",
+    "servo_clamp_top"
+   ],
+   "gap_mm": 0.15
+  },
+  {
+   "pair": [
+    "ankle_pin_pitch",
+    "shin_bone"
+   ],
+   "gap_mm": 0.03
+  },
+  {
+   "pair": [
+    "ankle_servo_lower",
+    "servo_clamp_mid"
+   ],
+   "gap_mm": 0.04
+  },
+  {
+   "pair": [
+    "ankle_servo_lower",
+    "shin_bone"
+   ],
+   "gap_mm": 0.081
+  },
+  {
+   "pair": [
+    "ankle_servo_upper",
+    "servo_clamp_mid"
+   ],
+   "gap_mm": 0.046
+  },
+  {
+   "pair": [
+    "ankle_servo_upper",
+    "servo_clamp_top"
+   ],
+   "gap_mm": 0.043
+  },
+  {
+   "pair": [
+    "ankle_servo_upper",
+    "shin_bone"
+   ],
+   "gap_mm": 0.192
+  },
+  {
+   "pair": [
+    "assumed_hip_servo",
+    "thigh_inner_black"
+   ],
+   "gap_mm": 0.273
+  },
+  {
+   "pair": [
+    "front_plate",
+    "slide_wire"
+   ],
+   "gap_mm": 0.036
+  },
+  {
+   "pair": [
+    "horn_cap",
+    "knee_horn"
+   ],
+   "gap_mm": 0.088
+  },
+  {
+   "pair": [
+    "horn_cap",
+    "knee_link"
+   ],
+   "gap_mm": 0.276
+  },
+  {
+   "pair": [
+    "horn_cap",
+    "link_pin"
+   ],
+   "gap_mm": 0.15
+  },
+  {
+   "pair": [
+    "knee_block",
+    "knee_link"
+   ],
+   "gap_mm": 0.177
+  },
+  {
+   "pair": [
+    "knee_block",
+    "shin_bone"
+   ],
+   "gap_mm": 0.291
+  },
+  {
+   "pair": [
+    "knee_block",
+    "slide_wire"
+   ],
+   "gap_mm": 0.034
+  },
+  {
+   "pair": [
+    "knee_block",
+    "thigh_bone"
+   ],
+   "gap_mm": 0.29
+  },
+  {
+   "pair": [
+    "knee_horn",
+    "knee_link"
+   ],
+   "gap_mm": 0.052
+  },
+  {
+   "pair": [
+    "knee_horn",
+    "knee_servo"
+   ],
+   "gap_mm": 0.042
+  },
+  {
+   "pair": [
+    "knee_link",
+    "link_dowel"
+   ],
+   "gap_mm": 0.045
+  },
+  {
+   "pair": [
+    "knee_link",
+    "link_pin"
+   ],
+   "gap_mm": 0.047
+  },
+  {
+   "pair": [
+    "knee_pin_lower",
+    "shin_bone"
+   ],
+   "gap_mm": 0.045
+  },
+  {
+   "pair": [
+    "knee_pin_upper",
+    "thigh_bone"
+   ],
+   "gap_mm": 0.042
+  },
+  {
+   "pair": [
+    "knee_servo",
+    "servo_lock"
+   ],
+   "gap_mm": 0.03
+  },
+  {
+   "pair": [
+    "knee_servo",
+    "thigh_bone"
+   ],
+   "gap_mm": 0.192
+  },
+  {
+   "pair": [
+    "knee_servo",
+    "thigh_slot"
+   ],
+   "gap_mm": 0.144
+  },
+  {
+   "pair": [
+    "slide_rod_1",
+    "thigh_bone"
+   ],
+   "gap_mm": 0.087
+  },
+  {
+   "pair": [
+    "slide_rod_2",
+    "thigh_bone"
+   ],
+   "gap_mm": 0.084
+  }
+ ],
+ "directions": {
+  "knee flex": {
+   "joint": "knee",
+   "direction": "flex",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": 126.11,
+     "reason": "loop has no solution beyond this angle = dead point of the crank: rod of 40.25 mm cannot reach (ratio 1.0000)"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": 115.34,
+      "pair": [
+       "knee_link",
+       "thigh_bone"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 111.69,
+      "pair": [
+       "knee_link",
+       "thigh_bone"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": 97.16,
+      "pair": [
+       "arch_side_out",
+       "knee_disc_out"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 90.66,
+      "pair": [
+       "arch_side_out",
+       "knee_disc_out"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": 91.28,
+      "pair": [
+       "shin_shell",
+       "thigh_shell_inner"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 90.19,
+      "pair": [
+       "knee_disc_in",
+       "thigh_shell_inner"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "shin_shell",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 91.28,
+     "clear": 90.67,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_shell: outer 2, rear 39 from the leg axis, 122 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 68.48
+    },
+    {
+     "a": "shin_shell",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 91.48,
+     "clear": 90.82,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_shell: outer 11, rear 35 from the leg axis, 128 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 35.64
+    },
+    {
+     "a": "arch_side_out",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 92.77,
+     "clear": 91.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 11, rear 23 from the leg axis, 168 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 17.24
+    },
+    {
+     "a": "arch_side_in",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 92.91,
+     "clear": 91.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 14, rear 23 from the leg axis, 158 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 33.44
+    },
+    {
+     "a": "knee_post_frame",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 95.79,
+     "clear": 94.74,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_post_frame: outer 9, rear 35 from the leg axis, 125 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "knee_disc_out",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 96.0,
+     "clear": 90.44,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_disc_out: outer 15, rear 21 from the leg axis, 148 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.24
+    },
+    {
+     "a": "knee_disc_in",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 96.22,
+     "clear": 90.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_disc_in: inner 16, rear 20 from the leg axis, 143 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.55
+    },
+    {
+     "a": "arch_side_out",
+     "b": "knee_disc_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 97.16,
+     "clear": 90.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 15, rear 18 from the leg axis, 161 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.54
+    },
+    {
+     "a": "arch_side_out",
+     "b": "knee_post_frame",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 97.35,
+     "clear": 96.63,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 7, rear 27 from the leg axis, 171 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.02
+    },
+    {
+     "a": "arch_side_in",
+     "b": "knee_disc_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 97.44,
+     "clear": 90.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 16, rear 21 from the leg axis, 152 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.19
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 97.45,
+     "clear": 96.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: inner 5, rear 35 from the leg axis, 119 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 11.48
+    },
+    {
+     "a": "arch_side_in",
+     "b": "knee_hub_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 97.47,
+     "clear": 91.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 14, rear 21 from the leg axis, 152 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.35
+    },
+    {
+     "a": "arch_side_in",
+     "b": "knee_drum_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 97.66,
+     "clear": 91.81,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 13, rear 19 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.75
+    },
+    {
+     "a": "arch_side_out",
+     "b": "knee_hub_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 98.06,
+     "clear": 92.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 14, rear 18 from the leg axis, 160 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.22
+    },
+    {
+     "a": "cup_liner_out",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 98.33,
+     "clear": 95.93,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_out: outer 15, rear 25 from the leg axis, 134 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.12
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 98.97,
+     "clear": 98.29,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: outer 7, rear 35 from the leg axis, 121 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.99
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "arch_side_in",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 99.78,
+     "clear": 99.22,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: inner 3, rear 35 from the leg axis, 120 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 12.88
+    },
+    {
+     "a": "arch_side_out",
+     "b": "cup_liner_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 100.96,
+     "clear": 95.02,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 13, rear 21 from the leg axis, 163 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.46
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 101.14,
+     "clear": 100.04,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 12, rear 27 from the leg axis, 125 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.32
+    },
+    {
+     "a": "arch_side_in",
+     "b": "cup_liner_inn",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 101.19,
+     "clear": 93.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 14, rear 23 from the leg axis, 160 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 7.38
+    },
+    {
+     "a": "front_plate",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 102.16,
+     "clear": 99.94,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 7, front 13 from the leg axis, 176 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 11.53
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "arch_side_out",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 103.08,
+     "clear": 102.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: outer 6, rear 35 from the leg axis, 122 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.06
+    },
+    {
+     "a": "knee_barrel",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 103.88,
+     "clear": 100.28,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel: outer 3, rear 17 from the leg axis, 144 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.64
+    },
+    {
+     "a": "knee_barrel",
+     "b": "knee_post_insert",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 104.66,
+     "clear": 100.31,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel: outer 3, rear 18 from the leg axis, 146 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.19
+    },
+    {
+     "a": "knee_hub_out",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 104.66,
+     "clear": 97.94,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_hub_out: outer 15, rear 20 from the leg axis, 147 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.03
+    },
+    {
+     "a": "knee_link_bar",
+     "b": "knee_post_frame",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 104.69,
+     "clear": 101.84,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_link_bar: outer 3, rear 16 from the leg axis, 150 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.67
+    },
+    {
+     "a": "front_plate",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 105.12,
+     "clear": 100.0,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 1, front 15 from the leg axis, 178 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.04
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "knee_barrel",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 105.16,
+     "clear": 99.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 9, rear 15 from the leg axis, 132 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.87
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "knee_post_frame",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 105.47,
+     "clear": 102.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: outer 5, rear 14 from the leg axis, 150 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.07
+    },
+    {
+     "a": "shin_bone",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 105.52,
+     "clear": 104.93,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_bone: inner 6, rear 32 from the leg axis, 116 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 35.34
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "knee_barrel_gap",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 105.56,
+     "clear": 99.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 9, rear 12 from the leg axis, 132 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.07
+    },
+    {
+     "a": "knee_drum_out",
+     "b": "knee_post_frame",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 106.03,
+     "clear": 99.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_drum_out: outer 9, rear 16 from the leg axis, 150 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.45
+    },
+    {
+     "a": "knee_drum_out",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 106.09,
+     "clear": 100.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_drum_out: outer 8, rear 15 from the leg axis, 140 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.0
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 106.38,
+     "clear": 98.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: inner 7, rear 15 from the leg axis, 150 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.32
+    },
+    {
+     "a": "cup_liner_out",
+     "b": "knee_hub_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 106.41,
+     "clear": 99.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_out: outer 14, rear 23 from the leg axis, 138 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.08
+    },
+    {
+     "a": "shin_shell",
+     "b": "thigh_bone",
+     "groups": [
+      "outer",
+      "frame"
+     ],
+     "touch": 108.16,
+     "clear": 107.39,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_shell: inner 3, rear 36 from the leg axis, 127 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 37.0
+    },
+    {
+     "a": "knee_drum_out",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 108.47,
+     "clear": 101.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_drum_out: outer 6, rear 14 from the leg axis, 153 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.24
+    },
+    {
+     "a": "shin_bone",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 108.61,
+     "clear": 108.04,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_bone: outer 8, rear 31 from the leg axis, 119 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 32.19
+    },
+    {
+     "a": "knee_hub_out",
+     "b": "knee_post_frame",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 109.44,
+     "clear": 100.81,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_hub_out: outer 10, rear 17 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.32
+    },
+    {
+     "a": "arch_side_in",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 110.15,
+     "clear": 109.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 9, rear 29 from the leg axis, 169 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 8.77
+    },
+    {
+     "a": "knee_link_bar",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 110.28,
+     "clear": 105.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_link_bar: inner 6, rear 16 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.87
+    },
+    {
+     "a": "knee_link_bar",
+     "b": "knee_post_insert",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 111.41,
+     "clear": 108.97,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_link_bar: inner 0, rear 16 from the leg axis, 150 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.98
+    },
+    {
+     "a": "calf_strip",
+     "b": "thigh_shell_inner",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 111.51,
+     "clear": 111.08,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on calf_strip: outer 6, rear 41 from the leg axis, 110 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.57
+    },
+    {
+     "a": "cup_plug_out",
+     "b": "knee_hub_out",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 111.75,
+     "clear": 100.75,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_plug_out: outer 12, rear 11 from the leg axis, 134 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    },
+    {
+     "a": "shin_shell",
+     "b": "thigh_carbon_rear",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 111.99,
+     "clear": 111.53,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_shell: inner 3, rear 43 from the leg axis, 108 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 51.82
+    },
+    {
+     "a": "calf_strip",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 112.14,
+     "clear": 111.7,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on calf_strip: outer 7, rear 41 from the leg axis, 110 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.43
+    },
+    {
+     "a": "arch_side_out",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 113.5,
+     "clear": 112.85,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 5, rear 28 from the leg axis, 173 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 5.02
+    },
+    {
+     "a": "knee_post_insert",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 114.02,
+     "clear": 113.32,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_post_insert: outer 6, rear 34 from the leg axis, 127 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.23
+    },
+    {
+     "a": "knee_link",
+     "b": "thigh_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 115.34,
+     "clear": 111.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_link: inner 14, rear 2 from the leg axis, 181 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.62
+    },
+    {
+     "a": "knee_post_frame",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 116.2,
+     "clear": 113.92,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_post_frame: outer 7, rear 33 from the leg axis, 126 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 27.58
+    },
+    {
+     "a": "calf_strip",
+     "b": "thigh_carbon_rear",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 118.49,
+     "clear": 118.03,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on calf_strip: outer 6, rear 42 from the leg axis, 106 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 15.49
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 119.69,
+     "clear": 112.81,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: inner 6, rear 14 from the leg axis, 138 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.63
+    },
+    {
+     "a": "shin_bone",
+     "b": "thigh_carbon_rear",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 120.03,
+     "clear": 119.63,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on shin_bone: inner 6, rear 37 from the leg axis, 104 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 101.07
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "thigh_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 122.2,
+     "clear": 121.62,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: inner 3, rear 35 from the leg axis, 120 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "cup_plug_in",
+     "b": "knee_drum_in",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 122.72,
+     "clear": 116.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_plug_in: inner 11, rear 14 from the leg axis, 130 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 122.99,
+     "clear": 121.33,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 6, rear 24 from the leg axis, 136 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "carrier_in",
+     "b": "knee_link",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 123.62,
+     "clear": 120.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on carrier_in: inner 12, rear 7 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "horn_cap",
+     "b": "shin_shell",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 123.67,
+     "clear": 123.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on horn_cap: inner 4, rear 20 from the leg axis, 185 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "knee_post_insert",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 123.88,
+     "clear": 121.0,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: outer 4, rear 15 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_servo_upper",
+     "b": "thigh_carbon_rear",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 125.68,
+     "clear": 125.17,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_servo_upper: inner 5, rear 34 from the leg axis, 103 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "cup_liner_out",
+      "knee_drum_out"
+     ],
+     "angle": 96.31
+    },
+    {
+     "pair": [
+      "arch_side_out",
+      "knee_post_insert"
+     ],
+     "angle": 97.93
+    },
+    {
+     "pair": [
+      "cup_liner_inn",
+      "knee_drum_in"
+     ],
+     "angle": 100.0
+    },
+    {
+     "pair": [
+      "knee_barrel",
+      "knee_post_frame"
+     ],
+     "angle": 101.81
+    },
+    {
+     "pair": [
+      "knee_link_bar",
+      "shin_shell"
+     ],
+     "angle": 120.44
+    },
+    {
+     "pair": [
+      "arch_side_in",
+      "cup_plug_in"
+     ],
+     "angle": 124.75
+    }
+   ]
+  },
+  "knee extend": {
+   "joint": "knee",
+   "direction": "extend",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": -33.77,
+     "reason": "loop has no solution beyond this angle = dead point of the crank: rod of 40.25 mm cannot reach (ratio -1.0000)"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": -13.41,
+      "pair": [
+       "horn_cap",
+       "knee_link"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -10.16,
+      "pair": [
+       "horn_cap",
+       "knee_link"
+      ],
+      "gap_to_keep_mm": 0.266
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": -7.31,
+      "pair": [
+       "front_plate",
+       "knee_skirt"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -4.66,
+      "pair": [
+       "cup_liner_inn",
+       "knee_hub_in"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": -6.91,
+      "pair": [
+       "knee_skirt",
+       "shin_shell"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -4.16,
+      "pair": [
+       "knee_skirt",
+       "shin_shell"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "knee_skirt",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -6.91,
+     "clear": -4.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_skirt: outer 14, front 3 from the leg axis, 125 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 5.89
+    },
+    {
+     "a": "front_plate",
+     "b": "knee_cap",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -7.03,
+     "clear": -5.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: outer 0, front 21 from the leg axis, 156 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 5.9
+    },
+    {
+     "a": "front_plate",
+     "b": "knee_skirt",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -7.31,
+     "clear": -4.94,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 2, front 18 from the leg axis, 154 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 13.13
+    },
+    {
+     "a": "knee_block",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": -7.47,
+     "clear": -5.03,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_block: outer 9, front 5 from the leg axis, 146 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.02
+    },
+    {
+     "a": "cup_liner_out",
+     "b": "knee_hub_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -8.53,
+     "clear": -4.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_out: outer 14, rear 2 from the leg axis, 132 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.61
+    },
+    {
+     "a": "front_plate",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -8.62,
+     "clear": -4.97,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 6, front 19 from the leg axis, 157 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.95
+    },
+    {
+     "a": "front_plate",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -8.75,
+     "clear": -5.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 3, front 13 from the leg axis, 155 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 6.35
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "knee_hub_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -8.78,
+     "clear": -4.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 13, rear 5 from the leg axis, 127 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.13
+    },
+    {
+     "a": "cup_liner_inn",
+     "b": "knee_skirt",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -10.09,
+     "clear": -5.03,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_inn: inner 14, rear 5 from the leg axis, 125 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.05
+    },
+    {
+     "a": "knee_cap",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": -12.34,
+     "clear": -10.09,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_cap: inner 10, front 19 from the leg axis, 152 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.35
+    },
+    {
+     "a": "horn_cap",
+     "b": "knee_link",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -13.41,
+     "clear": -10.16,
+     "keep": 0.266,
+     "bearing": false,
+     "place": "on horn_cap: inner 15, rear 3 from the leg axis, 186 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.2
+    },
+    {
+     "a": "knee_skirt",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -13.84,
+     "clear": -12.72,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_skirt: inner 1, rear 2 from the leg axis, 107 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.25
+    },
+    {
+     "a": "knee_hub_out",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -14.12,
+     "clear": -8.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_hub_out: outer 13, front 4 from the leg axis, 151 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.0
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -15.44,
+     "clear": -7.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: inner 7, rear 14 from the leg axis, 141 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.11
+    },
+    {
+     "a": "arch_side_in",
+     "b": "knee_disc_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -16.12,
+     "clear": -10.62,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_in: inner 17, front 5 from the leg axis, 145 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.12
+    },
+    {
+     "a": "knee_block",
+     "b": "thigh_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -17.59,
+     "clear": -14.91,
+     "keep": 0.28,
+     "bearing": false,
+     "place": "on knee_block: inner 2, front 4 from the leg axis, 153 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.79
+    },
+    {
+     "a": "knee_barrel",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -18.0,
+     "clear": -9.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel: inner 6, rear 14 from the leg axis, 141 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    },
+    {
+     "a": "knee_disc_out",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -20.81,
+     "clear": -14.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_disc_out: outer 15, front 4 from the leg axis, 152 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.14
+    },
+    {
+     "a": "knee_skirt",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -22.28,
+     "clear": -17.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_skirt: outer 0, front 18 from the leg axis, 154 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.49
+    },
+    {
+     "a": "knee_barrel_gap",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -22.56,
+     "clear": -9.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel_gap: inner 6, rear 14 from the leg axis, 147 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "front_plate",
+     "b": "knee_hub_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -23.41,
+     "clear": -5.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on front_plate: inner 15, front 6 from the leg axis, 145 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.03
+    },
+    {
+     "a": "cup_liner_out",
+     "b": "knee_skirt",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -25.34,
+     "clear": -21.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_out: outer 15, rear 4 from the leg axis, 129 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.2
+    },
+    {
+     "a": "knee_barrel",
+     "b": "thigh_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -26.66,
+     "clear": -13.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_barrel: outer 5, rear 14 from the leg axis, 149 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.05
+    },
+    {
+     "a": "knee_cap",
+     "b": "thigh_shell_outer",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": -30.81,
+     "clear": -29.34,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_cap: outer 6, front 19 from the leg axis, 155 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "cup_liner_out",
+     "b": "knee_block",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -31.44,
+     "clear": -25.47,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on cup_liner_out: outer 10, rear 3 from the leg axis, 136 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "arch_side_out",
+     "b": "knee_disc_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -32.47,
+     "clear": -25.88,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 15, front 2 from the leg axis, 157 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "knee_link",
+     "b": "thigh_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -32.66,
+     "clear": -30.94,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on knee_link: inner 13, rear 1 from the leg axis, 170 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "arch_side_out",
+     "b": "knee_hub_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -32.94,
+     "clear": -26.47,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on arch_side_out: outer 13, front 3 from the leg axis, 156 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "knee_drum_out",
+      "thigh_bone"
+     ],
+     "angle": -5.41
+    },
+    {
+     "pair": [
+      "arch_side_in",
+      "knee_skirt"
+     ],
+     "angle": -23.94
+    },
+    {
+     "pair": [
+      "arch_side_out",
+      "knee_block"
+     ],
+     "angle": -30.94
+    },
+    {
+     "pair": [
+      "knee_block",
+      "shin_bone"
+     ],
+     "angle": -32.25
+    },
+    {
+     "pair": [
+      "ankle_horn_upper",
+      "knee_skirt"
+     ],
+     "angle": -32.5
+    },
+    {
+     "pair": [
+      "ankle_ball_pin_upper",
+      "knee_skirt"
+     ],
+     "angle": -32.88
+    },
+    {
+     "pair": [
+      "slide_wire",
+      "thigh_bone"
+     ],
+     "angle": -33.1
+    }
+   ]
+  },
+  "ankle_pitch toe_up": {
+   "joint": "ankle_pitch",
+   "direction": "toe_up",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": 55.53,
+     "reason": "dead point of an ankle crank"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": 27.03,
+      "pair": [
+       "ankle_horn_lower",
+       "ankle_servo_upper"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 25.62,
+      "pair": [
+       "ankle_horn_lower",
+       "ankle_servo_upper"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": 19.4,
+      "pair": [
+       "ankle_column",
+       "ankle_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 18.38,
+      "pair": [
+       "ankle_column",
+       "shin_bone"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": 19.39,
+      "pair": [
+       "ankle_core",
+       "instep_plate"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 18.38,
+      "pair": [
+       "ankle_column",
+       "shin_bone"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "ankle_core",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 19.39,
+     "clear": 18.46,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 4, rear 1 from the leg axis, 42 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 35.16
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 19.4,
+     "clear": 18.4,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 8, rear 23 from the leg axis, 51 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 5.74
+    },
+    {
+     "a": "instep_plate",
+     "b": "shin_shell",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": 19.87,
+     "clear": 18.51,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on instep_plate: inner 3, front 4 from the leg axis, 33 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 9.04
+    },
+    {
+     "a": "ankle_column",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 19.92,
+     "clear": 18.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 3, rear 9 from the leg axis, 42 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 13.82
+    },
+    {
+     "a": "ankle_core",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 21.02,
+     "clear": 18.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 1, rear 2 from the leg axis, 31 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.16
+    },
+    {
+     "a": "foot_core",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 25.77,
+     "clear": 24.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on foot_core: inner 1, front 4 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 6.06
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 27.03,
+     "clear": 25.62,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_lower: inner 7, rear 11 from the leg axis, 95 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.62
+    },
+    {
+     "a": "ankle_core",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 27.49,
+     "clear": 26.3,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 2, front 2 from the leg axis, 42 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 17.25
+    },
+    {
+     "a": "ankle_cup_lower_horn",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 27.84,
+     "clear": 26.44,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_horn: inner 6, rear 13 from the leg axis, 94 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.28
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 28.12,
+     "clear": 26.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 10, rear 11 from the leg axis, 120 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.5
+    },
+    {
+     "a": "ankle_column",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 28.43,
+     "clear": 27.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 9, rear 22 from the leg axis, 52 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.75
+    },
+    {
+     "a": "ankle_horn_upper",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 28.5,
+     "clear": 26.84,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_upper: outer 11, rear 8 from the leg axis, 120 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.31
+    },
+    {
+     "a": "ankle_horn_upper",
+     "b": "servo_clamp_top",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 28.75,
+     "clear": 27.75,
+     "keep": 0.14,
+     "bearing": false,
+     "place": "on ankle_horn_upper: outer 9, rear 8 from the leg axis, 120 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.91
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 30.22,
+     "clear": 29.31,
+     "keep": 0.137,
+     "bearing": false,
+     "place": "on ankle_horn_lower: inner 7, rear 10 from the leg axis, 95 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.11
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 31.09,
+     "clear": 27.88,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 10 from the leg axis, 68 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.55
+    },
+    {
+     "a": "ankle_ball_pin_lower",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 31.22,
+     "clear": 29.88,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_lower: inner 7, rear 10 from the leg axis, 94 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 6.04
+    },
+    {
+     "a": "ankle_ball_pin_upper",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 31.81,
+     "clear": 30.22,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_upper: outer 11, rear 11 from the leg axis, 119 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.98
+    },
+    {
+     "a": "ankle_ball_pin_lower",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 33.38,
+     "clear": 31.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_lower: inner 7, rear 9 from the leg axis, 94 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    },
+    {
+     "a": "ankle_cup_lower_horn",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 33.47,
+     "clear": 31.25,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_horn: inner 5, rear 12 from the leg axis, 86 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.38
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 37.12,
+     "clear": 34.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 10 from the leg axis, 69 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 9.24
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 37.84,
+     "clear": 32.31,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 8, rear 9 from the leg axis, 72 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.21
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 38.62,
+     "clear": 34.22,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 10 from the leg axis, 92 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.47
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 40.69,
+     "clear": 37.84,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 9, rear 11 from the leg axis, 112 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.54
+    },
+    {
+     "a": "ankle_ball_pin_upper",
+     "b": "servo_clamp_top",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 47.06,
+     "clear": 43.91,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_upper: outer 10, rear 9 from the leg axis, 118 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 47.44,
+     "clear": 45.0,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 11 from the leg axis, 111 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.33
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 49.48,
+     "clear": 46.04,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_lower: outer 4, rear 12 from the leg axis, 98 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.9
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "servo_clamp_top",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 52.75,
+     "clear": 46.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 10, rear 9 from the leg axis, 116 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "ankle_cup_lower_horn",
+      "shin_bone"
+     ],
+     "angle": 33.06
+    },
+    {
+     "pair": [
+      "ankle_cup_lower_foot",
+      "instep_plate"
+     ],
+     "angle": 53.28
+    },
+    {
+     "pair": [
+      "foot_riser",
+      "shin_bone"
+     ],
+     "angle": 54.32
+    },
+    {
+     "pair": [
+      "ankle_rod_lower",
+      "instep_plate"
+     ],
+     "angle": 55.4
+    }
+   ]
+  },
+  "ankle_pitch toe_down": {
+   "joint": "ankle_pitch",
+   "direction": "toe_down",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": -49.66,
+     "reason": "dead point of an ankle crank"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": -28.66,
+      "pair": [
+       "ankle_horn_lower",
+       "ankle_rod_upper"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -25.94,
+      "pair": [
+       "ankle_horn_lower",
+       "ankle_rod_upper"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": -19.3,
+      "pair": [
+       "ankle_column",
+       "ankle_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -18.32,
+      "pair": [
+       "ankle_column",
+       "ankle_core"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": -19.3,
+      "pair": [
+       "ankle_column",
+       "ankle_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -18.32,
+      "pair": [
+       "ankle_column",
+       "ankle_core"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "ankle_column",
+     "b": "ankle_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -19.3,
+     "clear": -18.32,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 10, rear 13 from the leg axis, 53 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 8.29
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_rod_lower",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -20.23,
+     "clear": -19.35,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 5, rear 16 from the leg axis, 52 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 9.34
+    },
+    {
+     "a": "ankle_column",
+     "b": "shin_bone",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -20.27,
+     "clear": -18.32,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 1, rear 24 from the leg axis, 41 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 14.77
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_cup_lower_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -23.38,
+     "clear": -20.06,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 4, rear 10 from the leg axis, 36 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.61
+    },
+    {
+     "a": "ankle_column",
+     "b": "shin_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -23.59,
+     "clear": -20.08,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 10, rear 13 from the leg axis, 52 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.36
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_cup_upper_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -23.94,
+     "clear": -20.31,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 5, rear 10 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.44
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -28.66,
+     "clear": -25.94,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_lower: outer 6, rear 9 from the leg axis, 94 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.61
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -29.47,
+     "clear": -27.31,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 9, rear 11 from the leg axis, 111 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.3
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -30.25,
+     "clear": -27.81,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 10 from the leg axis, 104 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.55
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -32.09,
+     "clear": -28.75,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 12 from the leg axis, 78 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.6
+    },
+    {
+     "a": "ankle_cup_lower_horn",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -32.31,
+     "clear": -29.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_horn: inner 5, rear 13 from the leg axis, 86 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.26
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -33.36,
+     "clear": -29.81,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 5, rear 10 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.1
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -33.38,
+     "clear": -29.34,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 10 from the leg axis, 95 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.38
+    },
+    {
+     "a": "ankle_core",
+     "b": "ankle_disc_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -35.23,
+     "clear": -18.63,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 9, rear 7 from the leg axis, 39 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.33
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -36.06,
+     "clear": -33.47,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 12 from the leg axis, 82 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.1
+    },
+    {
+     "a": "ankle_core",
+     "b": "ankle_disc_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -36.44,
+     "clear": -19.15,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 12, rear 8 from the leg axis, 40 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.43
+    },
+    {
+     "a": "ankle_cross",
+     "b": "ankle_rod_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -39.06,
+     "clear": -36.62,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cross: inner 4, rear 12 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.71
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -39.22,
+     "clear": -36.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 8, rear 12 from the leg axis, 119 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.51
+    },
+    {
+     "a": "ankle_cross",
+     "b": "ankle_cup_upper_foot",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -41.28,
+     "clear": -37.53,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cross: outer 6, rear 12 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.05
+    },
+    {
+     "a": "ankle_ball_pin_upper",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -44.0,
+     "clear": -42.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_upper: outer 9, rear 11 from the leg axis, 117 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.97
+    },
+    {
+     "a": "ankle_core",
+     "b": "heel_tab",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -45.69,
+     "clear": -44.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 2, rear 32 from the leg axis, 45 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_core",
+     "b": "heel_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -47.79,
+     "clear": -43.25,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 0, rear 32 from the leg axis, 45 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_cross",
+     "b": "ankle_cup_lower_foot",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -49.37,
+     "clear": -43.53,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cross: inner 4, rear 12 from the leg axis, 34 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "ankle_cross",
+      "ankle_rod_upper"
+     ],
+     "angle": -45.12
+    },
+    {
+     "pair": [
+      "ankle_ball_pin_lower",
+      "ankle_servo_lower"
+     ],
+     "angle": -48.0
+    },
+    {
+     "pair": [
+      "ankle_horn_upper",
+      "servo_clamp_mid"
+     ],
+     "angle": -49.37
+    },
+    {
+     "pair": [
+      "ankle_cup_lower_horn",
+      "ankle_rod_upper"
+     ],
+     "angle": -49.58
+    }
+   ]
+  },
+  "ankle_roll outward": {
+   "joint": "ankle_roll",
+   "direction": "outward",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": 72.53,
+     "reason": "dead point of an ankle crank"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": 18.09,
+      "pair": [
+       "ankle_cup_lower_foot",
+       "foot_riser"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 13.56,
+      "pair": [
+       "ankle_cup_lower_foot",
+       "foot_riser"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": 11.18,
+      "pair": [
+       "ankle_disc_out",
+       "foot_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 9.25,
+      "pair": [
+       "ankle_column",
+       "foot_riser"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": 11.18,
+      "pair": [
+       "ankle_disc_out",
+       "foot_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 9.12,
+      "pair": [
+       "ankle_disc_out",
+       "instep_plate"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "ankle_disc_out",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 11.18,
+     "clear": 9.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 10, rear 19 from the leg axis, 22 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 10.18
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 11.59,
+     "clear": 9.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 11, rear 11 from the leg axis, 25 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.82
+    },
+    {
+     "a": "ankle_column",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 12.0,
+     "clear": 9.25,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 3, rear 10 from the leg axis, 21 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.41
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_cup_upper_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 14.62,
+     "clear": 11.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 3, rear 9 from the leg axis, 33 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    },
+    {
+     "a": "ankle_core",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 14.95,
+     "clear": 10.71,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 3, rear 1 from the leg axis, 35 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.56
+    },
+    {
+     "a": "ankle_core",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 17.34,
+     "clear": 12.05,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 3, rear 1 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.24
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_cup_lower_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 17.41,
+     "clear": 11.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 7, rear 8 from the leg axis, 29 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 18.09,
+     "clear": 13.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_foot: inner 3, rear 6 from the leg axis, 35 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.29
+    },
+    {
+     "a": "ankle_column",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 23.52,
+     "clear": 16.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 7, rear 27 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.04
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "ankle_disc_in",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 26.03,
+     "clear": 17.12,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_foot: inner 6, rear 7 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 28.38,
+     "clear": 24.88,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 4, rear 6 from the leg axis, 35 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.23
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "foot_base",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 31.38,
+     "clear": 29.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 10, rear 17 from the leg axis, 22 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.06
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "ball_stud_lo",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 31.81,
+     "clear": null,
+     "keep": null,
+     "bearing": true,
+     "place": "on ankle_cup_lower_foot: inner 3, rear 6 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "foot_disc_out",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": 33.59,
+     "clear": 22.19,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 11, rear 16 from the leg axis, 25 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.04
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "heel_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 34.73,
+     "clear": 31.8,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 10, rear 28 from the leg axis, 28 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.6
+    },
+    {
+     "a": "ankle_cup_upper_foot",
+     "b": "ball_stud_up",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 35.34,
+     "clear": null,
+     "keep": null,
+     "bearing": true,
+     "place": "on ankle_cup_upper_foot: outer 5, rear 7 from the leg axis, 31 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "ankle_cross",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 36.0,
+     "clear": 33.25,
+     "keep": 0.215,
+     "bearing": false,
+     "place": "on ankle_cross: outer 5, rear 19 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.39
+    },
+    {
+     "a": "ankle_column",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 36.8,
+     "clear": 31.42,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 9, rear 8 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_core",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 38.88,
+     "clear": 35.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 7, rear 5 from the leg axis, 31 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.05
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": 47.36,
+     "clear": 45.44,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 8, rear 19 from the leg axis, 22 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.29
+    },
+    {
+     "a": "ankle_hub_out",
+     "b": "foot_core",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 52.47,
+     "clear": 50.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_hub_out: outer 11, rear 18 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.7
+    },
+    {
+     "a": "ankle_hub_out",
+     "b": "instep_plate",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": 52.81,
+     "clear": 50.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_hub_out: outer 11, rear 15 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.23
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "ball_stud_up",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 55.28,
+     "clear": 52.09,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_foot: inner 3, rear 7 from the leg axis, 36 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.06
+    },
+    {
+     "a": "ankle_cup_lower_horn",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 55.72,
+     "clear": 51.69,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_horn: inner 5, rear 14 from the leg axis, 86 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.09
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 56.0,
+     "clear": 47.0,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_lower: outer 5, rear 9 from the leg axis, 93 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.11
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 59.09,
+     "clear": 55.75,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 12 from the leg axis, 82 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.09
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "ball_stud_up",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 59.97,
+     "clear": 57.28,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 4, rear 7 from the leg axis, 36 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.27
+    },
+    {
+     "a": "ankle_hub_out",
+     "b": "foot_disc_out",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 66.31,
+     "clear": 64.34,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_hub_out: outer 11, rear 16 from the leg axis, 31 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.59
+    },
+    {
+     "a": "ankle_ball_pin_lower",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 68.93,
+     "clear": 67.31,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_lower: inner 5, rear 13 from the leg axis, 92 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 69.38,
+     "clear": 57.84,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 9 from the leg axis, 97 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_cup_upper_foot",
+     "b": "ankle_rod_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": 69.91,
+     "clear": 68.5,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_foot: outer 4, rear 7 from the leg axis, 34 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_column",
+     "b": "heel_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": 71.39,
+     "clear": 67.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 9, rear 28 from the leg axis, 34 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "ankle_core",
+      "ankle_cup_lower_foot"
+     ],
+     "angle": 16.34
+    },
+    {
+     "pair": [
+      "ankle_disc_in",
+      "ankle_rod_lower"
+     ],
+     "angle": 20.69
+    },
+    {
+     "pair": [
+      "ankle_cup_upper_foot",
+      "foot_riser"
+     ],
+     "angle": 35.59
+    },
+    {
+     "pair": [
+      "ankle_disc_in",
+      "foot_riser"
+     ],
+     "angle": 50.66
+    },
+    {
+     "pair": [
+      "ankle_rod_lower",
+      "shin_bone"
+     ],
+     "angle": 53.19
+    },
+    {
+     "pair": [
+      "ankle_rod_upper",
+      "ankle_servo_lower"
+     ],
+     "angle": 57.41
+    },
+    {
+     "pair": [
+      "ankle_cup_upper_horn",
+      "ankle_horn_upper"
+     ],
+     "angle": 70.97
+    },
+    {
+     "pair": [
+      "ankle_hub_out",
+      "foot_base"
+     ],
+     "angle": 71.81
+    },
+    {
+     "pair": [
+      "ankle_rod_lower",
+      "ankle_rod_upper"
+     ],
+     "angle": 72.43
+    }
+   ]
+  },
+  "ankle_roll inward": {
+   "joint": "ankle_roll",
+   "direction": "inward",
+   "provisional": false,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": -59.53,
+     "reason": "dead point of an ankle crank"
+    },
+    "b_frame_and_servos": {
+     "touch": {
+      "angle": -15.62,
+      "pair": [
+       "ankle_cup_upper_foot",
+       "foot_riser"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -10.25,
+      "pair": [
+       "ankle_cup_upper_foot",
+       "foot_riser"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": -11.06,
+      "pair": [
+       "ankle_disc_in",
+       "foot_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -9.25,
+      "pair": [
+       "ankle_column",
+       "foot_riser"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": -11.06,
+      "pair": [
+       "ankle_disc_in",
+       "foot_core"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -9.25,
+      "pair": [
+       "ankle_column",
+       "foot_riser"
+      ],
+      "gap_to_keep_mm": 0.3
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "ankle_disc_in",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -11.06,
+     "clear": -9.47,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 12, rear 17 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 15.05
+    },
+    {
+     "a": "ankle_column",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -11.47,
+     "clear": -9.41,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 8, rear 17 from the leg axis, 21 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.54
+    },
+    {
+     "a": "ankle_column",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -11.94,
+     "clear": -9.25,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: inner 5, rear 10 from the leg axis, 21 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.51
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_cup_upper_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -12.34,
+     "clear": -9.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 8, rear 8 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.71
+    },
+    {
+     "a": "ankle_column",
+     "b": "ball_stud_up",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -15.47,
+     "clear": -13.03,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 8, rear 7 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.15
+    },
+    {
+     "a": "ankle_cup_upper_foot",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -15.62,
+     "clear": -10.25,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_foot: outer 4, rear 7 from the leg axis, 36 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.2
+    },
+    {
+     "a": "ankle_core",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -16.49,
+     "clear": -11.76,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 2, rear 0 from the leg axis, 35 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.02
+    },
+    {
+     "a": "ankle_cup_upper_foot",
+     "b": "ball_stud_up",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -19.69,
+     "clear": null,
+     "keep": null,
+     "bearing": true,
+     "place": "on ankle_cup_upper_foot: outer 4, rear 7 from the leg axis, 34 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.03
+    },
+    {
+     "a": "ankle_core",
+     "b": "ankle_cup_upper_foot",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -21.53,
+     "clear": -16.66,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: outer 9, rear 6 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.0
+    },
+    {
+     "a": "ankle_disc_in",
+     "b": "foot_base",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -30.47,
+     "clear": -28.47,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 12, rear 16 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.51
+    },
+    {
+     "a": "ankle_disc_in",
+     "b": "instep_plate",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -32.64,
+     "clear": -29.37,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 11, rear 6 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.37
+    },
+    {
+     "a": "ankle_cup_upper_foot",
+     "b": "ankle_disc_out",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": -33.06,
+     "clear": -27.56,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_foot: outer 7, rear 8 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.22
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "ball_stud_lo",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -35.31,
+     "clear": null,
+     "keep": null,
+     "bearing": true,
+     "place": "on ankle_cup_lower_foot: inner 4, rear 6 from the leg axis, 29 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "ankle_cross",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -36.47,
+     "clear": -33.66,
+     "keep": 0.215,
+     "bearing": false,
+     "place": "on ankle_cross: inner 6, rear 16 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.45
+    },
+    {
+     "a": "ankle_core",
+     "b": "foot_core",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -37.44,
+     "clear": -32.32,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_core: inner 3, rear 0 from the leg axis, 35 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.5
+    },
+    {
+     "a": "ankle_rod_lower",
+     "b": "shin_bone",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -39.53,
+     "clear": -31.34,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_lower: inner 5, rear 10 from the leg axis, 70 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.13
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -43.06,
+     "clear": -40.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 9, rear 10 from the leg axis, 111 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.65
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -44.06,
+     "clear": -39.38,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 6, rear 7 from the leg axis, 37 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.32
+    },
+    {
+     "a": "ankle_disc_out",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -44.31,
+     "clear": -33.84,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_out: outer 10, rear 7 from the leg axis, 32 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.0
+    },
+    {
+     "a": "ankle_disc_in",
+     "b": "foot_disc_in",
+     "groups": [
+      "inner",
+      "inner"
+     ],
+     "touch": -44.94,
+     "clear": -40.78,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 12, rear 15 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_cup_lower_foot",
+     "b": "foot_riser",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -45.16,
+     "clear": -31.91,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_lower_foot: inner 4, rear 6 from the leg axis, 28 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.0
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "servo_clamp_mid",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -45.25,
+     "clear": -43.16,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 10 from the leg axis, 111 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 6.81
+    },
+    {
+     "a": "ankle_horn_lower",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -45.84,
+     "clear": -43.59,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_horn_lower: outer 7, rear 10 from the leg axis, 97 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 1.83
+    },
+    {
+     "a": "ankle_disc_in",
+     "b": "heel_shell",
+     "groups": [
+      "inner",
+      "outer"
+     ],
+     "touch": -46.78,
+     "clear": -43.71,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 12, rear 27 from the leg axis, 28 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.36
+    },
+    {
+     "a": "ankle_disc_in",
+     "b": "foot_riser",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -48.39,
+     "clear": -46.42,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_disc_in: inner 9, rear 18 from the leg axis, 23 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 4.06
+    },
+    {
+     "a": "ankle_hub_in",
+     "b": "foot_core",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": -49.0,
+     "clear": -47.44,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_hub_in: inner 11, rear 17 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.17
+    },
+    {
+     "a": "ankle_cup_upper_horn",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -51.28,
+     "clear": -48.72,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_cup_upper_horn: outer 9, rear 12 from the leg axis, 119 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 2.98
+    },
+    {
+     "a": "ankle_column",
+     "b": "ankle_rod_upper",
+     "groups": [
+      "inner",
+      "frame"
+     ],
+     "touch": -52.69,
+     "clear": -50.34,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_column: outer 8, rear 8 from the leg axis, 30 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.11
+    },
+    {
+     "a": "instep_plate",
+     "b": "shin_shell",
+     "groups": [
+      "outer",
+      "outer"
+     ],
+     "touch": -54.71,
+     "clear": -52.7,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on instep_plate: inner 15, rear 2 from the leg axis, 21 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_rod_upper",
+     "b": "ankle_servo_lower",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -54.88,
+     "clear": -53.75,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_rod_upper: outer 9, rear 10 from the leg axis, 103 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    },
+    {
+     "a": "ankle_ball_pin_upper",
+     "b": "ankle_servo_upper",
+     "groups": [
+      "frame",
+      "frame"
+     ],
+     "touch": -55.52,
+     "clear": -54.01,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on ankle_ball_pin_upper: outer 9, rear 11 from the leg axis, 117 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": [
+    {
+     "pair": [
+      "ankle_disc_out",
+      "foot_core"
+     ],
+     "angle": -11.78
+    },
+    {
+     "pair": [
+      "ankle_core",
+      "ankle_rod_upper"
+     ],
+     "angle": -20.53
+    },
+    {
+     "pair": [
+      "ankle_cross",
+      "foot_core"
+     ],
+     "angle": -28.62
+    },
+    {
+     "pair": [
+      "ankle_disc_out",
+      "ball_stud_up"
+     ],
+     "angle": -29.06
+    },
+    {
+     "pair": [
+      "ankle_rod_upper",
+      "ball_stud_up"
+     ],
+     "angle": -59.3
+    },
+    {
+     "pair": [
+      "ankle_horn_upper",
+      "servo_clamp_mid"
+     ],
+     "angle": -59.49
+    }
+   ]
+  },
+  "hip forward": {
+   "joint": "hip",
+   "direction": "forward",
+   "provisional": true,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": 180.0,
+     "reason": "no rods; only the servo travel of the STS3032. Collisions were searched to 130 deg"
+    },
+    "b_frame_and_servos": {
+     "touch": null,
+     "clearance_0_3": null,
+     "note": "no contact up to 130 deg (only partner: the assumed hip servo case)"
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": 9.3,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 0.42,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ],
+      "gap_to_keep_mm": 0.263
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": 9.3,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": 0.42,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ],
+      "gap_to_keep_mm": 0.263
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "assumed_hip_servo",
+     "b": "thigh_inner_black",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": 9.3,
+     "clear": 0.42,
+     "keep": 0.263,
+     "bearing": false,
+     "place": "on assumed_hip_servo: inner 20, rear 3 from the leg axis, 232 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.02
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": []
+  },
+  "hip rearward": {
+   "joint": "hip",
+   "direction": "rearward",
+   "provisional": true,
+   "limits": {
+    "a_mechanism_alone": {
+     "angle": -180.0,
+     "reason": "no rods; only the servo travel of the STS3032. Collisions were searched to 130 deg"
+    },
+    "b_frame_and_servos": {
+     "touch": null,
+     "clearance_0_3": null,
+     "note": "no contact up to 130 deg (only partner: the assumed hip servo case)"
+    },
+    "c_plus_inner_black_parts": {
+     "touch": {
+      "angle": -41.41,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -32.81,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ],
+      "gap_to_keep_mm": 0.263
+     }
+    },
+    "d_complete_with_outer_armour": {
+     "touch": {
+      "angle": -41.41,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ]
+     },
+     "clearance_0_3": {
+      "angle": -32.81,
+      "pair": [
+       "assumed_hip_servo",
+       "thigh_inner_black"
+      ],
+      "gap_to_keep_mm": 0.263
+     }
+    }
+   },
+   "peel": [
+    {
+     "a": "assumed_hip_servo",
+     "b": "thigh_inner_black",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": -41.41,
+     "clear": -32.81,
+     "keep": 0.263,
+     "bearing": false,
+     "place": "on assumed_hip_servo: inner 19, rear 8 from the leg axis, 232 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 0.01
+    },
+    {
+     "a": "assumed_hip_servo",
+     "b": "hip_strut",
+     "groups": [
+      "frame",
+      "inner"
+     ],
+     "touch": -76.59,
+     "clear": -74.75,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on assumed_hip_servo: inner 17, rear 15 from the leg axis, 233 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": 3.42
+    },
+    {
+     "a": "assumed_hip_servo",
+     "b": "thigh_carbon_front",
+     "groups": [
+      "frame",
+      "outer"
+     ],
+     "touch": -129.92,
+     "clear": -128.3,
+     "keep": 0.3,
+     "bearing": false,
+     "place": "on assumed_hip_servo: outer 3, rear 20 from the leg axis, 236 above the floor in the straight pose",
+     "overlap_5_deg_later_mm3": null
+    }
+   ],
+   "pairs_that_only_come_closer_than_0_3": []
+  }
+ },
+ "cut_tests": "the trial cuts in before-2026-12-23/single-joints.json belong to the old frame and were not repeated",
+ "hip": "PROVISIONAL: no pelvis; the only partner is a plain box for the assumed hip servo"
+}

@@ -1,0 +1,213 @@
+{
+ "frame": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\head\\frame",
+ "pieces": [
+  "h-face-ear-barrel",
+  "h-face-ear-discs",
+  "h-face-jaw",
+  "h-face-neck",
+  "h-face-visor",
+  "h-helmet-cap",
+  "h-helmet-rear",
+  "h-helmet-side",
+  "h-helmet-strip",
+  "h-print",
+  "h-wall"
+ ],
+ "refused": {},
+ "remarks": [
+  "not finished, left out: h-face-mouth"
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "piece": "h-face-ear-barrel",
+   "file": "fill_skull.stl",
+   "how": "add",
+   "mm3": 61.239
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-face-ear-barrel",
+   "file": "cut_skull.stl",
+   "how": "subtract",
+   "mm3": 15.953
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-cap",
+   "file": "boss_skull.stl",
+   "how": "add",
+   "mm3": 75.335
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-cap",
+   "file": "cut_skull.stl",
+   "how": "subtract",
+   "mm3": 134.328
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-rear",
+   "file": "boss_skull.stl",
+   "how": "add",
+   "mm3": 137.85
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-rear",
+   "file": "wall_h_skull.stl",
+   "how": "add",
+   "mm3": 8.654
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-rear",
+   "file": "cut_skull.stl",
+   "how": "subtract",
+   "mm3": 43.475
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-side",
+   "file": "boss_skull.stl",
+   "how": "add",
+   "mm3": 314.409
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-side",
+   "file": "cut_skull.stl",
+   "how": "subtract",
+   "mm3": 84.157
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-strip",
+   "file": "fill_skull.stl",
+   "how": "add",
+   "mm3": 12.945
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-helmet-strip",
+   "file": "cut_skull.stl",
+   "how": "subtract",
+   "mm3": 16.998
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-print",
+   "file": "add_h_skull.stl",
+   "how": "add",
+   "mm3": 0.455
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-print",
+   "file": "boss_h_skull_h-helmet-rear_boss_skull.stl",
+   "how": "add",
+   "mm3": 137.85
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-print",
+   "file": "boss_h_skull_h-wall_add_h_skull.stl",
+   "how": "add",
+   "mm3": 11.82
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-print",
+   "file": "cut_h_skull.stl",
+   "how": "subtract",
+   "mm3": 0.331
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-wall",
+   "file": "add_h_skull.stl",
+   "how": "add",
+   "mm3": 11.82
+  },
+  {
+   "part": "h_skull",
+   "piece": "h-wall",
+   "file": "cut_h_skull.stl",
+   "how": "subtract",
+   "mm3": 0.943
+  },
+  {
+   "part": "h_neck_post",
+   "piece": "h-face-neck",
+   "file": "cut_post.stl",
+   "how": "subtract",
+   "mm3": 88.051
+  },
+  {
+   "part": "h_neck_cheek",
+   "piece": "h-face-neck",
+   "file": "cut_cheek.stl",
+   "how": "subtract",
+   "mm3": 5.27
+  },
+  {
+   "part": "h_neck_cheek",
+   "piece": "h-print",
+   "file": "add_h_neck_cheek.stl",
+   "how": "add",
+   "mm3": 0.375
+  }
+ ],
+ "files": {
+  "stl/h_skull.stl": "21181124b3ed429ff2bda3e3f40162e3df7331342ba5dbf237cecd08f3537cb7",
+  "stl/h_neck_post.stl": "3b9b491e4db440e2a186409fa349d0e43bd725c788a60bd034ec12a3173608cb",
+  "stl/h_neck_cheek.stl": "852ec36404ef3e550a8448203d9102388653aa377ff209908a2324918309f27c",
+  "stl/h_ear_barrel_joint_l.stl": "04ed2873334f571e34f759731fb61dbdd8ae0d13b03662b0de83911cb6628569",
+  "stl/h_ear_barrel_joint_r.stl": "7c2f2236e1289b09eed34f4ae24f77503c6371016c70906bd312711cbd15d097",
+  "stl/h_ear_barrel.stl": "1a9f0892c4c15c751c490f965a8b66731e971305be9244cdb622887bf43e3b3c",
+  "stl/h_ear_barrel_cap.stl": "2f8bf2848e040c670a2603abeb8e66a07cefac83569acfbe9527c0137321226e",
+  "stl/h_ear_disc_l.stl": "839521d76fbfd8d321e7ab2fcef52f7d02c21589c4574e89a8e6f269316ab4d1",
+  "stl/h_ear_disc_r.stl": "0a12aaded6b4d283cb137cc8be9d8a503503bdbf4f8b7c9fafff3d52b25da245",
+  "stl/h_jaw.stl": "6d9e95d513cf9c1d0205f70a131ee301f9ebe292e03d9a44fcd74f6b09a47928",
+  "stl/h_jaw_lip.stl": "b1fdbd368f8564d6d4601caf9e961c0c6c79aa31975212dda5c3e2c4e96ccb8f",
+  "stl/h_chin_plate.stl": "8d35abc26eb55a3c10c98f5dd8cdf67ac03f314f2e86426a0d982c9b488a3eb5",
+  "stl/h_jaw_cap_l.stl": "bf3a6e5edb8172a2d0377164d40ec9c0a521ce98f93816a531fc2c3c7022242a",
+  "stl/h_jaw_cap_r.stl": "3fa5880ec07272b22c9a2b8b97da41d3e4c4cfe549d3aff59df41e95a152bd3a",
+  "stl/h_visor_strut_l.stl": "23927975f36d98763984a11e2b787c21c75e9af61e6ef9a41961919864b26b26",
+  "stl/h_visor_strut_r.stl": "1137aa720aabbd61115cbbbc264fe762fb107173f1511ee82a866ec52e23a31b",
+  "stl/h_neck_front.stl": "3ef65d6950e809e631c8cd349d46d113da3927d361b099774a8e5b79300b0d15",
+  "stl/h_neck_rear.stl": "454e71cf680354053099b34cbc2af79a768881054d536a17537b1caf2ab5d62c",
+  "stl/h_neck_hose_l.stl": "72e330bf07c649084a9b73f8af275ad5b63ea839dbd7e911bb646a42bbd0d9e7",
+  "stl/h_neck_hose_r.stl": "3f40dd3b6b90cadd078ec90dd4c8134e5fda8b44af0e051ca49e7a67fc77bcfe",
+  "stl/h_neck_rod_l.stl": "e0ec4b1226f838a3e5b36db1cfffd8d784916e285faa2fd3704ee6055955d035",
+  "stl/h_neck_rod_r.stl": "d4a9c30532ba2e2542eabf8ff7f2958e9e6ac8d496f6956d0888c6dd3fe7c407",
+  "stl/h_visor.stl": "ebaa106177e5dc6b5b9c2750b299dfb3359412f27e83a5e8fff2d4934968b77b",
+  "stl/h_visor_plate_l.stl": "a245c67c8bc8e412da4c1fc8a19ff8cf7816cf9d803301ff242c280f2f094e59",
+  "stl/h_visor_plate_r.stl": "c14d1a8d12ab9f92229767e1ca56ccdf0f95908d85e654f4eed284bc59886dde",
+  "stl/h_helmet.stl": "92421afd9248a41f14216439cc2697e9880617efbfa19006755709e09bb13231",
+  "stl/h_rear_vent.stl": "a5d2b12b431e6fda3338bccfcc872ee444001f89de07fcde0664a7249d6ec7b0",
+  "stl/h_rear_panel.stl": "c5a8e893bf3ee2c0ab94f1b827c8e9707c595a9837c125eefb867ed46fad9164",
+  "stl/h_rear_band_l.stl": "9ed3f5d36cfcc55868ac1178e680a2fe5315bddc7a0b27bdf4c2143bf3b69da2",
+  "stl/h_rear_band_r.stl": "b2744c2b05e38a379f7b92f076ba6b2d3c55fec3ace18b6132882db41aa7e006",
+  "stl/h_side_panel_l.stl": "cd9591cc473b663ef8d3fe930f2ba28410fa86e51345c7cae032f6685c21d45c",
+  "stl/h_side_panel_r.stl": "576619393f92fe546cf4e95bb4409e95155cbc68bc64eb624720f5fb90934e55",
+  "stl/h_crown_strip.stl": "4cc7e2e338f1dbf8d68a9b31c96c7af210d8173d5430aae032cfbe269a6475b7",
+  "stl/h_neck_pitch_servo.stl": "a8d468b200466314cb64cfde87f85869f8900f167e3a0d82daad8bb4eeb6f404",
+  "stl/h_pitch_key.stl": "27d374363dc5bb1926b2205be5c7eb6c91de896f875c7db0ad6421b3da67db34",
+  "stl/h_pitch_flange.stl": "7404dcc833f347e49da42586122a63fa5930144e4cbe27647ebe486b6e8eaa33",
+  "stl/h_pitch_ring.stl": "eced5e6fa4a636e22686fdf0146f46d79926fec3342b828fb96043488816671b",
+  "stl/h_pitch_disc.stl": "10bb3e9b94363bb53b047d07a60087eaf32e23244719a3f9d11d1a5b923f202b",
+  "stl/h_pitch_pin_3.stl": "e00bf7ca370902272ded0e1599d808b15e86549b90bf258466e1228608468c9f",
+  "stl/h_pitch_pin_2.stl": "124b3a347f14f7d4d67a713e0bde3f75376047d81f9b2ba76647bf2a0f38a612",
+  "stl/h_neck_ring.stl": "fb5441c58da8903a4ecae07c3a485c8f73a75915fc013b03668c4f3514d903c0",
+  "stl/h_neck_disc.stl": "3002db575a34e3bc9e2448fa1a5fccadad4b679e2131a0271eb92be7a39f5329",
+  "stl/h_neck_pin_3.stl": "e3bc99daf862d1971b97cc2a6706418778010e9b0534bb83cb8940741f23c293",
+  "stl/h_neck_pin_2.stl": "6e637d6838a0f74c77ab562db45a9025731b757e4a0c09e93fd01290bb2e6d19",
+  "stl/h_stub_flange.stl": "ce2602d09556b6fa33182d87d48efd6b121c4d7a718943357ca8d70eeabbf929",
+  "stl/h_stub_chest.stl": "be483c2f2e0a4fd6b7af0200551f2fdf5f426522a337965017bce168d828c3e4",
+  "manifest.json": "f4cf5821bb80c59019828c21cd5dea0e6c50974d6d64fc46653e4f6f889e7918",
+  "kinematics.json": "b64bc109b1f5a2730f0f385b97f2154c0539e1855d43db6d3a863ac20c60ca36",
+  "build-order.json": "eba4e0ce6fb7bb42cdb7274feaf50330c7b58bc491bc128c019ec3991759770d"
+ }
+}

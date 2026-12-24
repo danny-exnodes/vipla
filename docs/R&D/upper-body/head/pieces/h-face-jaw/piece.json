@@ -1,0 +1,343 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_jaw",
+   "body": "head",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs into h_visor, the round covers hold its arms",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw": [
+     "white",
+     "jaw"
+    ],
+    "h_jaw_window": [
+     "gunmetal",
+     "jaw"
+    ],
+    "h_jaw_back": [
+     "black",
+     ""
+    ],
+    "h_jaw_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_jaw_lip",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; four split pegs up into h_jaw",
+   "ref": "jaw_lip",
+   "paint": {
+    "h_jaw_lip": [
+     "gunmetal",
+     "jaw_lip"
+    ],
+    "h_jaw_lip_block": [
+     "black",
+     ""
+    ],
+    "h_jaw_lip_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_chin_plate",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; two split pegs into h_jaw_lip; closes the holes of the struts",
+   "ref": "chin_plate",
+   "paint": {
+    "h_chin_plate": [
+     "gold",
+     "chin_plate"
+    ],
+    "h_chin_plate_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_jaw_cap_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_jaw into h_visor",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw_cap_l": [
+     "gold",
+     "jaw"
+    ],
+    "h_jaw_cap_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_jaw_cap_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; split peg through h_jaw into h_visor",
+   "ref": "jaw",
+   "paint": {
+    "h_jaw_cap_r": [
+     "gold",
+     "jaw"
+    ],
+    "h_jaw_cap_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_visor_strut_l",
+   "body": "head",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
+   "ref": "",
+   "paint": {
+    "h_visor_strut_l": [
+     "gunmetal",
+     ""
+    ],
+    "h_visor_strut_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_visor_strut_r",
+   "body": "head",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
+   "ref": "",
+   "paint": {
+    "h_visor_strut_r": [
+     "gunmetal",
+     ""
+    ],
+    "h_visor_strut_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "steel strut from below into the jaw, on the bench: left",
+   "parts": [
+    "h_visor_strut_l"
+   ],
+   "way_out_world": [
+    -0.0156,
+    -0.2425,
+    -0.97
+   ],
+   "against": [
+    "h_jaw"
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "steel strut from below into the jaw, on the bench: right",
+   "parts": [
+    "h_visor_strut_r"
+   ],
+   "way_out_world": [
+    0.0156,
+    -0.2425,
+    -0.97
+   ],
+   "against": [
+    "h_jaw"
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "lip from below into the jaw, on the bench",
+   "parts": [
+    "h_jaw_lip"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    -1
+   ],
+   "against": [
+    "h_jaw",
+    "h_visor_strut_l",
+    "h_visor_strut_r"
+   ],
+   "snap": [
+    {
+     "part": "h_jaw_lip",
+     "hook": "split pegs (4)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.03,
+     "overlap_between": [
+      [
+       "h_jaw_lip",
+       "h_jaw"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "chin plate from the front into the lip, on the bench",
+   "parts": [
+    "h_chin_plate"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "against": [
+    "h_jaw",
+    "h_jaw_lip",
+    "h_visor_strut_l",
+    "h_visor_strut_r"
+   ],
+   "snap": [
+    {
+     "part": "h_chin_plate",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.99,
+     "overlap_between": [
+      [
+       "h_chin_plate",
+       "h_jaw_lip"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "jaw group onto the visor, up and back",
+   "parts": [
+    "h_jaw",
+    "h_visor_strut_l",
+    "h_visor_strut_r",
+    "h_jaw_lip",
+    "h_chin_plate"
+   ],
+   "way_out_world": [
+    0.0,
+    0.866,
+    -0.5
+   ],
+   "snap": [
+    {
+     "part": "h_jaw",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "h_jaw",
+       "h_visor"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "round cover left through the jaw into the visor",
+   "parts": [
+    "h_jaw_cap_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_jaw_cap_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.08,
+     "overlap_between": [
+      [
+       "h_jaw_cap_l",
+       "h_visor"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  },
+  {
+   "step": "round cover right through the jaw into the visor",
+   "parts": [
+    "h_jaw_cap_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_jaw_cap_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.08,
+     "overlap_between": [
+      [
+       "h_jaw_cap_r",
+       "h_visor"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_neck_disc",
+    "h_neck_front"
+   ]
+  }
+ ]
+}

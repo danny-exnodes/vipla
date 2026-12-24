@@ -1,0 +1,305 @@
+{
+ "frame": "world mm, straight pose, middle and left x < 0, right x > 0",
+ "parts": [
+  {
+   "file": "stl/h_helmet.stl",
+   "name": "h_helmet",
+   "colour": "white",
+   "zone": "head",
+   "link": "head",
+   "ref": "helmet",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_crown_strip.stl",
+   "name": "h_crown_strip",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "crown_strip",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_side_panel_l.stl",
+   "name": "h_side_panel_l",
+   "colour": "carbon",
+   "zone": "head",
+   "link": "head",
+   "ref": "side_panel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_side_panel_r.stl",
+   "name": "h_side_panel_r",
+   "colour": "carbon",
+   "zone": "head",
+   "link": "head",
+   "ref": "side_panel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_rear_band_l.stl",
+   "name": "h_rear_band_l",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "rear_band",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_rear_band_r.stl",
+   "name": "h_rear_band_r",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "rear_band",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_rear_vent.stl",
+   "name": "h_rear_vent",
+   "colour": "black",
+   "zone": "head",
+   "link": "head",
+   "ref": "rear_panel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_rear_panel.stl",
+   "name": "h_rear_panel",
+   "colour": "carbon",
+   "zone": "head",
+   "link": "head",
+   "ref": "rear_panel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_jaw.stl",
+   "name": "h_jaw",
+   "colour": "white",
+   "zone": "head",
+   "link": "head",
+   "ref": "jaw",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_jaw_lip.stl",
+   "name": "h_jaw_lip",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "jaw_lip",
+   "bodies": 3,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_chin_plate.stl",
+   "name": "h_chin_plate",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "chin_plate",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_jaw_bolt_l.stl",
+   "name": "h_jaw_bolt_l",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "jaw_bolt",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_jaw_bolt_r.stl",
+   "name": "h_jaw_bolt_r",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "jaw_bolt",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_visor_strut_l.stl",
+   "name": "h_visor_strut_l",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_visor_strut_r.stl",
+   "name": "h_visor_strut_r",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_visor_plate_l.stl",
+   "name": "h_visor_plate_l",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "visor",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_visor_plate_r.stl",
+   "name": "h_visor_plate_r",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "visor",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_visor.stl",
+   "name": "h_visor",
+   "colour": "black",
+   "zone": "head",
+   "link": "head",
+   "ref": "visor",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_disc_l.stl",
+   "name": "h_ear_disc_l",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_disc",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_barrel_joint_l.stl",
+   "name": "h_ear_barrel_joint_l",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_barrel_joint",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_disc_r.stl",
+   "name": "h_ear_disc_r",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_disc",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_barrel_joint_r.stl",
+   "name": "h_ear_barrel_joint_r",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_barrel_joint",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_barrel.stl",
+   "name": "h_ear_barrel",
+   "colour": "white",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_barrel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_ear_barrel_cap.stl",
+   "name": "h_ear_barrel_cap",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "head",
+   "ref": "ear_barrel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_mouth_barrel.stl",
+   "name": "h_mouth_barrel",
+   "colour": "white",
+   "zone": "head",
+   "link": "head",
+   "ref": "mouth_barrel",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_mouth_barrel_tip.stl",
+   "name": "h_mouth_barrel_tip",
+   "colour": "gold",
+   "zone": "head",
+   "link": "head",
+   "ref": "mouth_barrel_tip",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_neck_front.stl",
+   "name": "h_neck_front",
+   "colour": "black",
+   "zone": "head",
+   "link": "neck",
+   "ref": "neck",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_neck_rear.stl",
+   "name": "h_neck_rear",
+   "colour": "carbon",
+   "zone": "head",
+   "link": "neck",
+   "ref": "neck",
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_neck_rods.stl",
+   "name": "h_neck_rods",
+   "colour": "gunmetal",
+   "zone": "head",
+   "link": "neck",
+   "ref": "neck",
+   "bodies": 2,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_neck_hoses.stl",
+   "name": "h_neck_hoses",
+   "colour": "gold",
+   "zone": "head",
+   "link": "neck",
+   "ref": "neck_hose",
+   "bodies": 2,
+   "cover": ""
+  }
+ ]
+}

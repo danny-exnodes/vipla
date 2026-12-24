@@ -1,0 +1,103 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "add_t_abdomen_core.stl"
+   ],
+   "subtract": [
+    "cut_t_abdomen_core.stl"
+   ]
+  },
+  {
+   "part": "t_chest_core",
+   "add": [
+    "add_t_chest_core.stl"
+   ],
+   "subtract": [
+    "cut_t_chest_core.stl"
+   ]
+  },
+  {
+   "part": "t_spine_lower",
+   "add": [
+    "add_t_spine_lower.stl",
+    "lower_steel.stl",
+    "lower_gold.stl",
+    "lower_black.stl",
+    "lower_gunmetal.stl"
+   ],
+   "subtract": [
+    "cut_t_spine_lower.stl"
+   ],
+   "paint": {
+    "lower_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "lower_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "lower_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "lower_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "add_t_spine_lower.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "cut_t_spine_lower.stl": [
+     "gunmetal",
+     "spine_column"
+    ]
+   }
+  },
+  {
+   "part": "t_spine_upper",
+   "add": [
+    "add_t_spine_upper.stl",
+    "upper_steel.stl",
+    "upper_gold.stl",
+    "upper_black.stl",
+    "upper_gunmetal.stl"
+   ],
+   "subtract": [
+    "cut_t_spine_upper.stl"
+   ],
+   "paint": {
+    "upper_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "upper_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "upper_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "upper_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "add_t_spine_upper.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "cut_t_spine_upper.stl": [
+     "gunmetal",
+     "spine_column"
+    ]
+   }
+  }
+ ],
+ "steps": []
+}

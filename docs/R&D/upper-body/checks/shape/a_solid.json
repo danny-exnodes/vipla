@@ -1,0 +1,3906 @@
+[
+{
+"name": "t_waist_wires",
+"tri": 1520,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 53.04251064794653,
+"solids": 4,
+"tvol": 53.04251064794652,
+"shells": [
+13.2606,
+13.2606,
+13.2606,
+13.2606
+],
+"nshell": 4,
+"hollow": [],
+"ext": [
+10.1,
+10.1,
+6.6
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 27.014661809858257,
+"solids": 1,
+"tvol": 27.01466180985823,
+"shells": [
+27.0147
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.0,
+3.0,
+3.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 11.96930783954192,
+"solids": 1,
+"tvol": 11.969307839541926,
+"shells": [
+11.9693
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.0,
+2.0,
+3.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_lock_ring",
+"tri": 2000,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 126.51174366674358,
+"solids": 1,
+"tvol": 126.51174366674361,
+"shells": [
+126.5117
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+13.1,
+13.1,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_wires",
+"tri": 1520,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 53.042277307254366,
+"solids": 4,
+"tvol": 53.04227730725439,
+"shells": [
+13.2606,
+13.2606,
+13.2606,
+13.2606
+],
+"nshell": 4,
+"hollow": [],
+"ext": [
+6.6,
+10.1,
+10.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_horn",
+"tri": 2700,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 542.9283508672124,
+"solids": 1,
+"tvol": 542.9283508672125,
+"shells": [
+542.9284
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+18.0,
+18.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_cover_disc",
+"tri": 1316,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 159.16539363822523,
+"solids": 1,
+"tvol": 159.1653936382259,
+"shells": [
+159.1654
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+13.1,
+13.1,
+2.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_flange",
+"tri": 4072,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1030.8613284490941,
+"solids": 1,
+"tvol": 1030.861328449094,
+"shells": [
+1030.8613
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.6,
+24.0,
+24.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 27.01465465538667,
+"solids": 1,
+"tvol": 27.014654655386664,
+"shells": [
+27.0147
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.9,
+3.0,
+3.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 11.969304149154516,
+"solids": 1,
+"tvol": 11.969304149154524,
+"shells": [
+11.9693
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.9,
+2.0,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_lock_ring",
+"tri": 2000,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 126.51229183604546,
+"solids": 1,
+"tvol": 126.5122918360454,
+"shells": [
+126.5123
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.0,
+13.1,
+13.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_cover_disc",
+"tri": 1316,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 159.1678451847629,
+"solids": 1,
+"tvol": 159.16784518476297,
+"shells": [
+159.1678
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.1,
+13.1,
+13.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_horn",
+"tri": 2700,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 542.9283281803732,
+"solids": 1,
+"tvol": 542.9283281803735,
+"shells": [
+542.9283
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+18.0,
+18.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_flange",
+"tri": 2448,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1137.621186915561,
+"solids": 1,
+"tvol": 1137.621186915558,
+"shells": [
+1137.6212
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+23.0,
+23.0,
+6.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_flange",
+"tri": 4072,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1030.8597723235073,
+"solids": 1,
+"tvol": 1030.8597723235073,
+"shells": [
+1030.8598
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.5,
+24.0,
+24.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_wires",
+"tri": 1520,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 53.0423940493517,
+"solids": 4,
+"tvol": 53.04239404935166,
+"shells": [
+13.2607,
+13.2607,
+13.2605,
+13.2605
+],
+"nshell": 4,
+"hollow": [],
+"ext": [
+6.6,
+10.1,
+10.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_servo",
+"tri": 812,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 7868.413693684164,
+"solids": 1,
+"tvol": 7868.413693684163,
+"shells": [
+7868.4137
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+31.9,
+12.0,
+32.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_key",
+"tri": 84,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 556.1664918261332,
+"solids": 1,
+"tvol": 556.1664918261336,
+"shells": [
+556.1665
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+19.7,
+1.2,
+25.3
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_pin",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 88.28690993626775,
+"solids": 1,
+"tvol": 88.28690993626783,
+"shells": [
+88.2869
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.0,
+4.0,
+4.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_crunch_pin_key",
+"tri": 84,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 65.6305087745317,
+"solids": 1,
+"tvol": 65.63050877453169,
+"shells": [
+65.6305
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+1.2,
+9.0,
+7.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_pitch_servo",
+"tri": 812,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 7868.41360757163,
+"solids": 1,
+"tvol": 7868.41360757163,
+"shells": [
+7868.4136
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+31.9,
+32.0,
+12.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_key",
+"tri": 84,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 556.1722945634141,
+"solids": 1,
+"tvol": 556.1722945634153,
+"shells": [
+556.1723
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+19.7,
+25.3,
+1.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_yaw_servo",
+"tri": 1026,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 6731.96078791125,
+"solids": 1,
+"tvol": 6731.960787911253,
+"shells": [
+6731.9608
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+12.1,
+32.5,
+28.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_key",
+"tri": 84,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 242.99061315939318,
+"solids": 1,
+"tvol": 242.99061315939332,
+"shells": [
+242.9906
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.4,
+1.2,
+16.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_ring",
+"tri": 7468,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2644.2992405301857,
+"solids": 1,
+"tvol": 2644.2992405301848,
+"shells": [
+2644.2992
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+67.6,
+42.1,
+18.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_flange",
+"tri": 4072,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1030.8582638751054,
+"solids": 1,
+"tvol": 1030.858263875104,
+"shells": [
+1030.8583
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+24.0,
+24.0,
+6.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_strut_l1",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 21.76548671065271,
+"solids": 1,
+"tvol": 21.76548671065269,
+"shells": [
+21.7655
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.9,
+1.6,
+19.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_strut_r1",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 21.76548647143589,
+"solids": 1,
+"tvol": 21.765486471435906,
+"shells": [
+21.7655
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.9,
+1.6,
+19.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_strut_l2",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 21.765525158367094,
+"solids": 1,
+"tvol": 21.765525158367065,
+"shells": [
+21.7655
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.7,
+2.7,
+19.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_strut_r2",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 21.765525222096496,
+"solids": 1,
+"tvol": 21.76552522209651,
+"shells": [
+21.7655
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.7,
+2.7,
+19.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_spine_lower",
+"tri": 8888,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 769.7610690162363,
+"solids": 1,
+"tvol": 769.7610690162365,
+"shells": [
+769.7611
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+16.4,
+23.2,
+27.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_side_rod",
+"tri": 4392,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 165.49449809310596,
+"solids": 1,
+"tvol": 165.49449809310593,
+"shells": [
+165.4945
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.7,
+5.7,
+24.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_drum",
+"tri": 16176,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1743.617735076021,
+"solids": 1,
+"tvol": 1743.6177350760206,
+"shells": [
+1743.6177
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.6,
+49.3,
+43.1
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "t_spine_upper",
+"tri": 20308,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2270.043796513837,
+"solids": 1,
+"tvol": 2270.043796513838,
+"shells": [
+2270.0438
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+28.6,
+21.0,
+66.9
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "t_spine_screen",
+"tri": 4600,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 957.3130301984584,
+"solids": 1,
+"tvol": 957.3130301984585,
+"shells": [
+957.313
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+24.5,
+8.9,
+55.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_spine_hose",
+"tri": 11484,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 539.9398919047647,
+"solids": 1,
+"tvol": 539.9398919047647,
+"shells": [
+539.9399
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+10.8,
+22.4,
+66.3
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_filler",
+"tri": 3974,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 954.1432241536905,
+"solids": 1,
+"tvol": 954.1432241536908,
+"shells": [
+954.1432
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+20.7,
+15.8,
+54.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_waist_hose",
+"tri": 3856,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 223.73353552371253,
+"solids": 1,
+"tvol": 223.7335355237126,
+"shells": [
+223.7335
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+9.7,
+8.7,
+33.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_hose_sleeve",
+"tri": 1418,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 119.5751235539433,
+"solids": 1,
+"tvol": 119.5751235539433,
+"shells": [
+119.5751
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.4,
+5.1,
+11.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_belly_3",
+"tri": 26266,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1094.7916225934969,
+"solids": 1,
+"tvol": 1094.7916225934966,
+"shells": [
+1094.7916
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+32.6,
+9.1,
+28.5
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "t_cheek",
+"tri": 66622,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 3124.42954866918,
+"solids": 1,
+"tvol": 3124.429548669179,
+"shells": [
+3124.4295
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+15.1,
+70.1,
+63.8
+],
+"deg": 0,
+"s": 0.3
+},
+{
+"name": "t_cheek_disc",
+"tri": 9376,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 116.4452207144423,
+"solids": 1,
+"tvol": 116.44522071444233,
+"shells": [
+116.4452
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.7,
+7.6,
+7.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_side_piston",
+"tri": 4464,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 227.96889052330812,
+"solids": 1,
+"tvol": 227.96889052330812,
+"shells": [
+227.9689
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+8.0,
+7.4,
+27.3
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_neck_sleeve",
+"tri": 82024,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2536.6663811276726,
+"solids": 1,
+"tvol": 2536.666381127673,
+"shells": [
+2536.6664
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+42.9,
+37.4,
+24.4
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_belly_1",
+"tri": 45006,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1606.2037345424994,
+"solids": 1,
+"tvol": 1606.2037345424997,
+"shells": [
+1606.2037
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+42.8,
+13.4,
+29.1
+],
+"deg": 0,
+"s": 0.2
+},
+{
+"name": "t_belly_2",
+"tri": 25722,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 761.0488727653501,
+"solids": 1,
+"tvol": 761.04887276535,
+"shells": [
+761.0489
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+37.3,
+11.8,
+13.5
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "t_collar",
+"tri": 96230,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2687.399269864898,
+"solids": 1,
+"tvol": 2687.399269864898,
+"shells": [
+2687.3993
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+87.8,
+49.1,
+26.3
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_back",
+"tri": 84768,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2755.731570728847,
+"solids": 1,
+"tvol": 2755.731570728847,
+"shells": [
+2755.7316
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+32.9,
+47.8,
+78.5
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_abdomen_core",
+"tri": 75834,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 15033.436548639655,
+"solids": 1,
+"tvol": 15033.43654863965,
+"shells": [
+15033.4459,
+-0.0047,
+-0.0047
+],
+"nshell": 3,
+"hollow": [
+-0.0047,
+-0.0047
+],
+"ext": [
+65.9,
+58.8,
+45.9
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_chest_core",
+"tri": 115704,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 34260.90551488547,
+"solids": 1,
+"tvol": 34260.90551488546,
+"shells": [
+34260.9055
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+88.1,
+88.4,
+94.1
+],
+"deg": 0,
+"s": 0.6
+},
+{
+"name": "t_sternum",
+"tri": 33886,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 595.2488439781648,
+"solids": 1,
+"tvol": 595.2488439781648,
+"shells": [
+595.2488
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+12.2,
+20.0,
+45.7
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "t_sternum_pin",
+"tri": 9014,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 77.71167257329112,
+"solids": 1,
+"tvol": 77.71167257329112,
+"shells": [
+77.7117
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.8,
+9.5,
+15.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_shoulder_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 27.014644440440915,
+"solids": 1,
+"tvol": 27.01464444044089,
+"shells": [
+27.0146
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.8,
+3.0,
+3.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_shoulder_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 11.969298391301097,
+"solids": 1,
+"tvol": 11.969298391301109,
+"shells": [
+11.9693
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.8,
+2.0,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_shoulder_ring",
+"tri": 2000,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 126.5122594383731,
+"solids": 1,
+"tvol": 126.51225943837323,
+"shells": [
+126.5123
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.0,
+13.1,
+13.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_shoulder_disc",
+"tri": 1316,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 159.1676863839953,
+"solids": 1,
+"tvol": 159.16768638399526,
+"shells": [
+159.1677
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.2,
+13.1,
+13.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_sternum_sleeve",
+"tri": 5600,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 45.714530629081715,
+"solids": 1,
+"tvol": 45.714530629081715,
+"shells": [
+45.7145
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.8,
+6.8,
+6.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_sternum_sleeve_low",
+"tri": 5514,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 45.33187604817282,
+"solids": 1,
+"tvol": 45.33187604817283,
+"shells": [
+45.3319
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.5,
+6.8,
+5.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_lower",
+"tri": 89776,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 3959.0764082291525,
+"solids": 1,
+"tvol": 3959.0764082291516,
+"shells": [
+3959.0764
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+48.7,
+90.4,
+51.3
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_side_badge",
+"tri": 22932,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 423.78062503061545,
+"solids": 1,
+"tvol": 423.7806250306155,
+"shells": [
+423.7806
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.7,
+33.1,
+16.3
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_roll_key",
+"tri": 1340,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 839.57690291183,
+"solids": 1,
+"tvol": 839.5769029118287,
+"shells": [
+839.5769
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.7,
+23.5,
+24.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_horn",
+"tri": 2700,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 542.9284769372956,
+"solids": 1,
+"tvol": 542.9284769372956,
+"shells": [
+542.9285
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+18.0,
+4.5,
+18.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_yoke",
+"tri": 13336,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 8610.345451011703,
+"solids": 1,
+"tvol": 8610.3454510117,
+"shells": [
+8610.3455
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+35.8,
+36.7,
+36.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_shoulder_roll_servo",
+"tri": 812,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 7868.412110947963,
+"solids": 1,
+"tvol": 7868.412110947968,
+"shells": [
+7868.4121
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+26.7,
+31.9,
+33.6
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_abdomen_side",
+"tri": 66516,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1685.0419839328383,
+"solids": 1,
+"tvol": 1685.041983932838,
+"shells": [
+1685.0426,
+-0.0005,
+-0.0001,
+-0.0,
+-0.0,
+-0.0
+],
+"nshell": 6,
+"hollow": [
+-0.0001,
+-0.0005
+],
+"ext": [
+26.1,
+52.5,
+36.6
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "t_breast",
+"tri": 65158,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2768.143696449789,
+"solids": 1,
+"tvol": 2768.1436964497884,
+"shells": [
+2768.1437
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+37.2,
+40.6,
+51.5
+],
+"deg": 0,
+"s": 0.3
+},
+{
+"name": "a_roll_wires",
+"tri": 1520,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 53.04246027545786,
+"solids": 4,
+"tvol": 53.04246027545788,
+"shells": [
+13.2607,
+13.2607,
+13.2606,
+13.2606
+],
+"nshell": 4,
+"hollow": [],
+"ext": [
+13.2,
+6.6,
+13.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_flange",
+"tri": 4072,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1030.8601438242274,
+"solids": 1,
+"tvol": 1030.8601438242274,
+"shells": [
+1030.8601
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+24.0,
+6.5,
+24.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 27.014629374822768,
+"solids": 1,
+"tvol": 27.01462937482276,
+"shells": [
+27.0146
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.0,
+3.8,
+3.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 11.969257868222131,
+"solids": 1,
+"tvol": 11.96925786822211,
+"shells": [
+11.9693
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.0,
+3.8,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_ring",
+"tri": 2000,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 126.5122158448564,
+"solids": 1,
+"tvol": 126.51221584485647,
+"shells": [
+126.5122
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+13.1,
+2.0,
+13.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_roll_disc",
+"tri": 1316,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 159.16763780792303,
+"solids": 1,
+"tvol": 159.16763780792297,
+"shells": [
+159.1676
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+13.1,
+2.2,
+13.8
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_servo",
+"tri": 1026,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 6731.954062761456,
+"solids": 1,
+"tvol": 6731.954062761452,
+"shells": [
+6731.9541
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+33.3,
+16.5,
+32.8
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_key",
+"tri": 1340,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 742.187699045481,
+"solids": 1,
+"tvol": 742.1876990454812,
+"shells": [
+742.1877
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+22.5,
+14.7,
+28.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_flange",
+"tri": 2448,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1137.6230909326434,
+"solids": 1,
+"tvol": 1137.6230909326443,
+"shells": [
+1137.6231
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+10.5,
+23.0,
+22.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 31.605915878968965,
+"solids": 1,
+"tvol": 31.605915878968958,
+"shells": [
+31.6059
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.2,
+3.4,
+4.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 14.009844126667604,
+"solids": 1,
+"tvol": 14.009844126667629,
+"shells": [
+14.0098
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.8,
+2.4,
+3.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_ring",
+"tri": 1992,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 113.9965836978429,
+"solids": 1,
+"tvol": 113.99658369784294,
+"shells": [
+113.9966
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.8,
+12.2,
+12.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_cheek",
+"tri": 6650,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 623.4905273063416,
+"solids": 1,
+"tvol": 623.4905273063418,
+"shells": [
+623.4905
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.7,
+20.9,
+23.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_wrist_servo",
+"tri": 964,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 6570.041250973723,
+"solids": 1,
+"tvol": 6570.041250973725,
+"shells": [
+6570.0413
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+31.6,
+25.7,
+34.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_wrist_key",
+"tri": 126,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 542.5773549277587,
+"solids": 1,
+"tvol": 542.5773549277593,
+"shells": [
+542.5774
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+26.9,
+14.3,
+25.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_wrist_post",
+"tri": 4928,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 3704.4756433932544,
+"solids": 1,
+"tvol": 3704.475643393255,
+"shells": [
+4354.3211,
+-649.8455
+],
+"nshell": 2,
+"hollow": [
+-649.8455
+],
+"ext": [
+26.6,
+31.9,
+46.2
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_upper_arm",
+"tri": 25680,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 4569.394794816531,
+"solids": 1,
+"tvol": 4569.394794816532,
+"shells": [
+4569.3948
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+27.5,
+39.1,
+44.2
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_upper_rear",
+"tri": 3746,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 892.8116845558277,
+"solids": 1,
+"tvol": 892.8116845558279,
+"shells": [
+892.8117
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+17.7,
+8.5,
+35.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_twist_clip",
+"tri": 292,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 145.9632971647161,
+"solids": 1,
+"tvol": 145.9632971647159,
+"shells": [
+145.9633
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+13.6,
+17.0,
+7.6
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_arm_lower",
+"tri": 36692,
+"open_edges": 0,
+"odd": 3,
+"watertight": false,
+"winding": true,
+"status": "NoError",
+"vol": 8743.179433806443,
+"solids": 1,
+"tvol": 8743.179433806445,
+"shells": [
+8743.1794
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+42.5,
+29.3,
+56.0
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_elbow_back",
+"tri": 9004,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 814.3407112290001,
+"solids": 1,
+"tvol": 814.340711229,
+"shells": [
+814.3407
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+25.4,
+9.8,
+31.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_drum",
+"tri": 5448,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 541.7216771601232,
+"solids": 1,
+"tvol": 541.721677160123,
+"shells": [
+541.7217
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+24.1,
+8.2,
+23.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_ring_out",
+"tri": 9716,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 593.4448692976448,
+"solids": 1,
+"tvol": 593.4448692976443,
+"shells": [
+593.4449
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+9.9,
+22.7,
+21.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_elbow_ring_in",
+"tri": 8116,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 275.98067300166076,
+"solids": 1,
+"tvol": 275.9806730016605,
+"shells": [
+275.9807
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.4,
+16.9,
+16.6
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_shoulder_label",
+"tri": 6102,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 82.09585611043042,
+"solids": 1,
+"tvol": 82.09585611043045,
+"shells": [
+82.0959
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.9,
+12.2,
+12.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "t_arch_lip",
+"tri": 171014,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 589.7975084525667,
+"solids": 1,
+"tvol": 589.7975084525667,
+"shells": [
+589.7975
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+58.0,
+18.9,
+30.1
+],
+"deg": 0,
+"s": 0.9
+},
+{
+"name": "a_elbow_disc",
+"tri": 1308,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 136.06480556011937,
+"solids": 1,
+"tvol": 136.06480556011934,
+"shells": [
+136.0648
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.8,
+12.2,
+12.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_forearm",
+"tri": 53096,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 7043.132182870142,
+"solids": 1,
+"tvol": 7043.13218287014,
+"shells": [
+7043.1322
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+38.2,
+50.1,
+91.1
+],
+"deg": 0,
+"s": 0.2
+},
+{
+"name": "a_fore_vent",
+"tri": 32854,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 413.6918876040634,
+"solids": 1,
+"tvol": 413.6918876040634,
+"shells": [
+413.6919
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.5,
+17.9,
+26.9
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_hand_back",
+"tri": 86142,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 662.62107486423,
+"solids": 1,
+"tvol": 662.6210748642302,
+"shells": [
+662.6211
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+15.1,
+26.5,
+23.7
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "a_fore_front",
+"tri": 46130,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 831.6210634359553,
+"solids": 1,
+"tvol": 831.6210634359553,
+"shells": [
+831.6211
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+20.0,
+20.5,
+40.5
+],
+"deg": 0,
+"s": 0.2
+},
+{
+"name": "a_fore_strip",
+"tri": 82556,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1151.55357105442,
+"solids": 1,
+"tvol": 1151.5535710544198,
+"shells": [
+1151.5536
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+15.9,
+34.1,
+59.6
+],
+"deg": 0,
+"s": 0.5
+},
+{
+"name": "a_knuckle_plate",
+"tri": 30416,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 238.83514372891722,
+"solids": 1,
+"tvol": 238.8351437289172,
+"shells": [
+238.8351
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+9.6,
+24.3,
+9.9
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_elbow_hose",
+"tri": 11950,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 338.6033171663103,
+"solids": 1,
+"tvol": 338.6033171663103,
+"shells": [
+338.6033
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+12.0,
+12.3,
+43.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_fore_piston",
+"tri": 17892,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 987.9405662442468,
+"solids": 1,
+"tvol": 987.9405662442464,
+"shells": [
+987.9406
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+23.6,
+26.1,
+54.6
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_fore_rod_1",
+"tri": 124,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 43.750144689129954,
+"solids": 1,
+"tvol": 43.750144689130046,
+"shells": [
+43.7501
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+8.3,
+11.0,
+19.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_hand",
+"tri": 145400,
+"open_edges": 0,
+"odd": 8,
+"watertight": false,
+"winding": true,
+"status": "NoError",
+"vol": 9212.185890498937,
+"solids": 1,
+"tvol": 9212.185890498937,
+"shells": [
+9212.1859,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"nshell": 5,
+"hollow": [],
+"ext": [
+35.0,
+32.3,
+61.0
+],
+"deg": 0,
+"s": 0.9
+},
+{
+"name": "a_shoulder_cover",
+"tri": 20218,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 117.4706935409391,
+"solids": 1,
+"tvol": 117.4706935409389,
+"shells": [
+117.4707
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.0,
+7.4,
+20.0
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_fore_inner",
+"tri": 105978,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2079.2174029365024,
+"solids": 1,
+"tvol": 2079.217402936502,
+"shells": [
+2079.2174
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+32.2,
+40.3,
+61.0
+],
+"deg": 0,
+"s": 0.6
+},
+{
+"name": "a_fore_outer",
+"tri": 81138,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1561.1138223499124,
+"solids": 1,
+"tvol": 1561.1138223499122,
+"shells": [
+1561.1138
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+20.3,
+39.2,
+72.1
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "a_cuff",
+"tri": 37170,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 419.1733095871716,
+"solids": 1,
+"tvol": 419.17330958717145,
+"shells": [
+419.1733
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+16.1,
+15.7,
+18.5
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_blade",
+"tri": 236716,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 4294.236137764666,
+"solids": 1,
+"tvol": 4294.236137764666,
+"shells": [
+4294.2361
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+26.2,
+59.2,
+185.6
+],
+"deg": 0,
+"s": 1.1
+},
+{
+"name": "h_neck_pitch_servo",
+"tri": 1026,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 6731.966833145011,
+"solids": 1,
+"tvol": 6731.966833145012,
+"shells": [
+6731.9668
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+28.4,
+34.0,
+24.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_key",
+"tri": 84,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 458.030434606377,
+"solids": 1,
+"tvol": 458.0304346063752,
+"shells": [
+458.0304
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+16.0,
+23.5,
+12.3
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_flange",
+"tri": 2448,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1137.6234764955825,
+"solids": 1,
+"tvol": 1137.6234764955823,
+"shells": [
+1137.6235
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.1,
+23.0,
+23.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_post",
+"tri": 23230,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 4350.573387601974,
+"solids": 1,
+"tvol": 4350.573387601973,
+"shells": [
+4350.5734
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+30.1,
+26.0,
+41.8
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_neck_cheek",
+"tri": 5108,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1560.7548915585792,
+"solids": 1,
+"tvol": 1560.7548915585794,
+"shells": [
+1560.7549
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.0,
+21.1,
+37.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_ring",
+"tri": 1992,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 113.99676179349014,
+"solids": 1,
+"tvol": 113.9967617934902,
+"shells": [
+113.9968
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.1,
+12.1,
+12.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_disc",
+"tri": 1308,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 136.06489294983396,
+"solids": 1,
+"tvol": 136.064892949834,
+"shells": [
+136.0649
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.2,
+12.8,
+12.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 31.605898092538375,
+"solids": 1,
+"tvol": 31.605898092538343,
+"shells": [
+31.6059
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+3.0,
+3.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_pitch_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 14.009890829365002,
+"solids": 1,
+"tvol": 14.00989082936502,
+"shells": [
+14.0099
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+2.0,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_ring",
+"tri": 1992,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 113.99608218203144,
+"solids": 1,
+"tvol": 113.9960821820314,
+"shells": [
+113.9961
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+12.1,
+12.1,
+2.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_disc",
+"tri": 1308,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 136.06282078275837,
+"solids": 1,
+"tvol": 136.06282078275817,
+"shells": [
+136.0628
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+12.1,
+12.1,
+2.1
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_pin_3",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 31.605919131813092,
+"solids": 1,
+"tvol": 31.605919131813152,
+"shells": [
+31.6059
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.0,
+3.0,
+4.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_uarm_cylinder",
+"tri": 29626,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 343.4067744836461,
+"solids": 1,
+"tvol": 343.40677448364613,
+"shells": [
+343.4068
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.2,
+10.7,
+24.2
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_skull",
+"tri": 53126,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 9771.305225129121,
+"solids": 1,
+"tvol": 9771.305225129123,
+"shells": [
+9795.947,
+-12.3209,
+-12.3209
+],
+"nshell": 3,
+"hollow": [
+-12.3209,
+-12.3209
+],
+"ext": [
+34.5,
+54.8,
+41.4
+],
+"deg": 0,
+"s": 0.3
+},
+{
+"name": "h_neck_pin_2",
+"tri": 572,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 14.009866749976005,
+"solids": 1,
+"tvol": 14.009866749975998,
+"shells": [
+14.0099
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+2.0,
+2.0,
+4.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_ear_barrel_joint_l",
+"tri": 17104,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 389.22815169210656,
+"solids": 1,
+"tvol": 389.2281516921066,
+"shells": [
+389.2282
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+10.2,
+10.5,
+11.1
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_ear_barrel_joint_r",
+"tri": 19918,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 434.12670570704694,
+"solids": 1,
+"tvol": 434.12670570704694,
+"shells": [
+434.1267
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+10.2,
+10.4,
+10.6
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_ear_barrel",
+"tri": 18444,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 431.30001487728816,
+"solids": 1,
+"tvol": 431.30001487728805,
+"shells": [
+431.3
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+9.5,
+13.8,
+10.8
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "a_uarm_rear",
+"tri": 87804,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 674.3436384698181,
+"solids": 1,
+"tvol": 674.3436384698181,
+"shells": [
+674.3436
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+25.2,
+16.0,
+32.2
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "a_uarm_gold",
+"tri": 82214,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 578.3517606874079,
+"solids": 1,
+"tvol": 578.3517606874079,
+"shells": [
+578.3518
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+14.6,
+21.8,
+27.2
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "h_ear_barrel_cap",
+"tri": 17172,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 383.79081111346534,
+"solids": 1,
+"tvol": 383.7908111134652,
+"shells": [
+383.7908
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+9.7,
+11.9,
+10.3
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_ear_disc_l",
+"tri": 41546,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 828.2695004356221,
+"solids": 1,
+"tvol": 828.2695004356223,
+"shells": [
+828.2695
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.5,
+20.7,
+20.7
+],
+"deg": 0,
+"s": 0.2
+},
+{
+"name": "h_jaw_cap_l",
+"tri": 6476,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 34.6112413904994,
+"solids": 1,
+"tvol": 34.61124139049939,
+"shells": [
+34.6112
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.5,
+6.0,
+6.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_jaw_cap_r",
+"tri": 6554,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 34.62772796821449,
+"solids": 1,
+"tvol": 34.627727968214494,
+"shells": [
+34.6277
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+5.5,
+6.0,
+6.0
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_visor_strut_l",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 14.232157474542138,
+"solids": 1,
+"tvol": 14.23215747454214,
+"shells": [
+14.2322
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+1.4,
+4.2,
+12.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_visor_strut_r",
+"tri": 188,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 14.232163579404629,
+"solids": 1,
+"tvol": 14.232163579404622,
+"shells": [
+14.2322
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+1.4,
+4.2,
+12.5
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_mouth_barrel",
+"tri": 38322,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 858.6659980578752,
+"solids": 1,
+"tvol": 858.6659980578752,
+"shells": [
+858.666
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+10.2,
+24.4,
+11.0
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_mouth_barrel_tip",
+"tri": 8296,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 113.09080641801239,
+"solids": 1,
+"tvol": 113.0908064180124,
+"shells": [
+113.0908
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.1,
+11.0,
+5.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_front",
+"tri": 25378,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 436.55811551344397,
+"solids": 1,
+"tvol": 436.55811551344397,
+"shells": [
+436.5581
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+21.7,
+8.9,
+14.7
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_neck_rear",
+"tri": 9690,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 334.33683016233095,
+"solids": 1,
+"tvol": 334.33683016233095,
+"shells": [
+334.3368
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+19.4,
+8.7,
+14.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_hose_l",
+"tri": 1436,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 39.27530185132923,
+"solids": 1,
+"tvol": 39.27530185132923,
+"shells": [
+39.2753
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.3,
+5.0,
+14.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_hose_r",
+"tri": 1436,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 39.27531350497328,
+"solids": 1,
+"tvol": 39.275313504973276,
+"shells": [
+39.2753
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+3.3,
+5.0,
+14.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_rod_l",
+"tri": 1710,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 18.383288542545476,
+"solids": 1,
+"tvol": 18.383288542545483,
+"shells": [
+18.3833
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+2.2,
+10.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_neck_rod_r",
+"tri": 1710,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 18.38330786533744,
+"solids": 1,
+"tvol": 18.38330786533743,
+"shells": [
+18.3833
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+4.5,
+2.2,
+10.7
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_jaw_lip",
+"tri": 55282,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 616.0336785920526,
+"solids": 1,
+"tvol": 616.0336785920524,
+"shells": [
+616.2432,
+-0.2095
+],
+"nshell": 2,
+"hollow": [
+-0.2095
+],
+"ext": [
+37.0,
+26.0,
+16.4
+],
+"deg": 0,
+"s": 0.3
+},
+{
+"name": "h_chin_plate",
+"tri": 19938,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 332.6450554807101,
+"solids": 1,
+"tvol": 332.64505548071,
+"shells": [
+332.6451
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+17.4,
+7.7,
+6.7
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_ear_disc_r",
+"tri": 42586,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 755.6460970131635,
+"solids": 1,
+"tvol": 755.6460970131635,
+"shells": [
+755.6461
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+7.5,
+20.7,
+20.7
+],
+"deg": 0,
+"s": 0.2
+},
+{
+"name": "h_jaw",
+"tri": 130484,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1128.3306196271565,
+"solids": 1,
+"tvol": 1128.3306196271562,
+"shells": [
+1128.3306
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+40.9,
+31.3,
+25.6
+],
+"deg": 0,
+"s": 0.8
+},
+{
+"name": "a_fore_rod_2",
+"tri": 124,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 43.750172612000405,
+"solids": 1,
+"tvol": 43.75017261200046,
+"shells": [
+43.7502
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+8.3,
+11.0,
+19.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "a_pad_top",
+"tri": 367082,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 3029.485284350304,
+"solids": 1,
+"tvol": 3029.4852843503036,
+"shells": [
+3029.4853
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+41.7,
+46.1,
+38.0
+],
+"deg": 0,
+"s": 1.8
+},
+{
+"name": "h_rear_band_l",
+"tri": 13120,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 99.03496755357385,
+"solids": 1,
+"tvol": 99.03496755357385,
+"shells": [
+99.035
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+8.3,
+8.7,
+12.4
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_rear_band_r",
+"tri": 5410,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 39.59442254548764,
+"solids": 1,
+"tvol": 39.59442254548764,
+"shells": [
+39.5944
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+8.3,
+8.8,
+6.6
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_visor",
+"tri": 110844,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1546.9826055658505,
+"solids": 1,
+"tvol": 1546.9826055658514,
+"shells": [
+1546.9826
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+35.3,
+26.6,
+22.3
+],
+"deg": 0,
+"s": 0.6
+},
+{
+"name": "h_visor_plate_l",
+"tri": 3062,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 20.08745015166812,
+"solids": 1,
+"tvol": 20.087450151668133,
+"shells": [
+20.0875
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.0,
+3.6,
+3.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_crown_strip",
+"tri": 102544,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 967.56500015564,
+"solids": 1,
+"tvol": 967.56500015564,
+"shells": [
+967.565
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+20.1,
+40.6,
+14.3
+],
+"deg": 0,
+"s": 0.5
+},
+{
+"name": "h_rear_vent",
+"tri": 22476,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 126.51637563084829,
+"solids": 1,
+"tvol": 126.51637563084842,
+"shells": [
+126.5164
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+18.4,
+5.7,
+20.4
+],
+"deg": 0,
+"s": 0.1
+},
+{
+"name": "h_rear_panel",
+"tri": 113460,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1319.6355749950417,
+"solids": 1,
+"tvol": 1319.635574995042,
+"shells": [
+1319.6356
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+34.1,
+11.2,
+30.5
+],
+"deg": 0,
+"s": 0.6
+},
+{
+"name": "h_side_panel_l",
+"tri": 100432,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 1130.3378792150513,
+"solids": 1,
+"tvol": 1130.3378792150513,
+"shells": [
+1130.3379
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+11.1,
+39.7,
+42.2
+],
+"deg": 0,
+"s": 0.4
+},
+{
+"name": "h_side_panel_r",
+"tri": 82338,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 959.5949675745103,
+"solids": 1,
+"tvol": 959.5949675745102,
+"shells": [
+959.595
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+11.1,
+40.4,
+42.2
+],
+"deg": 0,
+"s": 0.3
+},
+{
+"name": "a_pad_swing",
+"tri": 299108,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2105.59980918326,
+"solids": 1,
+"tvol": 2105.59980918326,
+"shells": [
+2105.5998
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+38.9,
+53.2,
+42.3
+],
+"deg": 0,
+"s": 1.6
+},
+{
+"name": "a_uarm_front",
+"tri": 346222,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 2669.494753304238,
+"solids": 1,
+"tvol": 2669.494753304238,
+"shells": [
+2669.4948
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+39.0,
+44.3,
+38.0
+],
+"deg": 0,
+"s": 1.8
+},
+{
+"name": "h_visor_plate_r",
+"tri": 3060,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 20.128817580362814,
+"solids": 1,
+"tvol": 20.12881758036283,
+"shells": [
+20.1288
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+6.0,
+3.6,
+3.9
+],
+"deg": 0,
+"s": 0.0
+},
+{
+"name": "h_helmet",
+"tri": 533734,
+"open_edges": 0,
+"odd": 0,
+"watertight": true,
+"winding": true,
+"status": "NoError",
+"vol": 5327.709130387965,
+"solids": 1,
+"tvol": 5327.709130387964,
+"shells": [
+5327.7091
+],
+"nshell": 1,
+"hollow": [],
+"ext": [
+41.0,
+57.0,
+48.6
+],
+"deg": 0,
+"s": 2.9
+}
+]

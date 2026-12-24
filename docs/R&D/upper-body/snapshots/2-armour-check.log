@@ -1,0 +1,665 @@
+D:\Projects\Danny\en-gunpla\docs\R&D\upper-body\whole\out: 301 parts, 510 solids, level full
+motion: 3146 poses, 617 forbidden ones left out
+pairs: 14 calculated, 68759 remembered; seconds: load 55.39, static 0.05, gaps 0.05, motion 79.7, words 0.05, escape 13.23, order 1.71, total 157.02
+overlaps at rest: 83
+   stand_tube x stand_plug 392.2179 mm3, not mounted
+   waist_horn x t_waist_wires 16.0735 mm3, on record
+   waist_servo x waist_horn 4.0601 mm3, on record
+   roll_servo x roll_horn 4.0599 mm3, on record
+   R_roll_servo x R_roll_horn 4.0599 mm3, on record
+   pitch_servo x pitch_horn 4.0598 mm3, on record
+   R_pitch_servo x R_pitch_horn 4.0598 mm3, on record
+   front_plate x slide_rod_1 0.3495 mm3, on record
+   R_front_plate x R_slide_rod_1 0.3495 mm3, on record
+   front_plate x slide_rod_2 0.3368 mm3, on record
+   R_front_plate x R_slide_rod_2 0.3368 mm3, on record
+   ankle_horn_lower x ankle_ball_pin_lower 0.3135 mm3, on record
+   R_ankle_horn_lower x R_ankle_ball_pin_lower 0.3135 mm3, on record
+   ankle_horn_upper x ankle_ball_pin_upper 0.3129 mm3, on record
+   R_ankle_horn_upper x R_ankle_ball_pin_upper 0.3129 mm3, on record
+   thigh_shell_outer x thigh_bone 0.3117 mm3, on record
+   R_thigh_shell_outer x R_thigh_bone 0.3117 mm3, on record
+   ankle_pin_roll x foot_riser 0.2846 mm3, on record
+   R_ankle_pin_roll x R_foot_riser 0.2846 mm3, on record
+   pelvis_frame x rear_plate 0.2839 mm3, on record
+   pelvis_frame x front_cover 0.2756 mm3, on record
+   foot_riser x ball_stud_lo 0.2675 mm3, on record
+   R_foot_riser x R_ball_stud_lo 0.2675 mm3, on record
+   foot_riser x ball_stud_up 0.2657 mm3, on record
+   R_foot_riser x R_ball_stud_up 0.2657 mm3, on record
+   thigh_carbon_front x thigh_bone 0.2041 mm3, on record
+   R_thigh_carbon_front x R_thigh_bone 0.2041 mm3, on record
+   thigh_shell_inner x thigh_bone 0.2036 mm3, on record
+   R_thigh_shell_inner x R_thigh_bone 0.2036 mm3, on record
+   thigh_carbon_rear x thigh_bone 0.2012 mm3, on record
+   R_thigh_carbon_rear x R_thigh_bone 0.2012 mm3, on record
+   pelvis_frame x crotch_strut 0.1378 mm3, on record
+   pelvis_frame x R_crotch_strut 0.1378 mm3, on record
+   knee_cap x knee_block 0.1325 mm3, on record
+   R_knee_cap x R_knee_block 0.1325 mm3, on record
+   thigh_gold x thigh_bone 0.1257 mm3, on record
+   R_thigh_gold x R_thigh_bone 0.1257 mm3, on record
+   thigh_gap x thigh_bone 0.1205 mm3, on record
+   R_thigh_gap x R_thigh_bone 0.1205 mm3, on record
+   knee_hub_in x knee_block 0.1175 mm3, on record
+   R_knee_hub_in x R_knee_block 0.1175 mm3, on record
+   knee_hub_out x knee_block 0.1169 mm3, on record
+   R_knee_hub_out x R_knee_block 0.1169 mm3, on record
+   knee_disc_in x carrier_in 0.103 mm3, on record
+   R_knee_disc_in x R_carrier_in 0.103 mm3, on record
+   knee_disc_out x carrier_out 0.1026 mm3, on record
+   R_knee_disc_out x R_carrier_out 0.1026 mm3, on record
+   knee_barrel x knee_block 0.0961 mm3, on record
+   R_knee_barrel x R_knee_block 0.0961 mm3, on record
+   knee_drum_in x carrier_in 0.0774 mm3, on record
+   R_knee_drum_in x R_carrier_in 0.0774 mm3, on record
+   carrier_out x knee_pin_lower 0.038 mm3, on record
+   R_carrier_out x R_knee_pin_lower 0.038 mm3, on record
+   carrier_out x knee_pin_upper 0.0379 mm3, on record
+   R_carrier_out x R_knee_pin_upper 0.0379 mm3, on record
+   carrier_in x knee_pin_upper 0.0375 mm3, on record
+   R_carrier_in x R_knee_pin_upper 0.0375 mm3, on record
+   carrier_in x knee_pin_lower 0.0373 mm3, on record
+   R_carrier_in x R_knee_pin_lower 0.0373 mm3, on record
+   knee_drum_out x knee_block 0.0323 mm3, on record
+   R_knee_drum_out x R_knee_block 0.0323 mm3, on record
+   knee_hub_out x knee_drum_out 0.0315 mm3, on record
+   R_knee_hub_out x R_knee_drum_out 0.0315 mm3, on record
+   knee_link_bar x knee_block 0.0181 mm3, on record
+   R_knee_link_bar x R_knee_block 0.0181 mm3, on record
+   t_chest_core x t_lower 0.016 mm3, small
+   t_chest_core x R_t_lower 0.016 mm3, small
+   a_forearm x a_fore_piston 0.012 mm3, small
+   R_a_forearm x R_a_fore_piston 0.012 mm3, small
+   a_cuff x a_blade 0.0102 mm3, small
+   R_a_cuff x R_a_blade 0.0102 mm3, small
+   front_cover x crotch_plate 0.009 mm3, on record
+   thigh_shell_outer x thigh_slot 0.007 mm3, on record
+   R_thigh_shell_outer x R_thigh_slot 0.007 mm3, on record
+   h_skull x h_rear_vent 0.0029 mm3, small
+   a_cuff x a_fore_strip 0.0027 mm3, small
+   R_a_cuff x R_a_fore_strip 0.0027 mm3, small
+   h_visor_strut_r x h_helmet 0.002 mm3, small
+   h_visor_strut_l x h_helmet 0.0019 mm3, small
+   thigh_shell_outer x arch_side_out 0.0015 mm3, on record
+   thigh_shell_inner x arch_side_in 0.0015 mm3, on record
+   R_thigh_shell_outer x R_arch_side_out 0.0015 mm3, on record
+   R_thigh_shell_inner x R_arch_side_in 0.0015 mm3, on record
+touching at rest between bodies that move (motion counts only what is added): 26
+   waist_servo x waist_horn
+   roll_servo x roll_horn
+   R_roll_servo x R_roll_horn
+   pitch_servo x pitch_horn
+   R_pitch_servo x R_pitch_horn
+   roll_shaft x bearing_roll_rear
+   roll_shaft x bearing_roll_front
+   roll_crank_pin x roll_link
+   roll_link x roll_arm_pin
+   bearing_pitch_out x pitch_shaft
+   bearing_pitch_in x pitch_shaft
+   pitch_crank_pin x pitch_link
+   pitch_link x pitch_arm_pin
+   t_crunch_horn x t_crunch_servo
+   t_shoulder_horn x t_shoulder_pitch_servo
+   a_shoulder_roll_servo x a_roll_horn
+   R_roll_shaft x R_bearing_roll_rear
+   R_roll_shaft x R_bearing_roll_front
+   R_roll_crank_pin x R_roll_link
+   R_roll_link x R_roll_arm_pin
+   R_bearing_pitch_out x R_pitch_shaft
+   R_bearing_pitch_in x R_pitch_shaft
+   R_pitch_crank_pin x R_pitch_link
+   R_pitch_link x R_pitch_arm_pin
+   R_t_shoulder_horn x R_t_shoulder_pitch_servo
+   R_a_shoulder_roll_servo x R_a_roll_horn
+other gaps under 0.3 mm at rest between bodies that move (bearings belong here): 148
+   thigh_bone x flange_pin_2 0.002 mm
+   R_thigh_bone x R_flange_pin_2 0.002 mm
+   thigh_bone x flange_pin_3 0.009 mm
+   R_thigh_bone x R_flange_pin_3 0.009 mm
+   ankle_servo_lower x ankle_horn_lower 0.025 mm
+   R_ankle_servo_lower x R_ankle_horn_lower 0.025 mm
+   ankle_servo_upper x ankle_horn_upper 0.027 mm
+   R_ankle_servo_upper x R_ankle_horn_upper 0.027 mm
+   ankle_cross x ankle_pin_roll 0.028 mm
+   ball_stud_up x ankle_cup_upper_foot 0.028 mm
+   ankle_ball_pin_lower x ankle_cup_lower_horn 0.028 mm
+   R_ankle_cross x R_ankle_pin_roll 0.028 mm
+   R_ball_stud_up x R_ankle_cup_upper_foot 0.028 mm
+   R_ankle_ball_pin_lower x R_ankle_cup_lower_horn 0.028 mm
+   ball_stud_lo x ankle_cup_lower_foot 0.029 mm
+   ankle_ball_pin_upper x ankle_cup_upper_horn 0.029 mm
+   R_ball_stud_lo x R_ankle_cup_lower_foot 0.029 mm
+   R_ankle_ball_pin_upper x R_ankle_cup_upper_horn 0.029 mm
+   knee_servo x servo_lock 0.03 mm
+   shin_bone x ankle_pin_pitch 0.03 mm
+   t_neck_flange x t_neck_yaw_servo 0.03 mm
+   a_elbow_servo x a_elbow_flange 0.03 mm
+   a_wrist_servo x a_wrist_post 0.03 mm
+   h_neck_pitch_servo x h_pitch_flange 0.03 mm
+   R_knee_servo x R_servo_lock 0.03 mm
+   R_shin_bone x R_ankle_pin_pitch 0.03 mm
+   R_a_elbow_servo x R_a_elbow_flange 0.03 mm
+   R_a_wrist_servo x R_a_wrist_post 0.03 mm
+   knee_block x slide_wire 0.034 mm
+   R_knee_block x R_slide_wire 0.034 mm
+   front_plate x slide_wire 0.036 mm
+   R_front_plate x R_slide_wire 0.036 mm
+   ankle_servo_lower x servo_clamp_mid 0.04 mm
+   R_ankle_servo_lower x R_servo_clamp_mid 0.04 mm
+   thigh_bone x knee_pin_upper 0.042 mm
+   knee_servo x knee_horn 0.042 mm
+   R_thigh_bone x R_knee_pin_upper 0.042 mm
+   R_knee_servo x R_knee_horn 0.042 mm
+   ankle_servo_upper x servo_clamp_top 0.043 mm
+   R_ankle_servo_upper x R_servo_clamp_top 0.043 mm
+   knee_pin_lower x shin_bone 0.045 mm
+   R_knee_pin_lower x R_shin_bone 0.045 mm
+   ankle_servo_upper x servo_clamp_mid 0.046 mm
+   R_ankle_servo_upper x R_servo_clamp_mid 0.046 mm
+   knee_link x link_dowel 0.047 mm
+   knee_link x link_pin 0.047 mm
+   R_knee_link x R_link_dowel 0.047 mm
+   R_knee_link x R_link_pin 0.047 mm
+   t_abdomen_core x t_crunch_pin 0.05 mm
+   a_twist_clip x a_arm_lower 0.05 mm
+   R_a_twist_clip x R_a_arm_lower 0.05 mm
+   knee_horn x knee_link 0.052 mm
+   R_knee_horn x R_knee_link 0.052 mm
+   shin_bone x ankle_servo_lower 0.081 mm
+   R_shin_bone x R_ankle_servo_lower 0.081 mm
+   thigh_bone x slide_rod_2 0.084 mm
+   R_thigh_bone x R_slide_rod_2 0.084 mm
+   thigh_bone x slide_rod_1 0.087 mm
+   R_thigh_bone x R_slide_rod_1 0.087 mm
+   knee_horn x horn_cap 0.088 mm
+   R_knee_horn x R_horn_cap 0.088 mm
+   hip_lock x hip_flange 0.091 mm
+   R_hip_lock x R_hip_flange 0.091 mm
+   thigh_bone x shin_bone 0.097 mm
+   R_thigh_bone x R_shin_bone 0.097 mm
+   h_skull x h_neck_cheek 0.099 mm
+   thigh_bone x hip_flange 0.1 mm
+   t_waist_ring x t_waist_flange 0.1 mm
+   t_crunch_flange x t_abdomen_core 0.1 mm
+   t_shoulder_flange x t_chest_core 0.1 mm
+   t_neck_flange x t_chest_core 0.1 mm
+   t_chest_core x R_t_shoulder_flange 0.1 mm
+   a_yoke x a_roll_flange 0.1 mm
+   a_roll_key x a_upper_rear 0.1 mm
+   a_upper_arm x a_arm_lower 0.1 mm
+   a_arm_lower x a_elbow_flange 0.1 mm
+   a_elbow_key x a_elbow_cheek 0.1 mm
+   h_skull x h_pitch_flange 0.1 mm
+   R_thigh_bone x R_hip_flange 0.1 mm
+   R_a_yoke x R_a_roll_flange 0.1 mm
+   R_a_roll_key x R_a_upper_rear 0.1 mm
+   R_a_upper_arm x R_a_arm_lower 0.1 mm
+   R_a_arm_lower x R_a_elbow_flange 0.1 mm
+   R_a_elbow_key x R_a_elbow_cheek 0.1 mm
+   thigh_slot x knee_servo 0.144 mm
+   R_thigh_slot x R_knee_servo 0.144 mm
+   ankle_horn_lower x servo_clamp_mid 0.147 mm
+   R_ankle_horn_lower x R_servo_clamp_mid 0.147 mm
+   thigh_bone x pitch_arm_pin 0.15 mm
+   ankle_horn_upper x servo_clamp_top 0.15 mm
+   horn_cap x link_pin 0.15 mm
+   t_abdomen_core x t_chest_core 0.15 mm
+   R_thigh_bone x R_pitch_arm_pin 0.15 mm
+   R_ankle_horn_upper x R_servo_clamp_top 0.15 mm
+   R_horn_cap x R_link_pin 0.15 mm
+   knee_block x knee_link 0.177 mm
+   R_knee_block x R_knee_link 0.177 mm
+   hip_yoke x hip_flange 0.19 mm
+   R_hip_yoke x R_hip_flange 0.19 mm
+   thigh_bone x knee_servo 0.191 mm
+   R_thigh_bone x R_knee_servo 0.191 mm
+   shin_bone x ankle_servo_upper 0.192 mm
+   R_shin_bone x R_ankle_servo_upper 0.192 mm
+   pelvis_frame x hip_yoke 0.2 mm
+   pelvis_frame x R_hip_yoke 0.2 mm
+   t_waist_ring x t_waist_wires 0.2 mm
+   h_neck_pitch_servo x h_neck_cheek 0.2 mm
+   ankle_horn_upper x ankle_cup_upper_horn 0.202 mm
+   R_ankle_horn_upper x R_ankle_cup_upper_horn 0.202 mm
+   ankle_cross x foot_riser 0.225 mm
+   R_ankle_cross x R_foot_riser 0.225 mm
+   hip_disc x hip_flange 0.25 mm
+   hip_disc x pitch_shaft 0.25 mm
+   R_hip_disc x R_hip_flange 0.25 mm
+   R_hip_disc x R_pitch_shaft 0.25 mm
+   knee_link x horn_cap 0.276 mm
+   R_knee_link x R_horn_cap 0.276 mm
+   bearing_pitch_in x hip_flange 0.29 mm
+   R_bearing_pitch_in x R_hip_flange 0.29 mm
+   thigh_bone x knee_block 0.291 mm
+   knee_block x shin_bone 0.291 mm
+   R_thigh_bone x R_knee_block 0.291 mm
+   R_knee_block x R_shin_bone 0.291 mm
+   shin_bone x ankle_cross 0.293 mm
+   R_shin_bone x R_ankle_cross 0.293 mm
+   h_neck_cheek x h_side_panel_r 0.299 mm
+   pelvis_frame x buttock_rim 0.3 mm
+   pelvis_frame x R_buttock_rim 0.3 mm
+   waist_horn x t_waist_ring 0.3 mm
+   pitch_horn x pitch_link 0.3 mm
+   pitch_crank_pin x hip_flange 0.3 mm
+   pitch_link x hip_flange 0.3 mm
+   t_crunch_wires x t_abdomen_core 0.3 mm
+   t_shoulder_wires x t_chest_core 0.3 mm
+   t_chest_core x R_t_shoulder_wires 0.3 mm
+   a_yoke x a_roll_horn 0.3 mm
+   a_yoke x a_roll_wires 0.3 mm
+   a_arm_lower x a_forearm 0.3 mm
+   a_arm_lower x a_elbow_cheek 0.3 mm
+   a_wrist_post x a_fore_piston 0.3 mm
+   R_pitch_horn x R_pitch_link 0.3 mm
+   R_pitch_crank_pin x R_hip_flange 0.3 mm
+   R_pitch_link x R_hip_flange 0.3 mm
+   R_a_yoke x R_a_roll_horn 0.3 mm
+   R_a_yoke x R_a_roll_wires 0.3 mm
+   R_a_arm_lower x R_a_forearm 0.3 mm
+   R_a_arm_lower x R_a_elbow_cheek 0.3 mm
+   R_a_wrist_post x R_a_fore_piston 0.3 mm
+hooks that bend in motion, declared in kinematics.json (any contact of that pair in that range counts as the hook): 2
+   a_arm_lower x a_twist_clip: up to 0.1284 mm3 between 0 and 45.0 deg of L.arm_twist, strain 1.59 % as declared
+   R_a_arm_lower x R_a_twist_clip: up to 0.1284 mm3 between 0 and 45.0 deg of R.arm_twist, strain 1.59 % as declared
+round seats: overlap thinner than 0.01 mm from circles drawn with corners, not a contact: 8
+   bearing_pitch_out x pitch_shaft 0.0535 mm3
+   bearing_pitch_in x pitch_shaft 0.0535 mm3
+   roll_shaft x bearing_roll_rear 0.0535 mm3
+   roll_shaft x bearing_roll_front 0.0535 mm3
+   R_bearing_pitch_out x R_pitch_shaft 0.0535 mm3
+   R_bearing_pitch_in x R_pitch_shaft 0.0535 mm3
+   R_roll_shaft x R_bearing_roll_rear 0.0535 mm3
+   R_roll_shaft x R_bearing_roll_front 0.0535 mm3
+snags on the way in, on record in the build order: 5
+   step 30 'post inlay: its stud passes the post and snaps into the bone (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent
+   step 82 'gold panel': snag of 0.105 mm3 between thigh_gold and thigh_carbon_front, on record in the build order
+   step 83 'outer white shell with hip collar, slot and its half of the black arch': snag of 0.202 mm3 between thigh_shell_outer and thigh_carbon_front, on record in the build order
+   step 86 'inner hub': snag of 0.089 mm3 between knee_hub_in and arch_side_in, on record in the build order
+   step 101 'toe_cap (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent
+hooks that bend during assembly: 165
+   step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in' 0.0 mm3, strain 2.03 % as declared
+   step 6 'horn cap over horn and link, both hooks bent out until they snap behind the rails' 4.778 mm3, strain 1.37 % as declared
+   step 10 'clip under both rods, its two hooks spread until they snap over the lower lug of the plate' 0.151 mm3, strain 2.37 % as declared
+   step 11 'lower ankle servo under the two hooks at its ear (hooks bent)' 1.985 mm3, strain 0.83 % as declared
+   step 14 'upper rod: horn cup clipped on the wire from the side (bench) (hooks bent)' 0.036 mm3, strain 3.4 % as declared
+   step 16 'upper rod: foot cup clipped on the wire from the side (bench) (hooks bent)' 0.037 mm3, strain 3.4 % as declared
+   step 17 'upper rod snapped on its crank, the yoke hangs on the rod (bench) (hooks bent)' 0.032 mm3, strain 3.4 % as declared
+   step 19 'lower rod: horn cup clipped on the wire from the side (bench) (hooks bent)' 0.037 mm3, strain 3.4 % as declared
+   step 20 'lower rod: foot cup clipped on the wire from the side (bench) (hooks bent)' 0.035 mm3, strain 3.4 % as declared
+   step 21 'lower rod snapped on its crank (bench) (hooks bent)' 0.033 mm3, strain 3.4 % as declared
+   step 23 'yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank (hooks bent)' 5.373 mm3, strain 2.58 % as declared
+   step 24 'top clamp: its two tongues snap into the plates, the bridle closes the upper crank (hooks bent)' 0.715 mm3, strain 2.04 % as declared
+   step 27 'push plug of the outer cup (hooks bent)' 0.219 mm3, strain 1.78 % as declared
+   step 28 'push plug of the inner cup (hooks bent)' 0.217 mm3, strain 1.78 % as declared
+   step 30 'post inlay: its stud passes the post and snaps into the bone (hooks bent)' 0.078 mm3, strain 2.71 % as declared
+   step 47 'upper rod: cup over its ball (hooks bent)' 0.034 mm3, strain 3.4 % as declared
+   step 48 'upper rod pushed sideways onto its ball, against all other parts' 0.0 mm3, strain 3.4 % as declared
+   step 49 'lower rod: cup over its ball (hooks bent)' 0.033 mm3, strain 3.4 % as declared
+   step 50 'lower rod pushed sideways onto its ball, against all other parts' 0.0 mm3, strain 3.4 % as declared
+   step 54 'outer half of the ankle ring along the hub axis; both tongues click (hooks bent)' 0.452 mm3, strain 1.92 % as declared
+   step 55 'ankle disc out: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)' 0.169 mm3, strain 3.45 % as declared
+   step 56 'ankle disc in: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)' 0.172 mm3, strain 2.21 % as declared
+   step 58 'foot_disc_out (bench) (hooks bent)' 0.056 mm3, strain 3.88 % as declared
+   step 59 'foot_disc_in (bench) (hooks bent)' 0.1 mm3, strain 3.63 % as declared
+   step 60 'foot_strap (bench) (hooks bent)' 0.13 mm3, strain 3.17 % as declared
+   step 61 'instep_plate (bench) (hooks bent)' 0.147 mm3, strain 3.44 % as declared
+   step 62 'heel_shell (bench) (hooks bent)' 0.073 mm3, strain 3.44 % as declared
+   step 68 'outsole: five split pegs through the welt into the base plate (hooks bent)' 0.77 mm3, strain 3.67 % as declared
+   step 69 'whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm; upper end of the wire held 1.7 mm aside' 0.996 mm3, strain 0.64 % as declared
+   step 70 'upper end of the wire springs into the eye of the front plate' 0.0 mm3, strain 0.64 % as declared
+   step 73 'black suit: its slit stud snaps into the bone (hooks bent)' 0.073 mm3, strain 1.0 % as declared
+   step 77 'hip strut: its slit stud snaps into the bone (hooks bent)' 0.129 mm3, strain 1.28 % as declared
+   step 78 'arch_side_out onto the split pegs of thigh_shell_outer (bench)' 0.159 mm3, strain 3.43 % as declared
+   step 79 'arch_side_in onto the split pegs of thigh_shell_inner (bench)' 0.104 mm3, strain 3.43 % as declared
+   step 84 'spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip) (hooks bent)' 0.122 mm3, strain 1.95 % as declared
+   step 87 'outer disc carrier over both pins, its hook snaps into the knee block' 0.754 mm3, strain 2.13 % as declared
+   step 89 'inner disc carrier with rear sleeve over both pins, its hook snaps into the knee block' 0.863 mm3, strain 2.17 % as declared
+   step 95 'outer shin half with its collar half from the side; toe 18 deg down (hooks bent)' 0.226 mm3, strain 0.42 % as declared
+   step 96 'inner shin half with its collar half from the side; toe 18 deg down (hooks bent)' 0.226 mm3, strain 0.39 % as declared
+   step 97 'front plate from the front, over the front joint; toe 18 deg down (hooks bent)' 0.085 mm3, strain 2.47 % as declared
+   step 98 'calf strip from behind, over the rear joint; toe 18 deg down (hooks bent)' 0.062 mm3, strain 1.57 % as declared
+   step 99 'spear from behind, over the tongue of the strip; toe 18 deg down (hooks bent)' 0.062 mm3, strain 3.42 % as declared
+   step 100 'Y crest from the front, over the upper edge of the plate; toe 18 deg down (hooks bent)' 0.062 mm3, strain 3.29 % as declared
+   step 101 'toe_cap (hooks bent)' 0.082 mm3, strain 3.44 % as declared
+   step 102 'heel_tab (hooks bent)' 0.128 mm3, strain 3.17 % as declared
+   step 104 'key over the front ear of the waist servo' 0.163 mm3, strain 1.9 % as declared
+   step 106 'cover over the roll servo, from the front; its spring arm clicks behind the outer rail (hooks bent)' 0.377 mm3, strain 0.5 % as declared
+   step 119 'cover over the pitch servo, from the inner end' 0.466 mm3, strain 1.0 % as declared
+   step 122 'key in front of the roll shaft, from outside' 0.207 mm3, strain 1.9 % as declared
+   step 127 'buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end' 0.0 mm3, strain 0.89 % as declared
+   step 128 'buttock shell on its carrier, from behind (hooks bent)' 0.135 mm3, strain 3.09 % as declared
+   step 129 'rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos (hooks bent)' 4.538 mm3, strain 0.47 % as declared
+   step 132 'crotch plate on the front cover (hooks bent)' 0.162 mm3, strain 3.23 % as declared
+   step 133 'white belt on its carrier (hooks bent)' 0.082 mm3, strain 2.93 % as declared
+   step 134 'gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)' 0.0 mm3, strain 3.16 % as declared
+   step 135 'finished hip module on the tube of the stand (tube moves here)' 2.722 mm3, strain 1.1 % as declared
+   step 137 'lock ring from outside, a quarter turn from its final position, then turned until it clicks' 0.0 mm3, strain 0.75 % as declared
+   step 138 'hip disc: two split pegs snap into the hip plate; it seats only on a closed lock (hooks bent)' 0.239 mm3, strain 2.03 % as declared
+   step 141 'neck key from below until it clicks' 0.428 mm3, strain 0.22 % as declared
+   step 145 'shoulder key from the middle of the chest until it clicks' 0.419 mm3, strain 0.13 % as declared
+   step 146 'ribbed disc over the front ring, four split pegs' 0.246 mm3, strain 1.25 % as declared
+   step 151 'crunch lock ring in, a quarter turn until it clicks' 0.976 mm3, strain 0.4 % as declared
+   step 152 'crunch cover disc; goes in only on a closed lock' 0.144 mm3, strain 1.0 % as declared
+   step 154 'side rod onto the side plate, two split pegs' 0.123 mm3, strain 1.25 % as declared
+   step 155 'side piston onto the side plate, two split pegs' 0.123 mm3, strain 1.25 % as declared
+   step 158 'key over the pin from the rear until it clicks' 0.427 mm3, strain 0.97 % as declared
+   step 159 'key over the crunch servo from the left until it clicks' 0.427 mm3, strain 0.13 % as declared
+   step 160 'lower spine onto the abdomen, two split pegs' 0.123 mm3, strain 1.25 % as declared
+   step 161 'dark screen between the rear rails until it clicks, before the upper spine' 0.184 mm3, strain 1.25 % as declared
+   step 162 'upper spine onto the rear rails, four split pegs' 0.246 mm3, strain 1.25 % as declared
+   step 165 'waist ring with horn and flange down onto the waist servo, two legs snap under the ledge' 3.854 mm3, strain 2.15 % as declared
+   step 170 'neck sleeve with its struts from above until it clicks' 0.123 mm3, strain 1.25 % as declared
+   step 171 'pair of hoses beside the column until it clicks' 0.123 mm3, strain 1.25 % as declared
+   step 172 'side panel of the abdomen from the side, three split pegs' 0.156 mm3, strain 1.25 % as declared
+   step 173 'dark panel beside the belly, three split pegs, before the armour of the chest' 0.185 mm3, strain 1.28 % as declared
+   step 174 'hose beside the belly, two split pegs' 0.123 mm3, strain 1.28 % as declared
+   step 175 'sleeve onto the hose from the front, its slit opens' 2.604 mm3, strain 1.57 % as declared
+   step 176 'dark lip from the front, two split pegs' 0.123 mm3, strain 1.25 % as declared
+   step 177 'lower chest halves from both sides, three split pegs each' 0.168 mm3, strain 1.28 % as declared
+   step 178 'back plate from behind onto three posts until it clicks' 0.184 mm3, strain 1.25 % as declared
+   step 179 'breast plates from the front, 20 degrees from outside, three split pegs each' 0.184 mm3, strain 1.28 % as declared
+   step 180 'collar from above until it clicks' 0.246 mm3, strain 1.25 % as declared
+   step 181 'cheek from outside until it clicks, before the arm' 0.184 mm3, strain 1.25 % as declared
+   step 182 'gold disc into the cheek until it clicks' 0.061 mm3, strain 1.68 % as declared
+   step 183 'upper belly plate from the front, three split pegs' 0.185 mm3, strain 1.28 % as declared
+   step 184 'label into the pocket on the shoulder, two split pegs' 0.123 mm3, strain 2.5 % as declared
+   step 185 'badge into the pocket of the lower chest, two split pegs' 0.123 mm3, strain 3.0 % as declared
+   step 186 'breastbone plate from the front, two split pegs' 0.123 mm3, strain 1.25 % as declared
+   step 189 'gold pin with its two sleeves into the breastbone plate, two split pegs' 0.05 mm3, strain 2.44 % as declared
+   step 191 'waist lock ring in, a quarter turn until it clicks' 0.976 mm3, strain 0.4 % as declared
+   step 192 'waist cover disc; goes in only on a closed lock' 0.144 mm3, strain 1.0 % as declared
+   step 193 'lower belly plate from the front onto the bracket of the waist ring, three split pegs' 0.186 mm3, strain 1.25 % as declared
+   step 194 'middle belly plate from the front over the waist lock, three split pegs' 0.185 mm3, strain 1.25 % as declared
+   step 197 'roll key with the bearing stub, until it clicks' 0.427 mm3, strain 0.13 % as declared
+   step 200 'roll lock ring, a quarter turn until it clicks' 0.976 mm3, strain 0.4 % as declared
+   step 201 'roll cover disc; goes in only on a closed lock' 0.142 mm3, strain 1.0 % as declared
+   step 203 'elbow key with the bearing stub, until it clicks' 0.427 mm3, strain 0.22 % as declared
+   step 204 'wrist servo and wrist post into the forearm' 4.075 mm3, strain 1.6 % as declared
+   step 205 'wrist key, until it clicks' 0.449 mm3, strain 0.22 % as declared
+   step 208 'elbow lock ring, a quarter turn until it clicks' 0.977 mm3, strain 0.48 % as declared
+   step 209 'elbow cover disc; goes in only on a closed lock' 0.142 mm3, strain 1.25 % as declared
+   step 210 'inner elbow cheek onto the stub, two split pegs into the forearm' 0.123 mm3, strain 1.25 % as declared
+   step 212 'fork clip from behind into the groove of the spigot' 0.048 mm3, strain 1.59 % as declared
+   step 213 'rear cheek onto the stub, two split pegs into the upper arm; closes the way of the fork' 0.157 mm3, strain 0.89 % as declared
+   step 214 'hand onto the wrist post until it clicks' 2.253 mm3, strain 1.88 % as declared
+   step 215 'dark cover onto the front edge of the yoke, two split pegs' 0.123 mm3, strain 1.28 % as declared
+   step 216 'half drum onto the front of the elbow cradle, elbow bent back' 0.123 mm3, strain 2.45 % as declared
+   step 217 'ringed disc onto the outer elbow cheek' 0.123 mm3, strain 1.25 % as declared
+   step 218 'rear cover onto the cradle of the elbow servo' 0.184 mm3, strain 1.28 % as declared
+   step 219 'cylinder and hoses behind the elbow disc' 0.123 mm3, strain 1.28 % as declared
+   step 220 'front half of the upper arm shell' 0.184 mm3, strain 1.28 % as declared
+   step 221 'rear half of the upper arm shell' 0.123 mm3, strain 1.28 % as declared
+   step 222 'upper part of the shoulder cap, three split pegs into the yoke' 0.218 mm3, strain 1.28 % as declared
+   step 223 'swinging part of the shoulder cap from outside, two split pegs and a pin into the front cheek' 0.123 mm3, strain 1.28 % as declared
+   step 224 'gold plate of the upper arm' 0.123 mm3, strain 1.28 % as declared
+   step 225 'cylinder onto the gold plate' 0.123 mm3, strain 2.23 % as declared
+   step 226 'ringed disc onto the inner elbow cheek' 0.123 mm3, strain 2.38 % as declared
+   step 228 'grey cylinder with rods and hoses into the window of the forearm' 0.111 mm3, strain 1.28 % as declared
+   step 229 'inner half of the forearm shell' 0.124 mm3, strain 1.82 % as declared
+   step 230 'outer half of the forearm shell' 0.123 mm3, strain 1.25 % as declared
+   step 231 'cuff onto the bar of the lower ring' 0.062 mm3, strain 1.98 % as declared
+   step 232 'front plate' 0.123 mm3, strain 1.25 % as declared
+   step 233 'strip over the front joints' 0.184 mm3, strain 1.82 % as declared
+   step 234 'insert in the window of the strip' 0.123 mm3, strain 1.82 % as declared
+   step 235 'blade over the T head and 8.2 mm down into the cup until it clicks' 0.639 mm3, strain 1.38 % as declared
+   step 236 'hand back onto the hand' 0.143 mm3, strain 1.28 % as declared
+   step 237 'knuckle plate onto the hand' 0.123 mm3, strain 1.28 % as declared
+   step 239 'shoulder lock ring from below, a quarter turn until it clicks' 0.976 mm3, strain 0.4 % as declared
+   step 240 'shoulder cover disc from below; goes in only on a closed lock' 0.151 mm3, strain 1.0 % as declared
+   step 242 'slide key over the servo, from the right, until it clicks' 0.427 mm3, strain 0.22 % as declared
+   step 244 'lock ring into the left cheek, a quarter turn until it clicks' 0.977 mm3, strain 0.48 % as declared
+   step 245 'cover disc over the lock' 0.142 mm3, strain 1.25 % as declared
+   step 246 'right cheek: trunnion into the skull, pegs into the stub' 0.123 mm3, strain 1.25 % as declared
+   step 247 'vent into the rear panel, from inside, on the bench' 0.048 mm3, strain 2.12 % as declared
+   step 248 'rear cover of the neck from behind' 0.123 mm3, strain 1.25 % as declared
+   step 249 'copper hose left, from behind' 0.04 mm3, strain 2.21 % as declared
+   step 250 'copper hose right, from behind' 0.04 mm3, strain 2.21 % as declared
+   step 251 'rod left into the side of the neck' 0.044 mm3, strain 2.07 % as declared
+   step 252 'rod right into the side of the neck' 0.044 mm3, strain 2.07 % as declared
+   step 253 'visor from below, four pegs into the chin bar' 0.246 mm3, strain 1.28 % as declared
+   step 254 'helmet in one piece, from the front and above' 0.189 mm3, strain 0.9 % as declared
+   step 255 'side panel left' 0.123 mm3, strain 1.25 % as declared
+   step 256 'side panel right' 0.123 mm3, strain 1.25 % as declared
+   step 257 'rear panel with its vent, from behind' 0.184 mm3, strain 1.25 % as declared
+   step 258 'gold band left' 0.061 mm3, strain 1.25 % as declared
+   step 259 'gold band right' 0.061 mm3, strain 1.25 % as declared
+   step 260 'knuckle left' 0.061 mm3, strain 1.28 % as declared
+   step 261 'knuckle right' 0.061 mm3, strain 1.28 % as declared
+   step 262 'short barrel into the left knuckle' 0.063 mm3, strain 1.02 % as declared
+   step 263 'cap into the short barrel' 0.081 mm3, strain 0.73 % as declared
+   step 264 'ear disc left' 0.123 mm3, strain 1.25 % as declared
+   step 265 'ear disc right' 0.123 mm3, strain 1.25 % as declared
+   step 266 'gold plate left' 0.061 mm3, strain 1.98 % as declared
+   step 267 'gold plate right' 0.061 mm3, strain 1.98 % as declared
+   step 268 'crown strip over the pegs of the helmet' 0.123 mm3, strain 1.28 % as declared
+   step 270 'lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up' 0.977 mm3, strain 0.48 % as declared
+   step 271 'cover disc of the neck, same way' 0.142 mm3, strain 1.25 % as declared
+   step 272 'front cover of the neck, last, head nodded up' 0.123 mm3, strain 1.25 % as declared
+   step 275 'lip from below into the jaw, on the bench' 0.272 mm3, strain 2.03 % as declared
+   step 276 'chin plate from the front into the lip, on the bench' 0.133 mm3, strain 1.25 % as declared
+   step 277 'jaw group onto the visor, up and back' 0.123 mm3, strain 1.28 % as declared
+   step 278 'round cover left through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
+   step 279 'round cover right through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
+   step 280 'gold tip into the barrel, on the bench' 0.081 mm3, strain 1.03 % as declared
+   step 281 'mouth barrel under the chin, by hand, last' 0.061 mm3, strain 2.38 % as declared
+servo load, largest of the poses tried: 22
+   L.hip_pitch: 0.88 kg cm of 1.5 at {'L.hip_pitch': 40.875, 'L.hip_roll': 0.0, 'L.knee': -1.0, 'L.ankle_pitch': 18.0, 'L.ankle_roll': 0.0, 'R.hip_pitch': 40.875, 'R.hip_roll': 0.0, 'R.knee': -1.0, 'R.ankle_pitch': 18.0, 'R.ankle_roll': 0.0}
+   L.hip_roll: 0.69 kg cm of 1.5 at {'L.hip_pitch': 17.5, 'L.hip_roll': 17.656, 'L.knee': -1.0, 'L.ankle_pitch': -9.0, 'L.ankle_roll': 9.0, 'R.hip_pitch': 17.5, 'R.hip_roll': 17.656, 'R.knee': -1.0, 'R.ankle_pitch': -9.0, 'R.ankle_roll': 9.0}
+   L.knee: 1.086 kg cm of 1.5 at {'L.hip_pitch': -10.0, 'L.hip_roll': -5.0, 'L.knee': 71.041, 'L.ankle_pitch': -18.0, 'L.ankle_roll': 9.0, 'R.hip_pitch': -10.0, 'R.hip_roll': -5.0, 'R.knee': 71.041, 'R.ankle_pitch': -18.0, 'R.ankle_roll': 9.0}
+   L.ankle_upper: 0.061 kg cm of 0.75 at {'L.hip_pitch': 45.0, 'L.hip_roll': 20.0, 'L.knee': -1.0, 'L.ankle_pitch': 0.0, 'L.ankle_roll': 9.0, 'R.hip_pitch': 45.0, 'R.hip_roll': 20.0, 'R.knee': -1.0, 'R.ankle_pitch': 0.0, 'R.ankle_roll': 9.0}
+   L.ankle_lower: 0.075 kg cm of 0.75 at {'L.hip_pitch': -10.0, 'L.hip_roll': 20.0, 'L.knee': 90.0, 'L.ankle_pitch': -18.0, 'L.ankle_roll': -9.0, 'R.hip_pitch': -10.0, 'R.hip_roll': 20.0, 'R.knee': 90.0, 'R.ankle_pitch': -18.0, 'R.ankle_roll': -9.0}
+   R.hip_pitch: 0.835 kg cm of 1.5 at {'R.hip_pitch': 45}
+   R.hip_roll: 0.648 kg cm of 1.5 at {'R.hip_roll': 20}
+   R.knee: 0.99 kg cm of 1.5 at {'R.knee': 90}
+   R.ankle_upper: 0.036 kg cm of 0.75 at {'R.hip_roll': 20}
+   R.ankle_lower: 0.049 kg cm of 0.75 at {'R.hip_pitch': 45}
+   waist_yaw: 0.0 kg cm of 1.5 at rest
+   L.shoulder_pitch: 0.824 kg cm of 1.5 at {'L.shoulder_pitch': 90.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': -45.0, 'L.elbow': -20.0, 'L.wrist': 0.0, 'R.shoulder_pitch': 90.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': -45.0, 'R.elbow': -20.0, 'R.wrist': 0.0, 'crunch': 10.0}
+   L.shoulder_roll: 0.791 kg cm of 1.5 at {'L.shoulder_pitch': -13.125, 'L.shoulder_roll': 75.938, 'L.arm_twist': -45.0, 'L.elbow': -20.0, 'L.wrist': 45.0, 'R.shoulder_pitch': -13.125, 'R.shoulder_roll': 75.938, 'R.arm_twist': -45.0, 'R.elbow': -20.0, 'R.wrist': 45.0, 'crunch': 12.5}
+   L.elbow: 0.254 kg cm of 0.75 at {'L.shoulder_pitch': 90.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -5.0, 'L.wrist': 90.0, 'R.shoulder_pitch': 90.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -5.0, 'R.wrist': 90.0, 'crunch': -15.0}
+   L.wrist: 0.009 kg cm of 0.75 at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 45.0, 'L.elbow': -90.0, 'L.wrist': 0.0, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 45.0, 'R.elbow': -90.0, 'R.wrist': 0.0, 'crunch': -25.0}
+   R.shoulder_pitch: 0.784 kg cm of 1.5 at {'R.shoulder_pitch': 90}
+   R.shoulder_roll: 0.765 kg cm of 1.5 at {'R.shoulder_roll': 81}
+   R.elbow: 0.242 kg cm of 0.75 at {'R.elbow': 70}
+   R.wrist: 0.008 kg cm of 0.75 at {'R.elbow': -90}
+   crunch: 2.213 kg cm of 1.5 at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}
+   neck_yaw: 0.02 kg cm of 0.75 at {'crunch': -25.0, 'neck_yaw': -60.0, 'neck_pitch': -20.0}
+   neck_pitch: 0.053 kg cm of 0.75 at {'crunch': -25}
+holds (stopped by shape): 136
+   thigh_inner_black
+   hip_disc
+   hip_strut
+   knee_hub_out
+   knee_post_insert
+   cup_liner_out
+   cup_liner_inn
+   toe_cap
+   instep_plate
+   heel_shell
+   heel_tab
+   foot_disc_out
+   foot_disc_in
+   foot_strap
+   sole_outsole
+   ankle_disc_out
+   ankle_disc_in
+   front_plate
+   shin_half_out
+   shin_half_inn
+   rear_plate
+   t_neck_sleeve
+   t_cheek
+   t_collar
+   t_back
+   t_spine_screen
+   t_spine_hose
+   t_waist_filler
+   t_waist_hose
+   t_belly_3
+   t_belly_1
+   t_belly_2
+   t_abdomen_side
+   t_breast
+   t_arch_lip
+   t_lower
+   t_sternum
+   a_shoulder_cover
+   a_elbow_ring_out
+   a_elbow_ring_in
+   a_elbow_back
+   a_elbow_drum
+   a_cuff
+   a_fore_inner
+   a_fore_outer
+   a_fore_front
+   a_fore_strip
+   a_hand_back
+   a_knuckle_plate
+   a_pad_top
+   a_pad_swing
+   a_uarm_front
+   a_uarm_rear
+   a_uarm_gold
+   h_ear_barrel_joint_l
+   h_ear_barrel_joint_r
+   h_neck_front
+   h_neck_rear
+   h_neck_hose_l
+   h_neck_hose_r
+   h_neck_rod_l
+   h_neck_rod_r
+   h_visor
+   h_helmet
+   h_rear_panel
+   h_rear_band_l
+   h_rear_band_r
+   h_side_panel_l
+   h_side_panel_r
+   h_crown_strip
+   hip_well
+   knee_post_frame
+   foot_core
+   sole_welt
+   shin_front_plate
+   calf_spear
+   shin_crest
+   ankle_ring_inn
+   ankle_ring_out
+   belt_liner
+   t_cheek_disc
+   t_hose_sleeve
+   t_shoulder_label
+   t_side_badge
+   t_sternum_sleeve
+   t_sternum_sleeve_low
+   a_blade
+   a_fore_vent
+   a_uarm_cylinder
+   h_ear_barrel
+   h_ear_disc_l
+   h_ear_disc_r
+   h_jaw
+   h_jaw_cap_l
+   h_jaw_cap_r
+   h_visor_plate_l
+   h_visor_plate_r
+   h_rear_vent
+   thigh_shell_outer
+   calf_strip
+   collar_half_out
+   collar_half_inn
+   belt_white
+   belt_gold
+   t_sternum_pin
+   h_ear_barrel_cap
+   h_jaw_lip
+   thigh_carbon_rear
+   thigh_carbon_front
+   thigh_slot
+   arch_side_out
+   thigh_spear
+   crotch_strut
+   h_chin_plate
+   h_mouth_barrel
+   thigh_shell_inner
+   thigh_gold
+   thigh_gap
+   front_cover
+   h_mouth_barrel_tip
+   arch_side_in
+   crotch_plate
+   knee_skirt
+   knee_hub_in
+   knee_barrel_gap
+   hip_drum
+   buttock_rim
+   buttock_shell
+   knee_skirt + knee_hub_in
+   knee_disc_in + knee_hub_in
+   hip_drum + buttock_rim
+   knee_cap + knee_skirt
+   knee_barrel + knee_barrel_gap
+   buttock_rim + buttock_shell
+   knee_cap + knee_skirt + knee_hub_in
+   hip_drum + buttock_rim + buttock_shell
+remarks on these: 3
+   thigh_shell_outer: stopped, but the build order records a snag of 0.217 mm3 on its way out; that is no proof of a catch
+   thigh_gold: stopped, but the build order records a snag of 0.105 mm3 on its way out; that is no proof of a catch
+   knee_hub_in: stopped, but the build order records a snag of 0.089 mm3 on its way out; that is no proof of a catch
+NO POSITIVE CATCH (does not hold by shape, only by friction): 8
+   knee_cap: only the press fit in knee_block holds it
+   knee_disc_out: only the press fit in carrier_out holds it
+   knee_disc_in: only the press fit in carrier_in holds it
+   knee_drum_out: only the press fit in knee_block, knee_hub_out holds it
+   knee_drum_in: only the press fit in carrier_in holds it
+   knee_barrel: only the press fit in knee_block holds it
+   knee_link_bar: only the press fit in knee_block holds it
+   knee_barrel + knee_link_bar + knee_barrel_gap: only the press fit in knee_block holds it
+NOT TESTED: 41
+   walls: how thick they are is not measured (0.6 mm is wanted)
+   motion: shoulder_roll is raised to the table least_angle wherever shoulder_pitch asks for it; less than that was not tried
+   motion: shoulder_roll is raised to the table least_angle wherever hip_roll asks for it; less than that was not tried
+   motion: arm_twist is raised to the table least_angle wherever elbow asks for it; less than that was not tried
+   motion: elbow is raised to the table least_angle wherever shoulder_pitch asks for it; less than that was not tried
+   motion: elbow is raised to the table least_angle wherever arm_twist asks for it; less than that was not tried
+   motion: neck_pitch is raised to the table least_angle wherever neck_yaw asks for it; less than that was not tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 50, shoulder_roll 62 to 81, elbow -68 to -3; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 62 to 81, elbow -60 to 12; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 40 to 65, arm_twist 15 to 45, elbow -30 to 15; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 19, elbow -19 to 70, arm_twist -45 to -6; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch 35 to 90, shoulder_roll 0 to 50, elbow 10 to 70, arm_twist 23 to 45; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 50, arm_twist -45 to -1; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, waist_yaw -30 to -11; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, crunch -25 to -11; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, waist_yaw 11 to 30; only the poses 1 degree beside that box were tried
+   motion: poses with both knees bent and less outward hip roll than the table both_knees_alike asks for are left out, the legs may meet there; for legs that bend unequally the table says nothing, the larger value of the two is taken
+   escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 165 frame parts were not searched
+   order: step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in': path not in the file
+   order: step 22 'lower crank with its rod along the shaft, crank turned by -20 deg, then turned back': path not in the file
+   order: step 35 'wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)': path not in the file
+   order: step 43 'hub out from above between the arms, then outwards through the cross (bench)': path not in the file
+   order: step 44 'hub in from above between the arms, then outwards through the cross (bench)': path not in the file
+   order: step 45 'ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods': path not in the file
+   order: step 46 'both rods 2.25 mm aside, unit further up to 4 mm under its place': path not in the file
+   order: step 48 'upper rod pushed sideways onto its ball, against all other parts': path not in the file
+   order: step 50 'lower rod pushed sideways onto its ball, against all other parts': path not in the file
+   order: step 51 'ankle unit lifted into its place, the cranks turn back': path not in the file
+   order: step 64 'steel pin 1: into its groove from below, then slid through the post': path not in the file
+   order: step 65 'steel pin 2: into its groove from below, then slid through the post': path not in the file
+   order: step 66 'steel pin 3: into its groove from below, then slid through the post': path not in the file
+   order: step 70 'upper end of the wire springs into the eye of the front plate': path not in the file
+   order: step 123 'yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link': path not in the file
+   order: step 124 'yoke turned back to 0 deg': path not in the file
+   order: step 127 'buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end': path not in the file
+   order: step 134 'gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)': path not in the file
+   order: step 136 'whole leg up beside the flange, then 4.9 mm inward onto its two pins': path not in the file
+   order: step 137 'lock ring from outside, a quarter turn from its final position, then turned until it clicks': path not in the file
+   order: no step moves pelvis_frame; taken as standing there from the start
+   order: what stands there in step 15, 41, 42, 47, 49 is not in the file, it was taken from the list of the old lower body (order_against.json)
+   load: weight of this module only, pelvis fixed, legs hanging; standing and moving are not calculated
+PROBLEMS: 1
+   load: servo crunch must hold 2.213 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}, rated 1.5
+NOT OK (computer estimate, chưa in thử)

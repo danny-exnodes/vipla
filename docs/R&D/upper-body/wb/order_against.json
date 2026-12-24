@@ -1,0 +1,61 @@
+{
+ "source": "fixed= of these steps in docs/R&D/lower-body/build/build_order.py; build-order.json does not hold it and it cannot be worked out from the file",
+ "steps": {
+  "upper rod snapped on its crank (bench) (hooks bent)": {
+   "parts": [
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot"
+   ],
+   "against": [
+    "ankle_horn_upper",
+    "ankle_ball_pin_upper"
+   ]
+  },
+  "upper rod through the yoke from above, its foot cup not yet clipped on (bench)": {
+   "parts": [
+    "ankle_rod_upper",
+    "ankle_cup_upper_horn"
+   ],
+   "against": [
+    "servo_clamp_mid"
+   ]
+  },
+  "upper rod: cup over its ball (hooks bent)": {
+   "parts": [
+    "ankle_cup_upper_foot"
+   ],
+   "against": [
+    "ball_stud_up"
+   ]
+  },
+  "lower rod: cup over its ball (hooks bent)": {
+   "parts": [
+    "ankle_cup_lower_foot"
+   ],
+   "against": [
+    "ball_stud_lo"
+   ]
+  },
+  "ball_stud_up pressed into the lever (bench)": {
+   "parts": [
+    "ball_stud_up"
+   ],
+   "against": [
+    "foot_riser",
+    "ankle_cross",
+    "ankle_pin_roll"
+   ]
+  },
+  "ball_stud_lo pressed into the lever (bench)": {
+   "parts": [
+    "ball_stud_lo"
+   ],
+   "against": [
+    "foot_riser",
+    "ankle_cross",
+    "ankle_pin_roll"
+   ]
+  }
+ }
+}

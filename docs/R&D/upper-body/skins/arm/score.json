@@ -1,0 +1,384 @@
+{
+ "view": {
+  "zone": "arm",
+  "stance": "view",
+  "views": {
+   "full": {
+    "area_mm2": 14973,
+    "sil": 0.8743136556554774,
+    "colour": 0.7241118333184935,
+    "dark": 0.728682515656071,
+    "covers": 0.7241118333184935,
+    "outline": [
+     2.13,
+     10.0
+    ],
+    "border": [
+     1.51,
+     5.47
+    ],
+    "seam": [
+     3.39,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 8482,
+    "sil": 0.9600471435760256,
+    "colour": 0.8092803983367323,
+    "dark": 0.8094393092671558,
+    "covers": 0.8092803983367323,
+    "outline": [
+     3.54,
+     10.0
+    ],
+    "border": [
+     1.5,
+     4.79
+    ],
+    "seam": [
+     2.57,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 15394,
+    "sil": 0.8363370509080125,
+    "colour": 0.7477980784484126,
+    "dark": 0.7494533992702794,
+    "covers": 0.7477980784484126,
+    "outline": [
+     2.28,
+     10.0
+    ],
+    "border": [
+     2.1,
+     9.43
+    ],
+    "seam": [
+     4.09,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.8902,
+   "colour": 0.7604,
+   "dark": 0.7625,
+   "covers": 0.7604
+  },
+  "spots": [
+   {
+    "view": "full",
+    "px": [
+     808,
+     577
+    ],
+    "mm2": 778.6,
+    "want": "blade",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     248,
+     624
+    ],
+    "mm2": 509.9,
+    "want": "blade",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     801,
+     718
+    ],
+    "mm2": 484.3,
+    "want": "background",
+    "got": "forearm_shell"
+   },
+   {
+    "view": "back",
+    "px": [
+     812,
+     414
+    ],
+    "mm2": 427.8,
+    "want": "shoulder_pad",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     557,
+     825
+    ],
+    "mm2": 318.5,
+    "want": "hand_frame",
+    "got": "hand_shell"
+   },
+   {
+    "view": "full",
+    "px": [
+     339,
+     837
+    ],
+    "mm2": 295.9,
+    "want": "hand_frame",
+    "got": "hand_shell"
+   },
+   {
+    "view": "full",
+    "px": [
+     306,
+     429
+    ],
+    "mm2": 289.8,
+    "want": "background",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     311,
+     382
+    ],
+    "mm2": 284.4,
+    "want": "upper_arm_front",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     712,
+     345
+    ],
+    "mm2": 247.3,
+    "want": "chest_upper",
+    "got": "shoulder_joint"
+   },
+   {
+    "view": "full",
+    "px": [
+     491,
+     325
+    ],
+    "mm2": 227.5,
+    "want": "shoulder_joint",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     322,
+     754
+    ],
+    "mm2": 224.4,
+    "want": "hand_frame",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     864,
+     675
+    ],
+    "mm2": 213.6,
+    "want": "blade",
+    "got": "nothing"
+   }
+  ]
+ },
+ "mean": {
+  "zone": "arm",
+  "stance": "mean",
+  "views": {
+   "full": {
+    "area_mm2": 14958,
+    "sil": 0.7309714001903894,
+    "colour": 0.49092890746795803,
+    "dark": 0.4957507277568533,
+    "covers": 0.49092890746795803,
+    "outline": [
+     4.09,
+     10.0
+    ],
+    "border": [
+     2.36,
+     7.08
+    ],
+    "seam": [
+     4.43,
+     10.0
+    ]
+   },
+   "side2": {
+    "area_mm2": 8572,
+    "sil": 0.8584591062915298,
+    "colour": 0.6238791591532248,
+    "dark": 0.6238791591532248,
+    "covers": 0.6238791591532248,
+    "outline": [
+     4.76,
+     10.0
+    ],
+    "border": [
+     2.12,
+     5.44
+    ],
+    "seam": [
+     4.18,
+     10.0
+    ]
+   },
+   "back": {
+    "area_mm2": 15372,
+    "sil": 0.538348066419531,
+    "colour": 0.3814352146351093,
+    "dark": 0.38176972515299745,
+    "covers": 0.3814352146351093,
+    "outline": [
+     5.97,
+     10.0
+    ],
+    "border": [
+     5.33,
+     10.0
+    ],
+    "seam": [
+     6.4,
+     10.0
+    ]
+   }
+  },
+  "mean": {
+   "sil": 0.7093,
+   "colour": 0.4987,
+   "dark": 0.5005,
+   "covers": 0.4987
+  },
+  "spots": [
+   {
+    "view": "back",
+    "px": [
+     835,
+     529
+    ],
+    "mm2": 6707.5,
+    "want": "background",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     323,
+     559
+    ],
+    "mm2": 5675.3,
+    "want": "background",
+    "got": "nothing"
+   },
+   {
+    "view": "back",
+    "px": [
+     280,
+     586
+    ],
+    "mm2": 4389.5,
+    "want": "background",
+    "got": "blade"
+   },
+   {
+    "view": "back",
+    "px": [
+     306,
+     393
+    ],
+    "mm2": 1694.5,
+    "want": "blade",
+    "got": "nothing"
+   },
+   {
+    "view": "full",
+    "px": [
+     786,
+     612
+    ],
+    "mm2": 1353.6,
+    "want": "blade",
+    "got": "nothing"
+   },
+   {
+    "view": "side2",
+    "px": [
+     637,
+     573
+    ],
+    "mm2": 1263.7,
+    "want": "blade",
+    "got": "forearm_shell"
+   },
+   {
+    "view": "side2",
+    "px": [
+     746,
+     378
+    ],
+    "mm2": 965.4,
+    "want": "background",
+    "got": "blade"
+   },
+   {
+    "view": "side2",
+    "px": [
+     633,
+     469
+    ],
+    "mm2": 309.7,
+    "want": "elbow_disc",
+    "got": "upper_arm_front"
+   },
+   {
+    "view": "full",
+    "px": [
+     478,
+     282
+    ],
+    "mm2": 254.0,
+    "want": "shoulder_joint",
+    "got": "shoulder_pad"
+   },
+   {
+    "view": "side2",
+    "px": [
+     563,
+     826
+    ],
+    "mm2": 251.1,
+    "want": "hand_frame",
+    "got": "hand_shell"
+   },
+   {
+    "view": "full",
+    "px": [
+     731,
+     299
+    ],
+    "mm2": 227.5,
+    "want": "background",
+    "got": "shoulder_pad"
+   },
+   {
+    "view": "side2",
+    "px": [
+     590,
+     377
+    ],
+    "mm2": 136.3,
+    "want": "upper_arm_front",
+    "got": "elbow_joint"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "h_neck_cheek",
+   "add": [
+    "add_h_neck_cheek.stl"
+   ]
+  },
+  {
+   "part": "h_skull",
+   "add": [
+    "add_h_skull.stl",
+    "boss_h_skull_h-helmet-rear_boss_skull.stl",
+    "boss_h_skull_h-wall_add_h_skull.stl"
+   ],
+   "subtract": [
+    "cut_h_skull.stl"
+   ]
+  }
+ ],
+ "steps": []
+}

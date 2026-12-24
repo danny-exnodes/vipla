@@ -1,0 +1,13 @@
+{
+ "width": {"value": 44.0, "min": 36, "max": 80, "unit": "mm", "label": "Chiều rộng hộp"},
+ "depth": {"value": 30.0, "min": 20, "max": 60, "unit": "mm", "label": "Chiều sâu hộp"},
+ "height": {"value": 20.0, "min": 16, "max": 30, "unit": "mm", "label": "Chiều cao hộp"},
+ "wall": {"value": 1.6, "min": 1.0, "max": 3.0, "unit": "mm", "label": "Bề dày thành"},
+ "lid_thick": {"value": 2.0, "min": 1.0, "max": 4.0, "unit": "mm", "label": "Bề dày nắp"},
+ "gap": {"value": 0.3, "min": 0.3, "max": 0.5, "unit": "mm", "label": "Khe giữa nắp và hộp"},
+ "finger_length": {"value": 10.0, "min": 7, "max": 14, "unit": "mm", "label": "Chiều dài ngón bật"},
+ "finger_width": {"value": 6.0, "min": 4, "max": 10, "unit": "mm", "label": "Chiều rộng ngón bật"},
+ "finger_catch": {"value": 0.8, "min": 0.5, "max": 1.2, "unit": "mm", "label": "Độ ngoạm của ngón bật"},
+ "cap_peg_d": {"value": 2.5, "min": 2.0, "max": 4.0, "unit": "mm", "label": "Cỡ chốt xẻ của nắp chặn"},
+ "cap_peg_length": {"value": 5.0, "min": 4, "max": 6, "unit": "mm", "label": "Chiều dài chốt xẻ"}
+}

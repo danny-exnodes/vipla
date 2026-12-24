@@ -1,0 +1,151 @@
+{
+ "zone": "torso",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 9787,
+   "sil": 0.9531026224966543,
+   "colour": 0.7468832906815674,
+   "dark": 0.790834174629634,
+   "covers": 0.7850820557368582,
+   "outline": [
+    4.43,
+    10.0
+   ],
+   "border": [
+    2.11,
+    7.32
+   ],
+   "seam": [
+    4.45,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 5210,
+   "sil": 0.9377371360361513,
+   "colour": 0.7274374387176535,
+   "dark": 0.7697702178454193,
+   "covers": 0.7634181694163789,
+   "outline": [
+    3.58,
+    10.0
+   ],
+   "border": [
+    2.29,
+    7.67
+   ],
+   "seam": [
+    5.07,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 11281,
+   "sil": 0.9676027230731826,
+   "colour": 0.812383499473215,
+   "dark": 0.8275083069940838,
+   "covers": 0.8280047005429938,
+   "outline": [
+    3.49,
+    10.0
+   ],
+   "border": [
+    1.76,
+    7.1
+   ],
+   "seam": [
+    5.11,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9528,
+  "colour": 0.7622,
+  "dark": 0.796,
+  "covers": 0.7922
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    692,
+    451
+   ],
+   "mm2": 525.5,
+   "want": "side_piston_body",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    647,
+    342
+   ],
+   "mm2": 383.2,
+   "want": "sternum",
+   "got": "chest_upper"
+  },
+  {
+   "view": "side2",
+   "px": [
+    716,
+    335
+   ],
+   "mm2": 359.6,
+   "want": "spine_hose",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "full",
+   "px": [
+    574,
+    491
+   ],
+   "mm2": 334.4,
+   "want": "belly_core",
+   "got": "t_waist_filler"
+  },
+  {
+   "view": "side2",
+   "px": [
+    555,
+    283
+   ],
+   "mm2": 292.2,
+   "want": "armhole_liner",
+   "got": "chest_upper"
+  },
+  {
+   "view": "full",
+   "px": [
+    567,
+    556
+   ],
+   "mm2": 249.8,
+   "want": "belly_core",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    528,
+    259
+   ],
+   "mm2": 228.6,
+   "want": "spine_insert",
+   "got": "spine_hose"
+  },
+  {
+   "view": "back",
+   "px": [
+    590,
+    269
+   ],
+   "mm2": 227.6,
+   "want": "spine_column",
+   "got": "spine_hose"
+  }
+ ]
+}

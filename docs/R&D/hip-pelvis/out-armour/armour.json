@@ -1,0 +1,289 @@
+{
+ "units": "world mm, robot left half; right = mirror x -> -x",
+ "status": "computer model; nothing printed, no snap force tested",
+ "paint": {
+  "hip_rod_front": "light, on hip_drum",
+  "hip_drum arc": "light, rest of hip_drum black",
+  "hip_hose, hip_piston": "gunmetal, on front_cover",
+  "belt_rail": "gunmetal, on belt_liner"
+ },
+ "parts": [
+  {
+   "name": "hip_drum",
+   "file": "print/hip_drum.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "light",
+   "sits_on": "yoke",
+   "seat": "fork beside the yoke web, arm on the servo tray, locked by the peg of buttock_rim. Only with the leg off",
+   "assembly_step": 1,
+   "mm3": 1084,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -42.1,
+     -4.9,
+     236.9
+    ],
+    [
+     -20.0,
+     25.5,
+     259.9
+    ]
+   ]
+  },
+  {
+   "name": "buttock_rim",
+   "file": "print/buttock_rim.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "gunmetal",
+   "sits_on": "yoke",
+   "seat": "two hooks over the upper rail of the pitch-servo tray, 0.3 mm catch under the rail lip; peg locks hip_drum. From behind, 2.6 mm high, then down",
+   "assembly_step": 3,
+   "mm3": 1651,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -46.4,
+     -29.1,
+     224.7
+    ],
+    [
+     -7.1,
+     -0.3,
+     273.4
+    ]
+   ]
+  },
+  {
+   "name": "buttock_shell",
+   "file": "print/buttock_shell.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "white",
+   "sits_on": "buttock_rim",
+   "seat": "3 snap studs",
+   "assembly_step": 4,
+   "mm3": 1989,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -48.9,
+     -30.7,
+     223.0
+    ],
+    [
+     -5.4,
+     -11.1,
+     271.2
+    ]
+   ]
+  },
+  {
+   "name": "front_cover",
+   "file": "print/front_cover.stl",
+   "copies": 1,
+   "mirror": false,
+   "colour": "black",
+   "sits_on": "pelvis",
+   "seat": "two 3 mm pegs with crush ribs in holes front_L/R",
+   "assembly_step": 6,
+   "mm3": 4204,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -23.6,
+     10.8,
+     226.9
+    ],
+    [
+     23.6,
+     41.5,
+     268.0
+    ]
+   ]
+  },
+  {
+   "name": "belt_liner",
+   "file": "print/belt_liner.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "black",
+   "sits_on": "pelvis",
+   "seat": "slides on from the side; front eye under the peg of crotch_strut (hole belt_L), rear wing under the peg of rear_plate (hole rear_L)",
+   "assembly_step": 7,
+   "mm3": 1874,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -41.7,
+     -29.6,
+     231.1
+    ],
+    [
+     -0.2,
+     35.3,
+     291.2
+    ]
+   ]
+  },
+  {
+   "name": "rear_plate",
+   "file": "print/rear_plate.stl",
+   "copies": 1,
+   "mirror": false,
+   "colour": "white",
+   "sits_on": "pelvis",
+   "seat": "two 3 mm pegs with crush ribs in holes rear_L/R, through both belt_liner wings; 10.4 mm window for the stand tube",
+   "assembly_step": 8,
+   "mm3": 1900,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -22.2,
+     -31.6,
+     231.9
+    ],
+    [
+     22.2,
+     -20.3,
+     281.9
+    ]
+   ]
+  },
+  {
+   "name": "crotch_strut",
+   "file": "print/crotch_strut.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "gunmetal",
+   "sits_on": "pelvis",
+   "seat": "3 mm peg with crush ribs in hole belt_L; held to the front by crotch_plate",
+   "assembly_step": 8,
+   "mm3": 391,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -27.1,
+     20.2,
+     258.4
+    ],
+    [
+     -8.1,
+     39.3,
+     274.5
+    ]
+   ]
+  },
+  {
+   "name": "crotch_plate",
+   "file": "print/crotch_plate.stl",
+   "copies": 1,
+   "mirror": false,
+   "colour": "white",
+   "sits_on": "front_cover",
+   "seat": "4 snap studs (2 per side)",
+   "assembly_step": 9,
+   "mm3": 1596,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -18.4,
+     10.8,
+     225.1
+    ],
+    [
+     18.4,
+     43.2,
+     265.4
+    ]
+   ]
+  },
+  {
+   "name": "belt_white",
+   "file": "print/belt_white.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "white",
+   "sits_on": "belt_liner",
+   "seat": "3 snap studs, 1.9 mm, head 2.4 mm in a 2.04 mm hole",
+   "assembly_step": 10,
+   "mm3": 817,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -40.0,
+     -23.6,
+     265.6
+    ],
+    [
+     -14.8,
+     38.6,
+     292.9
+    ]
+   ]
+  },
+  {
+   "name": "belt_gold",
+   "file": "print/belt_gold.stl",
+   "copies": 2,
+   "mirror": true,
+   "colour": "gold",
+   "sits_on": "belt_liner",
+   "seat": "3 snap studs; upper edge under belt_white",
+   "assembly_step": 11,
+   "mm3": 774,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -42.9,
+     -26.4,
+     266.5
+    ],
+    [
+     -21.1,
+     36.6,
+     287.6
+    ]
+   ]
+  },
+  {
+   "name": "stand_plug",
+   "file": "print/stand_plug.stl",
+   "copies": 1,
+   "mirror": false,
+   "colour": "white",
+   "sits_on": "pelvis",
+   "seat": "only when the robot is off the stand: plug in the socket, clicks on the catch of the stand tube",
+   "assembly_step": 12,
+   "mm3": 554,
+   "watertight": true,
+   "bodies": 1,
+   "box": [
+    [
+     -5.1,
+     -31.7,
+     244.9
+    ],
+    [
+     5.1,
+     -20.0,
+     255.1
+    ]
+   ]
+  }
+ ],
+ "order_removal": "stand_plug, belt_gold, belt_white, crotch_plate, crotch_strut, front_cover, rear_plate, buttock_shell, buttock_rim, belt_liner, (leg off) hip_drum",
+ "rebuild": "tools/snap.py (frame snapshot), tools/sweep.py, build/zone_pelvis.py --pitch 0.3, then tools/chk.py cuts.py path.py hold.py wall.py pic.py; run the tools from the folder tools"
+}

@@ -1,0 +1,224 @@
+{
+ "sliders": {
+  "front_slide": {
+   "kind": "slider_crank",
+   "wire_body": "slide_wire",
+   "direction": [
+    0.197454,
+    0.026682,
+    0.979949
+   ],
+   "pin_on_block": [
+    -51.96017,
+    17.1436,
+    158.57848
+   ],
+   "pin_on_slider": [
+    -50.46371,
+    22.10835,
+    171.5467
+   ],
+   "wire_length": 13.966,
+   "crank_radius": 16.0,
+   "guide": "two steel rods 1.5 in the plate, bores 1.7 in a block of the thigh bone"
+  }
+ },
+ "notes": [
+  {
+   "part": "thigh_bone",
+   "before_mm3": 19799.5,
+   "after_mm3": 19254.3,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "front_plate",
+   "before_mm3": 313.4,
+   "after_mm3": 786.2,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_block",
+   "before_mm3": 4855.0,
+   "after_mm3": 4886.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_bone",
+   "before_mm3": 19254.3,
+   "after_mm3": 19372.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_barrel_gap",
+   "before_mm3": 213.6,
+   "after_mm3": 171.3,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_barrel",
+   "before_mm3": 257.1,
+   "after_mm3": 251.7,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_drum_out",
+   "before_mm3": 94.3,
+   "after_mm3": 92.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_drum_out",
+   "before_mm3": 92.4,
+   "after_mm3": 71.7,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_barrel_gap",
+   "before_mm3": 171.3,
+   "after_mm3": 162.6,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "shin_bone",
+   "before_mm3": 13309.4,
+   "after_mm3": 13288.6,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_barrel",
+   "before_mm3": 251.7,
+   "after_mm3": 251.5,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "cup_liner_inn",
+   "before_mm3": 548.6,
+   "after_mm3": 545.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_post_frame",
+   "before_mm3": 428.4,
+   "after_mm3": 376.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_post_frame",
+   "before_mm3": 376.4,
+   "after_mm3": 358.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_post_insert",
+   "before_mm3": 132.2,
+   "after_mm3": 132.0,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "cup_liner_out",
+   "before_mm3": 607.2,
+   "after_mm3": 586.1,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_shell_outer",
+   "before_mm3": 10985.6,
+   "after_mm3": 10913.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_shell_outer",
+   "before_mm3": 10913.4,
+   "after_mm3": 10912.8,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_shell_inner",
+   "before_mm3": 1821.0,
+   "after_mm3": 1761.0,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_shell_inner",
+   "before_mm3": 1761.0,
+   "after_mm3": 1756.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "arch_side_in",
+   "before_mm3": 999.6,
+   "after_mm3": 1033.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "arch_side_in",
+   "contact_pads_mm3": 33.9
+  },
+  {
+   "part": "arch_side_out",
+   "before_mm3": 416.2,
+   "after_mm3": 441.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "arch_side_out",
+   "contact_pads_mm3": 25.7
+  },
+  {
+   "part": "front_plate",
+   "before_mm3": 786.2,
+   "after_mm3": 777.1,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "front_plate",
+   "before_mm3": 777.1,
+   "after_mm3": 738.1,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "front_plate",
+   "before_mm3": 738.1,
+   "after_mm3": 736.8,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_carbon_front",
+   "before_mm3": 3542.2,
+   "after_mm3": 3541.8,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_hub_in",
+   "before_mm3": 209.7,
+   "after_mm3": 209.7,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_skirt",
+   "before_mm3": 3112.6,
+   "after_mm3": 3085.8,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_skirt",
+   "before_mm3": 3085.8,
+   "after_mm3": 3083.2,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "cup_liner_out",
+   "before_mm3": 586.1,
+   "after_mm3": 581.0,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "cup_liner_inn",
+   "before_mm3": 545.4,
+   "after_mm3": 540.6,
+   "crumbs_mm3": []
+  }
+ ],
+ "white_deg": 90.5,
+ "cover_deg": 100.0
+}

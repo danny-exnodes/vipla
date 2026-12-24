@@ -1,0 +1,450 @@
+{
+ "press": [
+  [
+   "knee_pin_upper",
+   "carrier_out",
+   "three crush ribs on the knee pin"
+  ],
+  [
+   "knee_pin_lower",
+   "carrier_out",
+   "three crush ribs on the knee pin"
+  ],
+  [
+   "knee_pin_upper",
+   "carrier_in",
+   "three crush ribs on the knee pin"
+  ],
+  [
+   "knee_pin_lower",
+   "carrier_in",
+   "three crush ribs on the knee pin"
+  ],
+  [
+   "slide_rod_1",
+   "front_plate",
+   "rod 1.50 in 1.44: 0.03 per side"
+  ],
+  [
+   "slide_rod_2",
+   "front_plate",
+   "rod 1.50 in 1.44: 0.03 per side"
+  ],
+  [
+   "thigh_carbon_front",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_carbon_rear",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_shell_outer",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_shell_inner",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_gold",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_gap",
+   "thigh_bone",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_cap",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_barrel",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_link_bar",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_drum_out",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_hub_out",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_hub_in",
+   "knee_block",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_drum_in",
+   "carrier_in",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_disc_out",
+   "carrier_out",
+   "crush ribs on the pegs"
+  ],
+  [
+   "knee_disc_in",
+   "carrier_in",
+   "crush ribs on the pegs"
+  ],
+  [
+   "thigh_slot",
+   "thigh_shell_outer",
+   "crush ribs in the opening"
+  ]
+ ],
+ "hooks": {
+  "servo_lock": [
+   {
+    "hook": "finger with barb",
+    "bend_mm": 0.62,
+    "strain_percent": 2.03
+   }
+  ],
+  "slide_stop": [
+   {
+    "hook": "two hooks over the lower lug of front_plate",
+    "bend_mm": 0.45,
+    "strain_percent": 2.37
+   }
+  ],
+  "horn_cap": [
+   {
+    "hook": "two hooks behind the rails",
+    "bend_mm": 0.77,
+    "strain_percent": 1.37
+   }
+  ],
+  "carrier_out": [
+   {
+    "hook": "hook into the front wall of knee_block",
+    "bend_mm": 0.45,
+    "strain_percent": 2.13
+   }
+  ],
+  "carrier_in": [
+   {
+    "hook": "hook into the front wall of knee_block",
+    "bend_mm": 0.45,
+    "strain_percent": 2.17
+   }
+  ],
+  "thigh_shell_outer": [
+   {
+    "hook": "split pegs for arch_side_out",
+    "bend_mm": 0.13,
+    "strain_percent": 3.43
+   }
+  ],
+  "thigh_shell_inner": [
+   {
+    "hook": "split pegs for arch_side_in",
+    "bend_mm": 0.13,
+    "strain_percent": 3.43
+   }
+  ],
+  "slide_wire": [
+   {
+    "hook": "upper end of the steel wire sprung aside; the play of its lower eye gives part of the way",
+    "bend_mm": 1.7,
+    "strain_percent": 0.64
+   }
+  ]
+ },
+ "strain": {
+  "horn_cap": 0.0137,
+  "carrier_out": 0.0213,
+  "carrier_in": 0.0217,
+  "slide_stop": 0.0237,
+  "split_peg": 0.0343,
+  "servo_lock": 0.0203
+ },
+ "notes": [
+  {
+   "part": "thigh_bone",
+   "before_mm3": 19372.9,
+   "after_mm3": 19430.2,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "carrier_out",
+   "before_mm3": 1104.6,
+   "after_mm3": 1183.5,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_block",
+   "before_mm3": 4886.9,
+   "after_mm3": 4860.8,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "carrier_in",
+   "before_mm3": 1045.0,
+   "after_mm3": 1127.0,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_block",
+   "before_mm3": 4860.8,
+   "after_mm3": 4829.9,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "knee_block",
+   "before_mm3": 4829.9,
+   "after_mm3": 4834.7,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "front_plate",
+   "before_mm3": 736.8,
+   "after_mm3": 739.3,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "arch_side_out",
+   "pegs": [
+    [
+     20.1,
+     -10.3,
+     20.2
+    ],
+    [
+     16.2,
+     -20.6,
+     19.2
+    ],
+    [
+     18.8,
+     -16.5,
+     20.2
+    ]
+   ]
+  },
+  {
+   "part": "arch_side_out",
+   "before_mm3": 422.2,
+   "after_mm3": 422.2,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "arch_side_in",
+   "pegs": [
+    [
+     -21.2,
+     -2.8,
+     22.1
+    ],
+    [
+     -11.1,
+     -28.4,
+     27.0
+    ],
+    [
+     -19.9,
+     -15.9,
+     23.8
+    ]
+   ]
+  },
+  {
+   "part": "arch_side_in",
+   "before_mm3": 1009.4,
+   "after_mm3": 1009.4,
+   "crumbs_mm3": []
+  },
+  {
+   "part": "thigh_slot",
+   "before_mm3": 1441.2,
+   "after_mm3": 1479.4,
+   "crumbs_mm3": []
+  }
+ ],
+ "split_pegs": [
+  {
+   "hook": "split peg 1 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "p": [
+    -62.56228376741221,
+    -2.5949817800587525,
+    168.33025984366657
+   ],
+   "d": [
+    0.8048923319183696,
+    0.5662219570975832,
+    -0.1775979428923429
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 2.4819171084106455,
+   "end": 3.031917108410645,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  },
+  {
+   "hook": "split peg 2 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "p": [
+    -56.60923020650418,
+    -11.703560390886354,
+    166.35830699232386
+   ],
+   "d": [
+    0.8048923319183696,
+    0.5662219570975832,
+    -0.1775979428923429
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 2.360447747986982,
+   "end": 2.9104477479869812,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  },
+  {
+   "hook": "split peg 3 for arch_side_out",
+   "part": "thigh_shell_outer",
+   "holes": [
+    "arch_side_out"
+   ],
+   "p": [
+    -59.87630227076899,
+    -8.316256464664354,
+    167.9448320480622
+   ],
+   "d": [
+    0.8048923319183696,
+    0.5662219570975832,
+    -0.1775979428923429
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 2.064426802103086,
+   "end": 2.614426802103085,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  },
+  {
+   "hook": "split peg 4 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "p": [
+    -24.55218098285654,
+    14.250659261776153,
+    162.1516639309056
+   ],
+   "d": [
+    -0.9008918806788139,
+    0.3990862235698947,
+    0.1706575679063488
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 3.121923092430644,
+   "end": 3.671923092430643,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  },
+  {
+   "hook": "split peg 5 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "p": [
+    -27.33181588487645,
+    -12.827644111729454,
+    168.44929806944873
+   ],
+   "d": [
+    -0.9008918806788139,
+    0.3990862235698947,
+    0.1706575679063488
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 3.006486875729401,
+   "end": 3.5564868757294006,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  },
+  {
+   "hook": "split peg 6 for arch_side_in",
+   "part": "thigh_shell_inner",
+   "holes": [
+    "arch_side_in"
+   ],
+   "p": [
+    -22.58866714195196,
+    1.326786894160806,
+    163.84270712888474
+   ],
+   "d": [
+    -0.9008918806788139,
+    0.3990862235698947,
+    0.1706575679063488
+   ],
+   "side": [
+    -0.197453516758796,
+    -0.026682320711159342,
+    -0.9799490611664724
+   ],
+   "root": 0.05,
+   "L": 2.600676537953682,
+   "end": 3.1506765379536814,
+   "reach": 1.45,
+   "bend": 0.1270530244839514
+  }
+ ],
+ "lug": [
+  -4.95,
+  1.95
+ ]
+}

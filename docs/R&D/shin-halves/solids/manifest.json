@@ -1,0 +1,69 @@
+{
+ "frame": "world mm, left leg, mean concept stance",
+ "note": "look model of the left shin armour, no pegs yet",
+ "parts": [
+  {
+   "file": "shin_half_out.stl",
+   "name": "shin_half_out",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "shin_half_inn.stl",
+   "name": "shin_half_inn",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "shin_front_plate.stl",
+   "name": "shin_front_plate",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1
+  },
+  {
+   "file": "calf_strip.stl",
+   "name": "calf_strip",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "calf_strip",
+   "bodies": 1
+  },
+  {
+   "file": "shin_crest.stl",
+   "name": "shin_crest",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "calf_spear.stl",
+   "name": "calf_spear",
+   "colour": "gunmetal",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "crest_blade.stl",
+   "name": "crest_blade",
+   "colour": "gunmetal",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1
+  }
+ ]
+}

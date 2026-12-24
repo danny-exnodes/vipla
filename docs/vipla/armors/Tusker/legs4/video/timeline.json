@@ -1,0 +1,1483 @@
+{
+ "fps": 30,
+ "frames": 4224,
+ "seconds": 140.8,
+ "scenes": [
+  {
+   "id": "S01",
+   "ten": "Hai chân hoàn chỉnh",
+   "en": "Both legs, complete",
+   "start": 1,
+   "end": 180,
+   "steps": []
+  },
+  {
+   "id": "S02",
+   "ten": "Tách lớp: giáp, lớp đen, khung, servo",
+   "en": "Layers: armour, under-layer, frame, servos",
+   "start": 181,
+   "end": 450,
+   "steps": []
+  },
+  {
+   "id": "S03",
+   "ten": "Khung ống chân: servo và thanh đẩy",
+   "en": "Shin frame: servos and push rods",
+   "start": 451,
+   "end": 834,
+   "steps": [
+    {
+     "step": 17,
+     "vn": "Servo cổ chân dưới vào xương ống chân",
+     "en": "Lower ankle servo into the shin bone",
+     "start": 469,
+     "end": 494,
+     "parts": [
+      "ankle_servo_lower"
+     ],
+     "knee": 0,
+     "src": "lower ankle servo"
+    },
+    {
+     "step": 18,
+     "vn": "Vít tai servo",
+     "en": "Servo ear screw",
+     "start": 495,
+     "end": 510,
+     "parts": [
+      "screw_ear"
+     ],
+     "knee": 0,
+     "src": "its ear screw"
+    },
+    {
+     "step": 19,
+     "vn": "Servo cổ chân trên",
+     "en": "Upper ankle servo",
+     "start": 511,
+     "end": 536,
+     "parts": [
+      "ankle_servo_upper"
+     ],
+     "knee": 0,
+     "src": "upper ankle servo"
+    },
+    {
+     "step": 20,
+     "vn": "Bấm thanh đẩy dưới vào bi của tay quay",
+     "en": "Lower rod snaps onto its horn",
+     "start": 537,
+     "end": 562,
+     "parts": [
+      "ankle_rod_lower"
+     ],
+     "knee": 0,
+     "src": "lower rod snapped on its horn (bench)"
+    },
+    {
+     "step": 22,
+     "vn": "Lồng cụm tay quay dưới, xoay về đúng góc",
+     "en": "Lower horn slides on, then turns back",
+     "start": 563,
+     "end": 616,
+     "parts": [
+      "ankle_horn_lower",
+      "ankle_rod_lower"
+     ],
+     "knee": 0,
+     "src": "lower horn with its rod along the shaft, crank turned by -20 deg, then turned back"
+    },
+    {
+     "step": 23,
+     "vn": "Vít tay quay dưới",
+     "en": "Lower horn screw",
+     "start": 617,
+     "end": 632,
+     "parts": [
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "lower horn screw"
+    },
+    {
+     "step": 21,
+     "vn": "Bấm thanh đẩy trên vào tay quay",
+     "en": "Upper rod snaps onto its horn",
+     "start": 633,
+     "end": 658,
+     "parts": [
+      "ankle_rod_upper"
+     ],
+     "knee": 0,
+     "src": "upper rod snapped on its horn (bench)"
+    },
+    {
+     "step": 25,
+     "vn": "Kẹp giữa, tay quay và thanh trên vào cùng lúc",
+     "en": "Yoke, upper horn and rod go on together",
+     "start": 659,
+     "end": 692,
+     "parts": [
+      "servo_clamp_mid",
+      "ankle_horn_upper",
+      "ankle_rod_upper"
+     ],
+     "knee": 0,
+     "src": "yoke, upper horn and its rod as one group along the upper shaft"
+    },
+    {
+     "step": 26,
+     "vn": "Vít tay quay trên",
+     "en": "Upper horn screw",
+     "start": 693,
+     "end": 708,
+     "parts": [
+      "screw_horn_upper"
+     ],
+     "knee": 0,
+     "src": "upper horn screw"
+    },
+    {
+     "step": 27,
+     "vn": "Hai vít kẹp phía ngoài",
+     "en": "Yoke screws, outer side",
+     "start": 709,
+     "end": 724,
+     "parts": [
+      "screw_clamp_3",
+      "screw_clamp_4"
+     ],
+     "knee": 0,
+     "src": "yoke screws outer"
+    },
+    {
+     "step": 28,
+     "vn": "Hai vít kẹp phía trong",
+     "en": "Yoke screws, inner side",
+     "start": 725,
+     "end": 740,
+     "parts": [
+      "screw_clamp_5",
+      "screw_clamp_6"
+     ],
+     "knee": 0,
+     "src": "yoke screws inner"
+    },
+    {
+     "step": 29,
+     "vn": "Kẹp trên",
+     "en": "Top clamp",
+     "start": 741,
+     "end": 766,
+     "parts": [
+      "servo_clamp_top"
+     ],
+     "knee": 0,
+     "src": "top clamp, over the upper horn"
+    },
+    {
+     "step": 30,
+     "vn": "Vít kẹp ngoài",
+     "en": "Clamp screw, outer",
+     "start": 767,
+     "end": 782,
+     "parts": [
+      "screw_clamp_1"
+     ],
+     "knee": 0,
+     "src": "clamp screw outer"
+    },
+    {
+     "step": 31,
+     "vn": "Vít kẹp trong",
+     "en": "Clamp screw, inner",
+     "start": 783,
+     "end": 798,
+     "parts": [
+      "screw_clamp_2"
+     ],
+     "knee": 0,
+     "src": "clamp screw inner"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "ten": "Luồn khung vào vỏ ống chân",
+   "en": "Frame into the one-piece shin shell",
+   "start": 835,
+   "end": 1346,
+   "steps": [
+    {
+     "step": 32,
+     "vn": "Dải carbon vào vỏ ống chân từ phía trên",
+     "en": "Calf strip into the empty shell",
+     "start": 853,
+     "end": 906,
+     "parts": [
+      "calf_strip"
+     ],
+     "knee": 0,
+     "src": "calf strip into the empty shin shell from above: down behind its window, then 8 mm back"
+    },
+    {
+     "step": 33,
+     "vn": "Vòng đen cổ chân vào từ phía dưới",
+     "en": "Ankle collar from below, tilting",
+     "start": 907,
+     "end": 960,
+     "parts": [
+      "ankle_core"
+     ],
+     "knee": 0,
+     "src": "ankle collar into the shell from below, tilting"
+    },
+    {
+     "step": 34,
+     "vn": "Cả khung luồn vào vỏ liền một mảnh từ phía trên",
+     "en": "The whole frame threads into the shell",
+     "start": 961,
+     "end": 1110,
+     "parts": [
+      "shin_bone",
+      "ankle_servo_lower",
+      "screw_ear",
+      "ankle_servo_upper",
+      "servo_clamp_top",
+      "servo_clamp_mid",
+      "screw_clamp_1",
+      "screw_clamp_2",
+      "screw_clamp_3",
+      "screw_clamp_4",
+      "screw_clamp_5",
+      "screw_clamp_6",
+      "ankle_horn_upper",
+      "ankle_horn_lower",
+      "screw_horn_upper",
+      "screw_horn_lower",
+      "ankle_rod_upper",
+      "ankle_rod_lower"
+     ],
+     "knee": 0,
+     "src": "finished shin frame with hanging rods into the one-piece shin shell from the top"
+    },
+    {
+     "step": 35,
+     "vn": "Vít chìm 1",
+     "en": "Set screw 1",
+     "start": 1111,
+     "end": 1126,
+     "parts": [
+      "set_screw_1"
+     ],
+     "knee": 0,
+     "src": "set screw 1 through the shell"
+    },
+    {
+     "step": 36,
+     "vn": "Vít chìm 2",
+     "en": "Set screw 2",
+     "start": 1127,
+     "end": 1142,
+     "parts": [
+      "set_screw_2"
+     ],
+     "knee": 0,
+     "src": "set screw 2 through the shell"
+    },
+    {
+     "step": 37,
+     "vn": "Vít chìm 3",
+     "en": "Set screw 3",
+     "start": 1143,
+     "end": 1158,
+     "parts": [
+      "set_screw_3"
+     ],
+     "knee": 0,
+     "src": "set screw 3 through the shell"
+    },
+    {
+     "step": 38,
+     "vn": "Vít chìm 4",
+     "en": "Set screw 4",
+     "start": 1159,
+     "end": 1174,
+     "parts": [
+      "set_screw_4"
+     ],
+     "knee": 0,
+     "src": "set screw 4 through the shell"
+    },
+    {
+     "step": 39,
+     "vn": "Lót miệng ống chân, nửa ngoài",
+     "en": "Outer cup",
+     "start": 1175,
+     "end": 1200,
+     "parts": [
+      "cup_liner_out"
+     ],
+     "knee": 0,
+     "src": "outer cup"
+    },
+    {
+     "step": 40,
+     "vn": "Lót miệng ống chân, nửa trong",
+     "en": "Inner cup",
+     "start": 1201,
+     "end": 1226,
+     "parts": [
+      "cup_liner_inn"
+     ],
+     "knee": 0,
+     "src": "inner cup"
+    },
+    {
+     "step": 41,
+     "vn": "Vít lót ngoài",
+     "en": "Cup screw, outer",
+     "start": 1227,
+     "end": 1242,
+     "parts": [
+      "screw_cup_out"
+     ],
+     "knee": 0,
+     "src": "cup screw outer"
+    },
+    {
+     "step": 42,
+     "vn": "Vít lót trong",
+     "en": "Cup screw, inner",
+     "start": 1243,
+     "end": 1258,
+     "parts": [
+      "screw_cup_in"
+     ],
+     "knee": 0,
+     "src": "cup screw inner"
+    },
+    {
+     "step": 43,
+     "vn": "Cột sau gối",
+     "en": "Centre post",
+     "start": 1259,
+     "end": 1284,
+     "parts": [
+      "knee_post_frame"
+     ],
+     "knee": 0,
+     "src": "centre post"
+    },
+    {
+     "step": 44,
+     "vn": "Lõi cột",
+     "en": "Post inlay",
+     "start": 1285,
+     "end": 1310,
+     "parts": [
+      "knee_post_insert"
+     ],
+     "knee": 0,
+     "src": "post inlay"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "ten": "Khối gối hai trục",
+   "en": "Two-axis knee block",
+   "start": 1347,
+   "end": 1578,
+   "steps": [
+    {
+     "step": 45,
+     "vn": "Đế trống lên khối gối",
+     "en": "Barrel carrier",
+     "start": 1365,
+     "end": 1390,
+     "parts": [
+      "knee_barrel_gap"
+     ],
+     "knee": 0,
+     "src": "barrel carrier (bench)"
+    },
+    {
+     "step": 46,
+     "vn": "Trống sau gối",
+     "en": "Barrel",
+     "start": 1391,
+     "end": 1410,
+     "parts": [
+      "knee_barrel"
+     ],
+     "knee": 0,
+     "src": "barrel (bench)"
+    },
+    {
+     "step": 47,
+     "vn": "Thanh ngang",
+     "en": "Link bar",
+     "start": 1411,
+     "end": 1430,
+     "parts": [
+      "knee_link_bar"
+     ],
+     "knee": 0,
+     "src": "link bar (bench)"
+    },
+    {
+     "step": 48,
+     "vn": "Ống tròn sau, phía ngoài",
+     "en": "Outer rear sleeve",
+     "start": 1431,
+     "end": 1450,
+     "parts": [
+      "knee_drum_out"
+     ],
+     "knee": 0,
+     "src": "outer rear sleeve (bench)"
+    },
+    {
+     "step": 49,
+     "vn": "Khối gối trượt nghiêng vào càng ống chân",
+     "en": "Knee block slides into the shin fork",
+     "start": 1451,
+     "end": 1490,
+     "parts": [
+      "knee_block",
+      "knee_barrel_gap",
+      "knee_barrel",
+      "knee_link_bar",
+      "knee_drum_out"
+     ],
+     "knee": 0,
+     "src": "knee block into the shin fork, slanting: its rear sleeve passes behind the gear teeth"
+    },
+    {
+     "step": 50,
+     "vn": "Trục gối dưới",
+     "en": "Lower knee pin",
+     "start": 1491,
+     "end": 1516,
+     "parts": [
+      "knee_pin_lower"
+     ],
+     "knee": 0,
+     "src": "lower knee pin"
+    },
+    {
+     "step": 51,
+     "vn": "Viền đen quanh gối",
+     "en": "Knee skirt",
+     "start": 1517,
+     "end": 1542,
+     "parts": [
+      "knee_skirt"
+     ],
+     "knee": 0,
+     "src": "knee skirt"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "ten": "Cổ chân: gập và nghiêng",
+   "en": "Ankle: pitch and roll",
+   "start": 1579,
+   "end": 1988,
+   "steps": [
+    {
+     "step": 52,
+     "vn": "Trụ bàn chân vào chữ thập cổ chân",
+     "en": "Riser onto the ankle cross",
+     "start": 1597,
+     "end": 1622,
+     "parts": [
+      "foot_riser"
+     ],
+     "knee": 0,
+     "src": "riser on the cross (bench)"
+    },
+    {
+     "step": 53,
+     "vn": "Trục nghiêng",
+     "en": "Roll pin",
+     "start": 1623,
+     "end": 1638,
+     "parts": [
+      "ankle_pin_roll"
+     ],
+     "knee": 0,
+     "src": "roll pin (bench)"
+    },
+    {
+     "step": 54,
+     "vn": "Trụ che cổ chân",
+     "en": "Ankle column",
+     "start": 1639,
+     "end": 1664,
+     "parts": [
+      "ankle_column"
+     ],
+     "knee": 0,
+     "src": "ankle column over it (bench)"
+    },
+    {
+     "step": 55,
+     "vn": "Cụm cổ chân đi lên từ phía dưới",
+     "en": "Ankle unit comes up from below",
+     "start": 1665,
+     "end": 1708,
+     "parts": [
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_rod_upper",
+      "ankle_horn_upper",
+      "screw_horn_upper",
+      "ankle_rod_lower",
+      "ankle_horn_lower",
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods"
+    },
+    {
+     "step": 56,
+     "vn": "Hai thanh đẩy lách sang bên",
+     "en": "Both rods move aside",
+     "start": 1709,
+     "end": 1732,
+     "parts": [
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_rod_upper",
+      "ankle_horn_upper",
+      "screw_horn_upper",
+      "ankle_rod_lower",
+      "ankle_horn_lower",
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "both rods 2.25 mm aside, unit further up to 4 mm under its place"
+    },
+    {
+     "step": 58,
+     "vn": "Bấm chén bi thanh trên",
+     "en": "Upper rod snaps onto its ball",
+     "start": 1733,
+     "end": 1756,
+     "parts": [
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_rod_upper",
+      "ankle_horn_upper",
+      "screw_horn_upper",
+      "ankle_rod_lower",
+      "ankle_horn_lower",
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "upper rod pushed sideways onto its ball, against all other parts"
+    },
+    {
+     "step": 60,
+     "vn": "Bấm chén bi thanh dưới",
+     "en": "Lower rod snaps onto its ball",
+     "start": 1757,
+     "end": 1780,
+     "parts": [
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_rod_upper",
+      "ankle_horn_upper",
+      "screw_horn_upper",
+      "ankle_rod_lower",
+      "ankle_horn_lower",
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "lower rod pushed sideways onto its ball, against all other parts"
+    },
+    {
+     "step": 61,
+     "vn": "Nâng cụm về đúng chỗ, tay quay xoay về",
+     "en": "Unit lifts into place, cranks turn back",
+     "start": 1781,
+     "end": 1810,
+     "parts": [
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_rod_upper",
+      "ankle_horn_upper",
+      "screw_horn_upper",
+      "ankle_rod_lower",
+      "ankle_horn_lower",
+      "screw_horn_lower"
+     ],
+     "knee": 0,
+     "src": "ankle unit lifted into its place, the cranks turn back"
+    },
+    {
+     "step": 62,
+     "vn": "Trục gập",
+     "en": "Pitch pin",
+     "start": 1811,
+     "end": 1836,
+     "parts": [
+      "ankle_pin_pitch"
+     ],
+     "knee": 0,
+     "src": "pitch pin"
+    },
+    {
+     "step": 63,
+     "vn": "Moay-ơ ngoài",
+     "en": "Outer hub",
+     "start": 1837,
+     "end": 1852,
+     "parts": [
+      "ankle_hub_out"
+     ],
+     "knee": 0,
+     "src": "ankle_hub_out"
+    },
+    {
+     "step": 64,
+     "vn": "Vít moay-ơ ngoài",
+     "en": "Outer hub screw",
+     "start": 1853,
+     "end": 1868,
+     "parts": [
+      "screw_hub_out"
+     ],
+     "knee": 0,
+     "src": "screw_hub_out"
+    },
+    {
+     "step": 65,
+     "vn": "Đĩa cổ chân ngoài",
+     "en": "Outer ankle disc",
+     "start": 1869,
+     "end": 1894,
+     "parts": [
+      "ankle_disc_out"
+     ],
+     "knee": 0,
+     "src": "ankle_disc_out"
+    },
+    {
+     "step": 66,
+     "vn": "Moay-ơ trong",
+     "en": "Inner hub",
+     "start": 1895,
+     "end": 1910,
+     "parts": [
+      "ankle_hub_in"
+     ],
+     "knee": 0,
+     "src": "ankle_hub_in"
+    },
+    {
+     "step": 67,
+     "vn": "Vít moay-ơ trong",
+     "en": "Inner hub screw",
+     "start": 1911,
+     "end": 1926,
+     "parts": [
+      "screw_hub_in"
+     ],
+     "knee": 0,
+     "src": "screw_hub_in"
+    },
+    {
+     "step": 68,
+     "vn": "Đĩa cổ chân trong",
+     "en": "Inner ankle disc",
+     "start": 1927,
+     "end": 1952,
+     "parts": [
+      "ankle_disc_in"
+     ],
+     "knee": 0,
+     "src": "ankle_disc_in"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "ten": "Bàn chân",
+   "en": "The foot",
+   "start": 1989,
+   "end": 2316,
+   "steps": [
+    {
+     "step": 69,
+     "vn": "Khung bàn chân vào lõi",
+     "en": "Foot base into the core",
+     "start": 2007,
+     "end": 2032,
+     "parts": [
+      "foot_base"
+     ],
+     "knee": 0,
+     "src": "foot_base (bench)"
+    },
+    {
+     "step": 70,
+     "vn": "Đĩa nhỏ ngoài",
+     "en": "Small disc, outer",
+     "start": 2033,
+     "end": 2048,
+     "parts": [
+      "foot_disc_out"
+     ],
+     "knee": 0,
+     "src": "foot_disc_out (bench)"
+    },
+    {
+     "step": 71,
+     "vn": "Đĩa nhỏ trong",
+     "en": "Small disc, inner",
+     "start": 2049,
+     "end": 2064,
+     "parts": [
+      "foot_disc_in"
+     ],
+     "knee": 0,
+     "src": "foot_disc_in (bench)"
+    },
+    {
+     "step": 72,
+     "vn": "Dải đen",
+     "en": "Strap",
+     "start": 2065,
+     "end": 2084,
+     "parts": [
+      "foot_strap"
+     ],
+     "knee": 0,
+     "src": "foot_strap (bench)"
+    },
+    {
+     "step": 73,
+     "vn": "Mũi giày",
+     "en": "Toe cap",
+     "start": 2085,
+     "end": 2110,
+     "parts": [
+      "toe_cap"
+     ],
+     "knee": 0,
+     "src": "toe_cap (bench)"
+    },
+    {
+     "step": 74,
+     "vn": "Mu bàn chân",
+     "en": "Instep plate",
+     "start": 2111,
+     "end": 2136,
+     "parts": [
+      "instep_plate"
+     ],
+     "knee": 0,
+     "src": "instep_plate (bench)"
+    },
+    {
+     "step": 75,
+     "vn": "Gót",
+     "en": "Heel",
+     "start": 2137,
+     "end": 2162,
+     "parts": [
+      "heel_shell"
+     ],
+     "knee": 0,
+     "src": "heel_shell (bench)"
+    },
+    {
+     "step": 76,
+     "vn": "Nẹp gót",
+     "en": "Heel tab",
+     "start": 2163,
+     "end": 2178,
+     "parts": [
+      "heel_tab"
+     ],
+     "knee": 0,
+     "src": "heel_tab (bench)"
+    },
+    {
+     "step": 77,
+     "vn": "Viền đế",
+     "en": "Welt",
+     "start": 2179,
+     "end": 2198,
+     "parts": [
+      "sole_welt"
+     ],
+     "knee": 0,
+     "src": "sole_welt (bench)"
+    },
+    {
+     "step": 78,
+     "vn": "Đế",
+     "en": "Sole",
+     "start": 2199,
+     "end": 2218,
+     "parts": [
+      "sole_outsole"
+     ],
+     "knee": 0,
+     "src": "sole_outsole (bench)"
+    },
+    {
+     "step": 79,
+     "vn": "Cả bàn chân lên khớp cổ chân",
+     "en": "The finished foot goes on",
+     "start": 2219,
+     "end": 2254,
+     "parts": [
+      "foot_core",
+      "foot_base",
+      "foot_disc_out",
+      "foot_disc_in",
+      "foot_strap",
+      "toe_cap",
+      "instep_plate",
+      "heel_shell",
+      "heel_tab",
+      "sole_welt",
+      "sole_outsole"
+     ],
+     "knee": 0,
+     "src": "finished shoe from below"
+    },
+    {
+     "step": 80,
+     "vn": "Ba vít đế",
+     "en": "Three sole screws",
+     "start": 2255,
+     "end": 2280,
+     "parts": [
+      "screw_sole_1",
+      "screw_sole_2",
+      "screw_sole_3"
+     ],
+     "knee": 0,
+     "src": "3 sole screws"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "ten": "Đùi: khung, servo gối, lớp đen, giáp trong",
+   "en": "Thigh: frame, knee servo, under-layer, inner armour",
+   "start": 2317,
+   "end": 2772,
+   "steps": [
+    {
+     "step": 0,
+     "vn": "Servo gối vào xương đùi",
+     "en": "Knee servo into the thigh bone",
+     "start": 2335,
+     "end": 2360,
+     "parts": [
+      "knee_servo"
+     ],
+     "knee": 0,
+     "src": "knee servo"
+    },
+    {
+     "step": 1,
+     "vn": "Bốn vít tai servo",
+     "en": "Four ear screws",
+     "start": 2361,
+     "end": 2386,
+     "parts": [
+      "screw_ear_1",
+      "screw_ear_2",
+      "screw_ear_3",
+      "screw_ear_4"
+     ],
+     "knee": 0,
+     "src": "4 ear screws"
+    },
+    {
+     "step": 2,
+     "vn": "Tay quay servo gối",
+     "en": "Knee servo horn",
+     "start": 2387,
+     "end": 2412,
+     "parts": [
+      "knee_horn",
+      "screw_horn"
+     ],
+     "knee": 0,
+     "src": "servo horn and its screw"
+    },
+    {
+     "step": 3,
+     "vn": "Thanh kéo gối",
+     "en": "Knee link",
+     "start": 2413,
+     "end": 2438,
+     "parts": [
+      "knee_link",
+      "link_sleeve"
+     ],
+     "knee": 0,
+     "src": "link on its sleeve"
+    },
+    {
+     "step": 4,
+     "vn": "Vít thanh kéo",
+     "en": "Link screw",
+     "start": 2439,
+     "end": 2454,
+     "parts": [
+      "screw_link"
+     ],
+     "knee": 0,
+     "src": "link screw"
+    },
+    {
+     "step": 5,
+     "vn": "Lớp lót đen",
+     "en": "Black under-layer",
+     "start": 2455,
+     "end": 2480,
+     "parts": [
+      "thigh_inner_black"
+     ],
+     "knee": 0,
+     "src": "black suit"
+    },
+    {
+     "step": 6,
+     "vn": "Tấm trượt trước đùi",
+     "en": "Sliding front plate",
+     "start": 2481,
+     "end": 2506,
+     "parts": [
+      "front_plate"
+     ],
+     "knee": 0,
+     "src": "front plate"
+    },
+    {
+     "step": 7,
+     "vn": "Ray trượt 1",
+     "en": "Slide rod 1",
+     "start": 2507,
+     "end": 2526,
+     "parts": [
+      "slide_rod_1"
+     ],
+     "knee": 0,
+     "src": "steel rod 1 through lugs of the plate and bore of the thigh bone, from below"
+    },
+    {
+     "step": 8,
+     "vn": "Ray trượt 2",
+     "en": "Slide rod 2",
+     "start": 2527,
+     "end": 2546,
+     "parts": [
+      "slide_rod_2"
+     ],
+     "knee": 0,
+     "src": "steel rod 2 through lugs of the plate and bore of the thigh bone, from below"
+    },
+    {
+     "step": 9,
+     "vn": "Nẹp khe carbon",
+     "en": "Joint strip",
+     "start": 2547,
+     "end": 2566,
+     "parts": [
+      "thigh_gap"
+     ],
+     "knee": 0,
+     "src": "dark joint strip"
+    },
+    {
+     "step": 10,
+     "vn": "Mảng carbon sau",
+     "en": "Rear carbon",
+     "start": 2567,
+     "end": 2592,
+     "parts": [
+      "thigh_carbon_rear"
+     ],
+     "knee": 0,
+     "src": "rear carbon"
+    },
+    {
+     "step": 11,
+     "vn": "Hạ tấm trượt 12 mm",
+     "en": "Front plate slides down 12 mm",
+     "start": 2593,
+     "end": 2608,
+     "parts": [
+      "front_plate",
+      "slide_rod_1",
+      "slide_rod_2"
+     ],
+     "knee": 0,
+     "src": "front plate down on its rods"
+    },
+    {
+     "step": 12,
+     "vn": "Mảng carbon trước",
+     "en": "Front carbon",
+     "start": 2609,
+     "end": 2642,
+     "parts": [
+      "thigh_carbon_front",
+      "front_plate",
+      "slide_rod_1",
+      "slide_rod_2"
+     ],
+     "knee": 0,
+     "src": "front carbon, front plate slid 12 mm down on its rods"
+    },
+    {
+     "step": 13,
+     "vn": "Tấm trượt về chỗ",
+     "en": "Front plate back up",
+     "start": 2643,
+     "end": 2658,
+     "parts": [
+      "front_plate",
+      "slide_rod_1",
+      "slide_rod_2"
+     ],
+     "knee": 0,
+     "src": "front plate back up on its rods"
+    },
+    {
+     "step": 14,
+     "vn": "Thanh chống hông",
+     "en": "Hip strut",
+     "start": 2659,
+     "end": 2684,
+     "parts": [
+      "hip_strut"
+     ],
+     "knee": 0,
+     "src": "hip strut"
+    },
+    {
+     "step": 15,
+     "vn": "Vỏ trong",
+     "en": "Inner shell",
+     "start": 2685,
+     "end": 2710,
+     "parts": [
+      "thigh_shell_inner",
+      "arch_side_in"
+     ],
+     "knee": 0,
+     "src": "inner white shell with its half of the black arch"
+    },
+    {
+     "step": 16,
+     "vn": "Tấm vàng",
+     "en": "Gold panel",
+     "start": 2711,
+     "end": 2736,
+     "parts": [
+      "thigh_gold"
+     ],
+     "knee": 0,
+     "src": "gold panel"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "ten": "Ghép cẳng chân vào đùi",
+   "en": "Lower leg meets the thigh",
+   "start": 2773,
+   "end": 3082,
+   "steps": [
+    {
+     "step": 81,
+     "vn": "Cẳng chân vào đùi",
+     "en": "Lower leg into the thigh",
+     "start": 2791,
+     "end": 2850,
+     "parts": [
+      "shin_bone",
+      "ankle_servo_lower",
+      "screw_ear",
+      "ankle_servo_upper",
+      "ankle_horn_lower",
+      "ankle_rod_lower",
+      "screw_horn_lower",
+      "servo_clamp_mid",
+      "ankle_horn_upper",
+      "ankle_rod_upper",
+      "screw_horn_upper",
+      "screw_clamp_3",
+      "screw_clamp_4",
+      "screw_clamp_5",
+      "screw_clamp_6",
+      "servo_clamp_top",
+      "screw_clamp_1",
+      "screw_clamp_2",
+      "shin_shell",
+      "calf_strip",
+      "ankle_core",
+      "set_screw_1",
+      "set_screw_2",
+      "set_screw_3",
+      "set_screw_4",
+      "cup_liner_out",
+      "cup_liner_inn",
+      "screw_cup_out",
+      "screw_cup_in",
+      "knee_post_frame",
+      "knee_post_insert",
+      "knee_block",
+      "knee_barrel_gap",
+      "knee_barrel",
+      "knee_link_bar",
+      "knee_drum_out",
+      "knee_pin_lower",
+      "knee_skirt",
+      "ankle_cross",
+      "foot_riser",
+      "ankle_pin_roll",
+      "ball_stud_up",
+      "ball_stud_lo",
+      "ankle_column",
+      "ankle_pin_pitch",
+      "ankle_hub_out",
+      "screw_hub_out",
+      "ankle_disc_out",
+      "ankle_hub_in",
+      "screw_hub_in",
+      "ankle_disc_in",
+      "foot_core",
+      "foot_base",
+      "foot_disc_out",
+      "foot_disc_in",
+      "foot_strap",
+      "toe_cap",
+      "instep_plate",
+      "heel_shell",
+      "heel_tab",
+      "sole_welt",
+      "sole_outsole",
+      "screw_sole_1",
+      "screw_sole_2",
+      "screw_sole_3"
+     ],
+     "knee": 0,
+     "src": "whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm"
+    },
+    {
+     "step": 82,
+     "vn": "Trục gối trên",
+     "en": "Upper knee pin",
+     "start": 2851,
+     "end": 2876,
+     "parts": [
+      "knee_pin_upper"
+     ],
+     "knee": 0,
+     "src": "upper knee pin"
+    },
+    {
+     "step": 83,
+     "vn": "Chốt thanh kéo",
+     "en": "Link dowel",
+     "start": 2877,
+     "end": 2896,
+     "parts": [
+      "link_dowel"
+     ],
+     "knee": 0,
+     "src": "link dowel"
+    },
+    {
+     "step": 84,
+     "vn": "Dây kéo tấm trượt",
+     "en": "Pull wire of the front plate",
+     "start": 2897,
+     "end": 2936,
+     "parts": [
+      "slide_wire"
+     ],
+     "knee": 0,
+     "src": "wire of the front plate into both eyes, from the outer side"
+    },
+    {
+     "step": 85,
+     "vn": "Gập gối 90°, lồng vòng chặn dây",
+     "en": "Knee at 90 degrees: wire collar",
+     "start": 2937,
+     "end": 3046,
+     "parts": [
+      "wire_stop"
+     ],
+     "knee": 90,
+     "src": "collar on the inner end of the wire, knee bent to 90 deg, in from the inner side through the open hub, 0.5 mm higher until the last 13 mm"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "ten": "Giáp ngoài và các đĩa khớp",
+   "en": "Outer armour and joint discs",
+   "start": 3083,
+   "end": 3444,
+   "steps": [
+    {
+     "step": 86,
+     "vn": "Vỏ đùi ngoài",
+     "en": "Outer thigh shell",
+     "start": 3101,
+     "end": 3140,
+     "parts": [
+      "thigh_shell_outer",
+      "arch_side_out",
+      "hip_well",
+      "thigh_slot"
+     ],
+     "knee": 0,
+     "src": "outer white shell with hip collar, slot and its half of the black arch"
+    },
+    {
+     "step": 87,
+     "vn": "Moay-ơ gối ngoài",
+     "en": "Outer knee hub",
+     "start": 3141,
+     "end": 3156,
+     "parts": [
+      "knee_hub_out"
+     ],
+     "knee": 0,
+     "src": "outer hub"
+    },
+    {
+     "step": 88,
+     "vn": "Moay-ơ gối trong",
+     "en": "Inner knee hub",
+     "start": 3157,
+     "end": 3172,
+     "parts": [
+      "knee_hub_in"
+     ],
+     "knee": 0,
+     "src": "inner hub"
+    },
+    {
+     "step": 89,
+     "vn": "Vành giữ đĩa ngoài",
+     "en": "Outer disc carrier",
+     "start": 3173,
+     "end": 3192,
+     "parts": [
+      "carrier_out"
+     ],
+     "knee": 0,
+     "src": "outer disc carrier"
+    },
+    {
+     "step": 90,
+     "vn": "Vành giữ đĩa trong",
+     "en": "Inner disc carrier",
+     "start": 3193,
+     "end": 3212,
+     "parts": [
+      "carrier_in",
+      "knee_drum_in"
+     ],
+     "knee": 0,
+     "src": "inner disc carrier with rear sleeve"
+    },
+    {
+     "step": 91,
+     "vn": "Vít vành ngoài",
+     "en": "Carrier screws, outer",
+     "start": 3213,
+     "end": 3228,
+     "parts": [
+      "screw_carrier_upper_out",
+      "screw_carrier_lower_out"
+     ],
+     "knee": 0,
+     "src": "carrier screws out"
+    },
+    {
+     "step": 92,
+     "vn": "Đĩa gối ngoài",
+     "en": "Outer knee disc",
+     "start": 3229,
+     "end": 3254,
+     "parts": [
+      "knee_disc_out"
+     ],
+     "knee": 0,
+     "src": "knee disc out"
+    },
+    {
+     "step": 93,
+     "vn": "Vít vành trong",
+     "en": "Carrier screws, inner",
+     "start": 3255,
+     "end": 3270,
+     "parts": [
+      "screw_carrier_upper_in",
+      "screw_carrier_lower_in"
+     ],
+     "knee": 0,
+     "src": "carrier screws in"
+    },
+    {
+     "step": 94,
+     "vn": "Đĩa gối trong",
+     "en": "Inner knee disc",
+     "start": 3271,
+     "end": 3296,
+     "parts": [
+      "knee_disc_in"
+     ],
+     "knee": 0,
+     "src": "knee disc in"
+    },
+    {
+     "step": 95,
+     "vn": "Chụp gối",
+     "en": "Knee cap",
+     "start": 3297,
+     "end": 3330,
+     "parts": [
+      "knee_cap"
+     ],
+     "knee": 0,
+     "src": "knee cap"
+    },
+    {
+     "step": 96,
+     "vn": "Bốn vít hông",
+     "en": "Four hip screws",
+     "start": 3331,
+     "end": 3350,
+     "parts": [
+      "screw_hip_1",
+      "screw_hip_2",
+      "screw_hip_3",
+      "screw_hip_4"
+     ],
+     "knee": 0,
+     "src": "4 screws into the horn of the hip servo"
+    },
+    {
+     "step": 97,
+     "vn": "Đĩa hông",
+     "en": "Hip disc",
+     "start": 3351,
+     "end": 3380,
+     "parts": [
+      "hip_disc"
+     ],
+     "knee": 0,
+     "src": "hip disc"
+    },
+    {
+     "step": 98,
+     "vn": "Trám lỗ vít",
+     "en": "Screw holes filled",
+     "start": 3381,
+     "end": 3390,
+     "parts": [
+      "set_plug_1"
+     ],
+     "knee": 0,
+     "src": "white filler dot 1"
+    },
+    {
+     "step": 99,
+     "vn": "",
+     "en": "",
+     "start": 3391,
+     "end": 3396,
+     "parts": [
+      "set_plug_2"
+     ],
+     "knee": 0,
+     "src": "white filler dot 2"
+    },
+    {
+     "step": 100,
+     "vn": "",
+     "en": "",
+     "start": 3397,
+     "end": 3402,
+     "parts": [
+      "set_plug_3"
+     ],
+     "knee": 0,
+     "src": "white filler dot 3"
+    },
+    {
+     "step": 101,
+     "vn": "",
+     "en": "",
+     "start": 3403,
+     "end": 3408,
+     "parts": [
+      "set_plug_4"
+     ],
+     "knee": 0,
+     "src": "white filler dot 4"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ten": "Chuyển động",
+   "en": "Motion",
+   "start": 3445,
+   "end": 3924,
+   "steps": []
+  },
+  {
+   "id": "S12",
+   "ten": "Kết",
+   "en": "Closing shot",
+   "start": 3925,
+   "end": 4224,
+   "steps": []
+  }
+ ],
+ "bo_qua": {
+  "24": "upper rod through the yoke from above, its foot cup not yet screwed on (bench); then the cup, set to length",
+  "57": "upper rod: cup over its ball (the snap itself)",
+  "59": "lower rod: cup over its ball (the snap itself)"
+ }
+}

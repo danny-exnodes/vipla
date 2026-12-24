@@ -1,0 +1,9478 @@
+{
+ "what": "Phát lại độc lập 138 bước lắp thân dưới VPII, ba bước tháo servo cổ chân và nút đế, trên STL như in ra (ngàm không uốn sẵn)",
+ "tool": "docs/vipla/tools/lower-body/check_assembly.py",
+ "input_sha256_12": "5b5a8a3a1a9d",
+ "numbering": "số bước đếm từ 0, đúng chỉ số trong 'order' của build-order.json; đếm từ 1 thì cộng thêm 1. Sau bước cuối là ankle_servo_service (3 bước) và stand_plug_when_off_the_stand (1 bước)",
+ "passed": true,
+ "rule": "đạt = mọi bước thông, hoặc chỗ chạm là ngàm / gân ép có tên trong bước, hoặc chạm nhẹ researcher đã khai; chạm chưa ai khai mà dưới 0,1 mm³ và lấn dưới 0,1 mm chỉ là ghi chú (notes_undeclared)",
+ "limit_mm3": 0.05,
+ "counts": {
+  "steps": 138,
+  "order_faults": 0,
+  "clear": 86,
+  "with_named_snap": 46,
+  "press_rib_only": 1,
+  "polygon_only": 2,
+  "light_contacts_declared": 5,
+  "notes_undeclared_tiny": 0,
+  "unexplained": 0,
+  "sunk_in_place": 0,
+  "extra_steps": 4,
+  "extra_steps_clear_or_explained": 4
+ },
+ "unexplained": [],
+ "sunk_in_place": [],
+ "notes_undeclared": [],
+ "under_limit": {
+  "what": "chồng thêm 0,005-0.05 mm³: dưới ngưỡng đo, bước vẫn tính là thông; deep = lấn từ 0,1 mm trở lên; named_by_researcher = cặp này có trong bước (chỗ chồng lớn nhất, hoặc mảnh có ngàm)",
+  "deep": [
+   {
+    "step": 14,
+    "pair": [
+     "ankle_rod_upper",
+     "servo_clamp_mid"
+    ],
+    "extra_mm3": 0.031,
+    "depth_mm": 0.132,
+    "named_by_researcher": true
+   },
+   {
+    "step": 47,
+    "pair": [
+     "ball_stud_up",
+     "ankle_cup_upper_foot"
+    ],
+    "extra_mm3": 0.045,
+    "depth_mm": 0.1,
+    "named_by_researcher": true
+   },
+   {
+    "step": 79,
+    "pair": [
+     "thigh_slot",
+     "thigh_shell_outer"
+    ],
+    "extra_mm3": 0.015,
+    "depth_mm": 0.138,
+    "named_by_researcher": true
+   },
+   {
+    "step": 84,
+    "pair": [
+     "knee_hub_out",
+     "knee_skirt"
+    ],
+    "extra_mm3": 0.023,
+    "depth_mm": 0.193,
+    "named_by_researcher": true
+   },
+   {
+    "step": 85,
+    "pair": [
+     "knee_hub_in",
+     "cup_liner_inn"
+    ],
+    "extra_mm3": 0.033,
+    "depth_mm": 0.18,
+    "named_by_researcher": false
+   },
+   {
+    "step": 133,
+    "pair": [
+     "belt_gold",
+     "buttock_rim"
+    ],
+    "extra_mm3": 0.037,
+    "depth_mm": 0.103,
+    "named_by_researcher": true
+   }
+  ],
+  "all": [
+   {
+    "step": 13,
+    "pair": [
+     "ankle_cup_upper_horn",
+     "ankle_rod_upper"
+    ],
+    "extra_mm3": 0.037,
+    "depth_mm": 0.071,
+    "named_by_researcher": true
+   },
+   {
+    "step": 14,
+    "pair": [
+     "ankle_rod_upper",
+     "servo_clamp_mid"
+    ],
+    "extra_mm3": 0.031,
+    "depth_mm": 0.132,
+    "named_by_researcher": true
+   },
+   {
+    "step": 15,
+    "pair": [
+     "ankle_cup_upper_foot",
+     "ankle_rod_upper"
+    ],
+    "extra_mm3": 0.037,
+    "depth_mm": 0.072,
+    "named_by_researcher": true
+   },
+   {
+    "step": 16,
+    "pair": [
+     "ankle_cup_upper_horn",
+     "ankle_ball_pin_upper"
+    ],
+    "extra_mm3": 0.034,
+    "depth_mm": 0.056,
+    "named_by_researcher": true
+   },
+   {
+    "step": 18,
+    "pair": [
+     "ankle_cup_lower_horn",
+     "ankle_rod_lower"
+    ],
+    "extra_mm3": 0.038,
+    "depth_mm": 0.07,
+    "named_by_researcher": true
+   },
+   {
+    "step": 19,
+    "pair": [
+     "ankle_cup_lower_foot",
+     "ankle_rod_lower"
+    ],
+    "extra_mm3": 0.035,
+    "depth_mm": 0.068,
+    "named_by_researcher": true
+   },
+   {
+    "step": 20,
+    "pair": [
+     "ankle_cup_lower_horn",
+     "ankle_ball_pin_lower"
+    ],
+    "extra_mm3": 0.035,
+    "depth_mm": 0.052,
+    "named_by_researcher": true
+   },
+   {
+    "step": 46,
+    "pair": [
+     "ankle_cup_upper_foot",
+     "ball_stud_up"
+    ],
+    "extra_mm3": 0.039,
+    "depth_mm": 0.053,
+    "named_by_researcher": true
+   },
+   {
+    "step": 47,
+    "pair": [
+     "ball_stud_up",
+     "ankle_cup_upper_foot"
+    ],
+    "extra_mm3": 0.045,
+    "depth_mm": 0.1,
+    "named_by_researcher": true
+   },
+   {
+    "step": 48,
+    "pair": [
+     "ankle_cup_lower_foot",
+     "ball_stud_lo"
+    ],
+    "extra_mm3": 0.035,
+    "depth_mm": 0.056,
+    "named_by_researcher": true
+   },
+   {
+    "step": 49,
+    "pair": [
+     "ball_stud_lo",
+     "ankle_cup_lower_foot"
+    ],
+    "extra_mm3": 0.037,
+    "depth_mm": 0.071,
+    "named_by_researcher": true
+   },
+   {
+    "step": 56,
+    "pair": [
+     "foot_base",
+     "foot_core"
+    ],
+    "extra_mm3": 0.012,
+    "depth_mm": 0.081,
+    "named_by_researcher": true
+   },
+   {
+    "step": 59,
+    "pair": [
+     "foot_strap",
+     "foot_core"
+    ],
+    "extra_mm3": 0.021,
+    "depth_mm": 0.054,
+    "named_by_researcher": true
+   },
+   {
+    "step": 60,
+    "pair": [
+     "instep_plate",
+     "foot_core"
+    ],
+    "extra_mm3": 0.007,
+    "depth_mm": 0,
+    "named_by_researcher": true
+   },
+   {
+    "step": 79,
+    "pair": [
+     "thigh_slot",
+     "thigh_shell_outer"
+    ],
+    "extra_mm3": 0.015,
+    "depth_mm": 0.138,
+    "named_by_researcher": true
+   },
+   {
+    "step": 84,
+    "pair": [
+     "knee_hub_out",
+     "knee_skirt"
+    ],
+    "extra_mm3": 0.023,
+    "depth_mm": 0.193,
+    "named_by_researcher": true
+   },
+   {
+    "step": 85,
+    "pair": [
+     "knee_hub_in",
+     "cup_liner_inn"
+    ],
+    "extra_mm3": 0.033,
+    "depth_mm": 0.18,
+    "named_by_researcher": false
+   },
+   {
+    "step": 101,
+    "pair": [
+     "heel_tab",
+     "foot_core"
+    ],
+    "extra_mm3": 0.015,
+    "depth_mm": 0.07,
+    "named_by_researcher": true
+   },
+   {
+    "step": 106,
+    "pair": [
+     "bearing_pitch_out",
+     "hip_yoke"
+    ],
+    "extra_mm3": 0.021,
+    "depth_mm": 0.001,
+    "named_by_researcher": false
+   },
+   {
+    "step": 115,
+    "pair": [
+     "pitch_shaft",
+     "hip_flange"
+    ],
+    "extra_mm3": 0.028,
+    "depth_mm": 0.001,
+    "named_by_researcher": false
+   },
+   {
+    "step": 115,
+    "pair": [
+     "pitch_shaft",
+     "bearing_pitch_out"
+    ],
+    "extra_mm3": 0.011,
+    "depth_mm": 0.001,
+    "named_by_researcher": false
+   },
+   {
+    "step": 122,
+    "pair": [
+     "roll_arm_pin",
+     "roll_link"
+    ],
+    "extra_mm3": 0.006,
+    "depth_mm": 0,
+    "named_by_researcher": false
+   },
+   {
+    "step": 123,
+    "pair": [
+     "roll_arm_pin",
+     "roll_link"
+    ],
+    "extra_mm3": 0.008,
+    "depth_mm": 0,
+    "named_by_researcher": false
+   },
+   {
+    "step": 123,
+    "pair": [
+     "roll_link",
+     "roll_crank_pin"
+    ],
+    "extra_mm3": 0.005,
+    "depth_mm": 0,
+    "named_by_researcher": false
+   },
+   {
+    "step": 126,
+    "pair": [
+     "roll_arm_pin",
+     "roll_link"
+    ],
+    "extra_mm3": 0.008,
+    "depth_mm": 0,
+    "named_by_researcher": false
+   },
+   {
+    "step": 126,
+    "pair": [
+     "buttock_rim",
+     "belt_liner"
+    ],
+    "extra_mm3": 0.006,
+    "depth_mm": 0,
+    "named_by_researcher": true
+   },
+   {
+    "step": 133,
+    "pair": [
+     "belt_gold",
+     "buttock_rim"
+    ],
+    "extra_mm3": 0.037,
+    "depth_mm": 0.103,
+    "named_by_researcher": true
+   }
+  ]
+ },
+ "reported_ok_but_over_limit": [
+  {
+   "step": 103,
+   "part": "waist_key",
+   "researcher_mm3": 0.205,
+   "extra_mm3": 0.205,
+   "depth_mm": 0.15,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 118,
+   "part": "pitch_cover",
+   "researcher_mm3": 0.506,
+   "extra_mm3": 0.506,
+   "depth_mm": 0.3,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 121,
+   "part": "roll_key",
+   "researcher_mm3": 0.207,
+   "extra_mm3": 0.207,
+   "depth_mm": 0.3,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 128,
+   "part": "rear_plate",
+   "researcher_mm3": 0.284,
+   "extra_mm3": 4.547,
+   "depth_mm": 0.55,
+   "press_already_in_place_mm3": {
+    "rear_plate|pelvis_frame": 0.284
+   },
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 129,
+   "part": "front_cover",
+   "researcher_mm3": 0.276,
+   "extra_mm3": 0,
+   "depth_mm": 0,
+   "press_already_in_place_mm3": {
+    "front_cover|pelvis_frame": 0.276
+   },
+   "kind": [
+    "chỉ là gân ép có sẵn ở chỗ cuối, trên đường không thêm"
+   ]
+  },
+  {
+   "step": 130,
+   "part": "crotch_strut",
+   "researcher_mm3": 0.138,
+   "extra_mm3": 0.06,
+   "depth_mm": 0.095,
+   "press_already_in_place_mm3": {
+    "crotch_strut|pelvis_frame": 0.138
+   },
+   "kind": [
+    "gân ép có tên trong bước"
+   ]
+  },
+  {
+   "step": 134,
+   "part": "stand_tube",
+   "researcher_mm3": 2.722,
+   "extra_mm3": 2.722,
+   "depth_mm": 0.6,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 136,
+   "part": "hip_lock",
+   "researcher_mm3": 0.195,
+   "extra_mm3": 0.194,
+   "depth_mm": 0.257,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  },
+  {
+   "step": 141,
+   "part": "stand_plug",
+   "researcher_mm3": 2.404,
+   "extra_mm3": 2.404,
+   "depth_mm": 0.547,
+   "press_already_in_place_mm3": {},
+   "kind": [
+    "ngàm có tên trong bước"
+   ]
+  }
+ ],
+ "light_contacts": [
+  {
+   "step": 29,
+   "name": "post inlay: its stud passes the post and snaps into the bone (hooks bent)",
+   "in_researcher_file": true,
+   "pair": [
+    "knee_post_insert",
+    "knee_post_frame"
+   ],
+   "extra_mm3": 0.078,
+   "depth_mm": 0.124,
+   "at": "0.4 mm",
+   "dodge": {
+    "step": 29,
+    "pairs": [
+     [
+      "knee_post_insert",
+      "knee_post_frame"
+     ]
+    ],
+    "touching_positions": 2,
+    "free_with": [
+     {
+      "at_mm": 0.4,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 0.5,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": []
+   }
+  },
+  {
+   "step": 81,
+   "name": "gold panel",
+   "in_researcher_file": true,
+   "pair": [
+    "thigh_gold",
+    "thigh_carbon_front"
+   ],
+   "extra_mm3": 0.105,
+   "depth_mm": 0.236,
+   "at": "1.9 mm",
+   "dodge": {
+    "step": 81,
+    "pairs": [
+     [
+      "thigh_gold",
+      "thigh_carbon_front"
+     ]
+    ],
+    "touching_positions": 48,
+    "free_with": [
+     {
+      "at_mm": 0.5,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 0.6,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 0.7,
+      "tilt_deg": 1.33
+     },
+     {
+      "at_mm": 0.8,
+      "tilt_deg": 1.33
+     },
+     {
+      "at_mm": 1.6,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 1.7,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 1.8,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 1.9,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.0,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.1,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.2,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.3,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.4,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.5,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.6,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.7,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.8,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 2.9,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.0,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.1,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.2,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.3,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.4,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.5,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.6,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.7,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.8,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 3.9,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.0,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.1,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.2,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.3,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.4,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.5,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.6,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.7,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.8,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 4.9,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 5.0,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 5.1,
+      "shift_mm": 0.1
+     },
+     {
+      "at_mm": 5.2,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": [
+     {
+      "at_mm": 0.9,
+      "left_mm3": 0.055
+     },
+     {
+      "at_mm": 1.0,
+      "left_mm3": 0.055
+     },
+     {
+      "at_mm": 1.1,
+      "left_mm3": 0.056
+     },
+     {
+      "at_mm": 1.2,
+      "left_mm3": 0.058
+     },
+     {
+      "at_mm": 1.3,
+      "left_mm3": 0.056
+     },
+     {
+      "at_mm": 1.4,
+      "left_mm3": 0.052
+     },
+     {
+      "at_mm": 1.5,
+      "left_mm3": 0.051
+     }
+    ]
+   }
+  },
+  {
+   "step": 82,
+   "name": "outer white shell with hip collar, slot and its half of the black arch",
+   "in_researcher_file": true,
+   "pair": [
+    "thigh_shell_outer",
+    "thigh_carbon_front"
+   ],
+   "extra_mm3": 0.218,
+   "depth_mm": 0.311,
+   "at": "1.4 mm",
+   "dodge": {
+    "step": 82,
+    "pairs": [
+     [
+      "thigh_shell_outer",
+      "thigh_carbon_front"
+     ],
+     [
+      "hip_well",
+      "thigh_bone"
+     ]
+    ],
+    "touching_positions": 13,
+    "free_with": [
+     {
+      "at_mm": 0.8,
+      "tilt_deg": 0.17
+     },
+     {
+      "at_mm": 0.9,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.0,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.1,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.2,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.3,
+      "tilt_deg": 1.33
+     },
+     {
+      "at_mm": 1.4,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.5,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.6,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.7,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.8,
+      "tilt_deg": 0.33
+     },
+     {
+      "at_mm": 1.9,
+      "tilt_deg": 0.33
+     },
+     {
+      "at_mm": 2.0,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": []
+   }
+  },
+  {
+   "step": 82,
+   "name": "outer white shell with hip collar, slot and its half of the black arch",
+   "in_researcher_file": true,
+   "pair": [
+    "hip_well",
+    "thigh_bone"
+   ],
+   "extra_mm3": 0.051,
+   "depth_mm": 0.049,
+   "at": "1.4 mm",
+   "dodge": {
+    "step": 82,
+    "pairs": [
+     [
+      "thigh_shell_outer",
+      "thigh_carbon_front"
+     ],
+     [
+      "hip_well",
+      "thigh_bone"
+     ]
+    ],
+    "touching_positions": 13,
+    "free_with": [
+     {
+      "at_mm": 0.8,
+      "tilt_deg": 0.17
+     },
+     {
+      "at_mm": 0.9,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.0,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.1,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.2,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.3,
+      "tilt_deg": 1.33
+     },
+     {
+      "at_mm": 1.4,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.5,
+      "tilt_deg": 1.0
+     },
+     {
+      "at_mm": 1.6,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.7,
+      "tilt_deg": 0.67
+     },
+     {
+      "at_mm": 1.8,
+      "tilt_deg": 0.33
+     },
+     {
+      "at_mm": 1.9,
+      "tilt_deg": 0.33
+     },
+     {
+      "at_mm": 2.0,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": []
+   }
+  },
+  {
+   "step": 85,
+   "name": "inner hub",
+   "in_researcher_file": true,
+   "pair": [
+    "knee_hub_in",
+    "arch_side_in"
+   ],
+   "extra_mm3": 0.093,
+   "depth_mm": 0.169,
+   "at": "2.5 mm",
+   "dodge": {
+    "step": 85,
+    "pairs": [
+     [
+      "knee_hub_in",
+      "arch_side_in"
+     ]
+    ],
+    "touching_positions": 9,
+    "free_with": [
+     {
+      "at_mm": 2.1,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.2,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.3,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.4,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.5,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.6,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.7,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.8,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 2.9,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": []
+   }
+  },
+  {
+   "step": 100,
+   "name": "toe_cap (hooks bent)",
+   "in_researcher_file": true,
+   "pair": [
+    "toe_cap",
+    "foot_core"
+   ],
+   "extra_mm3": 0.084,
+   "depth_mm": 0.238,
+   "at": "5.4 mm",
+   "dodge": {
+    "step": 100,
+    "pairs": [
+     [
+      "toe_cap",
+      "foot_core"
+     ]
+    ],
+    "touching_positions": 20,
+    "free_with": [
+     {
+      "at_mm": 4.5,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 4.6,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 4.7,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 4.8,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 4.9,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.0,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.1,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.2,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.3,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.4,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.5,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.6,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.7,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.8,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 5.9,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 6.0,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 6.1,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 6.2,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 6.3,
+      "shift_mm": 0.05
+     },
+     {
+      "at_mm": 6.4,
+      "shift_mm": 0.05
+     }
+    ],
+    "still_touching": []
+   }
+  }
+ ],
+ "hooks": [
+  {
+   "step": 1,
+   "pair": [
+    "servo_lock",
+    "thigh_bone"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.479,
+   "bend_named_mm": 0.62
+  },
+  {
+   "step": 5,
+   "pair": [
+    "horn_cap",
+    "thigh_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.622,
+   "bend_named_mm": 0.77
+  },
+  {
+   "step": 9,
+   "pair": [
+    "slide_stop",
+    "front_plate"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.351,
+   "bend_named_mm": 0.45
+  },
+  {
+   "step": 10,
+   "pair": [
+    "ankle_servo_lower",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.503,
+   "bend_named_mm": 0.5
+  },
+  {
+   "step": 22,
+   "pair": [
+    "servo_clamp_mid",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.536,
+   "bend_named_mm": 0.5
+  },
+  {
+   "step": 23,
+   "pair": [
+    "servo_clamp_top",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.388,
+   "bend_named_mm": 0.45
+  },
+  {
+   "step": 26,
+   "pair": [
+    "cup_plug_out",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.215,
+   "bend_named_mm": 0.25
+  },
+  {
+   "step": 26,
+   "pair": [
+    "cup_plug_out",
+    "cup_liner_out"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.215,
+   "bend_named_mm": 0.25
+  },
+  {
+   "step": 27,
+   "pair": [
+    "cup_plug_in",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.213,
+   "bend_named_mm": 0.25
+  },
+  {
+   "step": 27,
+   "pair": [
+    "cup_plug_in",
+    "cup_liner_inn"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.215,
+   "bend_named_mm": 0.25
+  },
+  {
+   "step": 29,
+   "pair": [
+    "knee_post_insert",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.154,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 53,
+   "pair": [
+    "ankle_ring_out",
+    "ankle_ring_inn"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.24,
+   "bend_named_mm": 0.24
+  },
+  {
+   "step": 54,
+   "pair": [
+    "ankle_disc_out",
+    "ankle_hub_out"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.164,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 55,
+   "pair": [
+    "ankle_disc_in",
+    "ankle_hub_in"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.161,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 57,
+   "pair": [
+    "foot_disc_out",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.112,
+   "bend_named_mm": 0.12
+  },
+  {
+   "step": 58,
+   "pair": [
+    "foot_disc_in",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.143,
+   "bend_named_mm": 0.15
+  },
+  {
+   "step": 59,
+   "pair": [
+    "foot_strap",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.173,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 60,
+   "pair": [
+    "instep_plate",
+    "foot_base"
+   ],
+   "places": 4,
+   "hooks_named": 2,
+   "depth_mm": 0.153,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 61,
+   "pair": [
+    "heel_shell",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.152,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 67,
+   "pair": [
+    "sole_outsole",
+    "foot_base"
+   ],
+   "places": 10,
+   "hooks_named": 5,
+   "depth_mm": 0.167,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 67,
+   "pair": [
+    "sole_outsole",
+    "sole_welt"
+   ],
+   "places": 6,
+   "hooks_named": 5,
+   "depth_mm": 0.069,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 72,
+   "pair": [
+    "thigh_inner_black",
+    "thigh_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.152,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 76,
+   "pair": [
+    "hip_strut",
+    "thigh_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.174,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 77,
+   "pair": [
+    "arch_side_out",
+    "thigh_shell_outer"
+   ],
+   "places": 6,
+   "hooks_named": 1,
+   "depth_mm": 0.113,
+   "bend_named_mm": 0.13
+  },
+  {
+   "step": 78,
+   "pair": [
+    "arch_side_in",
+    "thigh_shell_inner"
+   ],
+   "places": 7,
+   "hooks_named": 1,
+   "depth_mm": 0.115,
+   "bend_named_mm": 0.13
+  },
+  {
+   "step": 83,
+   "pair": [
+    "thigh_spear",
+    "thigh_shell_inner"
+   ],
+   "places": 4,
+   "hooks_named": 3,
+   "depth_mm": 0.131,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 83,
+   "pair": [
+    "thigh_spear",
+    "thigh_shell_outer"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.131,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 86,
+   "pair": [
+    "carrier_out",
+    "knee_block"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.4,
+   "bend_named_mm": 0.45
+  },
+  {
+   "step": 88,
+   "pair": [
+    "carrier_in",
+    "knee_block"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.4,
+   "bend_named_mm": 0.45
+  },
+  {
+   "step": 94,
+   "pair": [
+    "shin_half_out",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.25,
+   "bend_named_mm": 0.31
+  },
+  {
+   "step": 95,
+   "pair": [
+    "shin_half_inn",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.25,
+   "bend_named_mm": 0.31
+  },
+  {
+   "step": 96,
+   "pair": [
+    "shin_front_plate",
+    "collar_half_inn"
+   ],
+   "places": 2,
+   "hooks_named": 4,
+   "depth_mm": 0.15,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 96,
+   "pair": [
+    "shin_front_plate",
+    "collar_half_out"
+   ],
+   "places": 2,
+   "hooks_named": 4,
+   "depth_mm": 0.15,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 96,
+   "pair": [
+    "shin_front_plate",
+    "shin_half_inn"
+   ],
+   "places": 2,
+   "hooks_named": 4,
+   "depth_mm": 0.15,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 96,
+   "pair": [
+    "shin_front_plate",
+    "shin_half_out"
+   ],
+   "places": 2,
+   "hooks_named": 4,
+   "depth_mm": 0.15,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 97,
+   "pair": [
+    "calf_strip",
+    "collar_half_inn"
+   ],
+   "places": 2,
+   "hooks_named": 2,
+   "depth_mm": 0.13,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 97,
+   "pair": [
+    "calf_strip",
+    "collar_half_out"
+   ],
+   "places": 2,
+   "hooks_named": 2,
+   "depth_mm": 0.13,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 98,
+   "pair": [
+    "calf_spear",
+    "calf_strip"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.13,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 98,
+   "pair": [
+    "calf_spear",
+    "shin_half_inn"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.131,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 98,
+   "pair": [
+    "calf_spear",
+    "shin_half_out"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.131,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 99,
+   "pair": [
+    "shin_crest",
+    "shin_front_plate"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.132,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 99,
+   "pair": [
+    "shin_crest",
+    "shin_half_inn"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.131,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 99,
+   "pair": [
+    "shin_crest",
+    "shin_half_out"
+   ],
+   "places": 2,
+   "hooks_named": 3,
+   "depth_mm": 0.132,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 100,
+   "pair": [
+    "toe_cap",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.153,
+   "bend_named_mm": 0.16
+  },
+  {
+   "step": 101,
+   "pair": [
+    "heel_tab",
+    "foot_base"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.172,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 103,
+   "pair": [
+    "waist_key",
+    "pelvis_frame"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.15,
+   "bend_named_mm": 0.2
+  },
+  {
+   "step": 105,
+   "pair": [
+    "roll_cover",
+    "pelvis_frame"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.4,
+   "bend_named_mm": 0.45
+  },
+  {
+   "step": 118,
+   "pair": [
+    "pitch_cover",
+    "hip_yoke"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.3,
+   "bend_named_mm": 0.3
+  },
+  {
+   "step": 121,
+   "pair": [
+    "roll_key",
+    "pelvis_frame"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.3,
+   "bend_named_mm": 0.3
+  },
+  {
+   "step": 126,
+   "pair": [
+    "hip_yoke",
+    "buttock_rim"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.639,
+   "bend_named_mm": 0.75
+  },
+  {
+   "step": 127,
+   "pair": [
+    "buttock_shell",
+    "buttock_rim"
+   ],
+   "places": 6,
+   "hooks_named": 3,
+   "depth_mm": 0.145,
+   "bend_named_mm": 0.15
+  },
+  {
+   "step": 128,
+   "pair": [
+    "rear_plate",
+    "pelvis_frame"
+   ],
+   "places": 7,
+   "hooks_named": 1,
+   "depth_mm": 0.55,
+   "bend_named_mm": 0.6
+  },
+  {
+   "step": 131,
+   "pair": [
+    "crotch_plate",
+    "front_cover"
+   ],
+   "places": 8,
+   "hooks_named": 4,
+   "depth_mm": 0.145,
+   "bend_named_mm": 0.15
+  },
+  {
+   "step": 132,
+   "pair": [
+    "belt_white",
+    "belt_liner"
+   ],
+   "places": 6,
+   "hooks_named": 3,
+   "depth_mm": 0.112,
+   "bend_named_mm": 0.12
+  },
+  {
+   "step": 133,
+   "pair": [
+    "belt_gold",
+    "belt_liner"
+   ],
+   "places": 6,
+   "hooks_named": 3,
+   "depth_mm": 0.099,
+   "bend_named_mm": 0.09
+  },
+  {
+   "step": 134,
+   "pair": [
+    "stand_tube",
+    "pelvis_frame"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.6,
+   "bend_named_mm": 0.6
+  },
+  {
+   "step": 136,
+   "pair": [
+    "hip_lock",
+    "thigh_bone"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.257,
+   "bend_named_mm": 0.25
+  },
+  {
+   "step": 137,
+   "pair": [
+    "hip_disc",
+    "thigh_bone"
+   ],
+   "places": 4,
+   "hooks_named": 2,
+   "depth_mm": 0.171,
+   "bend_named_mm": 0.19
+  },
+  {
+   "step": 138,
+   "pair": [
+    "servo_clamp_mid",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.536,
+   "bend_named_mm": 0.5
+  },
+  {
+   "step": 140,
+   "pair": [
+    "ankle_servo_lower",
+    "shin_bone"
+   ],
+   "places": 2,
+   "hooks_named": 1,
+   "depth_mm": 0.503,
+   "bend_named_mm": 0.5
+  },
+  {
+   "step": 141,
+   "pair": [
+    "stand_plug",
+    "pelvis_frame"
+   ],
+   "places": 1,
+   "hooks_named": 1,
+   "depth_mm": 0.547,
+   "bend_named_mm": 0.55
+  }
+ ],
+ "order": {
+  "part_types": 140,
+  "parts_in_robot": 271,
+  "stl_files": 140,
+  "types_in_finished_unit": 139,
+  "not_placed": [
+   "stand_plug"
+  ],
+  "mounted_twice": [],
+  "names_unknown": [],
+  "order_faults": [],
+  "never_named_in_a_step": [
+   "pelvis_frame",
+   "stand_plug"
+  ],
+  "first_step": {
+   "thigh_shell_outer": 77,
+   "thigh_shell_inner": 78,
+   "thigh_gold": 81,
+   "thigh_carbon_rear": 74,
+   "thigh_carbon_front": 75,
+   "thigh_inner_black": 72,
+   "thigh_gap": 73,
+   "hip_well": 82,
+   "hip_disc": 137,
+   "thigh_slot": 79,
+   "hip_strut": 76,
+   "knee_cap": 91,
+   "knee_skirt": 37,
+   "knee_disc_out": 89,
+   "knee_disc_in": 90,
+   "knee_hub_out": 84,
+   "knee_hub_in": 85,
+   "knee_drum_out": 33,
+   "knee_drum_in": 87,
+   "knee_barrel": 31,
+   "knee_link_bar": 32,
+   "knee_barrel_gap": 30,
+   "knee_post_frame": 28,
+   "knee_post_insert": 29,
+   "cup_liner_out": 24,
+   "cup_liner_inn": 25,
+   "calf_strip": 97,
+   "toe_cap": 100,
+   "instep_plate": 60,
+   "heel_shell": 61,
+   "heel_tab": 101,
+   "foot_disc_out": 57,
+   "foot_disc_in": 58,
+   "foot_strap": 59,
+   "foot_core": 56,
+   "sole_welt": 66,
+   "sole_outsole": 67,
+   "ankle_disc_out": 54,
+   "ankle_disc_in": 55,
+   "thigh_bone": 0,
+   "knee_block": 30,
+   "carrier_out": 86,
+   "carrier_in": 87,
+   "knee_servo": 0,
+   "knee_horn": 2,
+   "knee_link": 3,
+   "knee_pin_upper": 70,
+   "knee_pin_lower": 36,
+   "link_dowel": 71,
+   "shin_bone": 10,
+   "ankle_servo_upper": 11,
+   "ankle_horn_upper": 12,
+   "ankle_rod_upper": 13,
+   "ankle_servo_lower": 10,
+   "ankle_horn_lower": 17,
+   "ankle_rod_lower": 18,
+   "servo_clamp_top": 23,
+   "servo_clamp_mid": 14,
+   "ankle_cross": 38,
+   "ankle_hub_out": 42,
+   "ankle_hub_in": 43,
+   "ankle_pin_pitch": 51,
+   "ankle_pin_roll": 39,
+   "foot_riser": 38,
+   "foot_base": 56,
+   "ball_stud_up": 40,
+   "ball_stud_lo": 41,
+   "front_plate": 6,
+   "slide_rod_1": 7,
+   "slide_rod_2": 8,
+   "slide_wire": 34,
+   "arch_side_in": 78,
+   "arch_side_out": 77,
+   "servo_lock": 1,
+   "horn_cap": 5,
+   "link_pin": 4,
+   "slide_stop": 9,
+   "ankle_ball_pin_upper": 12,
+   "ankle_cup_upper_horn": 13,
+   "ankle_cup_upper_foot": 15,
+   "ankle_ball_pin_lower": 17,
+   "ankle_cup_lower_horn": 18,
+   "ankle_cup_lower_foot": 19,
+   "sole_pin_1": 63,
+   "sole_pin_2": 64,
+   "sole_pin_3": 65,
+   "cup_plug_out": 26,
+   "cup_plug_in": 27,
+   "hip_lock": 136,
+   "shin_half_out": 92,
+   "shin_half_inn": 93,
+   "collar_half_out": 92,
+   "collar_half_inn": 93,
+   "shin_front_plate": 96,
+   "calf_spear": 98,
+   "shin_crest": 99,
+   "ankle_ring_inn": 52,
+   "ankle_ring_out": 53,
+   "thigh_spear": 83,
+   "pelvis_frame": 102,
+   "waist_servo": 102,
+   "waist_horn": 102,
+   "roll_servo": 104,
+   "waist_key": 103,
+   "stand_tube": 134,
+   "roll_cover": 105,
+   "roll_shaft": 120,
+   "roll_key": 121,
+   "roll_horn": 104,
+   "roll_crank_pin": 104,
+   "roll_link": 104,
+   "hip_yoke": 106,
+   "pitch_cover": 118,
+   "pitch_servo": 116,
+   "bearing_pitch_out": 106,
+   "bearing_pitch_in": 108,
+   "spacer_pitch": 107,
+   "bearing_roll_rear": 109,
+   "bearing_roll_front": 111,
+   "spacer_roll": 110,
+   "roll_arm_pin": 122,
+   "pitch_horn": 116,
+   "pitch_crank_pin": 116,
+   "pitch_link": 116,
+   "hip_flange": 112,
+   "pitch_shaft": 115,
+   "flange_pin_3": 113,
+   "flange_pin_2": 114,
+   "pitch_arm_pin": 117,
+   "hip_drum": 124,
+   "buttock_rim": 126,
+   "buttock_shell": 127,
+   "front_cover": 129,
+   "belt_liner": 125,
+   "rear_plate": 128,
+   "crotch_strut": 130,
+   "crotch_plate": 131,
+   "belt_white": 132,
+   "belt_gold": 133,
+   "stand_plug": null
+  },
+  "words_for_screw_or_glue": []
+ },
+ "rod_through_yoke": {
+  "note": "0 = chỗ cuối của ách; số âm = ách tụt xuống phía chén bàn chân (mm dọc thanh)",
+  "yoke_free_mm": [
+   -61.0,
+   8.0
+  ],
+  "stopped_below_by": [
+   {
+    "pair": [
+     "servo_clamp_mid",
+     "ankle_cup_upper_foot"
+    ],
+    "extra_mm3": 5.124,
+    "at": "-67.75 mm",
+    "depth_mm": 0.937
+   }
+  ],
+  "stopped_above_by": [
+   {
+    "pair": [
+     "servo_clamp_mid",
+     "ankle_cup_upper_horn"
+    ],
+    "extra_mm3": 3.335,
+    "at": "11.25 mm",
+    "depth_mm": 0.883
+   }
+  ],
+  "foot_cup_clip": {
+   "what": "chạm của ách khi ách treo ở từng chỗ; rỗng = thông",
+   "touching": {
+    "-61": [
+     [
+      [
+       "ankle_cup_upper_foot",
+       "servo_clamp_mid"
+      ],
+      6.258,
+      0.959
+     ]
+    ],
+    "-59": [
+     [
+      [
+       "ankle_cup_upper_foot",
+       "servo_clamp_mid"
+      ],
+      2.66,
+      0.929
+     ]
+    ]
+   },
+   "tried": [
+    "-61",
+    "-59",
+    "-57",
+    "-55",
+    "-53",
+    "-51",
+    "-49",
+    "-47",
+    "-45",
+    "-43",
+    "-41",
+    "-39",
+    "-37",
+    "-35",
+    "-33",
+    "-31",
+    "-29",
+    "-27",
+    "-25",
+    "-23",
+    "-21",
+    "-19",
+    "-17",
+    "-15",
+    "-13",
+    "-11",
+    "-9",
+    "-7",
+    "-5",
+    "-3",
+    "-1",
+    "0",
+    "1",
+    "3",
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  "rod_on_crank": {
+   "what": "chạm của ách khi ách treo ở từng chỗ; rỗng = thông",
+   "touching": {},
+   "tried": [
+    "-61",
+    "-59",
+    "-57",
+    "-55",
+    "-53",
+    "-51",
+    "-49",
+    "-47",
+    "-45",
+    "-43",
+    "-41",
+    "-39",
+    "-37",
+    "-35",
+    "-33",
+    "-31",
+    "-29",
+    "-27",
+    "-25",
+    "-23",
+    "-21",
+    "-19",
+    "-17",
+    "-15",
+    "-13",
+    "-11",
+    "-9",
+    "-7",
+    "-5",
+    "-3",
+    "-1",
+    "0",
+    "1",
+    "3",
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  "bare_rod_through_yoke": {
+   "what": "bước rod-yoke, đo tới 0,001 mm³: chỗ nào chạm, lệch ngang bao nhiêu thì hết chạm",
+   "touching": [
+    {
+     "at_mm": 66.25,
+     "mm3": 0.006,
+     "free_when_moved_aside_mm": 0.05,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 66.5,
+     "mm3": 0.01,
+     "free_when_moved_aside_mm": 0.05,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 66.75,
+     "mm3": 0.011,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 67.0,
+     "mm3": 0.012,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 67.25,
+     "mm3": 0.014,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 67.5,
+     "mm3": 0.015,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 67.75,
+     "mm3": 0.016,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 68.0,
+     "mm3": 0.017,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 68.25,
+     "mm3": 0.018,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 68.5,
+     "mm3": 0.02,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 68.75,
+     "mm3": 0.021,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 69.0,
+     "mm3": 0.022,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 69.25,
+     "mm3": 0.024,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 69.5,
+     "mm3": 0.025,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 69.75,
+     "mm3": 0.027,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 70.0,
+     "mm3": 0.028,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 70.25,
+     "mm3": 0.03,
+     "free_when_moved_aside_mm": 0.1,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 70.5,
+     "mm3": 0.032,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 70.75,
+     "mm3": 0.033,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 71.0,
+     "mm3": 0.035,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 240
+    },
+    {
+     "at_mm": 71.25,
+     "mm3": 0.037,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 71.5,
+     "mm3": 0.037,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 71.75,
+     "mm3": 0.024,
+     "free_when_moved_aside_mm": 0.15,
+     "towards_deg": 270
+    },
+    {
+     "at_mm": 72.0,
+     "mm3": 0.005,
+     "free_when_moved_aside_mm": 0.05,
+     "towards_deg": 270
+    }
+   ]
+  },
+  "back_to_place_with_crank": [],
+  "old_order_both_cups_first": [
+   {
+    "pair": [
+     "ankle_cup_upper_foot",
+     "servo_clamp_mid"
+    ],
+    "extra_mm3": 5.124,
+    "at": "67.75 mm",
+    "depth_mm": 0.937
+   }
+  ]
+ },
+ "thigh_spear": {
+  "spear_off_finished_robot": [
+   {
+    "pair": [
+     "thigh_spear",
+     "thigh_shell_outer"
+    ],
+    "extra_mm3": 0.062,
+    "depth_mm": 0.131,
+    "small": false,
+    "spots": [
+     {
+      "centre": [
+       -41.6,
+       -15.9,
+       189.7
+      ],
+      "size": [
+       0.37,
+       0.44,
+       1.17
+      ],
+      "mm3": 0.031,
+      "depth_mm": 0.13
+     },
+     {
+      "centre": [
+       -39.7,
+       -15.6,
+       189.4
+      ],
+      "size": [
+       0.39,
+       0.44,
+       1.17
+      ],
+      "mm3": 0.032,
+      "depth_mm": 0.131
+     }
+    ]
+   },
+   {
+    "pair": [
+     "thigh_spear",
+     "thigh_shell_inner"
+    ],
+    "extra_mm3": 0.122,
+    "depth_mm": 0.131,
+    "small": false,
+    "spots": [
+     {
+      "centre": [
+       -41.5,
+       -15.0,
+       177.9
+      ],
+      "size": [
+       0.37,
+       0.44,
+       1.17
+      ],
+      "mm3": 0.031,
+      "depth_mm": 0.13
+     },
+     {
+      "centre": [
+       -39.5,
+       -14.7,
+       177.6
+      ],
+      "size": [
+       0.39,
+       0.44,
+       1.17
+      ],
+      "mm3": 0.032,
+      "depth_mm": 0.131
+     },
+     {
+      "centre": [
+       -37.9,
+       -16.0,
+       184.0
+      ],
+      "size": [
+       0.36,
+       0.44,
+       1.12
+      ],
+      "mm3": 0.03,
+      "depth_mm": 0.13
+     },
+     {
+      "centre": [
+       -36.0,
+       -15.8,
+       183.8
+      ],
+      "size": [
+       0.38,
+       0.44,
+       1.12
+      ],
+      "mm3": 0.03,
+      "depth_mm": 0.131
+     }
+    ]
+   }
+  ],
+  "outer_shell_from_inner": {
+   "ra ngoài": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": "quá 3",
+     "stopped_by": null
+    }
+   },
+   "vào trong": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.2,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_shell_inner"
+     ]
+    }
+   },
+   "ra trước": {
+    "with_spear": {
+     "free_mm": 0.3,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_shell_inner"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.3,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_shell_inner"
+     ]
+    }
+   },
+   "ra sau": {
+    "with_spear": {
+     "free_mm": 0.1,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": "quá 3",
+     "stopped_by": null
+    }
+   },
+   "lên": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.45,
+     "stopped_by": [
+      "arch_side_out",
+      "thigh_shell_inner"
+     ]
+    }
+   },
+   "xuống": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.3,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_shell_inner"
+     ]
+    }
+   },
+   "đường rời": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_outer",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": "quá 3",
+     "stopped_by": null
+    }
+   }
+  },
+  "inner_shell_from_outer": {
+   "ra ngoài": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.2,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_shell_outer"
+     ]
+    }
+   },
+   "vào trong": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": "quá 3",
+     "stopped_by": null
+    }
+   },
+   "ra trước": {
+    "with_spear": {
+     "free_mm": 0.25,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": "quá 3",
+     "stopped_by": null
+    }
+   },
+   "ra sau": {
+    "with_spear": {
+     "free_mm": 0.1,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.3,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_shell_outer"
+     ]
+    }
+   },
+   "lên": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.3,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_shell_outer"
+     ]
+    }
+   },
+   "xuống": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 0.45,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "arch_side_out"
+     ]
+    }
+   },
+   "đường rời": {
+    "with_spear": {
+     "free_mm": 0.05,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_spear"
+     ]
+    },
+    "without_spear": {
+     "free_mm": 1.15,
+     "stopped_by": [
+      "thigh_shell_inner",
+      "thigh_shell_outer"
+     ]
+    }
+   }
+  },
+  "outer_shell_off_the_thigh": {
+   "with_spear": {
+    "free_mm": 0.1,
+    "stopped_by": [
+     "thigh_shell_outer",
+     "thigh_spear"
+    ]
+   },
+   "without_spear": {
+    "free_mm": "quá 3",
+    "stopped_by": null
+   },
+   "note": "ngưỡng 0,3 mm³ để bỏ qua chỗ chạm nhẹ đã khai của bước này"
+  }
+ },
+ "ankle_servo_service": {
+  "steps": [
+   {
+    "step": 138,
+    "group": "service",
+    "name": "yoke with upper crank and rod off",
+    "onto": "shin_bone",
+    "obstacles": 8,
+    "positions": 104,
+    "path": "way_out_world",
+    "result": "chạm, giải thích được",
+    "researcher": {
+     "ok": true,
+     "worst_overlap_mm3": 0.0,
+     "between": null
+    },
+    "contacts": [
+     {
+      "pair": [
+       "servo_clamp_mid",
+       "shin_bone"
+      ],
+      "extra_mm3": 5.382,
+      "depth_mm": 0.536,
+      "at": "2.3 mm",
+      "kind": "ngàm có tên trong bước",
+      "places": 2,
+      "place_centres": [
+       [
+        -60.5,
+        -9.2,
+        105.6
+       ],
+       [
+        -44.3,
+        -4.9,
+        103.1
+       ]
+      ],
+      "place_depths_mm": [
+       0.536,
+       0.513
+      ],
+      "hook_on": "servo_clamp_mid",
+      "bend_named_mm": 0.5
+     }
+    ],
+    "small_mm3": 0,
+    "overlap_in_place": {},
+    "note": "Lời của bước không nói phải gỡ gì trước. Chân còn lắp gối thì phải gỡ knee_cap, rồi knee_skirt, rồi servo_clamp_top; để nguyên thì vướng (ankle_servo_service.with_other_parts_still_mounted)."
+   },
+   {
+    "step": 139,
+    "group": "service",
+    "name": "upper servo out, lower servo stays",
+    "onto": "shin_bone",
+    "obstacles": 7,
+    "positions": 118,
+    "path": "way_out_world",
+    "result": "thông",
+    "researcher": {
+     "ok": true,
+     "worst_overlap_mm3": 0.005,
+     "between": [
+      "ankle_servo_upper",
+      "shin_bone"
+     ]
+    },
+    "contacts": [],
+    "small_mm3": 0,
+    "overlap_in_place": {}
+   },
+   {
+    "step": 140,
+    "group": "service",
+    "name": "lower servo out after that",
+    "onto": "shin_bone",
+    "obstacles": 1,
+    "positions": 123,
+    "path": "way_out_world",
+    "result": "chạm, giải thích được",
+    "researcher": {
+     "ok": true,
+     "worst_overlap_mm3": 0.0,
+     "between": null
+    },
+    "contacts": [
+     {
+      "pair": [
+       "ankle_servo_lower",
+       "shin_bone"
+      ],
+      "extra_mm3": 2.008,
+      "depth_mm": 0.503,
+      "at": "1.4 mm",
+      "kind": "ngàm có tên trong bước",
+      "places": 2,
+      "place_centres": [
+       [
+        -65.4,
+        -3.2,
+        74.6
+       ],
+       [
+        -55.3,
+        -0.5,
+        73.0
+       ]
+      ],
+      "place_depths_mm": [
+       0.503,
+       0.503
+      ],
+      "hook_on": "shin_bone",
+      "bend_named_mm": 0.5
+     }
+    ],
+    "small_mm3": 0,
+    "overlap_in_place": {},
+    "note": "Ra được khi tay quay dưới đã gỡ, và cả khi tay quay với thanh còn nằm trên servo (ankle_servo_service.with_other_parts_still_mounted)."
+   }
+  ],
+  "with_other_parts_still_mounted": {
+   "still_mounted": [
+    "arch_side_in",
+    "arch_side_out",
+    "carrier_in",
+    "carrier_out",
+    "cup_liner_inn",
+    "cup_liner_out",
+    "cup_plug_in",
+    "cup_plug_out",
+    "front_plate",
+    "hip_strut",
+    "hip_well",
+    "horn_cap",
+    "knee_barrel",
+    "knee_barrel_gap",
+    "knee_block",
+    "knee_cap",
+    "knee_disc_in",
+    "knee_disc_out",
+    "knee_drum_in",
+    "knee_drum_out",
+    "knee_horn",
+    "knee_hub_in",
+    "knee_hub_out",
+    "knee_link",
+    "knee_link_bar",
+    "knee_pin_lower",
+    "knee_pin_upper",
+    "knee_post_frame",
+    "knee_post_insert",
+    "knee_servo",
+    "knee_skirt",
+    "link_dowel",
+    "link_pin",
+    "servo_lock",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_stop",
+    "slide_wire",
+    "thigh_bone",
+    "thigh_carbon_front",
+    "thigh_carbon_rear",
+    "thigh_gap",
+    "thigh_gold",
+    "thigh_inner_black",
+    "thigh_shell_inner",
+    "thigh_shell_outer",
+    "thigh_slot",
+    "thigh_spear"
+   ],
+   "cap_and_skirt_left_on": {
+    "works": false,
+    "steps": {
+     "clamp-top": [
+      {
+       "pair": [
+        "servo_clamp_top",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.732,
+       "depth_mm": 0.388,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      },
+      {
+       "pair": [
+        "servo_clamp_top",
+        "knee_skirt"
+       ],
+       "extra_mm3": 90.387,
+       "depth_mm": 1.349,
+       "at": "15.5 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "servo_clamp_top",
+        "knee_cap"
+       ],
+       "extra_mm3": 81.729,
+       "depth_mm": 1.71,
+       "at": "18.5 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      }
+     ],
+     "service-yoke": [
+      {
+       "pair": [
+        "servo_clamp_mid",
+        "shin_bone"
+       ],
+       "extra_mm3": 5.382,
+       "depth_mm": 0.536,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      },
+      {
+       "pair": [
+        "servo_clamp_mid",
+        "knee_skirt"
+       ],
+       "extra_mm3": 11.103,
+       "depth_mm": 1.195,
+       "at": "11.75 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_horn_upper",
+        "knee_skirt"
+       ],
+       "extra_mm3": 66.483,
+       "depth_mm": 1.53,
+       "at": "18.5 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_ball_pin_upper",
+        "knee_skirt"
+       ],
+       "extra_mm3": 15.909,
+       "depth_mm": 1.521,
+       "at": "13 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_cup_upper_horn",
+        "knee_skirt"
+       ],
+       "extra_mm3": 19.537,
+       "depth_mm": 1.458,
+       "at": "15.5 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_rod_upper",
+        "knee_skirt"
+       ],
+       "extra_mm3": 0.853,
+       "depth_mm": 0.707,
+       "at": "13.5 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_horn_upper",
+        "knee_cap"
+       ],
+       "extra_mm3": 51.074,
+       "depth_mm": 0.896,
+       "at": "22 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      }
+     ],
+     "service-upper": [
+      {
+       "pair": [
+        "ankle_servo_upper",
+        "knee_skirt"
+       ],
+       "extra_mm3": 628.95,
+       "depth_mm": 6.039,
+       "at": "29 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      },
+      {
+       "pair": [
+        "ankle_servo_upper",
+        "knee_cap"
+       ],
+       "extra_mm3": 167.849,
+       "depth_mm": 6.035,
+       "at": "32 mm",
+       "kind": "không có trong hồ sơ",
+       "explained": false
+      }
+     ],
+     "service-lower, crank and rod still on it": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ],
+     "lower-crank": [],
+     "service-lower": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ]
+    }
+   },
+   "cap_then_skirt_off_first": {
+    "works": true,
+    "steps": {
+     "knee_cap": [],
+     "knee_skirt": [],
+     "clamp-top": [
+      {
+       "pair": [
+        "servo_clamp_top",
+        "shin_bone"
+       ],
+       "extra_mm3": 0.732,
+       "depth_mm": 0.388,
+       "at": "1.5 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ],
+     "service-yoke": [
+      {
+       "pair": [
+        "servo_clamp_mid",
+        "shin_bone"
+       ],
+       "extra_mm3": 5.382,
+       "depth_mm": 0.536,
+       "at": "2.3 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ],
+     "service-upper": [],
+     "service-lower, crank and rod still on it": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ],
+     "lower-crank": [],
+     "service-lower": [
+      {
+       "pair": [
+        "ankle_servo_lower",
+        "shin_bone"
+       ],
+       "extra_mm3": 2.008,
+       "depth_mm": 0.503,
+       "at": "1.4 mm",
+       "kind": "ngàm có tên trong bước",
+       "explained": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "stand_plug": {
+  "step": 141,
+  "group": "stand plug",
+  "name": "trapezoid plug into the empty socket, from behind; out again with a finger nail in the groove at its lower edge",
+  "onto": "pelvis_frame",
+  "obstacles": 269,
+  "positions": 101,
+  "path": "way_out_world",
+  "result": "chạm, giải thích được",
+  "researcher": {
+   "ok": true,
+   "worst_overlap_mm3": 2.404,
+   "between": [
+    "stand_plug",
+    "pelvis_frame"
+   ]
+  },
+  "contacts": [
+   {
+    "pair": [
+     "stand_plug",
+     "pelvis_frame"
+    ],
+    "extra_mm3": 2.404,
+    "depth_mm": 0.547,
+    "at": "2.8 mm",
+    "kind": "ngàm có tên trong bước",
+    "places": 1,
+    "place_centres": [
+     [
+      0.0,
+      -25.0,
+      245.3
+     ]
+    ],
+    "place_depths_mm": [
+     0.547
+    ],
+    "hook_on": "pelvis_frame",
+    "bend_named_mm": 0.55
+   }
+  ],
+  "small_mm3": 0,
+  "overlap_in_place": {}
+ },
+ "hip_lock": {
+  "locked_pull_0_2mm": 1.181,
+  "open_pull_0_2mm": 0.0,
+  "locked_axial_play_mm": 0.1,
+  "bump_over_plate_mm3": {
+   "2": 0.024,
+   "5": 0.105,
+   "10": 0.193,
+   "45": 0.194,
+   "90": 0.194,
+   "120": 0.194,
+   "-45": 0.194,
+   "-90": 0.195,
+   "-120": 0.195
+  },
+  "disc_against_open_ring": 6.628,
+  "disc_lets_ring_turn_deg": 1.25
+ },
+ "control": {
+  "bước 75 ở tư thế thẳng": [
+   {
+    "pair": [
+     "thigh_carbon_front",
+     "knee_skirt"
+    ],
+    "extra_mm3": 5.821,
+    "at": "2.9 mm"
+   }
+  ],
+  "bước 94 ở tư thế thẳng": [
+   {
+    "pair": [
+     "shin_half_out",
+     "shin_bone"
+    ],
+    "extra_mm3": 0.226,
+    "at": "2.7 mm"
+   }
+  ]
+ },
+ "joins_without_own_step": {
+  "hip_well": {
+   "part": "hip_well",
+   "best_way": "vào trong",
+   "contacts": [],
+   "ok": true
+  },
+  "waist_horn": {
+   "part": "waist_horn",
+   "best_way": "ra ngoài",
+   "contacts": [],
+   "ok": true
+  },
+  "roll_horn": {
+   "part": "roll_horn",
+   "best_way": "ra ngoài",
+   "contacts": [],
+   "ok": true
+  },
+  "roll_crank_pin": {
+   "part": "roll_crank_pin",
+   "best_way": "ra sau",
+   "contacts": [],
+   "ok": true
+  },
+  "roll_link": {
+   "part": "roll_link",
+   "best_way": "ra sau",
+   "contacts": [],
+   "ok": true
+  },
+  "pitch_horn": {
+   "part": "pitch_horn",
+   "best_way": "ra ngoài",
+   "contacts": [],
+   "ok": true
+  },
+  "pitch_crank_pin": {
+   "part": "pitch_crank_pin",
+   "best_way": "ra ngoài",
+   "contacts": [],
+   "ok": true
+  },
+  "pitch_link": {
+   "part": "pitch_link",
+   "best_way": "ra ngoài",
+   "contacts": [],
+   "ok": true
+  }
+ },
+ "pose_changes": {
+  "tu-the-sau-74": {
+   "after_step": 74,
+   "start": {},
+   "end": {
+    "knee": 60.0
+   },
+   "positions": 13,
+   "contacts": [],
+   "ok": true
+  },
+  "tu-the-sau-75": {
+   "after_step": 75,
+   "start": {
+    "knee": 60.0
+   },
+   "end": {},
+   "positions": 13,
+   "contacts": [],
+   "ok": true
+  },
+  "tu-the-sau-93": {
+   "after_step": 93,
+   "start": {},
+   "end": {
+    "ankle_pitch": -18.0
+   },
+   "positions": 10,
+   "contacts": [],
+   "ok": true
+  },
+  "tu-the-sau-99": {
+   "after_step": 99,
+   "start": {
+    "ankle_pitch": -18.0
+   },
+   "end": {},
+   "positions": 10,
+   "contacts": [],
+   "ok": true
+  },
+  "tu-the-sau-125": {
+   "after_step": 125,
+   "start": {},
+   "end": {
+    "hip_roll": 15
+   },
+   "positions": 10,
+   "contacts": [],
+   "ok": true
+  },
+  "tu-the-sau-126": {
+   "after_step": 126,
+   "start": {
+    "hip_roll": 15
+   },
+   "end": {},
+   "positions": 10,
+   "contacts": [],
+   "ok": true
+  }
+ },
+ "escape": {
+  "how": "loang từ chỗ cuối trên lưới 0,05 mm và 0,25 độ, 6 chiều, ngàm như in ra, robot đã xong; out = ra xa 2,5 mm; every_way_tried = đã thử hết, không còn chỗ trống nào khác",
+  "spear": {
+   "parts": [
+    "thigh_spear"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.31,
+   "largest_turn_deg": 2.5,
+   "positions": 19839,
+   "stopped_by": [
+    "thigh_shell_inner",
+    "thigh_shell_outer"
+   ]
+  },
+  "vo-ngoai": {
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.07,
+   "largest_turn_deg": 0.25,
+   "positions": 107,
+   "stopped_by": [
+    "thigh_spear",
+    "thigh_bone",
+    "hip_disc",
+    "thigh_carbon_front"
+   ]
+  },
+  "vo-trong": {
+   "parts": [
+    "thigh_shell_inner",
+    "arch_side_in"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.21,
+   "largest_turn_deg": 0.5,
+   "positions": 917,
+   "stopped_by": [
+    "thigh_spear",
+    "thigh_bone"
+   ]
+  },
+  "roll_cover": {
+   "parts": [
+    "roll_cover"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.3,
+   "largest_turn_deg": 0.75,
+   "positions": 3535,
+   "stopped_by": [
+    "pelvis_frame"
+   ]
+  },
+  "rear_plate": {
+   "parts": [
+    "rear_plate"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.36,
+   "largest_turn_deg": 1.0,
+   "positions": 8067,
+   "stopped_by": [
+    "pelvis_frame",
+    "R_belt_liner",
+    "belt_liner",
+    "R_belt_white",
+    "belt_white"
+   ]
+  },
+  "stand_plug": {
+   "parts": [
+    "stand_plug"
+   ],
+   "out": false,
+   "every_way_tried": true,
+   "largest_shift_mm": 0.12,
+   "largest_turn_deg": 1.25,
+   "positions": 5576,
+   "stopped_by": [
+    "pelvis_frame",
+    "rear_plate"
+   ]
+  },
+  "knee_barrel": {
+   "parts": [
+    "knee_barrel"
+   ],
+   "out": true,
+   "shift_mm": [
+    0.5,
+    -2.45,
+    0.1
+   ],
+   "turn_deg": [
+    -2.0,
+    0.0,
+    -0.25
+   ],
+   "positions": 836
+  }
+ },
+ "hold": {
+  "how": "mỗi mảnh đẩy tối đa 1,4 mm theo sáu hướng của khung toạ độ khâu và theo đường rời; 'hình khối' = còn bị chặn khi đã bỏ mọi ngàm của mảnh đó, 'ngàm' = chỉ ngàm chặn, 'ma sát' = không gì chặn (trong ngoặc: chuỗi mảnh chặn, tới xương)",
+  "armour": {
+   "đùi": {
+    "thigh_shell_outer": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (hip_well <- hip_disc <- thigh_bone)"
+    },
+    "thigh_shell_inner": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (thigh_shell_outer <- thigh_bone)"
+    },
+    "thigh_gold": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "ma sát",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "ma sát"
+    },
+    "thigh_carbon_rear": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (thigh_shell_outer <- thigh_bone)"
+    },
+    "thigh_carbon_front": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (thigh_shell_outer <- thigh_bone)"
+    },
+    "thigh_inner_black": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_carbon_rear <- thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (thigh_carbon_rear <- thigh_bone)"
+    },
+    "thigh_gap": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_carbon_rear <- thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (thigh_carbon_rear <- thigh_bone)"
+    },
+    "hip_well": {
+     "ra ngoài": "hình khối (thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_bone)",
+     "ra sau": "hình khối (thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_bone)",
+     "đường rời": "hình khối (hip_disc <- thigh_bone)"
+    },
+    "thigh_slot": {
+     "ra ngoài": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "vào trong": "hình khối (thigh_bone)",
+     "ra trước": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "ra sau": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "lên": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "xuống": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "đường rời": "hình khối (thigh_bone)"
+    },
+    "arch_side_in": {
+     "ra ngoài": "hình khối (thigh_shell_inner <- thigh_bone)",
+     "vào trong": "hình khối (thigh_shell_inner <- thigh_bone)",
+     "ra trước": "hình khối (thigh_shell_inner <- thigh_bone)",
+     "ra sau": "hình khối (thigh_shell_inner <- thigh_bone)",
+     "lên": "hình khối (thigh_bone)",
+     "xuống": "hình khối (thigh_shell_inner <- thigh_bone)",
+     "đường rời": "hình khối (thigh_gold <- thigh_bone)"
+    },
+    "arch_side_out": {
+     "ra ngoài": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "vào trong": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "ra trước": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "ra sau": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "lên": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "xuống": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "đường rời": "hình khối (thigh_carbon_front <- thigh_bone)"
+    },
+    "thigh_spear": {
+     "ra ngoài": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "vào trong": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "ra trước": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "ra sau": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "lên": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "xuống": "hình khối (thigh_shell_outer <- thigh_bone)",
+     "đường rời": "ngàm (thigh_shell_outer <- thigh_bone)"
+    }
+   },
+   "ống chân": {
+    "knee_post_frame": {
+     "ra ngoài": "hình khối (knee_post_insert <- shin_bone)",
+     "vào trong": "hình khối (knee_post_insert <- shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (knee_post_insert <- shin_bone)",
+     "lên": "hình khối (knee_post_insert <- shin_bone)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "hình khối (knee_post_insert <- shin_bone)"
+    },
+    "knee_post_insert": {
+     "ra ngoài": "hình khối (shin_bone)",
+     "vào trong": "hình khối (shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (shin_bone)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "ngàm (shin_bone)"
+    },
+    "cup_liner_out": {
+     "ra ngoài": "hình khối (cup_plug_out <- shin_bone)",
+     "vào trong": "hình khối (shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (knee_block)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "hình khối (knee_block)"
+    },
+    "cup_liner_inn": {
+     "ra ngoài": "hình khối (shin_bone)",
+     "vào trong": "hình khối (cup_plug_in <- shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (knee_block)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "hình khối (knee_block)"
+    },
+    "calf_strip": {
+     "ra ngoài": "hình khối (shin_half_out <- shin_bone)",
+     "vào trong": "hình khối (shin_half_out <- shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (calf_spear <- shin_half_out <- shin_bone)",
+     "lên": "hình khối (shin_half_out <- shin_bone)",
+     "xuống": "hình khối (shin_half_out <- shin_bone)",
+     "đường rời": "hình khối (calf_spear <- shin_half_out <- shin_bone)"
+    },
+    "shin_half_out": {
+     "ra ngoài": "hình khối (calf_strip <- shin_half_inn <- shin_bone)",
+     "vào trong": "hình khối (shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (shin_bone)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "hình khối (calf_strip <- shin_half_inn <- shin_bone)"
+    },
+    "shin_half_inn": {
+     "ra ngoài": "hình khối (shin_bone)",
+     "vào trong": "hình khối (calf_strip <- shin_half_out <- shin_bone)",
+     "ra trước": "hình khối (shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (shin_bone)",
+     "xuống": "hình khối (shin_bone)",
+     "đường rời": "hình khối (calf_strip <- shin_half_out <- shin_bone)"
+    },
+    "collar_half_out": {
+     "ra ngoài": "hình khối (shin_half_out <- shin_bone)",
+     "vào trong": "hình khối (ankle_ring_out <- ankle_cross)",
+     "ra trước": "hình khối (shin_half_out <- shin_bone)",
+     "ra sau": "hình khối (shin_half_out <- shin_bone)",
+     "lên": "hình khối (shin_half_out <- shin_bone)",
+     "xuống": "hình khối (shin_half_out <- shin_bone)",
+     "đường rời": "hình khối (ankle_ring_out <- ankle_cross)"
+    },
+    "collar_half_inn": {
+     "ra ngoài": "hình khối (ankle_cup_lower_foot <- foot_riser)",
+     "vào trong": "hình khối (shin_half_inn <- shin_bone)",
+     "ra trước": "hình khối (shin_half_inn <- shin_bone)",
+     "ra sau": "hình khối (ankle_rod_lower <- shin_bone)",
+     "lên": "hình khối (shin_half_inn <- shin_bone)",
+     "xuống": "hình khối (shin_half_inn <- shin_bone)",
+     "đường rời": "hình khối (ankle_cup_lower_foot <- foot_riser)"
+    },
+    "shin_front_plate": {
+     "ra ngoài": "hình khối (shin_half_out <- shin_bone)",
+     "vào trong": "hình khối (shin_half_out <- shin_bone)",
+     "ra trước": "hình khối (shin_crest <- shin_half_out <- shin_bone)",
+     "ra sau": "hình khối (shin_bone)",
+     "lên": "hình khối (shin_half_out <- shin_bone)",
+     "xuống": "hình khối (shin_half_out <- shin_bone)",
+     "đường rời": "hình khối (shin_crest <- shin_half_out <- shin_bone)"
+    },
+    "calf_spear": {
+     "ra ngoài": "hình khối (shin_half_out <- shin_bone)",
+     "vào trong": "hình khối (ankle_servo_upper <- shin_bone)",
+     "ra trước": "hình khối (knee_post_frame <- shin_bone)",
+     "ra sau": "ngàm (shin_half_out <- shin_bone)",
+     "lên": "hình khối (shin_half_out <- shin_bone)",
+     "xuống": "hình khối (shin_half_out <- shin_bone)",
+     "đường rời": "ngàm (shin_half_out <- shin_bone)"
+    },
+    "shin_crest": {
+     "ra ngoài": "hình khối (knee_skirt <- knee_block)",
+     "vào trong": "hình khối (knee_skirt <- knee_block)",
+     "ra trước": "ngàm (shin_half_out <- shin_bone)",
+     "ra sau": "hình khối (shin_half_out <- shin_bone)",
+     "lên": "hình khối (shin_half_out <- shin_bone)",
+     "xuống": "hình khối (shin_half_out <- shin_bone)",
+     "đường rời": "ngàm (shin_half_out <- shin_bone)"
+    }
+   },
+   "vòng cổ chân": {
+    "ankle_ring_inn": {
+     "ra ngoài": "hình khối (ankle_cross)",
+     "vào trong": "hình khối (ankle_disc_in <- ankle_hub_in <- ankle_cross)",
+     "ra trước": "hình khối (ankle_cross)",
+     "ra sau": "hình khối (ankle_cross)",
+     "lên": "hình khối (ankle_hub_in <- ankle_cross)",
+     "xuống": "hình khối (foot_riser)",
+     "đường rời": "hình khối (ankle_disc_in <- ankle_hub_in <- ankle_cross)"
+    },
+    "ankle_ring_out": {
+     "ra ngoài": "hình khối (ankle_disc_out <- ankle_hub_out <- ankle_cross)",
+     "vào trong": "hình khối (ankle_cross)",
+     "ra trước": "hình khối (ankle_cross)",
+     "ra sau": "hình khối (ankle_hub_out <- ankle_cross)",
+     "lên": "hình khối (ankle_hub_out <- ankle_cross)",
+     "xuống": "hình khối (ankle_hub_out <- ankle_cross)",
+     "đường rời": "hình khối (ankle_disc_out <- ankle_hub_out <- ankle_cross)"
+    }
+   },
+   "chậu": {
+    "roll_cover": {
+     "ra ngoài": "hình khối (pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "ngàm (pelvis_frame)",
+     "ra sau": "hình khối (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "ngàm (pelvis_frame)"
+    },
+    "hip_drum": {
+     "ra ngoài": "hình khối (hip_yoke)",
+     "vào trong": "hình khối (hip_yoke)",
+     "ra trước": "hình khối (buttock_rim <- pelvis_frame)",
+     "ra sau": "hình khối (hip_yoke)",
+     "lên": "hình khối (buttock_rim <- hip_yoke)",
+     "xuống": "hình khối (hip_yoke)",
+     "đường rời": "hình khối (buttock_rim <- pelvis_frame)"
+    },
+    "buttock_rim": {
+     "ra ngoài": "hình khối (hip_drum <- hip_yoke)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (pelvis_frame)",
+     "ra sau": "hình khối (hip_yoke)",
+     "lên": "ngàm (hip_yoke)",
+     "xuống": "hình khối (hip_yoke)",
+     "đường rời": "ngàm (hip_yoke)"
+    },
+    "buttock_shell": {
+     "ra ngoài": "hình khối (buttock_rim <- hip_drum <- hip_yoke)",
+     "vào trong": "hình khối (buttock_rim <- pelvis_frame)",
+     "ra trước": "hình khối (buttock_rim <- pelvis_frame)",
+     "ra sau": "hình khối (buttock_rim <- hip_yoke)",
+     "lên": "hình khối (buttock_rim <- hip_yoke)",
+     "xuống": "hình khối (buttock_rim <- hip_yoke)",
+     "đường rời": "ngàm (buttock_rim <- hip_yoke)"
+    },
+    "front_cover": {
+     "ra ngoài": "hình khối (pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (crotch_strut <- belt_liner <- pelvis_frame)",
+     "ra sau": "hình khối (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "hình khối (crotch_strut <- belt_liner <- pelvis_frame)"
+    },
+    "belt_liner": {
+     "ra ngoài": "hình khối (rear_plate <- pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (pelvis_frame)",
+     "ra sau": "hình khối (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "hình khối (rear_plate <- pelvis_frame)"
+    },
+    "rear_plate": {
+     "ra ngoài": "hình khối (pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (pelvis_frame)",
+     "ra sau": "ngàm (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "ngàm (pelvis_frame)"
+    },
+    "crotch_strut": {
+     "ra ngoài": "hình khối (pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (belt_liner <- pelvis_frame)",
+     "ra sau": "hình khối (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "hình khối (belt_liner <- pelvis_frame)"
+    },
+    "crotch_plate": {
+     "ra ngoài": "hình khối (front_cover <- pelvis_frame)",
+     "vào trong": "hình khối (front_cover <- pelvis_frame)",
+     "ra trước": "ngàm (front_cover <- crotch_strut <- belt_liner <- pelvis_frame)",
+     "ra sau": "hình khối (front_cover <- pelvis_frame)",
+     "lên": "hình khối (front_cover <- pelvis_frame)",
+     "xuống": "hình khối (front_cover <- pelvis_frame)",
+     "đường rời": "ngàm (front_cover <- crotch_strut <- belt_liner <- pelvis_frame)"
+    },
+    "belt_white": {
+     "ra ngoài": "hình khối (belt_liner <- rear_plate <- pelvis_frame)",
+     "vào trong": "hình khối (belt_liner <- pelvis_frame)",
+     "ra trước": "hình khối (belt_liner <- pelvis_frame)",
+     "ra sau": "hình khối (belt_liner <- pelvis_frame)",
+     "lên": "hình khối (belt_liner <- pelvis_frame)",
+     "xuống": "hình khối (belt_liner <- pelvis_frame)",
+     "đường rời": "hình khối (belt_gold <- belt_liner <- pelvis_frame)"
+    },
+    "belt_gold": {
+     "ra ngoài": "ngàm (belt_liner <- rear_plate <- pelvis_frame)",
+     "vào trong": "hình khối (roll_servo <- pelvis_frame)",
+     "ra trước": "hình khối (roll_servo <- pelvis_frame)",
+     "ra sau": "hình khối (belt_liner <- pelvis_frame)",
+     "lên": "hình khối (belt_liner <- pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "ngàm (belt_liner <- rear_plate <- pelvis_frame)"
+    },
+    "stand_plug": {
+     "ra ngoài": "hình khối (pelvis_frame)",
+     "vào trong": "hình khối (pelvis_frame)",
+     "ra trước": "hình khối (pelvis_frame)",
+     "ra sau": "ngàm (pelvis_frame)",
+     "lên": "hình khối (pelvis_frame)",
+     "xuống": "hình khối (pelvis_frame)",
+     "đường rời": "ngàm (pelvis_frame)"
+    }
+   }
+  },
+  "friction_only_can_leave": [
+   "knee_cap",
+   "knee_disc_out",
+   "knee_disc_in",
+   "knee_drum_out",
+   "knee_drum_in",
+   "knee_barrel",
+   "knee_link_bar",
+   "knee_barrel_gap"
+  ],
+  "friction_only": {
+   "thigh_gold": {
+    "ways": [
+     {
+      "way": "vào trong",
+      "moves_with": [],
+      "free_travel_mm": 0.5,
+      "then_stopped_by": "thigh_carbon_front",
+      "press_in_place_mm3": 0.126,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one round press peg 2.0 with crush ribs, 0.05 per side, into thigh_bone; neighbours stop it from turning"
+   },
+   "knee_cap": {
+    "ways": [
+     {
+      "way": "ra trước",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 0.133,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; two hexagonal press pegs with crush ribs, 0.05 per side, through knee_skirt into knee_block"
+   },
+   "knee_skirt": {
+    "ways": [
+     {
+      "way": "ra trước",
+      "moves_with": [
+       "knee_cap"
+      ],
+      "free_travel_mm": 2.0,
+      "then_stopped_by": "shin_crest",
+      "press_in_place_mm3": 0.133,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; trapped between knee_cap and knee_block by the two pegs of the cap"
+   },
+   "knee_disc_out": {
+    "ways": [
+     {
+      "way": "ra ngoài",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 0.103,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one hexagonal press peg with crush ribs, 0.05 per side, into carrier_out"
+   },
+   "knee_disc_in": {
+    "ways": [
+     {
+      "way": "vào trong",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 0.103,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one hexagonal press peg with crush ribs, 0.05 per side, into carrier_in"
+   },
+   "knee_drum_out": {
+    "ways": [
+     {
+      "way": "ra sau",
+      "moves_with": [],
+      "free_travel_mm": 6.5,
+      "then_stopped_by": "knee_post_frame",
+      "press_in_place_mm3": 0.064,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one press peg with crush ribs, 0.05 per side, into knee_block"
+   },
+   "knee_drum_in": {
+    "ways": [
+     {
+      "way": "ra sau",
+      "moves_with": [],
+      "free_travel_mm": 7.5,
+      "then_stopped_by": "arch_side_in",
+      "press_in_place_mm3": 0.077,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one press peg with crush ribs, 0.05 per side, into carrier_in"
+   },
+   "knee_barrel": {
+    "ways": [
+     {
+      "way": "ra sau",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 0.096,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one hexagonal press peg with crush ribs, 0.05 per side, into knee_block"
+   },
+   "knee_link_bar": {
+    "ways": [
+     {
+      "way": "ra sau",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 0.018,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; one short press peg with crush ribs, 0.05 per side, into knee_block"
+   },
+   "knee_barrel_gap": {
+    "ways": [
+     {
+      "way": "ra sau",
+      "moves_with": [
+       "knee_barrel",
+       "knee_link_bar"
+      ],
+      "free_travel_mm": 6.5,
+      "then_stopped_by": "knee_post_frame",
+      "press_in_place_mm3": 0.114,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "tough resin; trapped by knee_barrel and its peg"
+   },
+   "waist_horn": {
+    "ways": [
+     {
+      "way": "lên",
+      "moves_with": [],
+      "free_travel_mm": null,
+      "then_stopped_by": null,
+      "press_in_place_mm3": 4.06,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "metal horn 18 x 2 of the servo, pushed on the spline; held by the abdomen above it"
+   },
+   "pitch_crank_pin": {
+    "ways": [
+     {
+      "way": "vào trong",
+      "moves_with": [],
+      "free_travel_mm": 1.5,
+      "then_stopped_by": "pitch_servo",
+      "press_in_place_mm3": 0.0,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "hardened steel pin 1.6 x 6.9, pressed into the horn, caught by hip_flange"
+   },
+   "pitch_arm_pin": {
+    "ways": [
+     {
+      "way": "vào trong",
+      "moves_with": [],
+      "free_travel_mm": 3.0,
+      "then_stopped_by": "hip_flange",
+      "press_in_place_mm3": 0.0,
+      "gap_mm": 0.0
+     }
+    ],
+    "what": "steel pin 2 x 5.5, pressed into hip_flange; drawn at pin size without interference: open the printed hole with a reamer 0.02 under the pin (1.98), estimate, caught by the plate of thigh_bone"
+   }
+  },
+  "snap_only_ways": {
+   "hip_disc": [
+    "đường rời"
+   ],
+   "hip_strut": [
+    "vào trong",
+    "đường rời"
+   ],
+   "knee_post_insert": [
+    "đường rời"
+   ],
+   "toe_cap": [
+    "đường rời"
+   ],
+   "instep_plate": [
+    "đường rời"
+   ],
+   "heel_tab": [
+    "ra sau",
+    "đường rời"
+   ],
+   "sole_outsole": [
+    "xuống",
+    "đường rời"
+   ],
+   "ankle_disc_out": [
+    "ra ngoài",
+    "đường rời"
+   ],
+   "ankle_disc_in": [
+    "vào trong",
+    "đường rời"
+   ],
+   "carrier_out": [
+    "ra ngoài",
+    "đường rời"
+   ],
+   "carrier_in": [
+    "vào trong",
+    "đường rời"
+   ],
+   "servo_clamp_top": [
+    "ra trước",
+    "đường rời"
+   ],
+   "servo_lock": [
+    "xuống"
+   ],
+   "horn_cap": [
+    "vào trong",
+    "đường rời"
+   ],
+   "slide_stop": [
+    "xuống",
+    "đường rời"
+   ],
+   "cup_plug_out": [
+    "đường rời"
+   ],
+   "cup_plug_in": [
+    "đường rời"
+   ],
+   "calf_spear": [
+    "ra sau",
+    "đường rời"
+   ],
+   "shin_crest": [
+    "ra trước",
+    "đường rời"
+   ],
+   "thigh_spear": [
+    "đường rời"
+   ],
+   "waist_key": [
+    "ra trước",
+    "đường rời"
+   ],
+   "stand_tube": [
+    "ra sau",
+    "đường rời"
+   ],
+   "roll_cover": [
+    "ra trước",
+    "đường rời"
+   ],
+   "roll_key": [
+    "ra ngoài",
+    "đường rời"
+   ],
+   "pitch_cover": [
+    "ra ngoài",
+    "vào trong",
+    "đường rời"
+   ],
+   "buttock_rim": [
+    "lên",
+    "đường rời"
+   ],
+   "buttock_shell": [
+    "đường rời"
+   ],
+   "rear_plate": [
+    "ra sau",
+    "đường rời"
+   ],
+   "crotch_plate": [
+    "ra trước",
+    "đường rời"
+   ],
+   "belt_gold": [
+    "ra ngoài",
+    "đường rời"
+   ],
+   "stand_plug": [
+    "ra sau",
+    "đường rời"
+   ]
+  },
+  "no_way_out_blocked_only_by_snap": [
+   "thigh_shell_outer",
+   "thigh_shell_inner",
+   "thigh_carbon_rear",
+   "thigh_carbon_front",
+   "thigh_inner_black",
+   "thigh_gap",
+   "hip_well",
+   "thigh_slot",
+   "knee_skirt",
+   "knee_hub_out",
+   "knee_hub_in",
+   "knee_post_frame",
+   "cup_liner_out",
+   "cup_liner_inn",
+   "calf_strip",
+   "heel_shell",
+   "foot_disc_out",
+   "foot_disc_in",
+   "foot_strap",
+   "foot_core",
+   "sole_welt",
+   "knee_servo",
+   "knee_horn",
+   "knee_link",
+   "knee_pin_upper",
+   "knee_pin_lower",
+   "link_dowel",
+   "ankle_servo_upper",
+   "ankle_horn_upper",
+   "ankle_rod_upper",
+   "ankle_servo_lower",
+   "ankle_rod_lower",
+   "servo_clamp_mid",
+   "ankle_pin_pitch",
+   "ankle_pin_roll",
+   "foot_base",
+   "ball_stud_up",
+   "ball_stud_lo",
+   "front_plate",
+   "slide_rod_1",
+   "slide_rod_2",
+   "arch_side_in",
+   "arch_side_out",
+   "link_pin",
+   "ankle_ball_pin_upper",
+   "ankle_cup_upper_horn",
+   "ankle_cup_upper_foot",
+   "ankle_ball_pin_lower",
+   "ankle_cup_lower_horn",
+   "ankle_cup_lower_foot",
+   "hip_lock",
+   "shin_half_out",
+   "shin_half_inn",
+   "collar_half_out",
+   "collar_half_inn",
+   "shin_front_plate",
+   "ankle_ring_inn",
+   "ankle_ring_out",
+   "waist_servo",
+   "roll_servo",
+   "roll_shaft",
+   "roll_horn",
+   "roll_crank_pin",
+   "roll_link",
+   "pitch_servo",
+   "bearing_pitch_out",
+   "bearing_pitch_in",
+   "spacer_pitch",
+   "bearing_roll_rear",
+   "bearing_roll_front",
+   "spacer_roll",
+   "pitch_horn",
+   "pitch_crank_pin",
+   "pitch_link",
+   "hip_flange",
+   "pitch_shaft",
+   "flange_pin_3",
+   "flange_pin_2",
+   "pitch_arm_pin",
+   "hip_drum",
+   "front_cover",
+   "belt_liner",
+   "crotch_strut",
+   "belt_white"
+  ]
+ },
+ "not_checked": [
+  "Chỗ cho ngón tay và dụng cụ, lực bấm, độ bền, dây điện, sai số in, co ngót.",
+  "Ngàm uốn thật: chỉ so độ lấn đo được với độ uốn researcher khai, không tính lại biến dạng.",
+  "Mảnh rời ra theo đường chéo hoặc vừa trượt vừa xoay: chỉ tìm cho các mảnh ở mục escape, các mảnh khác thì chưa.",
+  "Hai bên gối và hai cổ chân chuyển động sau khi lắp: thuộc phép kiểm chuyển động."
+ ],
+ "steps": [
+  {
+   "step": 0,
+   "group": "T thigh",
+   "name": "knee servo",
+   "onto": "thigh_bone",
+   "obstacles": 1,
+   "positions": 115,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 1,
+   "group": "T thigh",
+   "name": "servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in",
+   "onto": "thigh_bone",
+   "obstacles": 2,
+   "positions": 153,
+   "path": "lời của bước",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.002,
+    "between": [
+     "servo_lock",
+     "thigh_bone"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "servo_lock",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.662,
+     "depth_mm": 0.479,
+     "at": "[-0.22, -0.03, -1.08]",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -43.0,
+       17.9,
+       197.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.479
+     ],
+     "hook_on": "servo_lock",
+     "bend_named_mm": 0.62
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 2,
+   "group": "T thigh",
+   "name": "servo horn",
+   "onto": "thigh_bone",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 3,
+   "group": "T thigh",
+   "name": "link",
+   "onto": "thigh_bone",
+   "obstacles": 4,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 4,
+   "group": "T thigh",
+   "name": "link pin through the link into the horn",
+   "onto": "thigh_bone",
+   "obstacles": 5,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 5,
+   "group": "T thigh",
+   "name": "horn cap over horn and link, both hooks bent out until they snap behind the rails",
+   "onto": "thigh_bone",
+   "obstacles": 6,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "horn_cap",
+      "thigh_bone"
+     ],
+     "extra_mm3": 4.779,
+     "depth_mm": 0.622,
+     "at": "1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -40.5,
+       22.4,
+       189.0
+      ],
+      [
+       -34.0,
+       -4.6,
+       188.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.622,
+      0.581
+     ],
+     "hook_on": "horn_cap",
+     "bend_named_mm": 0.77
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 6,
+   "group": "T thigh",
+   "name": "front plate",
+   "onto": "thigh_bone",
+   "obstacles": 7,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 7,
+   "group": "T thigh",
+   "name": "steel rod 1 through lugs of the plate and bore of the thigh bone, from below",
+   "onto": "thigh_bone",
+   "obstacles": 8,
+   "positions": 116,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "slide_rod_1|front_plate": 0.35
+   }
+  },
+  {
+   "step": 8,
+   "group": "T thigh",
+   "name": "steel rod 2 through lugs of the plate and bore of the thigh bone, from below",
+   "onto": "thigh_bone",
+   "obstacles": 9,
+   "positions": 117,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "slide_rod_2|front_plate": 0.337
+   }
+  },
+  {
+   "step": 9,
+   "group": "T thigh",
+   "name": "clip under both rods, its two hooks spread until they snap over the lower lug of the plate",
+   "onto": "thigh_bone",
+   "obstacles": 10,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "slide_stop",
+      "front_plate"
+     ],
+     "extra_mm3": 0.151,
+     "depth_mm": 0.351,
+     "at": "1.8 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -52.1,
+       22.3,
+       155.4
+      ],
+      [
+       -45.8,
+       23.8,
+       154.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.351,
+      0.35
+     ],
+     "hook_on": "slide_stop",
+     "bend_named_mm": 0.45
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 10,
+   "group": "S shin",
+   "name": "lower ankle servo under the two hooks at its ear (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 1,
+   "positions": 123,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "ankle_servo_lower",
+      "shin_bone"
+     ],
+     "extra_mm3": 2.008,
+     "depth_mm": 0.503,
+     "at": "1.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -65.4,
+       -3.2,
+       74.6
+      ],
+      [
+       -55.3,
+       -0.5,
+       73.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.503,
+      0.503
+     ],
+     "hook_on": "shin_bone",
+     "bend_named_mm": 0.5
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 11,
+   "group": "S shin",
+   "name": "upper ankle servo",
+   "onto": "shin_bone",
+   "obstacles": 2,
+   "positions": 118,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.005,
+    "between": [
+     "ankle_servo_upper",
+     "shin_bone"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 12,
+   "group": "S shin",
+   "name": "ball pin pressed into the upper crank (bench)",
+   "onto": "ankle_horn_upper",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "ankle_ball_pin_upper|ankle_horn_upper": 0.313
+   }
+  },
+  {
+   "step": 13,
+   "group": "S shin",
+   "name": "upper rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+   "onto": "ankle_rod_upper",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.037,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 14,
+   "group": "S shin",
+   "name": "upper rod through the yoke from above, its foot cup not yet clipped on (bench)",
+   "onto": "servo_clamp_mid",
+   "obstacles": 1,
+   "positions": 153,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.036,
+    "between": [
+     "ankle_rod_upper",
+     "servo_clamp_mid"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0.031,
+   "overlap_in_place": {},
+   "note": "Thanh trần (mới có chén tay quay) cọ ách khi gần ra hết; lệch ngang bao nhiêu thì hết chạm: rod_through_yoke.bare_rod_through_yoke."
+  },
+  {
+   "step": 15,
+   "group": "S shin",
+   "name": "upper rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+   "onto": "ankle_rod_upper",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.037,
+   "overlap_in_place": {},
+   "note": "Ách trượt tự do trên thanh: giữ ách cách đầu dưới của thanh, nếu không ách chắn chén bàn chân (rod_through_yoke.foot_cup_clip)."
+  },
+  {
+   "step": 16,
+   "group": "S shin",
+   "name": "upper rod snapped on its crank, the yoke hangs on the rod (bench) (hooks bent)",
+   "onto": "ankle_horn_upper",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.034,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 17,
+   "group": "S shin",
+   "name": "ball pin pressed into the lower crank (bench)",
+   "onto": "ankle_horn_lower",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "ankle_ball_pin_lower|ankle_horn_lower": 0.313
+   }
+  },
+  {
+   "step": 18,
+   "group": "S shin",
+   "name": "lower rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+   "onto": "ankle_rod_lower",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.038,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 19,
+   "group": "S shin",
+   "name": "lower rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+   "onto": "ankle_rod_lower",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.035,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 20,
+   "group": "S shin",
+   "name": "lower rod snapped on its crank (bench) (hooks bent)",
+   "onto": "ankle_horn_lower",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.035,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 21,
+   "group": "S shin",
+   "name": "lower crank with its rod along the shaft, crank turned by -20 deg, then turned back",
+   "onto": "shin_bone",
+   "obstacles": 3,
+   "positions": 160,
+   "path": "lời của bước",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 22,
+   "group": "S shin",
+   "name": "yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 8,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "servo_clamp_mid",
+      "shin_bone"
+     ],
+     "extra_mm3": 5.382,
+     "depth_mm": 0.536,
+     "at": "2.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -60.5,
+       -9.2,
+       105.6
+      ],
+      [
+       -44.3,
+       -4.9,
+       103.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.536,
+      0.513
+     ],
+     "hook_on": "servo_clamp_mid",
+     "bend_named_mm": 0.5
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 23,
+   "group": "S shin",
+   "name": "top clamp: its two tongues snap into the plates, the bridle closes the upper crank (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 14,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "servo_clamp_top",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.732,
+     "depth_mm": 0.388,
+     "at": "1.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -59.4,
+       5.5,
+       124.0
+      ],
+      [
+       -47.0,
+       8.7,
+       122.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.388,
+      0.382
+     ],
+     "hook_on": "servo_clamp_top",
+     "bend_named_mm": 0.45
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 24,
+   "group": "S shin",
+   "name": "outer cup on its rail (no snap: held by its plug, later its stub lies in the fork of the shin half)",
+   "onto": "shin_bone",
+   "obstacles": 15,
+   "positions": 116,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 25,
+   "group": "S shin",
+   "name": "inner cup on its rail",
+   "onto": "shin_bone",
+   "obstacles": 16,
+   "positions": 119,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 26,
+   "group": "S shin",
+   "name": "push plug of the outer cup (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 17,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "cup_plug_out",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.219,
+     "depth_mm": 0.215,
+     "at": "3.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -55.3,
+       -0.8,
+       129.1
+      ],
+      [
+       -54.8,
+       -0.7,
+       131.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.213,
+      0.215
+     ],
+     "hook_on": "cup_plug_out",
+     "bend_named_mm": 0.25
+    },
+    {
+     "pair": [
+      "cup_plug_out",
+      "cup_liner_out"
+     ],
+     "extra_mm3": 0.216,
+     "depth_mm": 0.215,
+     "at": "4.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -55.3,
+       -0.8,
+       129.1
+      ],
+      [
+       -54.8,
+       -0.7,
+       131.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.21,
+      0.215
+     ],
+     "hook_on": "cup_plug_out",
+     "bend_named_mm": 0.25
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 27,
+   "group": "S shin",
+   "name": "push plug of the inner cup (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 18,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "cup_plug_in",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.179,
+     "depth_mm": 0.213,
+     "at": "0.9 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -44.9,
+       -1.4,
+       127.9
+      ],
+      [
+       -44.5,
+       -1.1,
+       130.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.213,
+      0.208
+     ],
+     "hook_on": "cup_plug_in",
+     "bend_named_mm": 0.25
+    },
+    {
+     "pair": [
+      "cup_plug_in",
+      "cup_liner_inn"
+     ],
+     "extra_mm3": 0.218,
+     "depth_mm": 0.215,
+     "at": "4.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -44.9,
+       -1.4,
+       127.9
+      ],
+      [
+       -44.5,
+       -1.3,
+       130.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.212,
+      0.215
+     ],
+     "hook_on": "cup_plug_in",
+     "bend_named_mm": 0.25
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 28,
+   "group": "S shin",
+   "name": "centre post",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 107,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 29,
+   "group": "S shin",
+   "name": "post inlay: its stud passes the post and snaps into the bone (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 20,
+   "positions": 113,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": false,
+    "worst_overlap_mm3": 0.078,
+    "between": [
+     "knee_post_insert",
+     "knee_post_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "knee_post_insert",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.051,
+     "depth_mm": 0.154,
+     "at": "0.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -50.0,
+       -9.7,
+       132.4
+      ],
+      [
+       -50.0,
+       -7.6,
+       134.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.154,
+      0.122
+     ],
+     "hook_on": "knee_post_insert",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "knee_post_insert",
+      "knee_post_frame"
+     ],
+     "extra_mm3": 0.078,
+     "depth_mm": 0.124,
+     "at": "0.4 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 1,
+     "place_centres": [
+      [
+       -47.9,
+       -10.6,
+       138.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.124
+     ],
+     "dodge": {
+      "step": 29,
+      "pairs": [
+       [
+        "knee_post_insert",
+        "knee_post_frame"
+       ]
+      ],
+      "touching_positions": 2,
+      "free_with": [
+       {
+        "at_mm": 0.4,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 0.5,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": []
+     }
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 30,
+   "group": "K knee",
+   "name": "barrel carrier (bench)",
+   "onto": "knee_block",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 31,
+   "group": "K knee",
+   "name": "barrel (bench)",
+   "onto": "knee_block",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "knee_barrel|knee_block": 0.096
+   }
+  },
+  {
+   "step": 32,
+   "group": "K knee",
+   "name": "link bar (bench)",
+   "onto": "knee_block",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 33,
+   "group": "K knee",
+   "name": "outer rear sleeve (bench)",
+   "onto": "knee_block",
+   "obstacles": 4,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 34,
+   "group": "K knee",
+   "name": "wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)",
+   "onto": "knee_block",
+   "obstacles": 5,
+   "positions": 190,
+   "path": "docs/R&D/leg-snap/build/snap_upper.py THREAD",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 35,
+   "group": "K knee",
+   "name": "knee block into the shin fork, slanting: its rear sleeve passes behind the gear teeth",
+   "onto": "shin_bone",
+   "obstacles": 21,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 36,
+   "group": "K knee",
+   "name": "lower knee pin",
+   "onto": "shin_bone",
+   "obstacles": 27,
+   "positions": 118,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 37,
+   "group": "K knee",
+   "name": "knee skirt",
+   "onto": "shin_bone",
+   "obstacles": 28,
+   "positions": 114,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 38,
+   "group": "A ankle, foot",
+   "name": "riser on the cross (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 39,
+   "group": "A ankle, foot",
+   "name": "roll pin through riser and cross, light press in the riser (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.002,
+    "between": [
+     "ankle_pin_roll",
+     "foot_riser"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "ankle_pin_roll|foot_riser": 0.285
+   }
+  },
+  {
+   "step": 40,
+   "group": "A ankle, foot",
+   "name": "ball_stud_up pressed into the lever (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "ball_stud_up|foot_riser": 0.266
+   }
+  },
+  {
+   "step": 41,
+   "group": "A ankle, foot",
+   "name": "ball_stud_lo pressed into the lever (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 4,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "ball_stud_lo|foot_riser": 0.267
+   }
+  },
+  {
+   "step": 42,
+   "group": "A ankle, foot",
+   "name": "hub out from above between the arms, then outwards through the cross (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 5,
+   "positions": 158,
+   "path": "build_order.py (7,35 mm)",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 43,
+   "group": "A ankle, foot",
+   "name": "hub in from above between the arms, then outwards through the cross (bench)",
+   "onto": "ankle_cross",
+   "obstacles": 6,
+   "positions": 158,
+   "path": "build_order.py (7,35 mm)",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 44,
+   "group": "A ankle, foot",
+   "name": "ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 121,
+   "path": "lời của bước (4 / 3,9 / 2,25 mm); tay quay tự giải",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 45,
+   "group": "A ankle, foot",
+   "name": "both rods 2.25 mm aside, unit further up to 4 mm under its place",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 62,
+   "path": "lời của bước (4 / 3,9 / 2,25 mm); tay quay tự giải",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 46,
+   "group": "A ankle, foot",
+   "name": "upper rod: cup over its ball (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.039,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 47,
+   "group": "A ankle, foot",
+   "name": "upper rod pushed sideways onto its ball, against all other parts",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 23,
+   "path": "lời của bước (4 / 3,9 / 2,25 mm); tay quay tự giải",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.045,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 48,
+   "group": "A ankle, foot",
+   "name": "lower rod: cup over its ball (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.035,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 49,
+   "group": "A ankle, foot",
+   "name": "lower rod pushed sideways onto its ball, against all other parts",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 23,
+   "path": "lời của bước (4 / 3,9 / 2,25 mm); tay quay tự giải",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.037,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 50,
+   "group": "A ankle, foot",
+   "name": "ankle unit lifted into its place, the cranks turn back",
+   "onto": "shin_bone",
+   "obstacles": 19,
+   "positions": 40,
+   "path": "lời của bước (4 / 3,9 / 2,25 mm); tay quay tự giải",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 51,
+   "group": "A ankle, foot",
+   "name": "pitch pin",
+   "onto": "shin_bone",
+   "obstacles": 36,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 52,
+   "group": "A ankle, foot",
+   "name": "inner half of the ankle ring along the hub axis, over the inner hub",
+   "onto": "shin_bone",
+   "obstacles": 37,
+   "positions": 119,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 53,
+   "group": "A ankle, foot",
+   "name": "outer half of the ankle ring along the hub axis; both tongues click (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 38,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "ankle_ring_out",
+      "ankle_ring_inn"
+     ],
+     "extra_mm3": 0.456,
+     "depth_mm": 0.24,
+     "at": "1.9 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -70.0,
+       -1.7,
+       31.0
+      ],
+      [
+       -66.2,
+       -14.4,
+       31.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.24
+     ],
+     "hook_on": "ankle_ring_inn",
+     "bend_named_mm": 0.24
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 54,
+   "group": "A ankle, foot",
+   "name": "ankle disc out: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 39,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "ankle_disc_out",
+      "ankle_hub_out"
+     ],
+     "extra_mm3": 0.17,
+     "depth_mm": 0.164,
+     "at": "2.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -69.9,
+       -9.2,
+       31.6
+      ],
+      [
+       -69.9,
+       -9.2,
+       34.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.164,
+      0.164
+     ],
+     "hook_on": "ankle_disc_out",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 55,
+   "group": "A ankle, foot",
+   "name": "ankle disc in: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 40,
+   "positions": 106,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "ankle_disc_in",
+      "ankle_hub_in"
+     ],
+     "extra_mm3": 0.172,
+     "depth_mm": 0.161,
+     "at": "3.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -55.3,
+       -4.7,
+       31.6
+      ],
+      [
+       -55.3,
+       -4.7,
+       34.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.16,
+      0.161
+     ],
+     "hook_on": "ankle_disc_in",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 56,
+   "group": "A ankle, foot",
+   "name": "base plate under the foot core (bench)",
+   "onto": "foot_core",
+   "obstacles": 1,
+   "positions": 105,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.012,
+    "between": [
+     "foot_base",
+     "foot_core"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0.012,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 57,
+   "group": "A ankle, foot",
+   "name": "foot_disc_out (bench) (hooks bent)",
+   "onto": "foot_core",
+   "obstacles": 2,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "foot_disc_out",
+      "foot_base"
+     ],
+     "extra_mm3": 0.056,
+     "depth_mm": 0.112,
+     "at": "1.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -69.3,
+       -5.9,
+       13.7
+      ],
+      [
+       -69.3,
+       -5.9,
+       15.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.112,
+      0.112
+     ],
+     "hook_on": "foot_disc_out",
+     "bend_named_mm": 0.12
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 58,
+   "group": "A ankle, foot",
+   "name": "foot_disc_in (bench) (hooks bent)",
+   "onto": "foot_core",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "foot_disc_in",
+      "foot_base"
+     ],
+     "extra_mm3": 0.1,
+     "depth_mm": 0.143,
+     "at": "1.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -56.7,
+       -2.6,
+       13.6
+      ],
+      [
+       -56.7,
+       -2.6,
+       15.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.139,
+      0.143
+     ],
+     "hook_on": "foot_disc_in",
+     "bend_named_mm": 0.15
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 59,
+   "group": "A ankle, foot",
+   "name": "foot_strap (bench) (hooks bent)",
+   "onto": "foot_core",
+   "obstacles": 4,
+   "positions": 112,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.022,
+    "between": [
+     "foot_strap",
+     "foot_core"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "foot_strap",
+      "foot_base"
+     ],
+     "extra_mm3": 0.13,
+     "depth_mm": 0.173,
+     "at": "1.1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -70.7,
+       24.6,
+       11.0
+      ],
+      [
+       -68.8,
+       25.1,
+       11.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.172,
+      0.173
+     ],
+     "hook_on": "foot_strap",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0.021,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 60,
+   "group": "A ankle, foot",
+   "name": "instep_plate (bench) (hooks bent)",
+   "onto": "foot_core",
+   "obstacles": 5,
+   "positions": 110,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "instep_plate",
+      "foot_base"
+     ],
+     "extra_mm3": 0.147,
+     "depth_mm": 0.153,
+     "at": "1.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 4,
+     "place_centres": [
+      [
+       -72.9,
+       14.0,
+       13.9
+      ],
+      [
+       -72.3,
+       11.5,
+       15.8
+      ],
+      [
+       -62.4,
+       17.9,
+       15.4
+      ],
+      [
+       -61.7,
+       15.5,
+       17.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.151,
+      0.151,
+      0.152,
+      0.153
+     ],
+     "hook_on": "instep_plate",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0.007,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 61,
+   "group": "A ankle, foot",
+   "name": "heel_shell (bench) (hooks bent)",
+   "onto": "foot_core",
+   "obstacles": 6,
+   "positions": 110,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "heel_shell",
+      "foot_base"
+     ],
+     "extra_mm3": 0.073,
+     "depth_mm": 0.152,
+     "at": "1.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -58.0,
+       -22.5,
+       9.4
+      ],
+      [
+       -58.0,
+       -22.5,
+       12.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.151,
+      0.152
+     ],
+     "hook_on": "heel_shell",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 62,
+   "group": "A ankle, foot",
+   "name": "foot frame with discs, strap, instep and heel from below, over the three posts of the riser",
+   "onto": "shin_bone",
+   "obstacles": 41,
+   "positions": 110,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 63,
+   "group": "A ankle, foot",
+   "name": "steel pin 1: into its groove from below, then slid through the post",
+   "onto": "shin_bone",
+   "obstacles": 48,
+   "positions": 135,
+   "path": "build_order.py (5 mm), chiều tự tìm",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {},
+   "note": "chiều rút dọc bàn chân: trước"
+  },
+  {
+   "step": 64,
+   "group": "A ankle, foot",
+   "name": "steel pin 2: into its groove from below, then slid through the post",
+   "onto": "shin_bone",
+   "obstacles": 49,
+   "positions": 135,
+   "path": "build_order.py (5 mm), chiều tự tìm",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {},
+   "note": "chiều rút dọc bàn chân: sau"
+  },
+  {
+   "step": 65,
+   "group": "A ankle, foot",
+   "name": "steel pin 3: into its groove from below, then slid through the post",
+   "onto": "shin_bone",
+   "obstacles": 50,
+   "positions": 135,
+   "path": "build_order.py (5 mm), chiều tự tìm",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {},
+   "note": "chiều rút dọc bàn chân: sau"
+  },
+  {
+   "step": 66,
+   "group": "A ankle, foot",
+   "name": "welt: its three ribs lock the pins",
+   "onto": "shin_bone",
+   "obstacles": 51,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 67,
+   "group": "A ankle, foot",
+   "name": "outsole: five split pegs through the welt into the base plate (hooks bent)",
+   "onto": "shin_bone",
+   "obstacles": 52,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "sole_outsole",
+      "foot_base"
+     ],
+     "extra_mm3": 0.773,
+     "depth_mm": 0.167,
+     "at": "1.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 10,
+     "place_centres": [
+      [
+       -74.7,
+       11.5,
+       5.9
+      ],
+      [
+       -79.0,
+       32.1,
+       5.5
+      ],
+      [
+       -76.2,
+       32.9,
+       5.5
+      ],
+      [
+       -72.0,
+       12.2,
+       5.9
+      ],
+      [
+       -60.4,
+       -19.3,
+       8.4
+      ],
+      [
+       -57.6,
+       -18.5,
+       8.4
+      ],
+      [
+       -67.9,
+       33.1,
+       5.3
+      ],
+      [
+       -65.1,
+       33.9,
+       5.3
+      ],
+      [
+       -61.7,
+       13.1,
+       6.2
+      ],
+      [
+       -58.9,
+       13.9,
+       6.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.134,
+      0.166,
+      0.167,
+      0.136,
+      0.165,
+      0.162,
+      0.16,
+      0.167,
+      0.132,
+      0.13
+     ],
+     "hook_on": "sole_outsole",
+     "bend_named_mm": 0.19
+    },
+    {
+     "pair": [
+      "sole_outsole",
+      "sole_welt"
+     ],
+     "extra_mm3": 0.074,
+     "depth_mm": 0.069,
+     "at": "2.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 6,
+     "place_centres": [
+      [
+       -79.0,
+       32.1,
+       5.5
+      ],
+      [
+       -76.2,
+       32.9,
+       5.5
+      ],
+      [
+       -60.4,
+       -19.3,
+       8.4
+      ],
+      [
+       -57.6,
+       -18.5,
+       8.4
+      ],
+      [
+       -67.9,
+       33.1,
+       5.3
+      ],
+      [
+       -65.1,
+       33.9,
+       5.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.068,
+      0.065,
+      0.061,
+      0.064,
+      0.069,
+      0.064
+     ],
+     "hook_on": "sole_outsole",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 68,
+   "group": "E joining",
+   "name": "whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm; upper end of the wire held 1.7 mm aside",
+   "onto": "thigh_bone",
+   "obstacles": 11,
+   "positions": 112,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 69,
+   "group": "E joining",
+   "name": "upper end of the wire springs into the eye of the front plate",
+   "onto": "thigh_bone",
+   "obstacles": 63,
+   "positions": 17,
+   "path": "lời của bước; dây tự uốn",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 70,
+   "group": "E joining",
+   "name": "upper knee pin",
+   "onto": "thigh_bone",
+   "obstacles": 64,
+   "positions": 138,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 71,
+   "group": "E joining",
+   "name": "link dowel",
+   "onto": "thigh_bone",
+   "obstacles": 65,
+   "positions": 106,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 72,
+   "group": "G thigh armour",
+   "name": "black suit: its slit stud snaps into the bone (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 66,
+   "positions": 132,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "thigh_inner_black",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.073,
+     "depth_mm": 0.152,
+     "at": "2.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -25.5,
+       -13.2,
+       217.5
+      ],
+      [
+       -24.9,
+       -13.1,
+       220.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.152,
+      0.149
+     ],
+     "hook_on": "thigh_inner_black",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 73,
+   "group": "G thigh armour",
+   "name": "dark joint strip",
+   "onto": "thigh_bone",
+   "obstacles": 67,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_gap|thigh_bone": 0.121
+   }
+  },
+  {
+   "step": 74,
+   "group": "G thigh armour",
+   "name": "rear carbon",
+   "onto": "thigh_bone",
+   "obstacles": 68,
+   "positions": 148,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_carbon_rear|thigh_bone": 0.201
+   }
+  },
+  {
+   "step": 75,
+   "group": "G thigh armour",
+   "name": "front carbon, knee bent 60 deg (45 to 90 is possible)",
+   "onto": "thigh_bone",
+   "obstacles": 69,
+   "positions": 150,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_carbon_front|thigh_bone": 0.204
+   }
+  },
+  {
+   "step": 76,
+   "group": "G thigh armour",
+   "name": "hip strut: its slit stud snaps into the bone (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 70,
+   "positions": 103,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "hip_strut",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.129,
+     "depth_mm": 0.174,
+     "at": "1.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -26.1,
+       22.7,
+       213.4
+      ],
+      [
+       -25.8,
+       22.8,
+       215.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.174,
+      0.171
+     ],
+     "hook_on": "hip_strut",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 77,
+   "group": "G thigh armour",
+   "name": "arch_side_out onto the split pegs of thigh_shell_outer (bench)",
+   "onto": "thigh_shell_outer",
+   "obstacles": 1,
+   "positions": 120,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.002,
+    "between": [
+     "arch_side_out",
+     "thigh_shell_outer"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "arch_side_out",
+      "thigh_shell_outer"
+     ],
+     "extra_mm3": 0.169,
+     "depth_mm": 0.113,
+     "at": "1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 6,
+     "place_centres": [
+      [
+       -59.9,
+       -2.1,
+       167.8
+      ],
+      [
+       -61.1,
+       -0.2,
+       168.0
+      ],
+      [
+       -58.7,
+       -6.1,
+       167.7
+      ],
+      [
+       -57.5,
+       -8.0,
+       167.5
+      ],
+      [
+       -55.2,
+       -9.3,
+       166.0
+      ],
+      [
+       -54.0,
+       -11.3,
+       165.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.113,
+      0.112,
+      0.112,
+      0.112,
+      0.113,
+      0.112
+     ],
+     "hook_on": "thigh_shell_outer",
+     "bend_named_mm": 0.13
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 78,
+   "group": "G thigh armour",
+   "name": "arch_side_in onto the split pegs of thigh_shell_inner (bench)",
+   "onto": "thigh_shell_inner",
+   "obstacles": 1,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.004,
+    "between": [
+     "arch_side_in",
+     "thigh_shell_inner"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "arch_side_in",
+      "thigh_shell_inner"
+     ],
+     "extra_mm3": 0.115,
+     "depth_mm": 0.115,
+     "at": "1.8 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 7,
+     "place_centres": [
+      [
+       -30.6,
+       -12.7,
+       169.1
+      ],
+      [
+       -29.7,
+       -10.5,
+       168.9
+      ],
+      [
+       -27.9,
+       14.5,
+       162.8
+      ],
+      [
+       -27.0,
+       16.6,
+       162.6
+      ],
+      [
+       -24.4,
+       9.6,
+       160.4
+      ],
+      [
+       -25.4,
+       1.3,
+       164.4
+      ],
+      [
+       -24.6,
+       3.5,
+       164.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.114,
+      0.115,
+      0.114,
+      0.111,
+      0.021,
+      0.112,
+      0.111
+     ],
+     "hook_on": "thigh_shell_inner",
+     "bend_named_mm": 0.13
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 79,
+   "group": "G thigh armour",
+   "name": "inlay tray into the outer white shell from inside (bench)",
+   "onto": "thigh_shell_outer",
+   "obstacles": 2,
+   "positions": 116,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.015,
+    "between": [
+     "thigh_slot",
+     "thigh_shell_outer"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0.015,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 80,
+   "group": "G thigh armour",
+   "name": "inner white shell with its half of the black arch",
+   "onto": "thigh_bone",
+   "obstacles": 71,
+   "positions": 121,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_shell_inner|thigh_bone": 0.204
+   }
+  },
+  {
+   "step": 81,
+   "group": "G thigh armour",
+   "name": "gold panel",
+   "onto": "thigh_bone",
+   "obstacles": 73,
+   "positions": 109,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": false,
+    "worst_overlap_mm3": 0.105,
+    "between": [
+     "thigh_gold",
+     "thigh_carbon_front"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "thigh_gold",
+      "thigh_carbon_front"
+     ],
+     "extra_mm3": 0.105,
+     "depth_mm": 0.236,
+     "at": "1.9 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 1,
+     "place_centres": [
+      [
+       -30.0,
+       22.3,
+       169.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.236
+     ],
+     "dodge": {
+      "step": 81,
+      "pairs": [
+       [
+        "thigh_gold",
+        "thigh_carbon_front"
+       ]
+      ],
+      "touching_positions": 48,
+      "free_with": [
+       {
+        "at_mm": 0.5,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 0.6,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 0.7,
+        "tilt_deg": 1.33
+       },
+       {
+        "at_mm": 0.8,
+        "tilt_deg": 1.33
+       },
+       {
+        "at_mm": 1.6,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 1.7,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 1.8,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 1.9,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.0,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.1,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.2,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.3,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.4,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.5,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.6,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.7,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.8,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 2.9,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.0,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.1,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.2,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.3,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.4,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.5,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.6,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.7,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.8,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 3.9,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.0,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.1,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.2,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.3,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.4,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.5,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.6,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.7,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.8,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 4.9,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 5.0,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 5.1,
+        "shift_mm": 0.1
+       },
+       {
+        "at_mm": 5.2,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": [
+       {
+        "at_mm": 0.9,
+        "left_mm3": 0.055
+       },
+       {
+        "at_mm": 1.0,
+        "left_mm3": 0.055
+       },
+       {
+        "at_mm": 1.1,
+        "left_mm3": 0.056
+       },
+       {
+        "at_mm": 1.2,
+        "left_mm3": 0.058
+       },
+       {
+        "at_mm": 1.3,
+        "left_mm3": 0.056
+       },
+       {
+        "at_mm": 1.4,
+        "left_mm3": 0.052
+       },
+       {
+        "at_mm": 1.5,
+        "left_mm3": 0.051
+       }
+      ]
+     }
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_gold|thigh_bone": 0.126
+   }
+  },
+  {
+   "step": 82,
+   "group": "G thigh armour",
+   "name": "outer white shell with hip collar, slot and its half of the black arch",
+   "onto": "thigh_bone",
+   "obstacles": 74,
+   "positions": 137,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": false,
+    "worst_overlap_mm3": 0.217,
+    "between": [
+     "thigh_shell_outer",
+     "thigh_carbon_front"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "thigh_shell_outer",
+      "thigh_carbon_front"
+     ],
+     "extra_mm3": 0.218,
+     "depth_mm": 0.311,
+     "at": "1.4 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 1,
+     "place_centres": [
+      [
+       -44.6,
+       31.2,
+       169.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.311
+     ],
+     "dodge": {
+      "step": 82,
+      "pairs": [
+       [
+        "thigh_shell_outer",
+        "thigh_carbon_front"
+       ],
+       [
+        "hip_well",
+        "thigh_bone"
+       ]
+      ],
+      "touching_positions": 13,
+      "free_with": [
+       {
+        "at_mm": 0.8,
+        "tilt_deg": 0.17
+       },
+       {
+        "at_mm": 0.9,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.0,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.1,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.2,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.3,
+        "tilt_deg": 1.33
+       },
+       {
+        "at_mm": 1.4,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.5,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.6,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.7,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.8,
+        "tilt_deg": 0.33
+       },
+       {
+        "at_mm": 1.9,
+        "tilt_deg": 0.33
+       },
+       {
+        "at_mm": 2.0,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": []
+     }
+    },
+    {
+     "pair": [
+      "hip_well",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.051,
+     "depth_mm": 0.049,
+     "at": "1.4 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 2,
+     "place_centres": [
+      [
+       -51.8,
+       -3.7,
+       236.9
+      ],
+      [
+       -50.0,
+       -6.1,
+       244.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.049,
+      0.048
+     ],
+     "dodge": {
+      "step": 82,
+      "pairs": [
+       [
+        "thigh_shell_outer",
+        "thigh_carbon_front"
+       ],
+       [
+        "hip_well",
+        "thigh_bone"
+       ]
+      ],
+      "touching_positions": 13,
+      "free_with": [
+       {
+        "at_mm": 0.8,
+        "tilt_deg": 0.17
+       },
+       {
+        "at_mm": 0.9,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.0,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.1,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.2,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.3,
+        "tilt_deg": 1.33
+       },
+       {
+        "at_mm": 1.4,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.5,
+        "tilt_deg": 1.0
+       },
+       {
+        "at_mm": 1.6,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.7,
+        "tilt_deg": 0.67
+       },
+       {
+        "at_mm": 1.8,
+        "tilt_deg": 0.33
+       },
+       {
+        "at_mm": 1.9,
+        "tilt_deg": 0.33
+       },
+       {
+        "at_mm": 2.0,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": []
+     }
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "thigh_shell_outer|thigh_bone": 0.312
+   }
+  },
+  {
+   "step": 83,
+   "group": "G thigh armour",
+   "name": "spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip) (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 78,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "thigh_spear",
+      "thigh_shell_inner"
+     ],
+     "extra_mm3": 0.122,
+     "depth_mm": 0.131,
+     "at": "2.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 4,
+     "place_centres": [
+      [
+       -41.5,
+       -15.0,
+       177.9
+      ],
+      [
+       -39.5,
+       -14.7,
+       177.6
+      ],
+      [
+       -37.9,
+       -16.0,
+       184.0
+      ],
+      [
+       -36.0,
+       -15.8,
+       183.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.131,
+      0.13,
+      0.131
+     ],
+     "hook_on": "thigh_spear",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "thigh_spear",
+      "thigh_shell_outer"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.131,
+     "at": "3.1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -41.6,
+       -15.9,
+       189.7
+      ],
+      [
+       -39.7,
+       -15.6,
+       189.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.131
+     ],
+     "hook_on": "thigh_spear",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 84,
+   "group": "N knee sides",
+   "name": "outer hub",
+   "onto": "thigh_bone",
+   "obstacles": 79,
+   "positions": 117,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.023,
+    "between": [
+     "knee_hub_out",
+     "knee_skirt"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0.023,
+   "overlap_in_place": {
+    "knee_hub_out|knee_block": 0.117
+   }
+  },
+  {
+   "step": 85,
+   "group": "N knee sides",
+   "name": "inner hub",
+   "onto": "thigh_bone",
+   "obstacles": 80,
+   "positions": 121,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": false,
+    "worst_overlap_mm3": 0.089,
+    "between": [
+     "knee_hub_in",
+     "arch_side_in"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "knee_hub_in",
+      "arch_side_in"
+     ],
+     "extra_mm3": 0.093,
+     "depth_mm": 0.169,
+     "at": "2.5 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 1,
+     "place_centres": [
+      [
+       -36.6,
+       20.4,
+       147.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.169
+     ],
+     "dodge": {
+      "step": 85,
+      "pairs": [
+       [
+        "knee_hub_in",
+        "arch_side_in"
+       ]
+      ],
+      "touching_positions": 9,
+      "free_with": [
+       {
+        "at_mm": 2.1,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.2,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.3,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.4,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.5,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.6,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.7,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.8,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 2.9,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": []
+     }
+    }
+   ],
+   "small_mm3": 0.033,
+   "overlap_in_place": {
+    "knee_hub_in|knee_block": 0.117
+   }
+  },
+  {
+   "step": 86,
+   "group": "N knee sides",
+   "name": "outer disc carrier over both pins, its hook snaps into the knee block",
+   "onto": "thigh_bone",
+   "obstacles": 81,
+   "positions": 116,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.015,
+    "between": [
+     "carrier_out",
+     "knee_block"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "carrier_out",
+      "knee_block"
+     ],
+     "extra_mm3": 0.754,
+     "depth_mm": 0.4,
+     "at": "1.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -57.1,
+       11.3,
+       143.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.4
+     ],
+     "hook_on": "carrier_out",
+     "bend_named_mm": 0.45
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 87,
+   "group": "N knee sides",
+   "name": "inner rear sleeve pressed into its carrier, from behind (bench)",
+   "onto": "carrier_in",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "knee_drum_in|carrier_in": 0.077
+   }
+  },
+  {
+   "step": 88,
+   "group": "N knee sides",
+   "name": "inner disc carrier with rear sleeve over both pins, its hook snaps into the knee block",
+   "onto": "thigh_bone",
+   "obstacles": 82,
+   "positions": 121,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.017,
+    "between": [
+     "carrier_in",
+     "knee_block"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "carrier_in",
+      "knee_block"
+     ],
+     "extra_mm3": 0.863,
+     "depth_mm": 0.4,
+     "at": "1.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -43.1,
+       14.6,
+       144.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.4
+     ],
+     "hook_on": "carrier_in",
+     "bend_named_mm": 0.45
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 89,
+   "group": "N knee sides",
+   "name": "knee disc out",
+   "onto": "thigh_bone",
+   "obstacles": 84,
+   "positions": 112,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "knee_disc_out|carrier_out": 0.103
+   }
+  },
+  {
+   "step": 90,
+   "group": "N knee sides",
+   "name": "knee disc in",
+   "onto": "thigh_bone",
+   "obstacles": 85,
+   "positions": 114,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "knee_disc_in|carrier_in": 0.103
+   }
+  },
+  {
+   "step": 91,
+   "group": "N knee sides",
+   "name": "knee cap",
+   "onto": "thigh_bone",
+   "obstacles": 86,
+   "positions": 115,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "knee_cap|knee_block": 0.133
+   }
+  },
+  {
+   "step": 92,
+   "group": "F shin armour",
+   "name": "collar half pushed on the button hole of the outer shin half (bench)",
+   "onto": "shin_half_out",
+   "obstacles": 1,
+   "positions": 107,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 93,
+   "group": "F shin armour",
+   "name": "collar half pushed on the button hole of the inner shin half (bench)",
+   "onto": "shin_half_inn",
+   "obstacles": 1,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 94,
+   "group": "F shin armour",
+   "name": "outer shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 87,
+   "positions": 117,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "shin_half_out",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.226,
+     "depth_mm": 0.25,
+     "at": "2.7 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -53.8,
+       -23.9,
+       96.4
+      ],
+      [
+       -54.4,
+       -21.2,
+       96.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.25,
+      0.25
+     ],
+     "hook_on": "shin_half_out",
+     "bend_named_mm": 0.31
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 95,
+   "group": "F shin armour",
+   "name": "inner shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 89,
+   "positions": 147,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "shin_half_inn",
+      "shin_bone"
+     ],
+     "extra_mm3": 0.226,
+     "depth_mm": 0.25,
+     "at": "3.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -46.5,
+       -22.0,
+       95.3
+      ],
+      [
+       -47.1,
+       -19.3,
+       95.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.25,
+      0.25
+     ],
+     "hook_on": "shin_half_inn",
+     "bend_named_mm": 0.31
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 96,
+   "group": "F shin armour",
+   "name": "front plate from the front, over the front joint; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 91,
+   "positions": 130,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "shin_front_plate",
+      "collar_half_inn"
+     ],
+     "extra_mm3": 0.085,
+     "depth_mm": 0.15,
+     "at": "2.7 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -61.4,
+       5.0,
+       53.6
+      ],
+      [
+       -59.3,
+       5.5,
+       53.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.15
+     ],
+     "hook_on": "shin_front_plate",
+     "bend_named_mm": 0.19
+    },
+    {
+     "pair": [
+      "shin_front_plate",
+      "collar_half_out"
+     ],
+     "extra_mm3": 0.085,
+     "depth_mm": 0.15,
+     "at": "2.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -67.0,
+       3.1,
+       54.4
+      ],
+      [
+       -65.0,
+       3.6,
+       54.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.15
+     ],
+     "hook_on": "shin_front_plate",
+     "bend_named_mm": 0.19
+    },
+    {
+     "pair": [
+      "shin_front_plate",
+      "shin_half_inn"
+     ],
+     "extra_mm3": 0.085,
+     "depth_mm": 0.15,
+     "at": "3.9 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -57.3,
+       1.7,
+       71.2
+      ],
+      [
+       -55.2,
+       2.2,
+       70.9
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.15
+     ],
+     "hook_on": "shin_front_plate",
+     "bend_named_mm": 0.19
+    },
+    {
+     "pair": [
+      "shin_front_plate",
+      "shin_half_out"
+     ],
+     "extra_mm3": 0.085,
+     "depth_mm": 0.15,
+     "at": "1.8 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -63.8,
+       1.0,
+       72.2
+      ],
+      [
+       -61.7,
+       1.5,
+       71.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.15
+     ],
+     "hook_on": "shin_front_plate",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 97,
+   "group": "F shin armour",
+   "name": "calf strip from behind, over the rear joint; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 92,
+   "positions": 102,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "calf_strip",
+      "collar_half_inn"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.13,
+     "at": "2.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -57.2,
+       -19.1,
+       55.3
+      ],
+      [
+       -55.3,
+       -18.6,
+       55.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.13
+     ],
+     "hook_on": "calf_strip",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "calf_strip",
+      "collar_half_out"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.13,
+     "at": "2.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -62.5,
+       -19.7,
+       56.1
+      ],
+      [
+       -60.7,
+       -19.2,
+       55.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.13
+     ],
+     "hook_on": "calf_strip",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 98,
+   "group": "F shin armour",
+   "name": "spear from behind, over the tongue of the strip; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 93,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "calf_spear",
+      "calf_strip"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.13,
+     "at": "2.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -53.2,
+       -28.3,
+       109.9
+      ],
+      [
+       -51.3,
+       -27.9,
+       109.6
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.13
+     ],
+     "hook_on": "calf_spear",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "calf_spear",
+      "shin_half_inn"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.131,
+     "at": "2.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -50.1,
+       -26.0,
+       118.0
+      ],
+      [
+       -48.2,
+       -25.5,
+       117.8
+      ]
+     ],
+     "place_depths_mm": [
+      0.131,
+      0.131
+     ],
+     "hook_on": "calf_spear",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "calf_spear",
+      "shin_half_out"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.131,
+     "at": "1.8 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -54.2,
+       -25.9,
+       118.6
+      ],
+      [
+       -52.4,
+       -25.4,
+       118.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.13,
+      0.131
+     ],
+     "hook_on": "calf_spear",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 99,
+   "group": "F shin armour",
+   "name": "Y crest from the front, over the upper edge of the plate; toe 18 deg down (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 94,
+   "positions": 117,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "shin_crest",
+      "shin_front_plate"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.132,
+     "at": "2.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -59.0,
+       5.9,
+       91.6
+      ],
+      [
+       -57.1,
+       6.4,
+       91.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.132,
+      0.13
+     ],
+     "hook_on": "shin_crest",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "shin_crest",
+      "shin_half_inn"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.131,
+     "at": "2.7 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -55.1,
+       7.6,
+       100.6
+      ],
+      [
+       -53.2,
+       8.0,
+       100.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.131,
+      0.13
+     ],
+     "hook_on": "shin_crest",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "shin_crest",
+      "shin_half_out"
+     ],
+     "extra_mm3": 0.062,
+     "depth_mm": 0.132,
+     "at": "3.2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -60.9,
+       7.2,
+       101.5
+      ],
+      [
+       -59.0,
+       7.7,
+       101.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.132,
+      0.131
+     ],
+     "hook_on": "shin_crest",
+     "bend_named_mm": 0.16
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 100,
+   "group": "C foot armour",
+   "name": "toe_cap (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 95,
+   "positions": 137,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": false,
+    "worst_overlap_mm3": 0.078,
+    "between": [
+     "toe_cap",
+     "foot_core"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "toe_cap",
+      "foot_base"
+     ],
+     "extra_mm3": 0.072,
+     "depth_mm": 0.153,
+     "at": "2.1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -71.6,
+       33.1,
+       10.2
+      ],
+      [
+       -72.4,
+       35.5,
+       8.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.151,
+      0.153
+     ],
+     "hook_on": "toe_cap",
+     "bend_named_mm": 0.16
+    },
+    {
+     "pair": [
+      "toe_cap",
+      "foot_core"
+     ],
+     "extra_mm3": 0.084,
+     "depth_mm": 0.238,
+     "at": "5.4 mm",
+     "kind": "chạm nhẹ researcher đã khai",
+     "places": 1,
+     "place_centres": [
+      [
+       -54.0,
+       21.8,
+       3.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.238
+     ],
+     "dodge": {
+      "step": 100,
+      "pairs": [
+       [
+        "toe_cap",
+        "foot_core"
+       ]
+      ],
+      "touching_positions": 20,
+      "free_with": [
+       {
+        "at_mm": 4.5,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 4.6,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 4.7,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 4.8,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 4.9,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.0,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.1,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.2,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.3,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.4,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.5,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.6,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.7,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.8,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 5.9,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 6.0,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 6.1,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 6.2,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 6.3,
+        "shift_mm": 0.05
+       },
+       {
+        "at_mm": 6.4,
+        "shift_mm": 0.05
+       }
+      ],
+      "still_touching": []
+     }
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 101,
+   "group": "C foot armour",
+   "name": "heel_tab (hooks bent)",
+   "onto": "thigh_bone",
+   "obstacles": 96,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "heel_tab",
+      "foot_base"
+     ],
+     "extra_mm3": 0.128,
+     "depth_mm": 0.172,
+     "at": "2 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -59.6,
+       -20.6,
+       23.5
+      ],
+      [
+       -59.6,
+       -20.6,
+       25.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.17,
+      0.172
+     ],
+     "hook_on": "heel_tab",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0.015,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 102,
+   "group": "H hip module",
+   "name": "waist servo with its horn",
+   "onto": "pelvis_frame",
+   "obstacles": 1,
+   "positions": 107,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 103,
+   "group": "H hip module",
+   "name": "key over the front ear of the waist servo",
+   "onto": "pelvis_frame",
+   "obstacles": 3,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.205,
+    "between": [
+     "waist_key",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "waist_key",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 0.205,
+     "depth_mm": 0.15,
+     "at": "0.6 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -7.5,
+       29.0,
+       279.2
+      ],
+      [
+       7.5,
+       29.0,
+       279.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.15,
+      0.15
+     ],
+     "hook_on": "waist_key",
+     "bend_named_mm": 0.2
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 104,
+   "group": "H hip module",
+   "name": "roll servo with horn, crank pin and link, from above",
+   "onto": "pelvis_frame",
+   "obstacles": 8,
+   "positions": 115,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 105,
+   "group": "H hip module",
+   "name": "cover over the roll servo, from the front; its spring arm clicks behind the outer rail (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 13,
+   "positions": 113,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.012,
+    "between": [
+     "roll_cover",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "roll_cover",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 0.377,
+     "depth_mm": 0.4,
+     "at": "1.1 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -35.0,
+       -0.6,
+       282.2
+      ]
+     ],
+     "place_depths_mm": [
+      0.4
+     ],
+     "hook_on": "roll_cover",
+     "bend_named_mm": 0.45
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 106,
+   "group": "H hip module",
+   "name": "bearing_pitch_out into the yoke tube",
+   "onto": "hip_yoke",
+   "obstacles": 1,
+   "positions": 118,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.021,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 107,
+   "group": "H hip module",
+   "name": "spacer_pitch into the yoke tube",
+   "onto": "hip_yoke",
+   "obstacles": 2,
+   "positions": 114,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 108,
+   "group": "H hip module",
+   "name": "bearing_pitch_in into the yoke tube",
+   "onto": "hip_yoke",
+   "obstacles": 3,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 109,
+   "group": "H hip module",
+   "name": "bearing_roll_rear into the yoke lug",
+   "onto": "hip_yoke",
+   "obstacles": 4,
+   "positions": 112,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 110,
+   "group": "H hip module",
+   "name": "spacer_roll into the yoke lug",
+   "onto": "hip_yoke",
+   "obstacles": 5,
+   "positions": 108,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 111,
+   "group": "H hip module",
+   "name": "bearing_roll_front into the yoke lug",
+   "onto": "hip_yoke",
+   "obstacles": 6,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 112,
+   "group": "H hip module",
+   "name": "flange over the yoke tube, from below",
+   "onto": "hip_yoke",
+   "obstacles": 7,
+   "positions": 115,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 113,
+   "group": "H hip module",
+   "name": "flange_pin_3 pressed into the flange, from outside",
+   "onto": "hip_yoke",
+   "obstacles": 8,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 114,
+   "group": "H hip module",
+   "name": "flange_pin_2 pressed into the flange, from outside",
+   "onto": "hip_yoke",
+   "obstacles": 9,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 115,
+   "group": "H hip module",
+   "name": "pitch_shaft pressed into the flange, from outside",
+   "onto": "hip_yoke",
+   "obstacles": 10,
+   "positions": 114,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0.028,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 116,
+   "group": "H hip module",
+   "name": "pitch servo with horn, crank pin and link, from the rear",
+   "onto": "hip_yoke",
+   "obstacles": 11,
+   "positions": 107,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 117,
+   "group": "H hip module",
+   "name": "arm pin through the pitch link, from outside",
+   "onto": "hip_yoke",
+   "obstacles": 15,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 118,
+   "group": "H hip module",
+   "name": "cover over the pitch servo, from the inner end",
+   "onto": "hip_yoke",
+   "obstacles": 16,
+   "positions": 112,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.506,
+    "between": [
+     "pitch_cover",
+     "hip_yoke"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "pitch_cover",
+      "hip_yoke"
+     ],
+     "extra_mm3": 0.506,
+     "depth_mm": 0.3,
+     "at": "1.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -11.0,
+       -7.9,
+       248.9
+      ]
+     ],
+     "place_depths_mm": [
+      0.3
+     ],
+     "hook_on": "pitch_cover",
+     "bend_named_mm": 0.3
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 119,
+   "group": "H hip module",
+   "name": "yoke set into the pelvis, from below",
+   "onto": "pelvis_frame",
+   "obstacles": 31,
+   "positions": 126,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 120,
+   "group": "H hip module",
+   "name": "roll shaft, from the front",
+   "onto": "pelvis_frame",
+   "obstacles": 49,
+   "positions": 133,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 121,
+   "group": "H hip module",
+   "name": "key in front of the roll shaft, from outside",
+   "onto": "pelvis_frame",
+   "obstacles": 51,
+   "positions": 107,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.207,
+    "between": [
+     "roll_key",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "roll_key",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 0.207,
+     "depth_mm": 0.3,
+     "at": "0.7 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -35.4,
+       10.5,
+       265.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.3
+     ],
+     "hook_on": "roll_key",
+     "bend_named_mm": 0.3
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 122,
+   "group": "H hip module",
+   "name": "yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link",
+   "onto": "pelvis_frame",
+   "obstacles": 33,
+   "positions": 110,
+   "path": "lời của bước (26 độ)",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "bearing_roll_rear",
+      "roll_shaft"
+     ],
+     "extra_mm3": 0.053,
+     "depth_mm": 0.0,
+     "at": "nghiêng 26 độ, chốt ra 0.1 mm",
+     "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)",
+     "places": 0,
+     "place_centres": [],
+     "place_depths_mm": []
+    },
+    {
+     "pair": [
+      "bearing_roll_front",
+      "roll_shaft"
+     ],
+     "extra_mm3": 0.053,
+     "depth_mm": 0.0,
+     "at": "nghiêng 26 độ, chốt ra 0.1 mm",
+     "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)",
+     "places": 0,
+     "place_centres": [],
+     "place_depths_mm": []
+    }
+   ],
+   "small_mm3": 0.006,
+   "overlap_in_place": {
+    "roll_horn|roll_servo": 4.06
+   }
+  },
+  {
+   "step": 123,
+   "group": "H hip module",
+   "name": "yoke turned back to 0 deg",
+   "onto": "pelvis_frame",
+   "obstacles": 33,
+   "positions": 26,
+   "path": "lời của bước",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "bearing_roll_rear",
+      "roll_shaft"
+     ],
+     "extra_mm3": 0.053,
+     "depth_mm": 0.0,
+     "at": "nghiêng 26 độ, chốt ra 0 mm",
+     "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)",
+     "places": 0,
+     "place_centres": [],
+     "place_depths_mm": []
+    },
+    {
+     "pair": [
+      "bearing_roll_front",
+      "roll_shaft"
+     ],
+     "extra_mm3": 0.053,
+     "depth_mm": 0.0,
+     "at": "nghiêng 26 độ, chốt ra 0 mm",
+     "kind": "mặt trụ đa giác của STL lăn lên nhau (lấn dưới 0,02 mm)",
+     "places": 0,
+     "place_centres": [],
+     "place_depths_mm": []
+    }
+   ],
+   "small_mm3": 0.008,
+   "overlap_in_place": {
+    "roll_horn|roll_servo": 4.06
+   }
+  },
+  {
+   "step": 124,
+   "group": "P pelvis armour",
+   "name": "drum part on the yoke, from the front (only while the leg is off)",
+   "onto": "pelvis_frame",
+   "obstacles": 55,
+   "positions": 117,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 125,
+   "group": "P pelvis armour",
+   "name": "belt carrier, from the side",
+   "onto": "pelvis_frame",
+   "obstacles": 57,
+   "positions": 139,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 126,
+   "group": "P pelvis armour",
+   "name": "buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end",
+   "onto": "pelvis_frame",
+   "obstacles": 37,
+   "positions": 160,
+   "path": "lời của bước + hướng (0,6; -1; -0,5) của build_order.py",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.007,
+    "between": [
+     "buttock_rim",
+     "belt_liner"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "hip_yoke",
+      "buttock_rim"
+     ],
+     "extra_mm3": 1.374,
+     "depth_mm": 0.639,
+     "at": "[0.21, 0.02, 1.18]",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -17.7,
+       -10.6,
+       248.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.639
+     ],
+     "hook_on": "buttock_rim",
+     "bend_named_mm": 0.75
+    }
+   ],
+   "small_mm3": 0.008,
+   "overlap_in_place": {
+    "roll_horn|roll_servo": 4.06
+   }
+  },
+  {
+   "step": 127,
+   "group": "P pelvis armour",
+   "name": "buttock shell on its carrier, from behind (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 61,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "buttock_shell",
+      "buttock_rim"
+     ],
+     "extra_mm3": 0.137,
+     "depth_mm": 0.145,
+     "at": "0.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 6,
+     "place_centres": [
+      [
+       -42.3,
+       -13.2,
+       266.1
+      ],
+      [
+       -42.2,
+       -13.2,
+       268.1
+      ],
+      [
+       -13.4,
+       -23.6,
+       228.9
+      ],
+      [
+       -13.4,
+       -23.6,
+       230.9
+      ],
+      [
+       -24.2,
+       -25.8,
+       252.3
+      ],
+      [
+       -24.2,
+       -25.8,
+       254.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.135,
+      0.143,
+      0.09,
+      0.117,
+      0.145,
+      0.141
+     ],
+     "hook_on": "buttock_shell",
+     "bend_named_mm": 0.15
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 128,
+   "group": "P pelvis armour",
+   "name": "rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 62,
+   "positions": 103,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.284,
+    "between": [
+     "rear_plate",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "rear_plate",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 4.547,
+     "depth_mm": 0.55,
+     "at": "1.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 7,
+     "place_centres": [
+      [
+       -11.5,
+       -23.7,
+       259.4
+      ],
+      [
+       -12.8,
+       -23.7,
+       261.8
+      ],
+      [
+       -10.1,
+       -23.7,
+       261.7
+      ],
+      [
+       0.0,
+       -9.0,
+       273.2
+      ],
+      [
+       11.5,
+       -23.7,
+       259.4
+      ],
+      [
+       10.2,
+       -23.7,
+       261.8
+      ],
+      [
+       12.9,
+       -23.7,
+       261.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.081,
+      0.081,
+      0.082,
+      0.55,
+      0.081,
+      0.081,
+      0.082
+     ],
+     "hook_on": "rear_plate",
+     "bend_named_mm": 0.6
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "rear_plate|pelvis_frame": 0.284
+   }
+  },
+  {
+   "step": 129,
+   "group": "P pelvis armour",
+   "name": "front cover: two pegs into the pelvis",
+   "onto": "pelvis_frame",
+   "obstacles": 63,
+   "positions": 105,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.276,
+    "between": [
+     "front_cover",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "front_cover|pelvis_frame": 0.276
+   }
+  },
+  {
+   "step": 130,
+   "group": "P pelvis armour",
+   "name": "strut: peg through the belt carrier into the pelvis",
+   "onto": "pelvis_frame",
+   "obstacles": 65,
+   "positions": 102,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.138,
+    "between": [
+     "crotch_strut",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "crotch_strut",
+      "belt_liner"
+     ],
+     "extra_mm3": 0.06,
+     "depth_mm": 0.095,
+     "at": "2.8 mm",
+     "kind": "gân ép có tên trong bước",
+     "places": 3,
+     "place_centres": [
+      [
+       -14.0,
+       22.6,
+       270.4
+      ],
+      [
+       -15.3,
+       22.6,
+       272.8
+      ],
+      [
+       -12.6,
+       22.6,
+       272.7
+      ]
+     ],
+     "place_depths_mm": [
+      0.087,
+      0.095,
+      0.091
+     ]
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {
+    "crotch_strut|pelvis_frame": 0.138
+   }
+  },
+  {
+   "step": 131,
+   "group": "P pelvis armour",
+   "name": "crotch plate on the front cover (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 66,
+   "positions": 111,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "crotch_plate",
+      "front_cover"
+     ],
+     "extra_mm3": 0.177,
+     "depth_mm": 0.145,
+     "at": "0.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 8,
+     "place_centres": [
+      [
+       -4.6,
+       32.5,
+       234.8
+      ],
+      [
+       -4.8,
+       32.5,
+       236.8
+      ],
+      [
+       -8.2,
+       38.6,
+       259.4
+      ],
+      [
+       -8.2,
+       38.6,
+       261.4
+      ],
+      [
+       4.6,
+       32.5,
+       234.8
+      ],
+      [
+       4.8,
+       32.5,
+       236.8
+      ],
+      [
+       8.2,
+       38.6,
+       259.4
+      ],
+      [
+       8.2,
+       38.6,
+       261.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.12,
+      0.142,
+      0.138,
+      0.144,
+      0.12,
+      0.145,
+      0.141,
+      0.135
+     ],
+     "hook_on": "crotch_plate",
+     "bend_named_mm": 0.15
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 132,
+   "group": "P pelvis armour",
+   "name": "white belt on its carrier (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 68,
+   "positions": 124,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "belt_white",
+      "belt_liner"
+     ],
+     "extra_mm3": 0.083,
+     "depth_mm": 0.112,
+     "at": "0.5 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 6,
+     "place_centres": [
+      [
+       -31.6,
+       -3.8,
+       284.8
+      ],
+      [
+       -31.0,
+       -3.7,
+       286.6
+      ],
+      [
+       -35.6,
+       11.6,
+       287.4
+      ],
+      [
+       -35.0,
+       11.7,
+       289.1
+      ],
+      [
+       -23.9,
+       -17.4,
+       279.6
+      ],
+      [
+       -23.3,
+       -17.2,
+       281.4
+      ]
+     ],
+     "place_depths_mm": [
+      0.093,
+      0.082,
+      0.112,
+      0.107,
+      0.087,
+      0.081
+     ],
+     "hook_on": "belt_white",
+     "bend_named_mm": 0.12
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 133,
+   "group": "P pelvis armour",
+   "name": "gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)",
+   "onto": "pelvis_frame",
+   "obstacles": 70,
+   "positions": 164,
+   "path": "lời của bước + hướng (-1; 0; 0,3)",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.037,
+    "between": [
+     "belt_gold",
+     "buttock_rim"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "belt_gold",
+      "belt_liner"
+     ],
+     "extra_mm3": 0.072,
+     "depth_mm": 0.099,
+     "at": "[-1.2, 0.0, 0.0]",
+     "kind": "ngàm có tên trong bước",
+     "places": 6,
+     "place_centres": [
+      [
+       -36.5,
+       6.8,
+       284.2
+      ],
+      [
+       -36.5,
+       6.8,
+       286.2
+      ],
+      [
+       -26.5,
+       -19.6,
+       273.1
+      ],
+      [
+       -26.5,
+       -19.5,
+       275.1
+      ],
+      [
+       -29.0,
+       33.0,
+       271.0
+      ],
+      [
+       -29.0,
+       33.0,
+       273.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.095,
+      0.083,
+      0.093,
+      0.09,
+      0.088,
+      0.099
+     ],
+     "hook_on": "belt_gold",
+     "bend_named_mm": 0.09
+    }
+   ],
+   "small_mm3": 0.037,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 134,
+   "group": "P pelvis armour",
+   "name": "finished hip module on the tube of the stand (tube moves here)",
+   "onto": "pelvis_frame",
+   "obstacles": 71,
+   "positions": 110,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 2.722,
+    "between": [
+     "stand_tube",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "stand_tube",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 2.722,
+     "depth_mm": 0.6,
+     "at": "2.9 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       0.0,
+       -25.0,
+       245.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.6
+     ],
+     "hook_on": "pelvis_frame",
+     "bend_named_mm": 0.6
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 135,
+   "group": "J leg on the hip",
+   "name": "whole leg up beside the flange, then 4.9 mm inward onto its two pins",
+   "onto": "pelvis_frame",
+   "obstacles": 169,
+   "positions": 387,
+   "path": "RESULT-researcher.md mục Leg off",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 136,
+   "group": "J leg on the hip",
+   "name": "lock ring from outside, a quarter turn from its final position, then turned until it clicks",
+   "onto": "pelvis_frame",
+   "obstacles": 267,
+   "positions": 200,
+   "path": "lời của bước",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.195,
+    "between": [
+     "hip_lock",
+     "thigh_bone"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "hip_lock",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.194,
+     "depth_mm": 0.257,
+     "at": "quay 55 độ",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       -51.0,
+       7.6,
+       251.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.257
+     ],
+     "hook_on": "hip_lock",
+     "bend_named_mm": 0.25
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 137,
+   "group": "J leg on the hip",
+   "name": "hip disc: two split pegs snap into the hip plate; it seats only on a closed lock (hooks bent)",
+   "onto": "pelvis_frame",
+   "obstacles": 269,
+   "positions": 122,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "hip_disc",
+      "thigh_bone"
+     ],
+     "extra_mm3": 0.241,
+     "depth_mm": 0.171,
+     "at": "2.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 4,
+     "place_centres": [
+      [
+       -52.1,
+       18.4,
+       243.5
+      ],
+      [
+       -51.8,
+       18.5,
+       245.5
+      ],
+      [
+       -49.1,
+       -3.2,
+       243.5
+      ],
+      [
+       -48.8,
+       -3.1,
+       245.5
+      ]
+     ],
+     "place_depths_mm": [
+      0.165,
+      0.163,
+      0.171,
+      0.17
+     ],
+     "hook_on": "hip_disc",
+     "bend_named_mm": 0.19
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 138,
+   "group": "service",
+   "name": "yoke with upper crank and rod off",
+   "onto": "shin_bone",
+   "obstacles": 8,
+   "positions": 104,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "servo_clamp_mid",
+      "shin_bone"
+     ],
+     "extra_mm3": 5.382,
+     "depth_mm": 0.536,
+     "at": "2.3 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -60.5,
+       -9.2,
+       105.6
+      ],
+      [
+       -44.3,
+       -4.9,
+       103.1
+      ]
+     ],
+     "place_depths_mm": [
+      0.536,
+      0.513
+     ],
+     "hook_on": "servo_clamp_mid",
+     "bend_named_mm": 0.5
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {},
+   "note": "Lời của bước không nói phải gỡ gì trước. Chân còn lắp gối thì phải gỡ knee_cap, rồi knee_skirt, rồi servo_clamp_top; để nguyên thì vướng (ankle_servo_service.with_other_parts_still_mounted)."
+  },
+  {
+   "step": 139,
+   "group": "service",
+   "name": "upper servo out, lower servo stays",
+   "onto": "shin_bone",
+   "obstacles": 7,
+   "positions": 118,
+   "path": "way_out_world",
+   "result": "thông",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.005,
+    "between": [
+     "ankle_servo_upper",
+     "shin_bone"
+    ]
+   },
+   "contacts": [],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  },
+  {
+   "step": 140,
+   "group": "service",
+   "name": "lower servo out after that",
+   "onto": "shin_bone",
+   "obstacles": 1,
+   "positions": 123,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 0.0,
+    "between": null
+   },
+   "contacts": [
+    {
+     "pair": [
+      "ankle_servo_lower",
+      "shin_bone"
+     ],
+     "extra_mm3": 2.008,
+     "depth_mm": 0.503,
+     "at": "1.4 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 2,
+     "place_centres": [
+      [
+       -65.4,
+       -3.2,
+       74.6
+      ],
+      [
+       -55.3,
+       -0.5,
+       73.0
+      ]
+     ],
+     "place_depths_mm": [
+      0.503,
+      0.503
+     ],
+     "hook_on": "shin_bone",
+     "bend_named_mm": 0.5
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {},
+   "note": "Ra được khi tay quay dưới đã gỡ, và cả khi tay quay với thanh còn nằm trên servo (ankle_servo_service.with_other_parts_still_mounted)."
+  },
+  {
+   "step": 141,
+   "group": "stand plug",
+   "name": "trapezoid plug into the empty socket, from behind; out again with a finger nail in the groove at its lower edge",
+   "onto": "pelvis_frame",
+   "obstacles": 269,
+   "positions": 101,
+   "path": "way_out_world",
+   "result": "chạm, giải thích được",
+   "researcher": {
+    "ok": true,
+    "worst_overlap_mm3": 2.404,
+    "between": [
+     "stand_plug",
+     "pelvis_frame"
+    ]
+   },
+   "contacts": [
+    {
+     "pair": [
+      "stand_plug",
+      "pelvis_frame"
+     ],
+     "extra_mm3": 2.404,
+     "depth_mm": 0.547,
+     "at": "2.8 mm",
+     "kind": "ngàm có tên trong bước",
+     "places": 1,
+     "place_centres": [
+      [
+       0.0,
+       -25.0,
+       245.3
+      ]
+     ],
+     "place_depths_mm": [
+      0.547
+     ],
+     "hook_on": "pelvis_frame",
+     "bend_named_mm": 0.55
+    }
+   ],
+   "small_mm3": 0,
+   "overlap_in_place": {}
+  }
+ ]
+}

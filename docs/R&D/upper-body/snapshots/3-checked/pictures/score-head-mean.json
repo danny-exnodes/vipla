@@ -1,0 +1,151 @@
+{
+ "zone": "head",
+ "stance": "mean",
+ "views": {
+  "full": {
+   "area_mm2": 3436,
+   "sil": 0.7050126980287822,
+   "colour": 0.46680372475510945,
+   "dark": 0.4684060950538155,
+   "covers": 0.46680372475510945,
+   "outline": [
+    3.58,
+    10.0
+   ],
+   "border": [
+    2.66,
+    10.0
+   ],
+   "seam": [
+    9.67,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 3444,
+   "sil": 0.9010956950207469,
+   "colour": 0.6920383817427386,
+   "dark": 0.7169346473029046,
+   "covers": 0.6920383817427386,
+   "outline": [
+    1.86,
+    7.96
+   ],
+   "border": [
+    1.26,
+    3.56
+   ],
+   "seam": [
+    8.78,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 2106,
+   "sil": 0.9512973202892386,
+   "colour": 0.6421735431731178,
+   "dark": 0.7589855380689069,
+   "covers": 0.6421735431731178,
+   "outline": [
+    1.69,
+    10.0
+   ],
+   "border": [
+    1.47,
+    4.65
+   ],
+   "seam": [
+    6.73,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.8525,
+  "colour": 0.6003,
+  "dark": 0.6481,
+  "covers": 0.6003
+ },
+ "spots": [
+  {
+   "view": "full",
+   "px": [
+    614,
+    182
+   ],
+   "mm2": 1698.2,
+   "want": "neck",
+   "got": "nothing"
+  },
+  {
+   "view": "side2",
+   "px": [
+    606,
+    127
+   ],
+   "mm2": 417.4,
+   "want": "neck_hose",
+   "got": "side_panel"
+  },
+  {
+   "view": "back",
+   "px": [
+    587,
+    153
+   ],
+   "mm2": 345.8,
+   "want": "neck",
+   "got": "neck"
+  },
+  {
+   "view": "full",
+   "px": [
+    540,
+    88
+   ],
+   "mm2": 202.5,
+   "want": "ear_disc",
+   "got": "nothing"
+  },
+  {
+   "view": "back",
+   "px": [
+    515,
+    65
+   ],
+   "mm2": 87.3,
+   "want": "rear_panel",
+   "got": "ear_barrel"
+  },
+  {
+   "view": "side2",
+   "px": [
+    650,
+    65
+   ],
+   "mm2": 86.6,
+   "want": "ear_barrel",
+   "got": "ear_barrel"
+  },
+  {
+   "view": "side2",
+   "px": [
+    540,
+    217
+   ],
+   "mm2": 85.5,
+   "want": "neck",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    628,
+    51
+   ],
+   "mm2": 64.3,
+   "want": "crown_strip",
+   "got": "helmet"
+  }
+ ]
+}

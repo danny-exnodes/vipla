@@ -1,0 +1,236 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_fore_inner",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; inner half of the forearm shell; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_inner": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_inner_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_fore_outer",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; outer half of the forearm shell; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_outer": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_outer_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_fore_front",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; front plate; two split pegs and a locating peg",
+   "ref": "forearm_shell",
+   "paint": {
+    "a_fore_front": [
+     "white",
+     "forearm_shell"
+    ],
+    "a_fore_front_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_fore_strip",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; strip over the front joints; three split pegs",
+   "ref": "forearm_strip",
+   "paint": {
+    "a_fore_strip": [
+     "gold",
+     "forearm_strip"
+    ],
+    "a_fore_strip_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_fore_vent",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "carbon",
+   "what": "resin; insert in the window of the strip; two split pegs into the strip",
+   "ref": "forearm_vent"
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_forearm",
+   "add": [
+    "frame_add.stl"
+   ],
+   "subtract": [
+    "frame_cut.stl"
+   ]
+  },
+  {
+   "part": "a_arm_lower",
+   "subtract": [
+    "elbow_corner.stl",
+    "elbow_corner_wide.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "inner half of the forearm shell",
+   "parts": [
+    "a_fore_inner"
+   ],
+   "way_out_world": [
+    0.858761,
+    -0.252872,
+    -0.445629
+   ],
+   "snap": [
+    {
+     "part": "a_fore_inner",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.82
+    },
+    {
+     "part": "a_fore_inner",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.82
+    }
+   ]
+  },
+  {
+   "step": "outer half of the forearm shell",
+   "parts": [
+    "a_fore_outer"
+   ],
+   "way_out_world": [
+    -0.407745,
+    -0.863957,
+    -0.295504
+   ],
+   "snap": [
+    {
+     "part": "a_fore_outer",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    },
+    {
+     "part": "a_fore_outer",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    }
+   ]
+  },
+  {
+   "step": "front plate",
+   "parts": [
+    "a_fore_front"
+   ],
+   "way_out_world": [
+    0.407745,
+    0.863957,
+    0.295504
+   ],
+   "snap": [
+    {
+     "part": "a_fore_front",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    },
+    {
+     "part": "a_fore_front",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    }
+   ]
+  },
+  {
+   "step": "strip over the front joints",
+   "parts": [
+    "a_fore_strip"
+   ],
+   "way_out_world": [
+    -0.858761,
+    0.252872,
+    0.445629
+   ],
+   "snap": [
+    {
+     "part": "a_fore_strip",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    },
+    {
+     "part": "a_fore_strip",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25
+    },
+    {
+     "part": "a_fore_strip",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.82
+    }
+   ]
+  },
+  {
+   "step": "insert in the window of the strip",
+   "parts": [
+    "a_fore_vent"
+   ],
+   "way_out_world": [
+    -0.858761,
+    0.252872,
+    0.445629
+   ],
+   "snap": [
+    {
+     "part": "a_fore_vent",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.82
+    },
+    {
+     "part": "a_fore_vent",
+     "hook": "split peg",
+     "bend_mm": 0.09,
+     "strain_percent": 1.82
+    }
+   ]
+  }
+ ]
+}

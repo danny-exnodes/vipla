@@ -1,0 +1,280 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_spine_cover",
+   "file": "t_spine_cover.stl",
+   "body": "abdomen",
+   "copies": 1,
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark cover 1.0 behind the lower column with raised black lobes, three split pegs into t_abdomen_core",
+   "paint": {
+    "wire": [
+     "gold",
+     "spine_hose"
+    ],
+    "lobes": [
+     "black",
+     "belly_core"
+    ],
+    "cover": [
+     "black",
+     "spine_insert"
+    ]
+   },
+   "cover": "hides servo and frame between the side panels"
+  },
+  {
+   "name": "t_spine_screen",
+   "file": "t_spine_screen.stl",
+   "body": "chest",
+   "copies": 1,
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark sheet 0.95 behind the column, three split pegs into t_chest_core",
+   "ref": "spine_insert",
+   "cover": "hides the open frame between the back plates"
+  },
+  {
+   "name": "t_spine_wire",
+   "file": "t_spine_wire.stl",
+   "body": "chest",
+   "copies": 2,
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin, copper paint; two thin wires in one piece on dark arms, two split pegs into the rear rail",
+   "paint": {
+    "wire": [
+     "gold",
+     "spine_hose"
+    ],
+    "arms": [
+     "black",
+     "spine_insert"
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_spine_upper",
+   "add": [
+    "upper_steel.stl",
+    "upper_gold.stl",
+    "upper_black.stl",
+    "upper_gunmetal.stl"
+   ],
+   "subtract": [
+    "upper_cut_steel.stl",
+    "upper_cut_gold.stl",
+    "upper_cut_black.stl",
+    "upper_cut_gunmetal.stl",
+    "upper_cut.stl"
+   ],
+   "paint": {
+    "upper_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "upper_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "upper_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "upper_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "upper_cut_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "upper_cut_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "upper_cut_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "upper_cut_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "upper_cut.stl": [
+     "gunmetal",
+     "spine_column"
+    ]
+   }
+  },
+  {
+   "part": "t_spine_lower",
+   "add": [
+    "lower_steel.stl",
+    "lower_gold.stl",
+    "lower_black.stl",
+    "lower_gunmetal.stl"
+   ],
+   "subtract": [
+    "lower_cut_steel.stl",
+    "lower_cut_gold.stl",
+    "lower_cut_black.stl",
+    "lower_cut_gunmetal.stl",
+    "lower_cut.stl"
+   ],
+   "paint": {
+    "lower_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "lower_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "lower_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "lower_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "lower_cut_steel.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "lower_cut_gold.stl": [
+     "gold",
+     "spine_column"
+    ],
+    "lower_cut_black.stl": [
+     "black",
+     "spine_insert"
+    ],
+    "lower_cut_gunmetal.stl": [
+     "gunmetal",
+     "spine_column"
+    ],
+    "lower_cut.stl": [
+     "gunmetal",
+     "spine_column"
+    ]
+   }
+  },
+  {
+   "part": "t_chest_core",
+   "add": [
+    "chest_bosses.stl"
+   ],
+   "subtract": [
+    "chest_holes.stl"
+   ]
+  },
+  {
+   "part": "t_abdomen_core",
+   "add": [
+    "core_bosses.stl"
+   ],
+   "subtract": [
+    "core_holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "dark cover of the lower back onto the abdomen until it clicks, before the lower spine",
+   "parts": [
+    "t_spine_cover"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "after": [
+    "t_crunch_key"
+   ],
+   "before": [
+    "t_spine_lower"
+   ],
+   "snap": [
+    {
+     "part": "t_spine_cover",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_cover",
+       "t_abdomen_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "dark screen between the rear rails until it clicks, before the upper spine",
+   "parts": [
+    "t_spine_screen"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "before": [
+    "t_spine_upper"
+   ],
+   "snap": [
+    {
+     "part": "t_spine_screen",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_screen",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "pair of wires beside the column until it clicks",
+   "parts": [
+    "t_spine_wire"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "after": [
+    "t_spine_upper"
+   ],
+   "before": [
+    "t_back",
+    "t_collar"
+   ],
+   "snap": [
+    {
+     "part": "t_spine_wire",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_spine_wire",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+/* What both faces share, and the showcase. Gold means one thing: this is live. */
+:root {
+  --gold: #d9a63f; --night: #06080b;
+  --cut: -26deg;                                              /* the slant of the V in the mark */
+  font: 400 15px/1.4 "Be Vietnam Pro", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; background: var(--night); -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p { margin: 0; font-size: inherit; font-weight: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+/* Which face stands before any script has run: the public link opens with the show */
+html[data-face="work"] #show, html:not([data-face]):not([data-public]) #show, html[data-face="show"] #work, html[data-public]:not([data-face]) #work { display: none; }
+
+#show {
+  --pad: 20px; --top: calc(64px + env(safe-area-inset-top)); --desk: 214px;
+  position: fixed; inset: 0; overflow: hidden; color: #fff; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+  background: radial-gradient(90% 46% at 50% 74%, #161b21 0%, #0f1318 42%, transparent 100%), linear-gradient(#04060a 0%, #080b0f 45%, #0c1014 78%, #090c10 100%);
+}
+#room { position: absolute; left: 10px; right: 10px; top: var(--top); bottom: calc(var(--desk) + env(safe-area-inset-bottom)); }     /* where the robot may stand: nothing else is ever laid here */
+#stage { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; opacity: 0; transition: opacity 0.3s; }
+#stage:active { cursor: grabbing; }
+[data-ready] #stage { opacity: 1; }
+/* The concept picture: the robot in it is 0.95 of its height, so the picture is a little higher than the room. show.js takes the camera from where it lies */
+#poster {
+  --high: calc((100dvh - var(--top) - var(--desk) - env(safe-area-inset-bottom)) * 1.03);
+  position: absolute; pointer-events: none; height: var(--high); width: calc(var(--high) * 0.75); max-width: none;
+  left: calc(50% - var(--high) * 0.375); top: calc(var(--top) - var(--high) * 0.012);
+  -webkit-mask: linear-gradient(90deg, transparent, #0003 8%, #000 20%, #000 80%, #0003 92%, transparent), linear-gradient(#000 88%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #0003 8%, #000 20%, #000 80%, #0003 92%, transparent), linear-gradient(#000 90%, transparent); mask-composite: intersect;
+}
+#mast { position: absolute; left: 0; right: 0; top: calc(var(--top) - 2px); text-align: center; font-weight: 800; font-size: 22.6vw; line-height: 0.8; letter-spacing: -0.035em; color: #1b222a; opacity: 0; pointer-events: none; }
+#wipe { position: absolute; left: -1px; top: var(--top); bottom: calc(var(--desk) + env(safe-area-inset-bottom)); width: 2px; background: #fff; opacity: 0; pointer-events: none; }
+#wipe::after { content: ""; position: absolute; left: -13px; top: 58%; width: 28px; height: 28px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px #0006; }
+
+#lockup { position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; gap: 12px; padding: calc(10px + env(safe-area-inset-top)) var(--pad) 0; pointer-events: none; }
+#lockup h1 { font-weight: 600; font-size: 15px; line-height: 1.25; }
+#lockup p { font-size: 12px; line-height: 1.35; color: #aab4be; }
+#lockup button { margin-left: auto; pointer-events: auto; min-height: 44px; padding: 0 2px; border: 0; background: none; color: #d5dbe0; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: underline; text-decoration-color: #5d6872; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+#lockup button:hover { color: #fff; text-decoration-color: var(--gold); }
+
+#desk { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--desk) + env(safe-area-inset-bottom)); padding: 0 var(--pad) calc(6px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; justify-content: flex-end; touch-action: pan-y; }
+#say { min-height: 64px; display: flex; align-items: flex-end; }
+#line { font-weight: 600; font-size: 25px; line-height: 1.24; letter-spacing: -0.012em; text-wrap: balance; }
+#under { display: flex; justify-content: space-between; gap: 12px; margin-top: 7px; font-size: 13px; color: #aab4be; white-space: nowrap; }
+#fact.runs { font-family: "VIPLA So", "Be Vietnam Pro", system-ui, sans-serif; }
+#hint { color: #aab4be; }
+#say.in #line { animation: in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes in { from { opacity: 0; transform: translateY(10px); } }
+
+#run { display: flex; align-items: center; gap: 8px; margin: 2px 0 0 -10px; }
+#play { flex: none; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+#play::before { content: ""; width: 0; height: 0; border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent #fff; margin-left: 3px; }
+#play.on::before { width: 13px; height: 15px; margin: 0; border-width: 0 4.5px; border-color: #fff; }
+#handle { --u: 0; flex: 1; min-width: 0; height: 44px; margin: 0; background: none; -webkit-appearance: none; appearance: none; cursor: pointer; touch-action: none; }
+#handle::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(90deg, var(--gold) calc(var(--u) * 100%), #46515b 0); }
+#handle::-moz-range-track { height: 3px; background: linear-gradient(90deg, var(--gold) calc(var(--u) * 100%), #3a444d 0); }
+#handle::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; margin-top: -11.5px; border-radius: 50%; border: 0; background: var(--gold); box-shadow: inset 0 0 0 7px var(--gold), inset 0 0 0 13px #131418; }
+#handle::-moz-range-thumb { width: 26px; height: 26px; border-radius: 50%; border: 0; background: var(--gold); box-shadow: inset 0 0 0 7px var(--gold), inset 0 0 0 13px #131418; }
+#handle:disabled::-webkit-slider-thumb { visibility: hidden; }
+#handle:disabled::-moz-range-thumb { visibility: hidden; }
+html:not([data-ready]) #play { visibility: hidden; width: 10px; }
+
+#chapters { display: flex; justify-content: space-between; min-height: 48px; }
+#chapters button { --done: 0; position: relative; min-width: 44px; min-height: 48px; padding: 8px 0 0; border: 0; background: none; color: #aab4be; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+#chapters button::before { content: ""; position: absolute; left: 3px; right: 3px; top: 7px; height: 4px; transform: skewX(var(--cut)); background: linear-gradient(90deg, var(--gold) calc(var(--done) * 100%), #46515b 0); }
+#chapters button:hover { color: #fff; }
+#chapters button[aria-current] { color: #fff; }
+#show :focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 2px; }
+#show #stage:focus-visible { outline-offset: -4px; }
+.failed #play, .failed #handle { visibility: hidden; }
+
+/* low phones, held upright */
+@media (max-height: 700px) and (max-width: 999px) { #show { --desk: 188px; } #line { font-size: 21px; } #say { min-height: 54px; } }
+/* tablets */
+@media (min-width: 600px) and (max-width: 999px) { #show { --pad: 40px; --desk: 190px; } #line { font-size: 32px; } #say { min-height: 44px; } #chapters { justify-content: flex-start; gap: 34px; } #mast { font-size: 24vw; } }
+/* wide: the words stand on the left, the robot on the right, full height */
+@media (min-width: 1000px), (orientation: landscape) and (max-height: 560px) {
+  #show { --pad: clamp(24px, 3.4vw, 64px); --words: clamp(300px, 31vw, 560px); --top: 24px; --desk: 24px;
+    background: radial-gradient(52% 40% at 66% 80%, #161b21 0%, #0f1318 45%, transparent 100%), linear-gradient(#04060a 0%, #080b0f 45%, #0c1014 78%, #090c10 100%); }
+  #room { left: calc(var(--pad) + var(--words) + 24px); right: var(--pad); }
+  #poster { left: calc((100% + var(--words) + 24px) / 2 - var(--high) * 0.375); }
+  #mast { left: calc(var(--pad) + var(--words) + 24px); right: var(--pad); top: 84px; font-size: min(15.2vw, 33vh); }
+  #lockup { padding-top: 24px; }
+  #lockup button { font-size: 15px; }
+  #desk { right: auto; width: calc(var(--pad) + var(--words)); height: auto; padding: 0 0 28px var(--pad); }
+  #line { font-size: clamp(26px, 3.1vw, 48px); line-height: 1.16; letter-spacing: -0.02em; }
+  #under { font-size: 15px; margin-top: 14px; }
+  #run { margin-top: 14px; }
+  #chapters button { font-size: 14px; }
+  #wipe { top: 0; bottom: 0; }
+}
+@media (orientation: landscape) and (max-height: 560px) { #line { font-size: 24px; } #under { font-size: 13px; margin-top: 6px; } #run { margin-top: 0; } #desk { padding-bottom: 6px; } #say { min-height: 0; } #chapters { justify-content: space-between; gap: 0; } #chapters button { flex: none; font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) { #say.in #line { animation: none; } #stage { transition: none; } }

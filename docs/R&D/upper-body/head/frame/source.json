@@ -1,0 +1,21 @@
+{
+ "manifest.json": "f54433d78b545ba60f3cc28a11420acac91a21b3bd495f593c8a0be52cdbd751",
+ "kinematics.json": "7b5d7f874fa8ccd9d974d75a3dc89c32c62d5dd32f93463581ecfccd95428a19",
+ "build-order.json": "e364ca29b1496ab1a736003e4281ca1de399a02faac0d7bba938553120b4469e",
+ "stl/h_neck_cheek.stl": "ccd1c9eaf754719774837e235db33630912d938245888e9046723c6bc1afedfb",
+ "stl/h_neck_disc.stl": "3002db575a34e3bc9e2448fa1a5fccadad4b679e2131a0271eb92be7a39f5329",
+ "stl/h_neck_pin_2.stl": "6e637d6838a0f74c77ab562db45a9025731b757e4a0c09e93fd01290bb2e6d19",
+ "stl/h_neck_pin_3.stl": "e3bc99daf862d1971b97cc2a6706418778010e9b0534bb83cb8940741f23c293",
+ "stl/h_neck_pitch_servo.stl": "a8d468b200466314cb64cfde87f85869f8900f167e3a0d82daad8bb4eeb6f404",
+ "stl/h_neck_post.stl": "343275f63da20ade2ca8c027e44b50e9d81597d7675a03507a04c10efcb55998",
+ "stl/h_neck_ring.stl": "fb5441c58da8903a4ecae07c3a485c8f73a75915fc013b03668c4f3514d903c0",
+ "stl/h_pitch_disc.stl": "10bb3e9b94363bb53b047d07a60087eaf32e23244719a3f9d11d1a5b923f202b",
+ "stl/h_pitch_flange.stl": "7404dcc833f347e49da42586122a63fa5930144e4cbe27647ebe486b6e8eaa33",
+ "stl/h_pitch_key.stl": "27d374363dc5bb1926b2205be5c7eb6c91de896f875c7db0ad6421b3da67db34",
+ "stl/h_pitch_pin_2.stl": "124b3a347f14f7d4d67a713e0bde3f75376047d81f9b2ba76647bf2a0f38a612",
+ "stl/h_pitch_pin_3.stl": "e00bf7ca370902272ded0e1599d808b15e86549b90bf258466e1228608468c9f",
+ "stl/h_pitch_ring.stl": "eced5e6fa4a636e22686fdf0146f46d79926fec3342b828fb96043488816671b",
+ "stl/h_skull.stl": "4d1f47e5656f4f89a04e63edb238d9008b3e205e0e750f50c22da9835ac4723a",
+ "stl/h_stub_chest.stl": "be483c2f2e0a4fd6b7af0200551f2fdf5f426522a337965017bce168d828c3e4",
+ "stl/h_stub_flange.stl": "ce2602d09556b6fa33182d87d48efd6b121c4d7a718943357ca8d70eeabbf929"
+}

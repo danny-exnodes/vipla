@@ -1,0 +1,117 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_hand_back",
+   "body": "hand",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs and one plain peg into a_hand",
+   "ref": "hand_shell",
+   "paint": {
+    "a_hand_back": [
+     "white",
+     "hand_shell"
+    ],
+    "a_hand_back_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_knuckle_plate",
+   "body": "hand",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs and one plain peg into a_hand",
+   "ref": "hand_shell",
+   "paint": {
+    "a_knuckle_plate": [
+     "white",
+     "hand_shell"
+    ],
+    "a_knuckle_plate_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_hand",
+   "add": [
+    "hand_body.stl",
+    "finger_plates.stl"
+   ],
+   "subtract": [
+    "old_hand.stl",
+    "old_hand_at_plates.stl",
+    "holes.stl"
+   ],
+   "paint": {
+    "finger_plates.stl": [
+     "white",
+     "hand_shell"
+    ],
+    "old_hand_at_plates.stl": [
+     "white",
+     "hand_shell"
+    ]
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step": "hand back onto the hand",
+   "parts": [
+    "a_hand_back"
+   ],
+   "way_out_world": [
+    -0.9772,
+    0.149,
+    0.151
+   ],
+   "snap": [
+    {
+     "part": "a_hand_back",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_hand_back",
+       "a_hand"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "knuckle plate onto the hand",
+   "parts": [
+    "a_knuckle_plate"
+   ],
+   "way_out_world": [
+    -0.988,
+    0.151,
+    0.033
+   ],
+   "snap": [
+    {
+     "part": "a_knuckle_plate",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_knuckle_plate",
+       "a_hand"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

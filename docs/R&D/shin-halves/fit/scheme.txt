@@ -1,0 +1,23 @@
+front_plate 2466 [ -17.   -16.1 -110.    19.9    3.2  -50.2]
+front_crest 275 [ -8.6  -5.3 -49.8  12.5   5.9 -27.7]
+rear_spear 189 [ -0.1 -43.3 -35.8  12.4 -34.3 -14.3]
+calf_strip 1006 [ -3.5 -44.8 -98.6  14.3 -27.1 -33.6]
+half_out 4471 [  1.3 -43.3 -99.7  23.7   4.6  -7.9]
+collar_out 1103 [   1.4  -33.7 -112.    13.     1.5  -83.7]
+half_in 5288 [-18.4 -43.7 -99.2   6.3   2.8  -6. ]
+collar_in 1592 [ -12.6  -34.3 -112.     5.3    1.5  -82. ]
+own {('calf_strip', 'half_out'): 0.012, ('calf_strip', 'collar_out'): 0.039}
+rest {}
+swept ankle, knee False {'front_plate': 0.0, 'front_crest': 0.0, 'rear_spear': 0.0, 'calf_strip': 0.0, 'half_out': 0.0, 'collar_out': 0.0, 'half_in': 0.0, 'collar_in': 0.0}
+front_plate -59 out      L 4.56 bend 0.19 strain 1.19 % [  5.4  -1.  -59. ]
+front_plate -92 out      L 3.36 bend 0.19 strain 2.18 % [  4.5  -0.9 -92. ]
+front_crest -46 out      L 3.66 bend 0.19 strain 1.84 % [  5.4   1.9 -46. ]
+calf_strip -90 out       L 4.26 bend 0.19 strain 1.18 % [  8. -34. -90.]
+rear_spear -30 out       L 2.61 bend 0.19 strain 3.15 % [  8.9 -40.5 -30. ]
+half bone upper out      L 11.11 bend 0.31 strain 0.46 % [ 18.6 -33.  -49. ]
+front_plate -59 in       L 4.56 bend 0.19 strain 1.19 % [ -2.4  -2.6 -59. ]
+front_plate -92 in       L 3.36 bend 0.19 strain 2.18 % [ -1.5  -0.5 -92. ]
+front_crest -46 in       L 3.66 bend 0.19 strain 1.84 % [ -2.4   0.4 -46. ]
+calf_strip -90 in        L 4.26 bend 0.19 strain 1.18 % [  2.6 -35.8 -90. ]
+rear_spear -30 in        L 2.61 bend 0.19 strain 3.15 % [  3.1 -41.8 -30. ]
+half bone upper in       L 11.56 bend 0.31 strain 0.42 % [-15.7 -33.  -49. ]

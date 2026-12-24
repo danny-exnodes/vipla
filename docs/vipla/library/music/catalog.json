@@ -1,0 +1,353 @@
+[
+ {
+  "file": "music/logo-cutscene/logo-music_b-hung-trang.wav",
+  "use": "nhạc nền cảnh logo 11 s, nổ ở 5,43 s, chốt ở 8,90 s (sau vệt quét)",
+  "seconds": 11.0,
+  "bpm": 138.46,
+  "key": "D minor",
+  "drops": [
+   5.43
+  ],
+  "lufs": -14.0,
+  "source": "ACE-Step 1.5 turbo (hybrid_s12) + tổng hợp bằng mã",
+  "licence": "MIT / của Vipla"
+ },
+ {
+  "file": "music/logo-cutscene/logo-music_a-don-dap.wav",
+  "use": "nhạc nền cảnh logo 11 s, nổ ở 5,43 s, chốt ở 7,17 s (chữ A)",
+  "seconds": 11.0,
+  "bpm": 138.46,
+  "key": "D minor",
+  "drops": [
+   5.43
+  ],
+  "lufs": -14.0,
+  "source": "ACE-Step 1.5 turbo (drive_s27) + tổng hợp bằng mã",
+  "licence": "MIT / của Vipla"
+ },
+ {
+  "file": "music/epic/drive_27.wav",
+  "use": "dồn dập, gõ nửa ô rồi nổ trống; nguồn của bản logo A",
+  "seconds": 28.0,
+  "bpm": 136.1,
+  "key": "F major",
+  "drops": [
+   3.58,
+   7.1,
+   14.16
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Fast driving cinematic action trailer music, instrumental, no vocals. Relentless taiko and tom ostinato from the first second, staccato strings, metallic anvil hits, pulsing distorted synth bass, brass braams, snare roll build up into a massive drop. Urgent, powerful, futuristic mecha, blockbuster, wide punchy mix.",
+  "seed": 27
+ },
+ {
+  "file": "music/epic/hybrid_12.wav",
+  "use": "dàn dây ngân, dâng, nổ hùng tráng; nguồn của bản logo B",
+  "seconds": 42.0,
+  "bpm": 140.0,
+  "key": "D minor",
+  "drops": [
+   13.76,
+   17.19,
+   20.62
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Hybrid orchestral trailer music, instrumental, no vocals. Driving taiko drums and huge cinematic percussion, staccato low strings ostinato, deep brass braams, distorted synth bass pulses, metallic industrial hits, long risers and massive drops. Dark, urgent, futuristic, mecha engineering, powerful wide stereo mix, blockbuster film score.",
+  "seed": 12
+ },
+ {
+  "file": "music/epic/heroic_11.wav",
+  "use": "trống đều sau điểm nổ, hợp cảnh giới thiệu",
+  "seconds": 42.0,
+  "bpm": 138.0,
+  "key": "F# minor",
+  "drops": [
+   7.94,
+   13.16,
+   14.9
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Epic heroic cinematic logo reveal music, instrumental, no vocals. Pulsing synth arpeggio, powerful drums, soaring brass and strings, choir-like pads, sparkling bells, sub bass, uplifting triumphant climax with a huge final chord. Futuristic technology brand, inspiring, premium, wide.",
+  "seed": 11
+ },
+ {
+  "file": "music/epic/hybrid_14.wav",
+  "use": "từng cú nhấn cách hai ô, hợp cảnh lật từng hình",
+  "seconds": 42.0,
+  "bpm": 139.4,
+  "key": "D minor",
+  "drops": [
+   11.1,
+   14.54,
+   35.2
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Hybrid orchestral trailer music, instrumental, no vocals. Driving taiko drums and huge cinematic percussion, staccato low strings ostinato, deep brass braams, distorted synth bass pulses, metallic industrial hits, long risers and massive drops. Dark, urgent, futuristic, mecha engineering, powerful wide stereo mix, blockbuster film score.",
+  "seed": 14
+ },
+ {
+  "file": "music/action/drive_28.wav",
+  "use": "nhấn mạnh từng ô rồi vào nhịp, hợp cảnh lắp ráp",
+  "seconds": 28.0,
+  "bpm": 137.9,
+  "key": "G minor",
+  "drops": [
+   7.37,
+   14.33,
+   17.81
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Fast driving cinematic action trailer music, instrumental, no vocals. Relentless taiko and tom ostinato from the first second, staccato strings, metallic anvil hits, pulsing distorted synth bass, brass braams, snare roll build up into a massive drop. Urgent, powerful, futuristic mecha, blockbuster, wide punchy mix.",
+  "seed": 28
+ },
+ {
+  "file": "music/action/drive_21.wav",
+  "use": "trống dập cách hai ô, tích tắc ở giữa, hợp cảnh đếm chi tiết",
+  "seconds": 28.0,
+  "bpm": 140.0,
+  "key": "A minor",
+  "drops": [
+   6.98,
+   13.84,
+   20.69
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Fast driving cinematic action trailer music, instrumental, no vocals. Relentless taiko and tom ostinato from the first second, staccato strings, metallic anvil hits, pulsing distorted synth bass, brass braams, snare roll build up into a massive drop. Urgent, powerful, futuristic mecha, blockbuster, wide punchy mix.",
+  "seed": 21
+ },
+ {
+  "file": "music/tech/assembly_29.wav",
+  "use": "cú nhấn trầm và khoảng lặng, có cú kết cuối bài",
+  "seconds": 28.0,
+  "bpm": 136.7,
+  "key": "D minor",
+  "drops": [
+   3.56,
+   7.07,
+   14.1
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Futuristic hybrid trailer music, instrumental, no vocals. Tight mechanical percussion, ticking clock pulse, deep synth bass sequence in sixteenth notes, orchestral brass stabs, huge cinematic drums, rising tension then an explosive drop. Robot assembly, high tech engineering, precise, powerful, clean modern master.",
+  "seed": 29
+ },
+ {
+  "file": "music/tech/assembly_21.wav",
+  "use": "cụm kèn – trống ngắn, lặng xen kẽ, hợp cảnh công nghệ",
+  "seconds": 28.0,
+  "bpm": 137.4,
+  "key": "A major",
+  "drops": [
+   3.54,
+   7.03,
+   10.53
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Futuristic hybrid trailer music, instrumental, no vocals. Tight mechanical percussion, ticking clock pulse, deep synth bass sequence in sixteenth notes, orchestral brass stabs, huge cinematic drums, rising tension then an explosive drop. Robot assembly, high tech engineering, precise, powerful, clean modern master.",
+  "seed": 21
+ },
+ {
+  "file": "music/ending/finalhit_43.wav",
+  "use": "dâng rồi một cú kết ngân dài",
+  "seconds": 14.0,
+  "bpm": 137.6,
+  "key": "A major",
+  "drops": [
+   2.56,
+   4.3,
+   7.79
+  ],
+  "lufs": -16.0,
+  "source": "ACE-Step 1.5 turbo",
+  "licence": "MIT",
+  "prompt": "Epic trailer ending, instrumental, no vocals. Full orchestra with brass, choir pads, deep sub bass and giant taiko drums hitting one final massive chord, long hall reverb tail decaying to silence. Heroic, powerful, premium.",
+  "seed": 43
+ },
+ {
+  "file": "music/ost/nguon/forge_s13.flac",
+  "use": "bản sinh gốc, chưa phối: nhịp công nghiệp + dàn dây, kèn; thân bài của OST và bản logo C",
+  "seconds": 67.5,
+  "bpm": 138.9,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -13.8,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Industrial Electronic / Cinematic Hybrid Soundtrack, half-time feel.\nGlobal Emotional Progression: Cold and mechanical at first, a machine powering up with growing menace, then a brutal, swaggering, confident groove that feels huge and cool, with a short suspended break and a heavier return.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a growling distorted analog bass riff in the low register, joined by low brass stabs.\nArrangement\nIntro: low electrical hum, deep sub pulses, slow metallic thuds in a huge hangar.\nBuild: a sequenced analog bass pulse in eighth notes opens its filter slowly, low toms and anvil-like dull metal hits build, then a sudden half-bar of silence.\nMain groove: massive half-time kick and snare with a heavy distorted bass riff, long 808-style sub bass notes, trombone and tuba stabs on the downbeats, double basses chugging.\nBreak: only the sub bass and a filtered low pulse, tension rising.\nFinal groove: the bass riff returns doubled by the full low brass and taiko ensemble, the heaviest moment of the track.\nOutro: the riff stops on one crushing D hit, sub bass falls away slowly.",
+  "seed": 13
+ },
+ {
+  "file": "music/ost/nguon/theme_s21.flac",
+  "use": "bản sinh gốc, chưa phối: chủ đề Rê – Mi – Fa – Sol – La, có đoạn dâng ở giây 40–43",
+  "seconds": 59.9,
+  "bpm": 146.1,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -14.3,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score, half-time feel.\nGlobal Emotional Progression: Focused and determined from the start, momentum accumulates like armor being bolted on piece by piece, bursts into a proud heroic main theme with real swagger, and ends on a decisive powerful stop. The energy stays high; there are no long quiet passages.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no choir, no lyrics, no spoken words. The lead melodic role is carried by low French horns and trombones in unison playing a short, memorable, singable heroic motif.\nArrangement\nHarmony: the bass moves clearly every bar through a strong minor progression, D minor, B flat major, F major, C major, then D minor, B flat major, G minor, A major at the end of each eight-bar phrase; the bass always plays the root.\nIntro: short, cellos and double basses chug in eighth notes, deep kick pulse, the motif hinted by solo horn.\nBuild: taikos grow denser, analog bass synth opens up, one beat of silence.\nMain theme: the heroic motif blasted by horns and trombones over pounding half-time taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nSecond theme: the melody climbs higher with counter-melody in cellos, bass gets heavier.\nFinal theme: full low brass, doubled bass weight, giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "seed": 21
+ },
+ {
+  "file": "music/ost/nguon/theme_s24.flac",
+  "use": "bản sinh gốc, chưa phối: cú trầm sâu cách hai ô, dàn dây dập; đoạn cao trào của OST",
+  "seconds": 55.9,
+  "bpm": 138.9,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -15.6,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score, half-time feel.\nGlobal Emotional Progression: Focused and determined from the start, momentum accumulates like armor being bolted on piece by piece, bursts into a proud heroic main theme with real swagger, and ends on a decisive powerful stop. The energy stays high; there are no long quiet passages.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no choir, no lyrics, no spoken words. The lead melodic role is carried by low French horns and trombones in unison playing a short, memorable, singable heroic motif.\nArrangement\nHarmony: the bass moves clearly every bar through a strong minor progression, D minor, B flat major, F major, C major, then D minor, B flat major, G minor, A major at the end of each eight-bar phrase; the bass always plays the root.\nIntro: short, cellos and double basses chug in eighth notes, deep kick pulse, the motif hinted by solo horn.\nBuild: taikos grow denser, analog bass synth opens up, one beat of silence.\nMain theme: the heroic motif blasted by horns and trombones over pounding half-time taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nSecond theme: the melody climbs higher with counter-melody in cellos, bass gets heavier.\nFinal theme: full low brass, doubled bass weight, giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "seed": 24
+ },
+ {
+  "file": "music/ost/nguon/heavy_s23.flac",
+  "use": "bản sinh gốc, chưa phối: trống đập đều từng phách, trầm dày, hợp cảnh máy chạy",
+  "seconds": 32.2,
+  "bpm": 132.3,
+  "key": "D major",
+  "drops": [],
+  "lufs": -16.4,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Industrial Electronic / Cinematic Hybrid Trailer Score, half-time feel.\nGlobal Emotional Progression: Menacing and mechanical at first, quickly locking into a brutal, swaggering, confident groove, rising into a heroic brass theme over the heavy riff, and finishing with one crushing hit. The energy stays high; there are no long quiet passages.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no choir, no lyrics, no spoken words. The lead melodic role is carried by low French horns and trombones playing a heroic motif above a growling distorted analog bass riff.\nArrangement\nHarmony: the bass moves clearly every bar through a strong minor progression, D minor, B flat major, F major, C major, then D minor, B flat major, G minor, A major at the end of each eight-bar phrase; the bass always plays the root.\nIntro: short, deep sub pulses, filtered distorted bass riff, dull metallic thuds.\nBuild: bass pulse in eighth notes opens its filter, low toms build, one beat of silence.\nMain groove: massive half-time kick and snare, heavy distorted bass riff, long 808-style sub notes, trombone stabs on the downbeats.\nTheme: horns and trombones play the heroic motif over the same riff, low strings chug underneath.\nFinal: everything together, doubled bass weight, taiko ensemble.\nOutro: one crushing D hit, sub bass falls away slowly.",
+  "seed": 23
+ },
+ {
+  "file": "music/ost/nguon/march_s14.flac",
+  "use": "bản sinh gốc, chưa phối: dàn nhạc hùng tráng, hai cú nổ ở giây 13 và 19 (nhịp chưa chắc: hai cách đo ra 140 và 158)",
+  "seconds": 43.4,
+  "bpm": 158.4,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -16.7,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score.\nGlobal Emotional Progression: Restless and focused from the start, momentum keeps accumulating like armor being bolted on piece by piece, bursting into a triumphant heavy march with real swagger, and ending on a decisive stop.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by low French horns and cellos in unison playing a short, memorable rising four-note motif.\nArrangement\nIntro: muted low string pulse and soft deep kick on every beat, the four-note motif hinted once by solo horn.\nBuild: double basses and cellos chug in eighth notes, taiko patterns grow denser, bass synth drone rises, half a bar of silence.\nMain theme: the four-note motif blasted by horns and trombones over pounding taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nBreak: drums stop, motif played slowly by solo cello over a deep drone.\nFinal theme: motif returns in full low brass with doubled bass weight and giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "seed": 14
+ },
+ {
+  "file": "music/ost/nguon/march_s12.flac",
+  "use": "bản sinh gốc, chưa phối: dàn dây dồn, kèn, hợp cảnh hành quân (nhịp chưa chắc: hai cách đo ra 139 và 168)",
+  "seconds": 54.7,
+  "bpm": 167.9,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -17.4,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score.\nGlobal Emotional Progression: Restless and focused from the start, momentum keeps accumulating like armor being bolted on piece by piece, bursting into a triumphant heavy march with real swagger, and ending on a decisive stop.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by low French horns and cellos in unison playing a short, memorable rising four-note motif.\nArrangement\nIntro: muted low string pulse and soft deep kick on every beat, the four-note motif hinted once by solo horn.\nBuild: double basses and cellos chug in eighth notes, taiko patterns grow denser, bass synth drone rises, half a bar of silence.\nMain theme: the four-note motif blasted by horns and trombones over pounding taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nBreak: drums stop, motif played slowly by solo cello over a deep drone.\nFinal theme: motif returns in full low brass with doubled bass weight and giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "seed": 12
+ },
+ {
+  "file": "music/ost/vipla-ost_co-may-thuc-giac.wav",
+  "use": "nhạc phim chủ đề Vipla hoàn chỉnh: mở, dồn, chủ đề, cao trào, nghỉ, cao trào cuối, kết; các bè rời ở ost/thanh-phan",
+  "seconds": 84.7,
+  "bpm": 138.46,
+  "key": "D minor",
+  "drops": [
+   17.38,
+   65.92
+  ],
+  "lufs": -14.0,
+  "source": "MiniMax Music 3 (forge_s13, theme_s21, theme_s24) + trầm, trống, kèn tổng hợp bằng mã",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)"
+ },
+ {
+  "file": "music/logo-cutscene/logo-music_b2-tram.wav",
+  "use": "nhạc nền cảnh logo 11 s, bản B thêm bè trầm: nổ ở 5,43 s, chốt ở 8,90 s",
+  "seconds": 11.0,
+  "bpm": 138.46,
+  "key": "D minor",
+  "drops": [
+   5.43
+  ],
+  "lufs": -14.0,
+  "source": "ACE-Step 1.5 turbo (hybrid_s12) + tổng hợp bằng mã",
+  "licence": "MIT / của Vipla"
+ },
+ {
+  "file": "music/logo-cutscene/logo-music_c-ost.wav",
+  "use": "nhạc nền cảnh logo 11 s, cắt từ OST: nổ ở 5,43 s, năm nốt Rê – Mi – Fa – Sol – La theo năm chữ, chốt ở 8,90 s",
+  "seconds": 11.0,
+  "bpm": 138.46,
+  "key": "D minor",
+  "drops": [
+   5.43
+  ],
+  "lufs": -14.0,
+  "source": "MiniMax Music 3 (forge_s13, theme_s21, theme_s24) + tổng hợp bằng mã",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)"
+ },
+ {
+  "file": "music/ost/nguon/saga120_s52.flac",
+  "use": "bản sinh gốc, chưa phối: dàn nhạc và hợp xướng trên nền Rê, liền mạch 65 giây đầu (từ giây 92 gần như im)",
+  "seconds": 116.4,
+  "bpm": 125.0,
+  "key": "D major",
+  "drops": [],
+  "lufs": -15.8,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 120. key is D, and scale is minor. Epic Symphonic Film Score with Choir, broad and processional, with a running pulse underneath.\nGlobal Emotional Progression: One single through-composed cue that never stops: it grows from dark awe, to a sacred summoning, to unstoppable momentum, to a colossal majestic main theme, to desperate battle, and finally to a triumphant, monumental apotheosis. Every section flows seamlessly into the next: the same motif, the same string ostinato and the same choir carry over each join, and every new section enters over the ringing tail of the one before. No silence, no dropouts, no sudden genre change.\nApplication Scenarios & Imagery: The central two-minute sequence of an epic film: a city under siege at night, a colossal guardian is summoned from the sky, its armor assembles piece by piece, and it stands alone against an army of beasts to protect the people.\nSonics & Production Profile: Monumental, vast and noble, like a full symphony orchestra of one hundred players and a cathedral choir recorded in a huge hall with a long natural reverb. Dark, warm, deep low end from double basses, contrabass trombones, tuba, organ pedal and giant taikos. Smooth, rounded highs. Real orchestral instruments, no synthesizer lead, no electric guitar, no drum kit, no electronic beat.\nVocal Details\nWordless mixed choir singing long sustained open vowels, aah and ooh, as part of the orchestra. No lyrics, no solo singer, no spoken words. The melody is carried by six French horns in unison, then doubled by trombones, high strings and the full choir: a slow, wide, memorable, heroic theme with long notes and rising leaps.\nArrangement\nHarmony: slow, wide, noble chord changes, one chord per bar or per two bars: D minor, B flat major, F major, C major, then G minor, B flat major, A major; the final theme lifts to F major and ends on a radiant D major chord.\nIntro: low strings and organ pedal hold a dark drone, distant choir, the motif hinted by a solo horn, slow heavy timpani.\nSummoning: the choir swells, cellos start a steady eighth-note ostinato that keeps running until the end of the piece, harp and strings rise.\nAssembly: violas and violins join the ostinato, taikos build layer by layer, brass chords grow longer and louder in one continuous crescendo.\nMain theme: the full orchestra and choir open up together, horns sing the theme over the running ostinato and huge half-time taikos.\nBattle: the ostinato drives harder, low brass answers the theme, the percussion gets denser while the choir keeps long chords.\nBefore the end: the orchestra thins to choir and running strings for a few bars, still in motion, then a long crescendo.\nFinale: the theme returns at its largest with the whole choir, brass chorale, bells and timpani, ending on one long resonant chord.",
+  "seed": 52
+ },
+ {
+  "file": "music/ost/nguon/titan-choir_s13.flac",
+  "use": "bản sinh gốc, chưa phối: hợp xướng lớn, kèn, hai cú dâng",
+  "seconds": 50.5,
+  "bpm": 118.4,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -12.4,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Dark Epic Choral Soundtrack, half-time feel.\nGlobal Emotional Progression: Solemn and ancient at first, growing with grave determination, then a monumental, awe-inspiring, noble climax, a hushed moment of reverence, and a final victorious surge.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a low brass choir of horns and trombones, coloured by a deep wordless bass male choir humming long vowels as a texture.\nArrangement\nIntro: contrabass drone, very low wordless male hum, slow bass drum.\nBuild: low strings marcato pulse in quarter notes, taiko ensemble joins, horns climb in long notes, then half a bar of silence.\nMain theme: noble minor-key brass theme in long notes over sustained low strings, deep organ pedal and sub bass, thunderous half-time taikos and orchestral bass drum.\nBreak: bare cello solo over the organ pedal.\nFinal theme: full low orchestra, wordless bass choir pad, huge percussion, thick synth bass on every root.\nOutro: a final sustained D minor chord with giant bass drum hit and long hall decay.",
+  "seed": 13
+ },
+ {
+  "file": "music/ost/nguon/colossus_s14.flac",
+  "use": "bản sinh gốc, chưa phối: hợp xướng ngân dài trên nền Rê, rất đều",
+  "seconds": 51.1,
+  "bpm": 144.2,
+  "key": "D minor",
+  "drops": [],
+  "lufs": -13.5,
+  "source": "MiniMax Music 3",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)",
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Epic Hybrid Trailer Soundtrack, half-time feel.\nGlobal Emotional Progression: Opens in ominous near-silence, tightens step by step with mechanical patience, then detonates into a colossal, proud, unstoppable main theme, falls back to a tense breath, and returns even larger before one final resolved hit.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a unison of low French horns, trombones and tuba, answered by cellos and double basses.\nArrangement\nIntro: a deep sub drone on D, distant low taiko heartbeat, breathing contrabass swells.\nBuild: staccato cello and double bass ostinato in eighth notes enters, low toms thicken the pulse, analog bass synth swells underneath, a full half-bar of silence right before the drop.\nMain theme: enormous low brass theme in long heroic notes over half-time taiko and orchestral bass drum hits, distorted synth bass doubling every root note, sub bass sustained under each chord, giant braams on every downbeat.\nBreak: everything drops to a lone cello line and sub drone, slow heartbeat drum.\nFinal theme: the brass theme returns with full low strings, bigger drums, thicker bass, low male choir texture without words far in the background.\nOutro: one gigantic final hit on D with long rumbling sub tail.",
+  "seed": 14
+ },
+ {
+  "file": "music/ost/vipla-ost_nguoi-gac-thanh-pho.wav",
+  "use": "nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố', không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py",
+  "seconds": 127.0,
+  "bpm": 120.0,
+  "key": "D minor → E",
+  "drops": [
+   52.0,
+   100.0,
+   116.0
+  ],
+  "lufs": -14.1,
+  "source": "MiniMax Music 3 (saga120_s52, titan-choir_s13, colossus_s14, forge_s13) + dây, hợp xướng, kèn, trầm, trống và giai điệu soạn bằng mã",
+  "licence": "MiniMax-Music3 Community License (ghi rõ nhạc do AI tạo khi đăng công khai)"
+ }
+]

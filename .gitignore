@@ -7,9 +7,14 @@ env/blender-site/
 env/mpl/
 # Kết quả chạy thử, xoá được
 env/selftest/
+env/cache/
 
 # File lát cắt máy in resin: sinh lại từ .stl cùng thư mục (18 file, ~10 GB)
 *.sl1
+
+# Clip video dựng xong: xuất lại từ .blend (xem legs4/README.md)
+docs/vipla/armors/Tusker/legs4/video/clips/
+docs/vipla/armors/Tusker/legs4/video/out/*.mp4
 
 # Python
 __pycache__/
@@ -17,3 +22,14 @@ __pycache__/
 
 # Thư mục rác do git-lfs tạo khi hooksPath trỏ /dev/null
 /dev/
+
+# Không đưa lên GitHub (Danny, 24/12/2026): nhạc, tiếng động, video, sách bản vẽ.
+# File loại này đã có trong kho từ trước vẫn được theo dõi.
+*.mp4
+*.mov
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.ogg
+docs/vipla/armors/**/drawings/*.pdf

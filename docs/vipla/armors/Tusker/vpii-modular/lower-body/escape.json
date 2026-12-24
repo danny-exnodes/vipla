@@ -1,0 +1,680 @@
+{
+ "tolerance_mm3": 0.03,
+ "results": [
+  {
+   "parts": [
+    "cup_liner_out"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.52,
+   "largest_turn_deg": 4.0,
+   "positions": 80009,
+   "neighbours": 12,
+   "stopped_by": [
+    "cup_plug_out",
+    "shin_half_out",
+    "shin_bone",
+    "knee_post_frame"
+   ]
+  },
+  {
+   "parts": [
+    "cup_liner_inn"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 4.75,
+   "positions": 76793,
+   "neighbours": 13,
+   "stopped_by": [
+    "cup_plug_in",
+    "shin_half_inn",
+    "shin_bone"
+   ]
+  },
+  {
+   "parts": [
+    "calf_spear"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 2.75,
+   "positions": 23695,
+   "neighbours": 7,
+   "stopped_by": [
+    "calf_strip",
+    "shin_half_out",
+    "shin_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "ankle_ring_out"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.25,
+   "largest_turn_deg": 2.5,
+   "positions": 26039,
+   "neighbours": 17,
+   "stopped_by": [
+    "ankle_ring_inn",
+    "ankle_hub_out",
+    "ankle_disc_out"
+   ]
+  },
+  {
+   "parts": [
+    "ankle_ring_inn"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 2.75,
+   "positions": 15771,
+   "neighbours": 18,
+   "stopped_by": [
+    "ankle_ring_out",
+    "ankle_hub_in",
+    "foot_riser",
+    "ankle_disc_in"
+   ]
+  },
+  {
+   "parts": [
+    "shin_crest"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 2.0,
+   "positions": 11448,
+   "neighbours": 6,
+   "stopped_by": [
+    "shin_front_plate",
+    "shin_half_out",
+    "shin_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "shin_front_plate"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.17,
+   "largest_turn_deg": 0.75,
+   "positions": 569,
+   "neighbours": 12,
+   "stopped_by": [
+    "shin_crest",
+    "collar_half_inn",
+    "shin_half_inn",
+    "shin_half_out",
+    "collar_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "calf_strip"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.16,
+   "largest_turn_deg": 0.75,
+   "positions": 521,
+   "neighbours": 7,
+   "stopped_by": [
+    "calf_spear",
+    "collar_half_out",
+    "collar_half_inn",
+    "shin_half_inn",
+    "shin_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "collar_half_out"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.1,
+   "largest_turn_deg": 0.25,
+   "positions": 288,
+   "neighbours": 12,
+   "stopped_by": [
+    "calf_strip",
+    "shin_front_plate",
+    "collar_half_inn",
+    "shin_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "collar_half_inn"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.09,
+   "largest_turn_deg": 0.25,
+   "positions": 184,
+   "neighbours": 14,
+   "stopped_by": [
+    "shin_front_plate",
+    "calf_strip",
+    "collar_half_out",
+    "shin_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 66,
+   "neighbours": 21,
+   "stopped_by": [
+    "shin_front_plate",
+    "shin_bone",
+    "calf_strip",
+    "cup_liner_out",
+    "collar_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 59,
+   "neighbours": 27,
+   "stopped_by": [
+    "shin_front_plate",
+    "shin_bone",
+    "calf_strip"
+   ]
+  },
+  {
+   "parts": [
+    "ankle_ring_inn",
+    "ankle_ring_out"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 2.25,
+   "positions": 17051,
+   "neighbours": 22,
+   "stopped_by": [
+    "ankle_hub_in",
+    "ankle_hub_out",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "foot_riser"
+   ]
+  },
+  {
+   "parts": [
+    "shin_half_out",
+    "shin_half_inn",
+    "collar_half_out",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip",
+    "calf_spear",
+    "shin_crest"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.12,
+   "largest_turn_deg": 0.25,
+   "positions": 256,
+   "neighbours": 28,
+   "stopped_by": [
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_spear"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.21,
+   "largest_turn_deg": 0.0,
+   "positions": 167,
+   "neighbours": 5,
+   "stopped_by": [
+    "thigh_shell_outer",
+    "thigh_shell_inner"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 44,
+   "neighbours": 20,
+   "stopped_by": [
+    "thigh_bone",
+    "thigh_spear"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_inner",
+    "arch_side_in"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.07,
+   "largest_turn_deg": 0.0,
+   "positions": 62,
+   "neighbours": 11,
+   "stopped_by": [
+    "thigh_bone",
+    "thigh_spear"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot",
+    "thigh_shell_inner",
+    "arch_side_in",
+    "thigh_spear"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 44,
+   "neighbours": 20,
+   "stopped_by": [
+    "thigh_bone"
+   ]
+  },
+  {
+   "parts": [
+    "rear_plate"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.12,
+   "largest_turn_deg": 0.0,
+   "positions": 113,
+   "neighbours": 12,
+   "stopped_by": [
+    "pelvis_frame"
+   ]
+  },
+  {
+   "parts": [
+    "stand_plug"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.07,
+   "largest_turn_deg": 0.0,
+   "positions": 71,
+   "neighbours": 4,
+   "stopped_by": [
+    "pelvis_frame"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_spear"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.26,
+   "largest_turn_deg": 2.25,
+   "positions": 11109,
+   "neighbours": 5,
+   "stopped_by": [
+    "thigh_shell_inner",
+    "thigh_shell_outer"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 34,
+   "neighbours": 20,
+   "stopped_by": [
+    "thigh_bone",
+    "thigh_spear"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_inner",
+    "arch_side_in"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.17,
+   "largest_turn_deg": 0.25,
+   "positions": 160,
+   "neighbours": 11,
+   "stopped_by": [
+    "thigh_spear",
+    "thigh_bone"
+   ]
+  },
+  {
+   "parts": [
+    "thigh_shell_outer",
+    "arch_side_out",
+    "hip_well",
+    "thigh_slot",
+    "thigh_shell_inner",
+    "arch_side_in",
+    "thigh_spear"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.05,
+   "largest_turn_deg": 0.0,
+   "positions": 34,
+   "neighbours": 20,
+   "stopped_by": [
+    "thigh_bone"
+   ]
+  },
+  {
+   "parts": [
+    "rear_plate"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.32,
+   "largest_turn_deg": 0.75,
+   "positions": 2964,
+   "neighbours": 12,
+   "stopped_by": [
+    "pelvis_frame",
+    "R_belt_liner",
+    "belt_liner",
+    "belt_white",
+    "R_belt_white"
+   ]
+  },
+  {
+   "parts": [
+    "stand_plug"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.12,
+   "largest_turn_deg": 1.25,
+   "positions": 3323,
+   "neighbours": 4,
+   "stopped_by": [
+    "pelvis_frame",
+    "rear_plate"
+   ]
+  },
+  {
+   "parts": [
+    "roll_cover"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.19,
+   "largest_turn_deg": 0.0,
+   "positions": 272,
+   "neighbours": 4,
+   "stopped_by": [
+    "pelvis_frame"
+   ]
+  },
+  {
+   "parts": [
+    "roll_cover"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.25,
+   "largest_turn_deg": 0.5,
+   "positions": 2432,
+   "neighbours": 4,
+   "stopped_by": [
+    "pelvis_frame"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.09,
+   "largest_turn_deg": 0.0,
+   "positions": 71,
+   "neighbours": 12,
+   "stopped_by": [
+    "buttock_shell",
+    "hip_yoke"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim"
+   ],
+   "roll": 15,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.09,
+   "largest_turn_deg": 0.0,
+   "positions": 68,
+   "neighbours": 12,
+   "stopped_by": [
+    "buttock_shell",
+    "hip_yoke"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim",
+    "buttock_shell"
+   ],
+   "roll": 0,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.21,
+   "largest_turn_deg": 0.0,
+   "positions": 206,
+   "neighbours": 11,
+   "stopped_by": [
+    "hip_yoke",
+    "hip_drum"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim",
+    "buttock_shell"
+   ],
+   "roll": 15,
+   "kind": "shift",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.22,
+   "largest_turn_deg": 0.0,
+   "positions": 221,
+   "neighbours": 11,
+   "stopped_by": [
+    "hip_yoke",
+    "hip_drum"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.15,
+   "largest_turn_deg": 0.5,
+   "positions": 471,
+   "neighbours": 12,
+   "stopped_by": [
+    "buttock_shell",
+    "hip_yoke",
+    "hip_drum"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim"
+   ],
+   "roll": 15,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.15,
+   "largest_turn_deg": 0.5,
+   "positions": 476,
+   "neighbours": 12,
+   "stopped_by": [
+    "buttock_shell",
+    "hip_yoke",
+    "hip_drum"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim",
+    "buttock_shell"
+   ],
+   "roll": 0,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": false,
+   "largest_shift_mm": 0.67,
+   "largest_turn_deg": 2.75,
+   "positions": 4006,
+   "neighbours": 11,
+   "stopped_by": [
+    "hip_yoke",
+    "hip_drum",
+    "thigh_inner_black",
+    "pelvis_frame"
+   ]
+  },
+  {
+   "parts": [
+    "buttock_rim",
+    "buttock_shell"
+   ],
+   "roll": 15,
+   "kind": "shift and turn",
+   "out": false,
+   "all_ways_tried": false,
+   "largest_shift_mm": 0.66,
+   "largest_turn_deg": 2.75,
+   "positions": 4009,
+   "neighbours": 11,
+   "stopped_by": [
+    "hip_yoke",
+    "hip_drum",
+    "thigh_inner_black",
+    "pelvis_frame"
+   ]
+  }
+ ]
+}

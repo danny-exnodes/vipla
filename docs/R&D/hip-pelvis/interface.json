@@ -1,0 +1,133 @@
+{
+ "units": "mm, deg, N, kg cm",
+ "frame": "world, left leg, straight pose; right = mirror x -> -x",
+ "between": [
+  "hip module (flange)",
+  "leg module (thigh_bone)"
+ ],
+ "flange": {
+  "origin": [
+   -57.5411,
+   6.6683,
+   245.7998
+  ],
+  "axis_outward": [
+   -0.9753,
+   -0.1356,
+   0.1744
+  ],
+  "front": [
+   -0.1377,
+   0.9905,
+   -0.0
+  ],
+  "up": [
+   0.1727,
+   0.024,
+   0.9847
+  ],
+  "local": "X outward from the outer face of hip_disc, F front, U up",
+  "contact_plane_X": [
+   -7.1,
+   -7.0
+  ],
+  "leg_plate_X": [
+   -7.0,
+   -4.6
+  ],
+  "hub": "round 7.2, X -7.1..-2.9, with two lugs out to radius 5"
+ },
+ "pins": [
+  {
+   "d": 3.0,
+   "FU": [
+    4.8,
+    -8.0
+   ],
+   "out_of_flange": 2.0,
+   "hole": 3.04,
+   "centre": [
+    -53.7322,
+    12.044,
+    236.876
+   ]
+  },
+  {
+   "d": 2.0,
+   "FU": [
+    0.0,
+    9.0
+   ],
+   "out_of_flange": 2.0,
+   "hole": 2.04,
+   "centre": [
+    -50.1347,
+    7.698,
+    253.6155
+   ]
+  }
+ ],
+ "lock": {
+  "kind": "bayonet ring hip_lock, quarter turn, resin, no thread",
+  "reach": "pull hip_disc off, turn with a flat tool in the two notches",
+  "secured_by": "click bump, and two keys behind hip_disc: the disc seats only on a closed lock"
+ },
+ "move": "on: leg up, 4.9 mm outside its seat, then 4.9 mm inward along the axis; off: 4.9 mm outward, 18 mm straight down, 1.5 mm further out during the next 6 mm down, then straight down (further out too early hits yoke and pitch servo)",
+ "axes": {
+  "roll": {
+   "point": [
+    -32.0,
+    0.0,
+    262.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    -5,
+    20
+   ]
+  },
+  "pitch": {
+   "point": [
+    -57.5411,
+    6.6683,
+    245.7998
+   ],
+   "axis": [
+    -0.9753,
+    -0.1356,
+    0.1744
+   ],
+   "range": [
+    -10,
+    45
+   ],
+   "forward": "negative right-hand turn"
+  }
+ },
+ "largest_load": {
+  "leg_g": 222.2,
+  "weight_N": 2.18,
+  "pitch_static_kgcm": 1.72,
+  "roll_static_kgcm": 1.49,
+  "pitch_at_servo_stall_kgcm": 9.1,
+  "pin_force_static_N": 9.6,
+  "pin_force_stall_N": 50.4
+ },
+ "cables": {
+  "wires": 3,
+  "use": "one serial-bus cable (STS and SCS servos share it): supply, ground, data",
+  "plug": "3-pin in-line plug, 1.25 mm pitch, type not chosen",
+  "place": "NOT MODELLED: loose in front of the flange beam, needs about 40 mm slack so that it is opened when the leg is lowered"
+ },
+ "volumes": {
+  "frame": "yoke frame at roll 0",
+  "hip_side": "out-frame/volume_hip_side.stl",
+  "leg_side": "out-frame/volume_leg_side.stl",
+  "rule": "each side stays inside its own volume; gap between them 0.3 mm by design. The flange itself is the interface and lies in neither",
+  "leg_against_pelvis": "out-frame/keepout_moving_left.stl"
+ }
+}

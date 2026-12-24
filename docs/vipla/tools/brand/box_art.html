@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:BVP;font-weight:400;src:url(../../brand/guideline/fonts/BeVietnamPro-Regular.ttf)}
+@font-face{font-family:BVP;font-weight:600;src:url(../../brand/guideline/fonts/BeVietnamPro-SemiBold.ttf)}
+@font-face{font-family:BVP;font-weight:800;src:url(../../brand/guideline/fonts/BeVietnamPro-ExtraBold.ttf)}
+*{box-sizing:border-box;margin:0}
+body{font-family:BVP;color:#fff;background:#131418}
+.p{position:absolute;overflow:hidden;background:#080a0f}
+/* 1 cm = 80 điểm ảnh. Hộp 24 x 32 x 9 cm (chỉ là cỡ minh hoạ) */
+#front{left:0;top:0;width:1920px;height:2560px}
+#front img.r{position:absolute;left:0;top:330px;width:1920px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 9%)}
+#front .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,15,.55) 0,rgba(8,10,15,0) 22%,rgba(8,10,15,0) 60%,rgba(8,10,15,.96) 86%)}
+#front .lg{position:absolute;left:104px;top:96px;width:440px}
+#front .t{position:absolute;left:110px;bottom:120px}
+.k{font-weight:600;font-size:52px;color:#D9A63F}
+.n{font-weight:800;font-size:236px;line-height:1.02;letter-spacing:-6px;margin-left:-8px}
+.s{font-weight:400;font-size:50px;color:#c9ced6;margin-top:18px}
+#side{left:1920px;top:0;width:720px;height:2560px;background:#131418}
+#side .bar{position:absolute;left:0;top:0;bottom:0;width:26px;background:#D9A63F}
+#side img{position:absolute;left:150px;top:120px;width:446px}
+#side .v{position:absolute;left:0;top:0;width:2560px;height:720px;transform-origin:0 0;transform:translate(720px,0) rotate(90deg)}
+#side .v div{position:absolute;right:130px;top:50%;transform:translateY(-50%);font-weight:800;font-size:220px;letter-spacing:-5px;white-space:nowrap}
+#top{left:0;top:2560px;width:1920px;height:720px;background:#131418}
+#top img{position:absolute;left:110px;top:135px;height:450px}
+#top div{position:absolute;right:120px;top:50%;transform:translateY(-50%);font-weight:800;font-size:150px;letter-spacing:-4px}
+</style>
+<div class="p" id="front"><img class="r" src="../../armors/Tusker/concept/vipla_space_s7002_v07_e8001.png"><div class="sh"></div>
+<img class="lg" src="../../brand/logo/v2/files/vipla-logo_color-dark.svg">
+<div class="t"><div class="k">VPII</div><div class="n">Tusker</div><div class="s">Mô hình robot lắp ráp</div></div></div>
+<div class="p" id="side"><div class="bar"></div><img src="../../brand/logo/v2/files/vipla-logo_color-dark.svg"><div class="v"><div>VPII Tusker</div></div></div>
+<div class="p" id="top"><img src="../../brand/logo/v2/files/vipla-mark_color-dark.svg"><div>VPII Tusker</div></div>

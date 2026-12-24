@@ -1,0 +1,189 @@
+{
+ "joints": {
+  "waist_yaw": {
+   "parent": "pelvis",
+   "child": "abdomen",
+   "point": [
+    0.0,
+    7.58,
+    289.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "servo": "waist_servo"
+  },
+  "crunch": {
+   "parent": "abdomen",
+   "child": "chest",
+   "point": [
+    0.0,
+    7.58,
+    323.5
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "servo": "t_crunch_servo"
+  },
+  "neck_yaw": {
+   "parent": "chest",
+   "child": "neck",
+   "point": [
+    0.0,
+    0.0,
+    404.5
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "servo": "t_neck_yaw_servo"
+  },
+  "shoulder_pitch": {
+   "parent": "chest",
+   "child": "shoulder",
+   "point": [
+    -43.7,
+    -8.3,
+    374.4
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "servo": "t_shoulder_pitch_servo"
+  }
+ },
+ "bodies": {
+  "pelvis": {
+   "parts": [
+    "t_waist_ring",
+    "pelvis_frame",
+    "waist_servo",
+    "waist_key",
+    "rear_plate",
+    "front_cover",
+    "belt_white",
+    "belt_gold",
+    "belt_liner"
+   ]
+  },
+  "abdomen": {
+   "parts": [
+    "t_waist_flange",
+    "t_waist_wires",
+    "t_waist_pin_3",
+    "t_waist_pin_2",
+    "t_waist_lock_ring",
+    "t_waist_cover_disc",
+    "t_abdomen_core",
+    "t_crunch_servo",
+    "t_crunch_key",
+    "t_spine_lower",
+    "t_side_rod",
+    "t_side_piston",
+    "waist_horn"
+   ]
+  },
+  "chest": {
+   "parts": [
+    "t_crunch_flange",
+    "t_crunch_wires",
+    "t_crunch_horn",
+    "t_crunch_pin_3",
+    "t_crunch_pin_2",
+    "t_crunch_lock_ring",
+    "t_crunch_cover_disc",
+    "t_chest_core",
+    "t_crunch_pin",
+    "t_crunch_pin_key",
+    "t_shoulder_pitch_servo",
+    "t_shoulder_key",
+    "t_neck_yaw_servo",
+    "t_neck_key",
+    "t_drum",
+    "t_spine_upper"
+   ]
+  },
+  "neck": {
+   "parts": [
+    "t_neck_flange"
+   ]
+  },
+  "shoulder": {
+   "parts": [
+    "t_shoulder_flange",
+    "t_shoulder_wires",
+    "t_shoulder_horn"
+   ]
+  }
+ },
+ "limits_deg": {
+  "waist_yaw": {
+   "range": [
+    -30,
+    30
+   ]
+  },
+  "crunch": {
+   "range": [
+    -25,
+    15
+   ]
+  },
+  "neck_yaw": {
+   "range": [
+    -60,
+    60
+   ]
+  },
+  "shoulder_pitch": {
+   "range": [
+    -20,
+    90
+   ]
+  }
+ },
+ "sides": {
+  "middle": [
+   "t_waist_ring",
+   "t_waist_flange",
+   "t_waist_wires",
+   "t_waist_pin_3",
+   "t_waist_pin_2",
+   "t_waist_lock_ring",
+   "t_waist_cover_disc",
+   "t_crunch_flange",
+   "t_crunch_wires",
+   "t_crunch_horn",
+   "t_crunch_pin_3",
+   "t_crunch_pin_2",
+   "t_crunch_lock_ring",
+   "t_crunch_cover_disc",
+   "t_neck_flange",
+   "t_abdomen_core",
+   "t_chest_core",
+   "t_crunch_servo",
+   "t_crunch_key",
+   "t_crunch_pin",
+   "t_crunch_pin_key",
+   "t_neck_yaw_servo",
+   "t_neck_key",
+   "t_spine_upper",
+   "t_spine_lower",
+   "waist_horn",
+   "pelvis_frame",
+   "waist_servo",
+   "waist_key",
+   "rear_plate",
+   "front_cover"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+478 poses, 478 solved
+R_a_twist_clip x R_a_arm_lower: 0.13 mm3, 105 poses, worst {'L.hip_pitch': -10.0, 'L.ankle_roll': -7.1, 'L.shoulder_pitch': 41.8, 'L.arm_twist': 23.9, 'L.elbow': -30, 'L.wrist': 61.4, 'R.hip_pitch': -8.1, 'R.shoulder_roll': 18.5, 'R.arm_twist': 37.9, 'R.wrist': -32.4, 'waist_yaw': -0.6, 'neck_yaw': 60.0, 'neck_pitch': -15}
+a_twist_clip x a_arm_lower: 0.13 mm3, 84 poses, worst {'L.hip_roll': -3.5, 'L.shoulder_pitch': 90.0, 'L.arm_twist': 22, 'L.elbow': 54.1, 'L.wrist': -90.0, 'R.hip_pitch': -10.0, 'R.shoulder_pitch': 21.0, 'R.shoulder_roll': 47.3, 'R.arm_twist': -1, 'R.elbow': 70.0, 'R.wrist': -90.0, 'waist_yaw': -30.0, 'crunch': -5.3, 'neck_pitch': 2.3}
+arms and head only, legs straight (seed 41):
+joints {'L.shoulder_pitch': (-20, 90), 'L.shoulder_roll': (0, 81), 'R.shoulder_pitch': (-20, 90), 'R.shoulder_roll': (0, 81), 'neck_yaw': (-60, 60), 'neck_pitch': (-20, 20)}
+264 allowed poses from 220 tried
+a_twist_clip x a_arm_lower: 0.128 mm3, 42 poses, worst {'L.shoulder_pitch': 90.0, 'L.shoulder_roll': 6.9, 'L.arm_twist': 37.3, 'L.elbow': -0.7, 'L.wrist': -90.0, 'R.shoulder_pitch': 90.0, 'R.shoulder_roll': 1.3, 'R.arm_twist': -4.7, 'R.elbow': -30, 'R.wrist': -45.4, 'neck_yaw': -60.0, 'neck_pitch': -10.5}
+R_a_twist_clip x R_a_arm_lower: 0.128 mm3, 38 poses, worst {'L.shoulder_pitch': 16.8, 'L.arm_twist': 22, 'L.elbow': 42.4, 'L.wrist': -90.0, 'R.shoulder_pitch': 75.3, 'R.arm_twist': 22.7, 'R.elbow': -30, 'R.wrist': -83.7, 'waist_yaw': -30.0, 'neck_pitch': 15.3}
+pairs with contact: 2 ; with a part of the cap: []

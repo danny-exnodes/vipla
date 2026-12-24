@@ -1,0 +1,1088 @@
+{
+ "strain_percent": {
+  "ear hook of the lower servo (2)": [
+   1.2,
+   0.5,
+   10.4,
+   0.83
+  ],
+  "tongue of the top clamp (2)": [
+   0.85,
+   0.45,
+   5.3,
+   2.04
+  ],
+  "leg of the yoke (2)": [
+   2.2,
+   0.5,
+   8.0,
+   2.58
+  ],
+  "mouth of a ball cup (4)": [
+   "mouth 2.90, ball 3.00",
+   0.05,
+   "ring",
+   3.4
+  ],
+  "neck of a cup round the wire (4)": [
+   "wall 0.83, mouth 1.05, wire 1.20",
+   0.15,
+   "C-ring R 1.03",
+   2.0
+  ],
+  "peg 1 of the outsole": [
+   0.9,
+   0.15,
+   2.55,
+   3.67
+  ],
+  "peg 2 of the outsole": [
+   0.9,
+   0.15,
+   2.74,
+   3.17
+  ],
+  "peg 3 of the outsole": [
+   0.9,
+   0.19,
+   3.38,
+   2.58
+  ],
+  "peg 4 of the outsole": [
+   0.9,
+   0.19,
+   3.38,
+   2.58
+  ],
+  "peg 5 of the outsole": [
+   0.9,
+   0.19,
+   3.12,
+   3.04
+  ],
+  "peg of ankle disc out": [
+   0.98,
+   0.19,
+   3.05,
+   3.45
+  ],
+  "peg of ankle disc in": [
+   0.98,
+   0.19,
+   3.81,
+   2.21
+  ],
+  "collar pressed together (2 bumps)": [
+   "closed at the top, t 2.0, R 11",
+   0.55,
+   "closed ring, 1.07 D t / R^2, D = 2 x 0.55",
+   1.95
+  ],
+  "push plug of the out cup": [
+   0.95,
+   0.25,
+   4.8,
+   1.78
+  ],
+  "prong of the out cup": [
+   0.85,
+   0.31,
+   5.25,
+   1.67
+  ],
+  "push plug of the in cup": [
+   0.95,
+   0.25,
+   4.8,
+   1.78
+  ],
+  "prong of the in cup": [
+   0.85,
+   0.31,
+   5.25,
+   1.67
+  ],
+  "stud of toe_cap (toe)": [
+   0.9,
+   0.16,
+   2.6,
+   3.44
+  ],
+  "stud of heel_shell (heel)": [
+   0.9,
+   0.16,
+   2.6,
+   3.44
+  ],
+  "stud of instep_plate (instep_in)": [
+   0.9,
+   0.16,
+   2.6,
+   3.44
+  ],
+  "stud of instep_plate (instep_out)": [
+   0.9,
+   0.16,
+   2.6,
+   3.44
+  ],
+  "stud of foot_strap (strap)": [
+   0.65,
+   0.19,
+   2.6,
+   3.17
+  ],
+  "stud of foot_disc_out (disc_out)": [
+   0.55,
+   0.12,
+   1.7,
+   3.88
+  ],
+  "stud of foot_disc_in (disc_in)": [
+   0.6,
+   0.15,
+   2.1,
+   3.63
+  ],
+  "stud of heel_tab (tab)": [
+   0.65,
+   0.19,
+   2.6,
+   3.17
+  ],
+  "stud of thigh_inner_black (suit)": [
+   1.0,
+   0.16,
+   5.1,
+   1.0
+  ],
+  "stud of hip_strut (strut)": [
+   0.65,
+   0.19,
+   4.1,
+   1.28
+  ],
+  "stud of knee_post_insert (post)": [
+   1.0,
+   0.16,
+   3.1,
+   2.71
+  ],
+  "stud of hip_disc (front)": [
+   0.65,
+   0.19,
+   3.25,
+   2.03
+  ],
+  "stud of hip_disc (rear)": [
+   0.65,
+   0.19,
+   3.25,
+   2.03
+  ]
+ },
+ "hooks": {
+  "shin_bone": [
+   {
+    "hook": "ear hook of the lower servo (2)",
+    "bend_mm": 0.5,
+    "strain_percent": 0.83
+   }
+  ],
+  "servo_clamp_top": [
+   {
+    "hook": "tongue of the top clamp (2)",
+    "bend_mm": 0.45,
+    "strain_percent": 2.04
+   }
+  ],
+  "servo_clamp_mid": [
+   {
+    "hook": "leg of the yoke (2)",
+    "bend_mm": 0.5,
+    "strain_percent": 2.58
+   }
+  ],
+  "ankle_cup_upper_horn": [
+   {
+    "hook": "mouth of a ball cup (4)",
+    "bend_mm": 0.05,
+    "strain_percent": 3.4
+   },
+   {
+    "hook": "neck of a cup round the wire (4)",
+    "bend_mm": 0.15,
+    "strain_percent": 2.0
+   }
+  ],
+  "ankle_cup_upper_foot": [
+   {
+    "hook": "mouth of a ball cup (4)",
+    "bend_mm": 0.05,
+    "strain_percent": 3.4
+   },
+   {
+    "hook": "neck of a cup round the wire (4)",
+    "bend_mm": 0.15,
+    "strain_percent": 2.0
+   }
+  ],
+  "ankle_cup_lower_horn": [
+   {
+    "hook": "mouth of a ball cup (4)",
+    "bend_mm": 0.05,
+    "strain_percent": 3.4
+   },
+   {
+    "hook": "neck of a cup round the wire (4)",
+    "bend_mm": 0.15,
+    "strain_percent": 2.0
+   }
+  ],
+  "ankle_cup_lower_foot": [
+   {
+    "hook": "mouth of a ball cup (4)",
+    "bend_mm": 0.05,
+    "strain_percent": 3.4
+   },
+   {
+    "hook": "neck of a cup round the wire (4)",
+    "bend_mm": 0.15,
+    "strain_percent": 2.0
+   }
+  ],
+  "sole_outsole": [
+   {
+    "hook": "peg 1 of the outsole",
+    "bend_mm": 0.15,
+    "strain_percent": 3.67
+   },
+   {
+    "hook": "peg 2 of the outsole",
+    "bend_mm": 0.15,
+    "strain_percent": 3.17
+   },
+   {
+    "hook": "peg 3 of the outsole",
+    "bend_mm": 0.19,
+    "strain_percent": 2.58
+   },
+   {
+    "hook": "peg 4 of the outsole",
+    "bend_mm": 0.19,
+    "strain_percent": 2.58
+   },
+   {
+    "hook": "peg 5 of the outsole",
+    "bend_mm": 0.19,
+    "strain_percent": 3.04
+   }
+  ],
+  "ankle_disc_out": [
+   {
+    "hook": "peg of ankle disc out",
+    "bend_mm": 0.19,
+    "strain_percent": 3.45
+   }
+  ],
+  "ankle_disc_in": [
+   {
+    "hook": "peg of ankle disc in",
+    "bend_mm": 0.19,
+    "strain_percent": 2.21
+   }
+  ],
+  "ankle_core": [
+   {
+    "hook": "collar pressed together (2 bumps)",
+    "bend_mm": 0.55,
+    "strain_percent": 1.95
+   }
+  ],
+  "cup_plug_out": [
+   {
+    "hook": "push plug of the out cup",
+    "bend_mm": 0.25,
+    "strain_percent": 1.78
+   }
+  ],
+  "cup_liner_out": [
+   {
+    "hook": "prong of the out cup",
+    "bend_mm": 0.31,
+    "strain_percent": 1.67
+   }
+  ],
+  "cup_plug_in": [
+   {
+    "hook": "push plug of the in cup",
+    "bend_mm": 0.25,
+    "strain_percent": 1.78
+   }
+  ],
+  "cup_liner_inn": [
+   {
+    "hook": "prong of the in cup",
+    "bend_mm": 0.31,
+    "strain_percent": 1.67
+   }
+  ],
+  "toe_cap": [
+   {
+    "hook": "stud of toe_cap (toe)",
+    "bend_mm": 0.16,
+    "strain_percent": 3.44
+   }
+  ],
+  "heel_shell": [
+   {
+    "hook": "stud of heel_shell (heel)",
+    "bend_mm": 0.16,
+    "strain_percent": 3.44
+   }
+  ],
+  "instep_plate": [
+   {
+    "hook": "stud of instep_plate (instep_in)",
+    "bend_mm": 0.16,
+    "strain_percent": 3.44
+   },
+   {
+    "hook": "stud of instep_plate (instep_out)",
+    "bend_mm": 0.16,
+    "strain_percent": 3.44
+   }
+  ],
+  "foot_strap": [
+   {
+    "hook": "stud of foot_strap (strap)",
+    "bend_mm": 0.19,
+    "strain_percent": 3.17
+   }
+  ],
+  "foot_disc_out": [
+   {
+    "hook": "stud of foot_disc_out (disc_out)",
+    "bend_mm": 0.12,
+    "strain_percent": 3.88
+   }
+  ],
+  "foot_disc_in": [
+   {
+    "hook": "stud of foot_disc_in (disc_in)",
+    "bend_mm": 0.15,
+    "strain_percent": 3.63
+   }
+  ],
+  "heel_tab": [
+   {
+    "hook": "stud of heel_tab (tab)",
+    "bend_mm": 0.19,
+    "strain_percent": 3.17
+   }
+  ],
+  "thigh_inner_black": [
+   {
+    "hook": "stud of thigh_inner_black (suit)",
+    "bend_mm": 0.16,
+    "strain_percent": 1.0
+   }
+  ],
+  "hip_strut": [
+   {
+    "hook": "stud of hip_strut (strut)",
+    "bend_mm": 0.19,
+    "strain_percent": 1.28
+   }
+  ],
+  "knee_post_insert": [
+   {
+    "hook": "stud of knee_post_insert (post)",
+    "bend_mm": 0.16,
+    "strain_percent": 2.71
+   }
+  ],
+  "hip_disc": [
+   {
+    "hook": "stud of hip_disc (front)",
+    "bend_mm": 0.19,
+    "strain_percent": 2.03
+   },
+   {
+    "hook": "stud of hip_disc (rear)",
+    "bend_mm": 0.19,
+    "strain_percent": 2.03
+   }
+  ]
+ },
+ "press": {
+  "ankle_pin_roll x foot_riser": "steel pin pressed into the riser",
+  "ankle_ball_pin_upper x ankle_horn_upper": "ball pin pressed into the arm",
+  "ankle_ball_pin_lower x ankle_horn_lower": "ball pin pressed into the arm",
+  "ball_stud_up x foot_riser": "ball pin pressed into the lever",
+  "ball_stud_lo x foot_riser": "ball pin pressed into the lever"
+ },
+ "split_pegs": [
+  {
+   "hook": "peg 1 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "p": [
+    -60.284714281338594,
+    13.464073427404632,
+    0.0
+   ],
+   "d": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": 3.6449477840460003,
+   "L": 2.550570594633182,
+   "end": 7.045518378679182,
+   "reach": 1.8199999999999998,
+   "bend": 0.15040063990330022
+  },
+  {
+   "hook": "peg 2 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "p": [
+    -73.33792127171922,
+    11.847352280676368,
+    0.0
+   ],
+   "d": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": 3.164246250038155,
+   "L": 2.74393757406136,
+   "end": 6.758183824099515,
+   "reach": 1.8199999999999998,
+   "bend": 0.15040063990330022
+  },
+  {
+   "hook": "peg 3 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "p": [
+    -66.48603619430708,
+    33.53379207345787,
+    0.0
+   ],
+   "d": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": 1.9034215177316764,
+   "L": 3.3827813711115744,
+   "end": 6.1362028888432505,
+   "reach": 1.8499999999999999,
+   "bend": 0.1860950467519733
+  },
+  {
+   "hook": "peg 4 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "p": [
+    -77.61487036871671,
+    32.46185461329872,
+    0.0
+   ],
+   "d": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": 2.0738776164403405,
+   "L": 3.38336000796323,
+   "end": 6.30723762440357,
+   "reach": 1.8499999999999999,
+   "bend": 0.1860950467519733
+  },
+  {
+   "hook": "peg 5 of the outsole",
+   "part": "sole_outsole",
+   "holes": [
+    "foot_base",
+    "sole_welt"
+   ],
+   "p": [
+    -59.016987918564794,
+    -18.914976433101284,
+    0.0
+   ],
+   "d": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": 5.282057881224252,
+   "L": 3.1167223946205906,
+   "end": 9.248780275844842,
+   "reach": 1.8499999999999999,
+   "bend": 0.1860950467519733
+  },
+  {
+   "hook": "peg of ankle disc out",
+   "part": "ankle_disc_out",
+   "holes": [
+    "ankle_hub_out"
+   ],
+   "p": [
+    -62.5905878861087,
+    -6.951939513124848,
+    33.0702540673303
+   ],
+   "d": [
+    0.9564279118951582,
+    0.2919593407859705,
+    0.0023222135322062583
+   ],
+   "side": [
+    -0.29196012801017407,
+    0.9564304907583628,
+    1.0842021724855044e-19
+   ],
+   "root": -10.650000000000002,
+   "L": 3.0500000000000025,
+   "end": -6.65,
+   "reach": 1.8299999999999998,
+   "bend": 0.18613418920102998
+  },
+  {
+   "hook": "peg of ankle disc in",
+   "part": "ankle_disc_in",
+   "holes": [
+    "ankle_hub_in"
+   ],
+   "p": [
+    -62.5905878861087,
+    -6.951939513124848,
+    33.0702540673303
+   ],
+   "d": [
+    -0.9564279118951582,
+    -0.2919593407859705,
+    -0.0023222135322062583
+   ],
+   "side": [
+    -0.29196012801017407,
+    0.9564304907583628,
+    1.0842021724855044e-19
+   ],
+   "root": -11.41,
+   "L": 3.8100000000000005,
+   "end": -6.65,
+   "reach": 1.8299999999999998,
+   "bend": 0.18613418920102998
+  },
+  {
+   "hook": "push plug of the out cup",
+   "part": "cup_plug_out",
+   "holes": [
+    "shin_bone"
+   ],
+   "p": [
+    -60.182538431942326,
+    -1.9925921017117325,
+    131.50593532508898
+   ],
+   "d": [
+    0.9526318826349276,
+    0.23064607492107195,
+    -0.1982293729772077
+   ],
+   "side": [
+    -0.2313106242847862,
+    0.9726718058445871,
+    0.020123449207637752
+   ],
+   "root": 0.6,
+   "L": 4.800000000000001,
+   "end": 6.5,
+   "reach": 1.7,
+   "bend": 0.24695482739417263
+  },
+  {
+   "hook": "prong of the out cup",
+   "part": "cup_liner_out",
+   "holes": [
+    "shin_shell"
+   ],
+   "p": [
+    -68.35492139809881,
+    -11.147921889584143,
+    116.24066621311131
+   ],
+   "d": [
+    -0.05030665939791707,
+    -0.5233154167824796,
+    -0.8506528167107905
+   ],
+   "side": [
+    -0.2474838655587231,
+    0.9686300456922103,
+    0.022529333554687656
+   ],
+   "root": -3.0,
+   "L": 5.25,
+   "end": 3.3000000000000003,
+   "reach": 1.7,
+   "bend": 0.30860808860847455
+  },
+  {
+   "hook": "push plug of the in cup",
+   "part": "cup_plug_in",
+   "holes": [
+    "shin_bone"
+   ],
+   "p": [
+    -39.554005862179835,
+    -0.10104914731511094,
+    128.11428244339243
+   ],
+   "d": [
+    -0.9526318826349276,
+    -0.23064607492107195,
+    0.1982293729772077
+   ],
+   "side": [
+    -0.2313106242847862,
+    0.9726718058445871,
+    0.020123449207637752
+   ],
+   "root": 0.6,
+   "L": 4.800000000000001,
+   "end": 6.5,
+   "reach": 1.7,
+   "bend": 0.24695482739417263
+  },
+  {
+   "hook": "prong of the in cup",
+   "part": "cup_liner_inn",
+   "holes": [
+    "shin_shell"
+   ],
+   "p": [
+    -35.31822542482206,
+    -5.61578297281865,
+    112.57669866755528
+   ],
+   "d": [
+    -0.05030665939791707,
+    -0.5233154167824796,
+    -0.8506528167107905
+   ],
+   "side": [
+    -0.2474838655587231,
+    0.9686300456922103,
+    0.022529333554687656
+   ],
+   "root": -3.0,
+   "L": 5.25,
+   "end": 3.3000000000000003,
+   "reach": 1.7,
+   "bend": 0.30860808860847455
+  },
+  {
+   "hook": "stud of toe_cap (toe)",
+   "part": "toe_cap",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -70.88838046930775,
+    30.728553245056816,
+    5.5
+   ],
+   "d": [
+    0.192610119526415,
+    -0.6803685338520735,
+    -0.7071067811865476
+   ],
+   "side": [
+    -0.9621864079855006,
+    -0.27239184328455895,
+    0.0
+   ],
+   "root": -7.699999999999999,
+   "L": 2.5999999999999996,
+   "end": -4.3,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of heel_shell (heel)",
+   "part": "heel_shell",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -59.69796752677619,
+    -16.509510413137534,
+    11.0
+   ],
+   "d": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "side": [
+    0.9621864079855006,
+    0.27239184328455895,
+    0.0
+   ],
+   "root": -8.799999999999999,
+   "L": 2.5999999999999996,
+   "end": -5.3999999999999995,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of instep_plate (instep_in)",
+   "part": "instep_plate",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -61.02722422339854,
+    13.149941311978434,
+    10.0
+   ],
+   "d": [
+    0.1361989180514375,
+    -0.48110378839252466,
+    -0.8660190526287391
+   ],
+   "side": [
+    -0.9621864079855006,
+    -0.27239184328455895,
+    0.0
+   ],
+   "root": -9.7,
+   "L": 2.5999999999999996,
+   "end": -6.3,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of instep_plate (instep_out)",
+   "part": "instep_plate",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -71.80371199283614,
+    10.099152667191376,
+    10.0
+   ],
+   "d": [
+    0.1361989180514375,
+    -0.48110378839252466,
+    -0.8660190526287391
+   ],
+   "side": [
+    -0.9621864079855006,
+    -0.27239184328455895,
+    0.0
+   ],
+   "root": -8.0,
+   "L": 2.5999999999999996,
+   "end": -4.6000000000000005,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of foot_strap (strap)",
+   "part": "foot_strap",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -69.46273077030858,
+    23.857052467516038,
+    6.0
+   ],
+   "d": [
+    0.05446747625079335,
+    -0.19239880568317025,
+    -0.9798040587804069
+   ],
+   "side": [
+    -0.2668906336288874,
+    0.942754147847534,
+    -0.19996001199600144
+   ],
+   "root": -7.699999999999999,
+   "L": 2.5999999999999996,
+   "end": -4.3,
+   "reach": 1.3499999999999999,
+   "bend": 0.18754608756062208
+  },
+  {
+   "hook": "stud of foot_disc_out (disc_out)",
+   "part": "foot_disc_out",
+   "holes": [
+    "foot_base"
+   ],
+   "p": [
+    -67.8992965199475,
+    -5.528244423017464,
+    14.7
+   ],
+   "d": [
+    0.9621864079855006,
+    0.27239184328455895,
+    0.0
+   ],
+   "side": [
+    0.27239184328455895,
+    -0.9621864079855006,
+    0.0
+   ],
+   "root": -3.2,
+   "L": 1.6999999999999997,
+   "end": -1.0000000000000002,
+   "reach": 1.29,
+   "bend": 0.11545265291231609
+  },
+  {
+   "hook": "stud of foot_disc_in (disc_in)",
+   "part": "foot_disc_in",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -57.7282412752786,
+    -2.9086766705259697,
+    14.6
+   ],
+   "d": [
+    -0.9621864079855006,
+    -0.27239184328455895,
+    0.0
+   ],
+   "side": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "root": -3.2,
+   "L": 2.1000000000000005,
+   "end": -0.30000000000000004,
+   "reach": 1.3199999999999998,
+   "bend": 0.15131222466777583
+  },
+  {
+   "hook": "stud of heel_tab (tab)",
+   "part": "heel_tab",
+   "holes": [
+    "foot_base",
+    "foot_core"
+   ],
+   "p": [
+    -60.169848616849485,
+    -18.513837790795993,
+    24.5
+   ],
+   "d": [
+    -0.27239184328455895,
+    0.9621864079855006,
+    0.0
+   ],
+   "side": [
+    0.9621864079855006,
+    0.27239184328455895,
+    0.0
+   ],
+   "root": -4.8,
+   "L": 2.5999999999999996,
+   "end": -1.4000000000000001,
+   "reach": 1.3499999999999999,
+   "bend": 0.18754608756062208
+  },
+  {
+   "hook": "stud of thigh_inner_black (suit)",
+   "part": "thigh_inner_black",
+   "holes": [
+    "thigh_bone"
+   ],
+   "p": [
+    -28.96030826948946,
+    2.5862270085987475,
+    219.38079611722839
+   ],
+   "d": [
+    -0.2313106242847862,
+    0.9726718058445871,
+    0.020123449207637752
+   ],
+   "side": [
+    0.9526318826349276,
+    0.23064607492107195,
+    -0.1982293729772077
+   ],
+   "root": -21.3,
+   "L": 5.100000000000001,
+   "end": -15.4,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of hip_strut (strut)",
+   "part": "hip_strut",
+   "holes": [
+    "thigh_bone"
+   ],
+   "p": [
+    -33.10663948709194,
+    21.00171021469565,
+    215.83708115692215
+   ],
+   "d": [
+    -0.9526318826349276,
+    -0.23064607492107195,
+    0.1982293729772077
+   ],
+   "side": [
+    -0.2313106242847862,
+    0.9726718058445871,
+    0.020123449207637752
+   ],
+   "root": -11.6,
+   "L": 4.1,
+   "end": -6.7,
+   "reach": 1.3499999999999999,
+   "bend": 0.18754608756062208
+  },
+  {
+   "hook": "stud of knee_post_insert (post)",
+   "part": "knee_post_insert",
+   "holes": [
+    "shin_bone",
+    "knee_post_frame"
+   ],
+   "p": [
+    -51.94793235703544,
+    -4.002258609904146,
+    129.49324972694995
+   ],
+   "d": [
+    -0.3040910240143272,
+    0.7125290031420518,
+    -0.6323219660863536
+   ],
+   "side": [
+    0.9526318826349276,
+    0.23064607492107195,
+    -0.1982293729772077
+   ],
+   "root": -9.6,
+   "L": 3.0999999999999996,
+   "end": -5.7,
+   "reach": 1.8499999999999999,
+   "bend": 0.16000000000000003
+  },
+  {
+   "hook": "stud of hip_disc (front)",
+   "part": "hip_disc",
+   "holes": [
+    "thigh_bone"
+   ],
+   "p": [
+    -59.04213374273686,
+    17.464451985923752,
+    245.7998
+   ],
+   "d": [
+    0.9752937532635154,
+    0.1355991314903442,
+    -0.17439888297873177
+   ],
+   "side": [
+    -0.13770951768228085,
+    0.9904726592590599,
+    0.0
+   ],
+   "root": 4.049609435158878,
+   "L": 3.2503905648411218,
+   "end": 8.1,
+   "reach": 1.3499999999999999,
+   "bend": 0.18754608756062208
+  },
+  {
+   "hook": "stud of hip_disc (rear)",
+   "part": "hip_disc",
+   "holes": [
+    "thigh_bone"
+   ],
+   "p": [
+    -56.04006625726314,
+    -4.127851985923753,
+    245.7998
+   ],
+   "d": [
+    0.9752937532635154,
+    0.1355991314903442,
+    -0.17439888297873177
+   ],
+   "side": [
+    -0.13770951768228085,
+    0.9904726592590599,
+    0.0
+   ],
+   "root": 4.05058107549683,
+   "L": 3.2494189245031695,
+   "end": 8.1,
+   "reach": 1.3499999999999999,
+   "bend": 0.18754608756062208
+  }
+ ]
+}

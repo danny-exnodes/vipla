@@ -1,0 +1,790 @@
+{
+ "units": "mm, deg, kg cm",
+ "frame": "world of the leg kit: left leg, x negative = outward, y front, floor z = 0; right leg = mirror x -> -x",
+ "date": "2026-12-23",
+ "status": "Computer model with simplified yoke and pelvis solids. Nothing printed or loaded.",
+ "choice": "Roll in the pelvis, then pitch in a yoke. Each axis: one STS3032 beside the axis, metal link, two ball bearings on a 4 mm steel shaft. Four hip servos.",
+ "hip_frame": {
+  "origin": [
+   -57.541,
+   6.668,
+   245.8
+  ],
+  "X_outward": [
+   -0.975,
+   -0.136,
+   0.174
+  ],
+  "Y_rear": [
+   0.138,
+   -0.99,
+   -0.0
+  ],
+  "Z_up": [
+   0.173,
+   0.024,
+   0.985
+  ],
+  "note": "local (X, front, up) = origin + X*X_outward - front*Y_rear + up*Z_up"
+ },
+ "roll": {
+  "parent": "pelvis",
+  "child": "yoke",
+  "point": [
+   -32.0,
+   0.0,
+   262.0
+  ],
+  "axis": [
+   0,
+   1,
+   0
+  ],
+  "positive": "right-hand turn about +y = foot outward",
+  "range": [
+   -5,
+   20
+  ],
+  "servo": {
+   "horn_face_centre": [
+    -17.0,
+    -15.5,
+    274.5
+   ],
+   "shaft_direction": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "long_end_direction": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "case_centre": [
+    -22.79,
+    3.85,
+    274.5
+   ],
+   "matrix_local_X_shaft_Z_long": [
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -17.0
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0,
+     -15.5
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     274.5
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "servo_turn_for_range": [
+   -7.28,
+   34.4
+  ],
+  "servo_model": "STS3032, uncut, ears used",
+  "crank": {
+   "radius": 6,
+   "pin_straight": [
+    -13.143,
+    -15.5,
+    269.904
+   ],
+   "fixing": "plain hardened steel pin 1.6 mm, pressed into the metal horn at radius 6; caught by the rear wall of pelvis_frame"
+  },
+  "arm": {
+   "on": "yoke",
+   "radius": 9,
+   "pin_straight": [
+    -24.206,
+    -15.5,
+    257.5
+   ],
+   "y": [
+    -15.5,
+    -12.5
+   ]
+  },
+  "link": {
+   "hole_distance": 16.62,
+   "width": 4.4,
+   "y": [
+    -18.2,
+    -15.8
+   ]
+  },
+  "shaft": {
+   "d": 4,
+   "y": [
+    -21.8,
+    9.8
+   ],
+   "fixed_in": "pelvis cheeks, light press fit, stopped by roll_key; no screw"
+  },
+  "bearings": [
+   {
+    "type": "684ZZ 4x9x4",
+    "centre": [
+     -32,
+     -13.5,
+     262
+    ]
+   },
+   {
+    "type": "684ZZ 4x9x4",
+    "centre": [
+     -32,
+     4.5,
+     262
+    ]
+   }
+  ],
+  "yoke_lug": {
+   "y": [
+    -15.5,
+    6.5
+   ],
+   "od": 12
+  },
+  "pelvis_cheeks": {
+   "front_y": [
+    6.8,
+    9.8
+   ],
+   "rear_y": [
+    -21.8,
+    -18.8
+   ],
+   "radius": 4.5,
+   "bars": "x -30..0, z 256.5..268, same y; front bar needs a window for the waist servo"
+  },
+  "table_roll_servo_ratio_leverage_crank_leverage_arm": [
+   [
+    -5,
+    -7.28,
+    1.43,
+    1.0,
+    0.95
+   ],
+   [
+    -2,
+    -2.94,
+    1.46,
+    1.0,
+    0.97
+   ],
+   [
+    0,
+    -0.0,
+    1.48,
+    0.99,
+    0.98
+   ],
+   [
+    5,
+    7.6,
+    1.56,
+    0.96,
+    1.0
+   ],
+   [
+    10,
+    15.66,
+    1.67,
+    0.9,
+    1.0
+   ],
+   [
+    15,
+    24.41,
+    1.85,
+    0.81,
+    0.99
+   ],
+   [
+    20,
+    34.4,
+    2.19,
+    0.67,
+    0.97
+   ]
+  ]
+ },
+ "pitch": {
+  "parent": "yoke",
+  "child": "thigh",
+  "point": [
+   -57.541,
+   6.668,
+   245.8
+  ],
+  "axis": [
+   -0.975,
+   -0.136,
+   0.174
+  ],
+  "positive": "kinematics.json sign: right-hand turn = foot rearward; forward is a negative turn",
+  "range_forward": [
+   -10,
+   45
+  ],
+  "servo": {
+   "horn_face_centre": [
+    -44.609,
+    -5.668,
+    235.708
+   ],
+   "shaft_direction": [
+    -0.975,
+    -0.136,
+    0.174
+   ],
+   "long_end_direction": [
+    0.173,
+    0.024,
+    0.985
+   ],
+   "case_centre": [
+    -24.737,
+    -2.905,
+    238.034
+   ],
+   "matrix_local_X_shaft_Z_long": [
+    [
+     -0.975,
+     0.138,
+     0.173,
+     -44.609
+    ],
+    [
+     -0.136,
+     -0.99,
+     0.024,
+     -5.668
+    ],
+    [
+     0.174,
+     0.0,
+     0.985,
+     235.708
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "servo_turn_for_range": [
+   -14.48,
+   68.22
+  ],
+  "servo_model": "STS3032, uncut, ears used; ears at local X -23.8..-25.3",
+  "servo_shaft_offset_front_up": [
+   -14,
+   -8
+  ],
+  "crank": {
+   "radius": 6,
+   "pin_straight": [
+    -45.645,
+    -5.812,
+    229.799
+   ],
+   "fixing": "plain hardened steel pin 1.6 mm, pressed into the metal horn at radius 6; caught by hip_flange"
+  },
+  "arm": {
+   "on": "hip plate of thigh_bone",
+   "radius": 8.5,
+   "pin_straight": [
+    -49.549,
+    7.779,
+    235.738
+   ],
+   "pin": "2 mm steel dowel, pressed in from outside through the plate, under the hip disc"
+  },
+  "link": {
+   "hole_distance": 15.042,
+   "width": 4.4,
+   "local_X": [
+    -12.4,
+    -10.0
+   ]
+  },
+  "shaft": {
+   "d": 4,
+   "local_X": [
+    -39.5,
+    -6.7
+   ],
+   "ends": [
+    [
+     -51.007,
+     7.577,
+     244.631
+    ],
+    [
+     -19.017,
+     12.024,
+     238.911
+    ]
+   ],
+   "fixed_in": "hip plate and inner cheek of thigh_bone; goes in from outside, the hip disc covers it"
+  },
+  "bearings": [
+   {
+    "type": "684ZZ 4x9x4",
+    "centre": [
+     -42.522,
+     8.757,
+     243.114
+    ],
+    "local_X": -15.4
+   },
+   {
+    "type": "684ZZ 4x9x4",
+    "centre": [
+     -24.576,
+     11.252,
+     239.905
+    ],
+    "local_X": -33.8
+   }
+  ],
+  "yoke_tube": {
+   "local_X": [
+    -36,
+    -13.2
+   ],
+   "od": 12
+  },
+  "thigh_new": {
+   "hip_plate": "existing, local X -9.7..-6.7, needs a 4 mm shaft hole and the 2 mm pin hole",
+   "inner_cheek": "local X -39.5..-36.5, 10 wide, round top r 5, from the deck of thigh_bone (23 below the axis)"
+  },
+  "table_forward_servo_ratio_leverage_crank_leverage_arm": [
+   [
+    -10,
+    -14.48,
+    1.49,
+    0.81,
+    0.86
+   ],
+   [
+    -5,
+    -7.15,
+    1.44,
+    0.88,
+    0.9
+   ],
+   [
+    0,
+    0.0,
+    1.42,
+    0.93,
+    0.93
+   ],
+   [
+    5,
+    7.04,
+    1.4,
+    0.97,
+    0.96
+   ],
+   [
+    10,
+    14.05,
+    1.4,
+    0.99,
+    0.98
+   ],
+   [
+    15,
+    21.07,
+    1.41,
+    1.0,
+    0.99
+   ],
+   [
+    20,
+    28.16,
+    1.43,
+    0.99,
+    1.0
+   ],
+   [
+    25,
+    35.38,
+    1.46,
+    0.97,
+    1.0
+   ],
+   [
+    30,
+    42.82,
+    1.52,
+    0.92,
+    0.98
+   ],
+   [
+    35,
+    50.59,
+    1.6,
+    0.85,
+    0.96
+   ],
+   [
+    40,
+    58.91,
+    1.74,
+    0.75,
+    0.93
+   ],
+   [
+    45,
+    68.22,
+    2.02,
+    0.62,
+    0.88
+   ]
+  ]
+ },
+ "waist": {
+  "joint": "waist_yaw unchanged: pivot [0,7.58,289.5], axis z",
+  "servo": {
+   "horn_face_centre": [
+    0.0,
+    7.58,
+    289.5
+   ],
+   "shaft_direction": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "long_end_direction": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "case_centre": [
+    0.0,
+    13.37,
+    270.15
+   ],
+   "matrix_local_X_shaft_Z_long": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     7.58
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     289.5
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "note": "case turned 90 deg about its own axis so that both roll servos fit beside it; assumes the pivot is the outer horn face"
+ },
+ "stand": {
+  "tube": "10x10x1 square aluminium tube, keyed by its shape",
+  "socket_box": [
+   [
+    -6.5,
+    -29,
+    243.5
+   ],
+   [
+    6.5,
+    0,
+    256.5
+   ]
+  ],
+  "axis_point": [
+   0,
+   -29,
+   250
+  ],
+  "direction": [
+   0,
+   1,
+   0
+  ],
+  "wall": 1.5
+ },
+ "loads": {
+  "leg_g": 221,
+  "leg_com": [
+   -51.28,
+   2.36,
+   124.49
+  ],
+  "pitch_kgcm_45_forward": 1.74,
+  "roll_kgcm_20_outward": 1.46,
+  "worst_pitch": {
+   "forward": 40.0,
+   "roll": 0.0,
+   "T_pitch": 1.57,
+   "T_roll": 0.56,
+   "ratio_pitch": 1.74,
+   "ratio_roll": 1.48,
+   "factor_pitch": 1.66,
+   "factor_roll": 3.96
+  },
+  "worst_roll": {
+   "forward": 15.0,
+   "roll": 20.0,
+   "T_pitch": 0.61,
+   "T_roll": 1.51,
+   "ratio_pitch": 1.41,
+   "ratio_roll": 2.19,
+   "factor_pitch": 3.45,
+   "factor_roll": 2.17
+  },
+  "basis": "rated 1.5 kg cm at 6 V, upright robot, static, no friction"
+ },
+ "smallest_gaps": [
+  {
+   "gap": 0.29,
+   "pair": [
+    "thigh_bone",
+    "pitch_link"
+   ],
+   "at": 40
+  },
+  {
+   "gap": 0.3,
+   "pair": [
+    "arm_lug",
+    "pitch_link"
+   ],
+   "at": 40
+  },
+  {
+   "gap": 0.3,
+   "pair": [
+    "yoke_lug",
+    "cheek_front"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.3,
+   "pair": [
+    "yoke_lug",
+    "plate_front"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.3,
+   "pair": [
+    "yoke_rollarm",
+    "roll_link"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.3,
+   "pair": [
+    "roll_link",
+    "roll_servo"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.38,
+   "pair": [
+    "thigh_bone",
+    "pitch_servo"
+   ],
+   "at": -10
+  },
+  {
+   "gap": 0.4,
+   "pair": [
+    "yoke_web",
+    "cheek_front"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.4,
+   "pair": [
+    "yoke_web",
+    "plate_front"
+   ],
+   "at": 20
+  },
+  {
+   "gap": 0.5,
+   "pair": [
+    "inner_cheek",
+    "pitch_servo"
+   ],
+   "at": -10
+  },
+  {
+   "gap": 0.5,
+   "pair": [
+    "inner_cheek",
+    "yoke_tube"
+   ],
+   "at": 45
+  },
+  {
+   "gap": 0.5,
+   "pair": [
+    "yoke_lug",
+    "roll_servo"
+   ],
+   "at": -2
+  },
+  {
+   "gap": 0.6,
+   "pair": [
+    "roll_link",
+    "plate_rear"
+   ],
+   "at": -5
+  },
+  {
+   "gap": 0.62,
+   "pair": [
+    "yoke_lug",
+    "roll_link"
+   ],
+   "at": 20
+  }
+ ],
+ "straight_leg_moved": false,
+ "yoke_notes": {
+  "servo_saddle_local": {
+   "X": [
+    -23.6,
+    -21.0
+   ],
+   "front": [
+    -20.5,
+    -4
+   ],
+   "up": [
+    -18.7,
+    14.2
+   ]
+  },
+  "web": "behind y 6.4 above z 250.5",
+  "thigh_deck_trim": "about 0.5 mm near (-37.5, -4.5, 220.5)"
+ },
+ "pelvis_notes": {
+  "roll_servo_ear_plate": {
+   "y": [
+    -7.0,
+    -4.5
+   ],
+   "x": [
+    -39.5,
+    -6.3
+   ],
+   "z": [
+    267,
+    282
+   ],
+   "notch": "radius 6.4 about the roll axis; keep z >= 268.4",
+   "skin_depth_mm": 1.0
+  }
+ },
+ "frame_limits_first_lost_gap": {
+  "forward": 69,
+  "forward_with_20_out": 57,
+  "rearward": 11,
+  "outward": 40,
+  "outward_with_45_forward": 30,
+  "inward": 8
+ },
+ "least_roll_both_legs_same_pose": {
+  "knee": [
+   45,
+   60,
+   75,
+   90
+  ],
+  "hip_minus10": [
+   -2,
+   1.5,
+   6,
+   13
+  ],
+  "hip_0": [
+   -4,
+   -1.5,
+   2,
+   6.5
+  ],
+  "hip_30": [
+   -5,
+   -5,
+   -4.5,
+   -2.5
+  ],
+  "hip_45": [
+   -5,
+   -5,
+   -5,
+   -4.5
+  ]
+ },
+ "armour_cut_estimate_mm2_one_side": {
+  "forward_45": {
+   "belt": 160,
+   "front_plate": 55,
+   "rear": 3
+  },
+  "rearward_10": {
+   "belt": 0,
+   "front_plate": 0,
+   "rear": 22
+  },
+  "outward_20": {
+   "belt": 104,
+   "front_plate": 0,
+   "rear": 68
+  },
+  "combined": {
+   "belt": 354,
+   "front_plate": 100,
+   "rear": 169
+  }
+ }
+}

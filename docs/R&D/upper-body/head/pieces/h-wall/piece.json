@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "add_h_skull.stl"
+   ],
+   "subtract": [
+    "cut_h_skull.stl"
+   ]
+  }
+ ],
+ "steps": []
+}

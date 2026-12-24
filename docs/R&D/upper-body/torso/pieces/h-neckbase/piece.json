@@ -1,0 +1,173 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "t_neck_sleeve",
+   "body": "chest",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; two split pegs into bosses on the deck of t_chest_core, upper part sits round the neck cradle",
+   "ref": "neck",
+   "copies": 1,
+   "cover": "hides the neck cradle"
+  },
+  {
+   "name": "t_neck_strut_l1",
+   "body": "chest",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in t_neck_sleeve, held by the deck below it",
+   "ref": "",
+   "copies": 1
+  },
+  {
+   "name": "t_neck_strut_r1",
+   "body": "chest",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in t_neck_sleeve, held by the deck below it",
+   "ref": "",
+   "copies": 1
+  },
+  {
+   "name": "t_neck_strut_l2",
+   "body": "chest",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in t_neck_sleeve, held by the deck below it",
+   "ref": "",
+   "copies": 1
+  },
+  {
+   "name": "t_neck_strut_r2",
+   "body": "chest",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "steel, plain pin 1.2 mm; stands in t_neck_sleeve, held by the deck below it",
+   "ref": "",
+   "copies": 1
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "t_chest_core",
+   "add": [
+    "bosses.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: l1",
+   "parts": [
+    "t_neck_strut_l1"
+   ],
+   "way_out_world": [
+    -0.2452,
+    0.0215,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "before": [
+    "t_breast",
+    "t_collar"
+   ]
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: r1",
+   "parts": [
+    "t_neck_strut_r1"
+   ],
+   "way_out_world": [
+    0.2452,
+    0.0215,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "before": [
+    "t_breast",
+    "t_collar"
+   ]
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: l2",
+   "parts": [
+    "t_neck_strut_l2"
+   ],
+   "way_out_world": [
+    -0.2341,
+    -0.0761,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "before": [
+    "t_breast",
+    "t_collar"
+   ]
+  },
+  {
+   "step": "steel strut from below into the neck sleeve, on the bench: r2",
+   "parts": [
+    "t_neck_strut_r2"
+   ],
+   "way_out_world": [
+    0.2341,
+    -0.0761,
+    -0.9692
+   ],
+   "against": [
+    "t_neck_sleeve"
+   ],
+   "before": [
+    "t_breast",
+    "t_collar"
+   ]
+  },
+  {
+   "step": "neck sleeve with its struts from above until it clicks",
+   "parts": [
+    "t_neck_sleeve",
+    "t_neck_strut_l1",
+    "t_neck_strut_r1",
+    "t_neck_strut_l2",
+    "t_neck_strut_r2"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    1
+   ],
+   "after": [
+    "t_neck_key"
+   ],
+   "before": [
+    "t_breast",
+    "t_collar"
+   ],
+   "snap": [
+    {
+     "part": "t_neck_sleeve",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "t_neck_sleeve",
+       "t_chest_core"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

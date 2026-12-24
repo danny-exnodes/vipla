@@ -1,0 +1,101 @@
+{
+ "frame": "world mm; z up, y front, x right",
+ "note": "Demo of the connector library; not printed yet",
+ "sources": {
+  "demo": "docs/R&D/workbench/demo/build.py"
+ },
+ "parts": [
+  {
+   "file": "box.stl",
+   "name": "box",
+   "colour": "white",
+   "zone": "demo",
+   "link": "box",
+   "ref": "box",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; two ears for the hinge pin, window for the hook of the lid, hexagonal hole for the cap",
+   "volume_mm3": 7154.2,
+   "triangles": 836,
+   "paint": {
+    "box": [
+     "white",
+     ""
+    ]
+   },
+   "module": "demo",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true
+  },
+  {
+   "file": "lid.stl",
+   "name": "lid",
+   "colour": "gold",
+   "zone": "demo",
+   "link": "lid",
+   "ref": "lid",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; turns on the hinge pin, front finger snaps into the window of the box",
+   "volume_mm3": 3697.9,
+   "triangles": 444,
+   "paint": {
+    "lid": [
+     "gold",
+     ""
+    ]
+   },
+   "module": "demo",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true
+  },
+  {
+   "file": "hinge_pin.stl",
+   "name": "hinge_pin",
+   "colour": "light",
+   "zone": "demo",
+   "link": "box",
+   "ref": "hinge_pin",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "plain steel pin 2.0 in holes 2.04; blind hole at the left end, hinge_cap at the right end",
+   "volume_mm3": 122.0,
+   "triangles": 252,
+   "paint": {
+    "hinge_pin": [
+     "light",
+     ""
+    ]
+   },
+   "module": "demo",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true
+  },
+  {
+   "file": "hinge_cap.stl",
+   "name": "hinge_cap",
+   "colour": "black",
+   "zone": "demo",
+   "link": "box",
+   "ref": "hinge_cap",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; hexagonal split peg snaps into the right ear, keeps the pin in",
+   "volume_mm3": 96.1,
+   "triangles": 220,
+   "paint": {
+    "hinge_cap": [
+     "black",
+     ""
+    ]
+   },
+   "module": "demo",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true
+  }
+ ]
+}

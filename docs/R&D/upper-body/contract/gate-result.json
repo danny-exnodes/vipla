@@ -1,0 +1,380 @@
+{
+ "servos": {
+  "t_crunch_servo": {
+   "ok": true,
+   "text": "to outer surface 15.33 (needs 1.95, moving shell); case to own border 15.33; next servo 13.41 waist_servo; next flange 6.41 waist module_side",
+   "outer": 15.33,
+   "need": 1.95,
+   "border": 15.33,
+   "next_servo": [
+    13.41,
+    "waist_servo",
+    {}
+   ],
+   "next_flange": [
+    6.41,
+    "waist module_side"
+   ],
+   "room_front_mm": 24.7,
+   "room_back_mm": 23.2,
+   "cradle_to_outer": 14.34,
+   "cradle_next": [
+    15,
+    "R_a_elbow_servo"
+   ]
+  },
+  "t_shoulder_pitch_servo": {
+   "ok": true,
+   "text": "to outer surface 8.74 (needs 1.95, moving shell); case to own border 6.70; next servo 3.75 t_neck_yaw_servo; next flange 15.00 neck body_side",
+   "outer": 8.74,
+   "need": 1.95,
+   "border": 6.7,
+   "next_servo": [
+    3.75,
+    "t_neck_yaw_servo",
+    {
+     "waist_yaw": -30.0
+    }
+   ],
+   "next_flange": [
+    15,
+    "neck body_side"
+   ],
+   "room_front_mm": 24.9,
+   "room_back_mm": 24.9,
+   "cradle_to_outer": 4.31,
+   "cradle_next": [
+    1.65,
+    "t_neck_yaw_servo"
+   ]
+  },
+  "t_neck_yaw_servo": {
+   "ok": true,
+   "text": "to outer surface 4.75 (needs 1.15, fixed single shell); case to own border 4.31; next servo 3.75 t_shoulder_pitch_servo; next flange 15.00 shoulder body_side",
+   "outer": 4.75,
+   "need": 1.15,
+   "border": 4.31,
+   "next_servo": [
+    3.75,
+    "t_shoulder_pitch_servo",
+    {
+     "waist_yaw": -30.0
+    }
+   ],
+   "next_flange": [
+    15,
+    "shoulder body_side"
+   ],
+   "room_front_mm": 24.9,
+   "room_back_mm": 24.9,
+   "cradle_to_outer": 5.45,
+   "cradle_next": [
+    1.65,
+    "t_shoulder_pitch_servo"
+   ]
+  },
+  "h_neck_pitch_servo": {
+   "ok": true,
+   "text": "to outer surface 3.73 (needs 2.2, shell with an overlay); case to own border 3.24; next servo 15.00 waist_servo; next flange 15.00 neck body_side",
+   "outer": 3.73,
+   "need": 2.2,
+   "border": 3.24,
+   "next_servo": [
+    15,
+    "waist_servo",
+    {}
+   ],
+   "next_flange": [
+    15,
+    "neck body_side"
+   ],
+   "room_front_mm": 5.4,
+   "room_back_mm": 5.5,
+   "cradle_to_outer": 2.27,
+   "cradle_next": [
+    15,
+    "R_a_elbow_servo"
+   ]
+  },
+  "a_shoulder_roll_servo": {
+   "ok": true,
+   "text": "to outer surface 2.75 (needs 2.2, shell with an overlay); case to own border 2.75; next servo 10.49 t_shoulder_pitch_servo; next flange 0.96 shoulder module_side",
+   "outer": 2.75,
+   "need": 2.2,
+   "border": 2.75,
+   "next_servo": [
+    10.49,
+    "t_shoulder_pitch_servo",
+    {
+     "waist_yaw": 30.0
+    }
+   ],
+   "next_flange": [
+    0.96,
+    "shoulder module_side"
+   ],
+   "room_front_mm": 7.9,
+   "room_back_mm": 5.0,
+   "cradle_to_outer": -0.46,
+   "cradle_next": [
+    6.06,
+    "t_shoulder_pitch_servo"
+   ]
+  },
+  "a_elbow_servo": {
+   "ok": true,
+   "text": "to outer surface 1.69 (needs 1.15, fixed single shell); case to own border 1.69; next servo 5.18 a_wrist_servo; next flange 15.00 neck body_side",
+   "outer": 1.69,
+   "need": 1.15,
+   "border": 1.69,
+   "next_servo": [
+    5.18,
+    "a_wrist_servo",
+    {
+     "crunch": 15.0
+    }
+   ],
+   "next_flange": [
+    15,
+    "neck body_side"
+   ],
+   "room_front_mm": 0.0,
+   "room_back_mm": 1.2,
+   "cradle_to_outer": -42.41,
+   "cradle_next": [
+    6.57,
+    "a_wrist_servo"
+   ]
+  },
+  "a_wrist_servo": {
+   "ok": true,
+   "text": "to outer surface 3.93 (needs 1.15, fixed single shell); case to own border 3.93; next servo 5.18 a_elbow_servo; next flange 15.00 neck body_side",
+   "outer": 3.93,
+   "need": 1.15,
+   "border": 3.93,
+   "next_servo": [
+    5.18,
+    "a_elbow_servo",
+    {
+     "crunch": 15.0
+    }
+   ],
+   "next_flange": [
+    15,
+    "neck body_side"
+   ],
+   "room_front_mm": 15.3,
+   "room_back_mm": 24.9,
+   "cradle_to_outer": 0.0,
+   "cradle_next": [
+    6.57,
+    "a_elbow_servo"
+   ]
+  }
+ },
+ "flanges": {
+  "waist": {
+   "ok": true,
+   "text": "body_side d 26.7: 17.21 to the outer surface; module_side d 22.1: 19.57 to the outer surface; wall outside the pins 0.65; axis 0.000 off the joint, tilt 0.0000, listed points 0.000 off the matrix; reversed: blocked by 3 and 2 mm pins",
+   "wall": 0.65
+  },
+  "shoulder": {
+   "ok": true,
+   "text": "body_side d 26.7: 6.67 to the outer surface; module_side d 22.1: 9.27 to the outer surface; wall outside the pins 0.65; axis 0.000 off the joint, tilt 0.0000, listed points 0.000 off the matrix; reversed: blocked by 3 and 2 mm pins",
+   "wall": 0.65
+  },
+  "neck": {
+   "ok": true,
+   "text": "body_side d 25.7: 3.86 to the outer surface; module_side d 21.1: 5.33 to the outer surface; wall outside the pins 0.65; axis 0.000 off the joint, tilt 0.0000, listed points 0.000 off the matrix; reversed: blocked by 3 and 2 mm pins",
+   "wall": 0.65
+  }
+ },
+ "cables": {
+  "spine": {
+   "ok": true,
+   "text": "d 4.5: 3.41 to t_neck_yaw_servo, 12.62 to flange neck body_side, 7.89 to the outer surface"
+  },
+  "belly": {
+   "ok": true,
+   "text": "d 4.5: 13.33 to t_crunch_servo, 6.26 to flange waist body_side, 7.07 to the outer surface"
+  },
+  "shoulder": {
+   "ok": true,
+   "text": "d 4.5: 10.15 to t_shoulder_pitch_servo, 9.25 to flange shoulder body_side, 5.81 to the outer surface"
+  },
+  "yoke": {
+   "ok": true,
+   "text": "d 4.5: 6.68 to a_shoulder_roll_servo, 7.57 to flange shoulder body_side, 3.71 to the outer surface"
+  },
+  "upper arm": {
+   "ok": true,
+   "text": "d 4.5: 5.77 to a_elbow_servo, 15.00 to flange neck body_side, 2.87 to the outer surface"
+  },
+  "forearm": {
+   "ok": true,
+   "text": "d 4.5: 2.95 to a_wrist_servo, 15.00 to flange neck body_side, 2.25 to the outer surface"
+  },
+  "neck": {
+   "ok": true,
+   "text": "d 4.5: 15.00 to none, 0.85 to flange neck module_side, 2.80 to the outer surface"
+  }
+ },
+ "borders": {
+  "torso-arm": {
+   "ok": true,
+   "text": "412 poses, 0 under 0.3; worst 0.29 mm shoulder / chest at shoulder_pitch 1.1, shoulder_roll 42.3, arm_twist 37.2, elbow 4.3, wrist 77.1; avoided by rule: shoulder_pitch -20 to 50, shoulder_roll 75 to 90, elbow -40 to -3; shoulder_pitch 50 to 90, shoulder_roll 65 to 90, elbow -45 to 8; shoulder_pitch 50 to 90, shoulder_roll 40 to 65, arm_twist 15 to 45, elbow -30 to -3",
+   "bad": [],
+   "poses": 412
+  },
+  "torso-head": {
+   "ok": true,
+   "text": "374 poses, 0 under 0.3; worst 0.29 mm neck / chest at neck_yaw 40, neck_pitch -15",
+   "bad": [],
+   "poses": 374
+  },
+  "torso-pelvis": {
+   "ok": true,
+   "text": "21 poses, 0 under 0.3; worst 0.35 mm abdomen / belt_white at waist_yaw 20, crunch -25",
+   "bad": [],
+   "poses": 21
+  },
+  "arm-lower body": {
+   "ok": true,
+   "text": "216 poses, 0 under 0.3; worst >= 3.00 mm arm_lower / R_arch_side_in at waist_yaw -30, crunch -25, shoulder_pitch -20, elbow -30",
+   "bad": [],
+   "poses": 216
+  },
+  "arm-head": {
+   "ok": true,
+   "text": "78 poses, 0 under 0.3; worst >= 3.00 mm arm_lower / head at shoulder_pitch -20, elbow -90, neck_yaw -60",
+   "bad": [],
+   "poses": 78
+  },
+  "arm-spread leg": {
+   "ok": true,
+   "text": "144 poses, 0 under 0.3; worst 2.45 mm hand / thigh_shell_outer at hip_roll 10, hip_pitch 20",
+   "bad": [],
+   "poses": 144
+  }
+ },
+ "joints": {
+  "names": {
+   "ok": true,
+   "text": "11 servos above the pelvis, both arms counted; no part of the lower body uses t_, a_, h_"
+  },
+  "waist_yaw": {
+   "ok": true,
+   "text": "range -30 to 30; servo shaft 0.000 off the axis; load 0.0 of 1.5 kg cm rated (0 %, stall 4.5); free of the neighbours from -30 to 30 (plan -30 to 30)"
+  },
+  "crunch": {
+   "ok": false,
+   "text": "range -25 to 15; OVER RATED LOAD, fallback: the rated 1.5 kg cm is kept only with both arms hanging and the elbows at 0 to 70 (at most 1.1); hanging arms with the elbows bent back to -90 reach 2.0 (see loads); with both arms stretched forward or back it reaches 1.8 to 2.5 kg cm (56 % of stall): short moves only, no holding. No other servo is allowed by the brief; servo shaft 0.000 off the axis; load 2.56 of 1.5 kg cm rated (171 %, stall 4.5); free of the neighbours from -25 to 15 (plan -25 to 15)"
+  },
+  "neck_yaw": {
+   "ok": true,
+   "text": "range -60 to 60; servo shaft 0.000 off the axis; load 0.0 of 0.75 kg cm rated (0 %, stall 2.3); free of the neighbours from -60 to 60 (plan -60 to 60)"
+  },
+  "neck_pitch": {
+   "ok": true,
+   "text": "range -20 to 20; servo shaft 0.000 off the axis; load 0.06 of 0.75 kg cm rated (8 %, stall 2.3); free of the neighbours from -20 to 20 (plan -20 to 20)"
+  },
+  "shoulder_pitch": {
+   "ok": true,
+   "text": "range -20 to 90; servo shaft 0.000 off the axis; load 0.95 of 1.5 kg cm rated (63 %, stall 4.5); free of the neighbours from -20 to 90 (plan -20 to 90)"
+  },
+  "shoulder_roll": {
+   "ok": true,
+   "text": "range 0 to 90; servo shaft 0.000 off the axis; load 0.89 of 1.5 kg cm rated (59 %, stall 4.5); free of the neighbours from 0 to 90 (plan 0 to 90)"
+  },
+  "arm_twist": {
+   "ok": true,
+   "text": "range -45 to 45"
+  },
+  "elbow": {
+   "ok": true,
+   "text": "range -90 to 70; servo shaft 0.000 off the axis; load 0.32 of 0.75 kg cm rated (42 %, stall 2.3); free of the neighbours from -90 to 70 (plan -90 to 70)"
+  },
+  "wrist": {
+   "ok": true,
+   "text": "range -90 to 90; servo shaft 0.000 off the axis; load 0.01 of 0.75 kg cm rated (2 %, stall 2.3)"
+  }
+ },
+ "inside_modules": {
+  "crunch": {
+   "overlap_cm3": {
+    "-25": 12.6,
+    "-15": 7.5,
+    "15": 15.8
+   },
+   "between": [
+    "abdomen",
+    "chest"
+   ]
+  },
+  "shoulder_roll": {
+   "overlap_cm3": {
+    "30": 2.1,
+    "60": 3.0,
+    "90": 2.0
+   },
+   "between": [
+    "shoulder",
+    "arm_lower"
+   ]
+  },
+  "elbow": {
+   "overlap_cm3": {
+    "-90": 7.6,
+    "-45": 3.1,
+    "35": 1.7,
+    "70": 4.1
+   },
+   "between": [
+    "arm_lower",
+    "forearm"
+   ]
+  },
+  "wrist": {
+   "overlap_cm3": {
+    "-90": 0.0,
+    "90": 0.1
+   },
+   "between": [
+    "forearm",
+    "hand"
+   ]
+  }
+ },
+ "least_roll_table": {
+  "-20": 0,
+  "-10": 0,
+  "0": 0,
+  "10": 0,
+  "20": 0,
+  "30": 0,
+  "40": 0,
+  "50": 0,
+  "60": 0,
+  "70": 0,
+  "80": 0,
+  "90": 0
+ },
+ "accepted": {
+  "crunch": "G0: load over the rated value outside the table hold; short moves only (at most 57 % of stall)"
+ },
+ "inputs": {
+  "ref/outer.stl": "5f1c1ed4b82d",
+  "ref/blade.stl": "7090ea1ea298",
+  "common/sizes.json": "34b3f8c50fed",
+  "contract/territory-torso.stl": "4b81bb50d609",
+  "contract/territory-arm.stl": "a54692264700",
+  "contract/territory-head.stl": "2feb8ad75eef"
+ },
+ "outer": "outer.stl",
+ "blade": true,
+ "quick": false,
+ "written": "2026-12-24T01:03",
+ "seconds": 49,
+ "fails": 0,
+ "poses": 1245
+}

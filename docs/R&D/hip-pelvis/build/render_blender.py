@@ -148,6 +148,7 @@ TINT = {"thigh_bone": (0.05, 0.19, 0.55), "shin_bone": (0.05, 0.19, 0.55), "knee
 def xray_materials():
     """Frame in signal colours, shells as a thin tinted skin that only shows near its outline."""
     D = {}
+    TINT.update({k: tuple(c) for k, c in J.get("tint", {}).items()})
     for k, c in TINT.items():
         D[k] = material("x_" + k, c, rough=0.4, coat=0.3, coat_rough=0.2)[0]
     D["metal"] = material("x_metal", (0.6, 0.6, 0.6), metallic=1, rough=0.35)[0]
@@ -328,7 +329,7 @@ def main():
             continue
         me = mesh(n, p, D)
         mv = np.array(J.get("move", {}).get(n, [0, 0, 0]), float)
-        for i, A in enumerate(J["legs"]):
+        for i, A in enumerate(J.get("place", {}).get(n, J["legs"])):
             A = np.array(A, float)
             B = A.copy()
             B[:3, 3] = (A[:3, 3] + A[:3, :3] @ mv) * U
@@ -343,7 +344,9 @@ def main():
     r.engine = "CYCLES"
     r.film_transparent = J.get("transparent", False)
     p = bpy.context.preferences.addons["cycles"].preferences
-    for k in ("OPTIX", "CUDA"):
+    if J.get("cpu"):
+        r.threads_mode, r.threads = "FIXED", J["cpu"]
+    for k in () if J.get("cpu") else ("OPTIX", "CUDA"):
         try:
             p.compute_device_type = k
             p.get_devices()

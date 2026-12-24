@@ -1,0 +1,30 @@
+[
+ {
+  "id": "saga",
+  "engine": "minimax",
+  "bpm": 140,
+  "seconds": 128,
+  "seeds": [
+   31,
+   32,
+   33,
+   34
+  ],
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Epic Symphonic Film Score with Choir, broad half-time feel.\nGlobal Emotional Progression: One single through-composed cue that never stops: it grows from dark awe, to a sacred summoning, to unstoppable momentum, to a colossal majestic main theme, to desperate battle, and finally to a triumphant, monumental apotheosis. Every section flows seamlessly into the next: the same motif, the same string ostinato and the same choir carry over each join, and every new section enters over the ringing tail of the one before. No silence, no dropouts, no sudden genre change.\nApplication Scenarios & Imagery: The central two-minute sequence of an epic film: a city under siege at night, a colossal guardian is summoned from the sky, its armor assembles piece by piece, and it stands alone against an army of beasts to protect the people.\nSonics & Production Profile: Monumental, vast and noble, like a full symphony orchestra of one hundred players and a cathedral choir recorded in a huge hall with a long natural reverb. Dark, warm, deep low end from double basses, contrabass trombones, tuba, organ pedal and giant taikos. Smooth, rounded highs. Real orchestral instruments, no synthesizer lead, no electric guitar, no drum kit, no electronic beat.\nVocal Details\nWordless mixed choir singing long sustained open vowels, aah and ooh, as part of the orchestra. No lyrics, no solo singer, no spoken words. The melody is carried by six French horns in unison, then doubled by trombones, high strings and the full choir: a slow, wide, memorable, heroic theme with long notes and rising leaps.\nArrangement\nHarmony: slow, wide, noble chord changes, one chord per bar or per two bars: D minor, B flat major, F major, C major, then G minor, B flat major, A major; the final theme lifts to F major and ends on a radiant D major chord.\nIntro: low strings and organ pedal hold a dark drone, distant choir, the motif hinted by a solo horn, slow heavy timpani.\nSummoning: the choir swells, cellos start a steady eighth-note ostinato that keeps running until the end of the piece, harp and strings rise.\nAssembly: violas and violins join the ostinato, taikos build layer by layer, brass chords grow longer and louder in one continuous crescendo.\nMain theme: the full orchestra and choir open up together, horns sing the theme over the running ostinato and huge half-time taikos.\nBattle: the ostinato drives harder, low brass answers the theme, the percussion gets denser while the choir keeps long chords.\nBefore the end: the orchestra thins to choir and running strings for a few bars, still in motion, then a long crescendo.\nFinale: the theme returns at its largest with the whole choir, brass chorale, bells and timpani, ending on one long resonant chord.",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Outro]"
+ },
+ {
+  "id": "guardian",
+  "engine": "minimax",
+  "bpm": 140,
+  "seconds": 128,
+  "seeds": [
+   41,
+   42,
+   43,
+   44
+  ],
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 140. key is D, and scale is minor. Majestic Orchestral and Choral Film Score, broad half-time feel.\nGlobal Emotional Progression: One single through-composed cue that never stops: it grows from dark awe, to a sacred summoning, to unstoppable momentum, to a colossal majestic main theme, to desperate battle, and finally to a triumphant, monumental apotheosis. Every section flows seamlessly into the next: the same motif, the same string ostinato and the same choir carry over each join, and every new section enters over the ringing tail of the one before. No silence, no dropouts, no sudden genre change.\nApplication Scenarios & Imagery: The central two-minute sequence of an epic film: a city under siege at night, a colossal guardian is summoned from the sky, its armor assembles piece by piece, and it stands alone against an army of beasts to protect the people.\nSonics & Production Profile: Monumental, vast and noble, like a full symphony orchestra of one hundred players and a cathedral choir recorded in a huge hall with a long natural reverb. Dark, warm, deep low end from double basses, contrabass trombones, tuba, organ pedal and giant taikos. Smooth, rounded highs. Real orchestral instruments, no synthesizer lead, no electric guitar, no drum kit, no electronic beat.\nVocal Details\nPurely instrumental score with soft wordless choir pads behind the orchestra, no lyrics, no solo singer, no spoken words. The melody is carried by six French horns in unison, then doubled by trombones and high strings: a slow, wide, memorable, heroic theme with long notes and rising leaps.\nArrangement\nHarmony: slow, wide, noble chord changes, one chord per bar or per two bars: D minor, B flat major, F major, C major, then G minor, B flat major, A major; the final theme lifts to F major and ends on a radiant D major chord.\nOpening: deep organ pedal, double basses and a low male choir, solemn and immense, timpani like distant thunder.\nRise: strings begin a flowing sixteenth-note pattern that never stops, horns stack slow fifths, the choir grows from ooh to aah.\nFirst statement: horns and trombones sing the wide heroic theme, full strings underneath, giant drums on every downbeat.\nStruggle: darker harmony, driving low strings and taikos, short brass calls built from the theme, the choir climbing in half steps.\nFinal statement: complete theme with full choir, brass chorale, pipe organ, bells and cymbal swells, slower and wider, ending on one long glorious chord that rings out.",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Instrumental]\n\n[Outro]"
+ }
+]

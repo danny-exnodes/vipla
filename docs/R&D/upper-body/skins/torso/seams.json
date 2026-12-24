@@ -1,0 +1,537 @@
+{
+ "frame": "world mm, x to the robot's right, y front, z up; copies 2 = left part, the right one is its mirror with mirrored x direction",
+ "goes_on": "the side the piece comes FROM: +y = from the front, -y = from behind, +z = from above, -x = from the left",
+ "path": "vector towards that side for the left or middle part, tested on the STL files against all parts with a smaller order",
+ "overlap": "NONE YET: all neighbours meet edge to edge with a gap of 0.35 mm. Cover pieces are named here, but their hidden ledges under the neighbour (3 mm each side) must still be added by the armour agents",
+ "joints": "no pegs, snaps or inner faces yet: work of the armour agents",
+ "order": "proposal inside each body, small numbers first",
+ "parts": [
+  {
+   "name": "t_lower",
+   "copies": 2,
+   "body": "chest",
+   "colour": "white",
+   "material": "white resin",
+   "concept_part": "chest_lower",
+   "box_mm": [
+    [
+     -48.9,
+     -43.6,
+     306.6
+    ],
+    [
+     -2.5,
+     46.9,
+     357.6
+    ]
+   ],
+   "wraps_frame": true,
+   "division": "two halves that do not touch: each ends at the border of the breastbone strip, 2.5 mm or more from the middle; at the back each half ends at the faint flank line of the concept (back_flank_line), no seam on the flank",
+   "covered_by": "t_sternum fills the space between the halves; t_breast stands in front of the top edge",
+   "goes_on": "-x (left half), +x (right half)",
+   "path": [
+    -1,
+    0,
+    0
+   ],
+   "order": 1,
+   "note": "hidden bevel inside the lower edge for the crunch joint: do not fill it"
+  },
+  {
+   "name": "t_arch_lip",
+   "copies": 1,
+   "body": "chest",
+   "colour": "black",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "chest_rim",
+   "box_mm": [
+    [
+     -13.7,
+     40.4,
+     333.2
+    ],
+    [
+     13.7,
+     44.6,
+     336.6
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece, |x| up to 13; open break of about 4 mm to the side pieces, NOT on a line of the concept",
+   "covered_by": "none",
+   "goes_on": "-y (from inside the chest), before t_lower closes",
+   "path": [
+    0,
+    -1,
+    0
+   ],
+   "order": 0,
+   "note": "no room between |x| 13 and 17 when the crunch joint bends forward, therefore three pieces instead of one rim; best made in one piece with a holder behind the lower chest"
+  },
+  {
+   "name": "t_arch_lip_side",
+   "copies": 2,
+   "body": "chest",
+   "colour": "black",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "chest_rim",
+   "box_mm": [
+    [
+     -29.0,
+     25.5,
+     319.3
+    ],
+    [
+     -18.8,
+     38.0,
+     330.0
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece per side",
+   "covered_by": "",
+   "goes_on": "with t_arch_lip",
+   "path": [
+    0,
+    -1,
+    0
+   ],
+   "order": 0,
+   "note": "small, 52 mm3: needs its holder behind t_lower"
+  },
+  {
+   "name": "t_side_badge",
+   "copies": 2,
+   "body": "chest",
+   "colour": "gunmetal",
+   "material": "resin, metallic paint",
+   "concept_part": "side_badge",
+   "box_mm": [
+    [
+     -47.2,
+     -19.0,
+     316.2
+    ],
+    [
+     -39.5,
+     14.1,
+     332.5
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "inlaid plate in a pocket of t_lower",
+   "covered_by": "it is a cover itself: can hide the pegs of t_lower",
+   "goes_on": "-x",
+   "path": [
+    -1,
+    0,
+    0
+   ],
+   "order": 2,
+   "note": "plate about 1.1 thick over a pocket 1.6 deep"
+  },
+  {
+   "name": "t_back",
+   "copies": 2,
+   "body": "chest",
+   "colour": "white",
+   "material": "white resin",
+   "concept_part": "back_plate",
+   "box_mm": [
+    [
+     -43.9,
+     -50.9,
+     328.7
+    ],
+    [
+     -11.0,
+     -3.1,
+     406.2
+    ]
+   ],
+   "wraps_frame": true,
+   "division": "one plate per side, open spine between; border to t_lower on the faint flank line of the concept",
+   "covered_by": "t_collar at the top edge",
+   "goes_on": "-y",
+   "path": [
+    0,
+    -1,
+    0
+   ],
+   "order": 3,
+   "note": "together with t_lower and t_breast it closes round the shoulder side of the chest"
+  },
+  {
+   "name": "t_breast",
+   "copies": 2,
+   "body": "chest",
+   "colour": "white",
+   "material": "white resin",
+   "concept_part": "chest_upper",
+   "box_mm": [
+    [
+     -40.9,
+     7.7,
+     342.4
+    ],
+    [
+     -3.4,
+     47.0,
+     393.3
+    ]
+   ],
+   "wraps_frame": true,
+   "division": "one plate per side, border = breast line of the concept",
+   "covered_by": "t_collar at the top edge, t_sternum between the two plates",
+   "goes_on": "+y",
+   "path": [
+    -0.342,
+    0.94,
+    0
+   ],
+   "order": 4,
+   "note": "goes on 20 degrees from the outside of the front; turned edge 4.7 deep all round, also along the neck opening"
+  },
+  {
+   "name": "t_shoulder_label",
+   "copies": 2,
+   "body": "chest",
+   "colour": "gunmetal",
+   "material": "resin, metallic paint",
+   "concept_part": "chest_badge",
+   "box_mm": [
+    [
+     -33.0,
+     11.6,
+     379.4
+    ],
+    [
+     -25.1,
+     23.8,
+     391.6
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "inlaid plate in a pocket of t_breast",
+   "covered_by": "it is a cover itself: can hide a peg of t_breast",
+   "goes_on": "+y and up",
+   "path": [
+    -0.352,
+    0.755,
+    0.553
+   ],
+   "order": 5,
+   "note": "label plate 1.2 thick"
+  },
+  {
+   "name": "t_sternum",
+   "copies": 1,
+   "body": "chest",
+   "colour": "carbon",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "sternum",
+   "box_mm": [
+    [
+     -6.1,
+     27.6,
+     336.1
+    ],
+    [
+     6.1,
+     47.6,
+     381.8
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece in the middle",
+   "covered_by": "itself the cover piece for the middle of t_lower and of the breast plates; the tip is about 4 mm longer than in the concept so that no split shows",
+   "goes_on": "+y",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 6,
+   "note": "last piece in front, locks t_lower and t_breast; 1.7 thicker behind the pins"
+  },
+  {
+   "name": "t_sternum_sleeve",
+   "copies": 2,
+   "body": "chest",
+   "colour": "gunmetal",
+   "material": "resin, metallic paint",
+   "concept_part": "",
+   "box_mm": [
+    [
+     -4.7,
+     33.0,
+     353.4
+    ],
+    [
+     -1.2,
+     47.0,
+     375.6
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "two sleeves per side, two bodies in one file",
+   "covered_by": "",
+   "goes_on": "+y",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 7,
+   "note": "can be one piece with a peg through t_sternum"
+  },
+  {
+   "name": "t_sternum_pin",
+   "copies": 2,
+   "body": "chest",
+   "colour": "gold",
+   "material": "resin, gold paint",
+   "concept_part": "sternum_pin",
+   "box_mm": [
+    [
+     -4.3,
+     35.5,
+     357.9
+    ],
+    [
+     -1.6,
+     44.5,
+     371.1
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one pin per side between the sleeves",
+   "covered_by": "",
+   "goes_on": "+y, together with the sleeves",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 7,
+   "note": ""
+  },
+  {
+   "name": "t_collar",
+   "copies": 1,
+   "body": "chest",
+   "colour": "white",
+   "material": "white resin",
+   "concept_part": "collar",
+   "box_mm": [
+    [
+     -43.9,
+     -39.3,
+     390.3
+    ],
+    [
+     43.9,
+     9.8,
+     417.4
+    ]
+   ],
+   "wraps_frame": true,
+   "division": "one piece, open in front",
+   "covered_by": "itself the cover piece for the shoulder edges of t_breast and t_back",
+   "goes_on": "+z (from above), before the head",
+   "path": [
+    0,
+    0,
+    1
+   ],
+   "order": 8,
+   "note": "outermost piece; its front is lower than in the concept because the head needs the room"
+  },
+  {
+   "name": "t_cheek",
+   "copies": 2,
+   "body": "chest",
+   "colour": "carbon",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "armhole_liner",
+   "box_mm": [
+    [
+     -48.6,
+     -46.6,
+     332.4
+    ],
+    [
+     -33.1,
+     23.5,
+     396.3
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one dish per side with a hole of r 14.2 for the shoulder ring",
+   "covered_by": "none needed: one piece, open gap of 0.35 to the white plates",
+   "goes_on": "-x (left part, from outside), before the arm",
+   "path": [
+    -1,
+    0,
+    0
+   ],
+   "order": 9,
+   "note": "one piece; goes on after the white plates, its edge does not hook behind them"
+  },
+  {
+   "name": "t_cheek_disc",
+   "copies": 2,
+   "body": "chest",
+   "colour": "gold",
+   "material": "resin, gold paint",
+   "concept_part": "back_bolt",
+   "box_mm": [
+    [
+     -43.1,
+     -42.9,
+     374.7
+    ],
+    [
+     -35.4,
+     -36.5,
+     382.6
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one disc per side in a pocket of t_cheek",
+   "covered_by": "it is a cover itself: can hide a peg of t_cheek",
+   "goes_on": "along its axis, back and outward",
+   "path": [
+    -0.493,
+    -0.862,
+    0.123
+   ],
+   "order": 10,
+   "note": ""
+  },
+  {
+   "name": "t_belly_1",
+   "copies": 1,
+   "body": "abdomen",
+   "colour": "carbon",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "belly_plate_1",
+   "box_mm": [
+    [
+     -21.4,
+     29.9,
+     304.5
+    ],
+    [
+     21.4,
+     43.3,
+     330.7
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece in front",
+   "covered_by": "",
+   "goes_on": "+y",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 1,
+   "note": "body abdomen"
+  },
+  {
+   "name": "t_belly_2",
+   "copies": 1,
+   "body": "abdomen",
+   "colour": "carbon",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "belly_plate_2",
+   "box_mm": [
+    [
+     -18.7,
+     29.8,
+     290.9
+    ],
+    [
+     18.7,
+     41.6,
+     304.3
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece in front",
+   "covered_by": "",
+   "goes_on": "+y",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 1,
+   "note": "body abdomen"
+  },
+  {
+   "name": "t_belly_3",
+   "copies": 1,
+   "body": "pelvis",
+   "colour": "carbon",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "belly_plate_3",
+   "box_mm": [
+    [
+     -16.3,
+     33.2,
+     262.0
+    ],
+    [
+     16.3,
+     42.3,
+     290.5
+    ]
+   ],
+   "wraps_frame": false,
+   "division": "one piece in front",
+   "covered_by": "its lower tip goes behind the finished front_cover",
+   "goes_on": "+y, before front_cover",
+   "path": [
+    0,
+    1,
+    0
+   ],
+   "order": 1,
+   "note": "belongs to the PELVIS (z 262 to 290, under the waist joint), outside the torso territory"
+  },
+  {
+   "name": "t_abdomen_side",
+   "copies": 2,
+   "body": "abdomen",
+   "colour": "black",
+   "material": "black resin, carbon-weave surface",
+   "concept_part": "belly_core",
+   "box_mm": [
+    [
+     -37.7,
+     -35.2,
+     293.3
+    ],
+    [
+     -11.6,
+     17.3,
+     330.0
+    ]
+   ],
+   "wraps_frame": true,
+   "division": "one panel per side, open in front (rods) and at the spine",
+   "covered_by": "upper edge under t_lower",
+   "goes_on": "-x (left part)",
+   "path": [
+    -1,
+    0,
+    0
+   ],
+   "order": 1,
+   "note": "body abdomen; upper edge cut for the crunch joint"
+  }
+ ]
+}

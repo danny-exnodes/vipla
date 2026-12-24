@@ -1,0 +1,207 @@
+{
+ "ankle_ring_inn x ankle_hub_in": [
+  0.06,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x ankle_hub_out": [
+  0.06,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_hub_out": [
+  0.06,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_hub_in": [
+  0.06,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_disc_in": [
+  0.16,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x ankle_disc_out": [
+  0.16,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_disc_out": [
+  0.16,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_disc_in": [
+  0.16,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x foot_riser": [
+  0.32,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x foot_riser": [
+  0.32,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x foot_riser": [
+  0.33,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_out x collar_half_out": [
+  0.33,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x shin_bone": [
+  0.33,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x collar_half_out": [
+  0.33,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x shin_bone": [
+  0.33,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x shin_bone": [
+  0.34,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x ankle_cross": [
+  0.34,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_cross": [
+  0.34,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_cross": [
+  0.35,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x ankle_cup_upper_foot": [
+  0.35,
+  0.0,
+  "{'ankle_pitch': 9.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_cup_upper_foot": [
+  0.35,
+  0.0,
+  "{'ankle_pitch': 9.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x foot_core": [
+  0.36,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x foot_core": [
+  0.36,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_out x foot_core": [
+  0.38,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_inn x collar_half_inn": [
+  0.4,
+  0.0,
+  "{'ankle_pitch': 18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x collar_half_inn": [
+  0.4,
+  0.0,
+  "{'ankle_pitch': 18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_rod_lower": [
+  0.42,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "old ring x ankle_rod_lower": [
+  0.42,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_out x ankle_rod_upper": [
+  0.43,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_rod_upper": [
+  0.43,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_cup_lower_foot": [
+  0.44,
+  0.0,
+  "{'ankle_pitch': 18.0, 'ankle_roll': 9.0}"
+ ],
+ "old ring x ankle_cup_lower_foot": [
+  0.44,
+  0.0,
+  "{'ankle_pitch': 18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_inn x ankle_cup_upper_foot": [
+  0.47,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_out x shin_front_plate": [
+  0.48,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x shin_front_plate": [
+  0.48,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_pin_roll": [
+  0.53,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ankle_pin_roll": [
+  0.53,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ankle_rod_upper": [
+  0.69,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ],
+ "ankle_ring_out x ball_stud_up": [
+  0.84,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "old ring x ball_stud_up": [
+  0.84,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': -9.0}"
+ ],
+ "ankle_ring_inn x ball_stud_up": [
+  0.97,
+  0.0,
+  "{'ankle_pitch': -18.0, 'ankle_roll': 9.0}"
+ ]
+}

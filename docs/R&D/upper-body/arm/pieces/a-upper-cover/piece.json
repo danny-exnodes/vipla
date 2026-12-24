@@ -1,0 +1,72 @@
+{
+ "finished": false,
+ "parts": [
+  {
+   "name": "a_shoulder_cover",
+   "body": "shoulder",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; dark cover between pad and chest with a raised buckle, two split pegs into the yoke",
+   "paint": {
+    "cover": [
+     "black",
+     null
+    ],
+    "buckle": [
+     "gold",
+     null
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_yoke",
+   "subtract": [
+    "yoke_holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "dark cover onto the front edge of the yoke, two split pegs",
+   "parts": [
+    "a_shoulder_cover"
+   ],
+   "way_out_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "before": [
+    "a_pad_lip"
+   ],
+   "snap": [
+    {
+     "part": "a_shoulder_cover",
+     "hook": "split peg upper",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_shoulder_cover",
+       "a_yoke"
+      ]
+     ]
+    },
+    {
+     "part": "a_shoulder_cover",
+     "hook": "split peg lower",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_shoulder_cover",
+       "a_yoke"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

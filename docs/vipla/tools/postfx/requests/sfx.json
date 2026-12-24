@@ -1,0 +1,282 @@
+[
+ {
+  "id": "impact-metal-lock",
+  "engine": "sfx",
+  "prompt": "Single heavy metallic lock impact, large precision steel mechanism snapping shut, deep low end, short tail, cinematic, isolated one-shot",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "impact-sub-boom",
+  "engine": "sfx",
+  "prompt": "Single cinematic sub bass boom, deep trailer hit with long low rumble tail, isolated one-shot",
+  "seconds": 5,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "impact-braam",
+  "engine": "sfx",
+  "prompt": "Single huge cinematic brass braam hit, dark distorted low brass in D, long decay, trailer sound design, isolated",
+  "seconds": 6,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "mech-click-small",
+  "engine": "sfx",
+  "prompt": "Small precise mechanical click, plastic and metal model kit part snapping into place, close, dry, one-shot",
+  "seconds": 1.5,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "mech-servo-move",
+  "engine": "sfx",
+  "prompt": "Robot servo motor short movement, precise electric gear whirr with start and stop, close, dry",
+  "seconds": 2,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "mech-plate-slam",
+  "engine": "sfx",
+  "prompt": "Metal armor plate slamming onto a frame, heavy clank with short ring, one-shot",
+  "seconds": 2,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "whoosh-fast",
+  "engine": "sfx",
+  "prompt": "Fast cinematic whoosh pass by, airy, sharp, one-shot",
+  "seconds": 1.5,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "whoosh-heavy",
+  "engine": "sfx",
+  "prompt": "Heavy low whoosh, large metal object flying past the camera, deep air displacement, one-shot",
+  "seconds": 2,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "riser-tension",
+  "engine": "sfx",
+  "prompt": "Cinematic tension riser, synth and noise building up quickly to a sudden stop, no impact at the end",
+  "seconds": 4,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "riser-reverse",
+  "engine": "sfx",
+  "prompt": "Reverse cymbal and reversed metallic swell building to an abrupt stop",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "energy-arc",
+  "engine": "sfx",
+  "prompt": "Electric arcs crackling and buzzing, high voltage tesla coil sparks, close",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "energy-charge",
+  "engine": "sfx",
+  "prompt": "Sci-fi energy core charging up, rising hum with electric shimmer",
+  "seconds": 4,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "energy-burst",
+  "engine": "sfx",
+  "prompt": "Energy shockwave burst, sci-fi plasma explosion with bright electric sizzle tail, one-shot",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "spark-shower",
+  "engine": "sfx",
+  "prompt": "Shower of metal sparks falling and sizzling, grinder sparks crackle, no motor",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "ui-hologram-on",
+  "engine": "sfx",
+  "prompt": "Futuristic hologram interface turning on, digital shimmer with soft glitch, one-shot",
+  "seconds": 2,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "ui-glitch",
+  "engine": "sfx",
+  "prompt": "Short digital glitch stutter, data corruption noise, one-shot",
+  "seconds": 1,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "ui-blueprint-draw",
+  "engine": "sfx",
+  "prompt": "Futuristic scanner drawing lines, soft digital ticks and laser hum, high tech",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "shine-sweep",
+  "engine": "sfx",
+  "prompt": "Magical bright shimmer sweep, glassy metallic glint, logo shine, one-shot",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "ambience-hangar",
+  "engine": "sfx",
+  "prompt": "Low dark ambience of a huge futuristic hangar, deep hum, distant machinery, seamless",
+  "seconds": 12,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "tail-debris",
+  "engine": "sfx",
+  "prompt": "Dust and small debris settling after an impact, light particles falling, quiet",
+  "seconds": 3,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ }
+]

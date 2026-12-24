@@ -1,0 +1,22 @@
+{
+ "thigh_bone": {
+  "before_mm3": 19428.9,
+  "after_mm3": 19385.5,
+  "loose_mm3": []
+ },
+ "thigh_inner_black": {
+  "before_mm3": 2630.0,
+  "after_mm3": 2601.2,
+  "loose_mm3": []
+ },
+ "hip_well": {
+  "before_mm3": 1648.9,
+  "after_mm3": 957.2,
+  "loose_mm3": []
+ },
+ "hip_disc": {
+  "before_mm3": 1720.3,
+  "after_mm3": 1438.4,
+  "loose_mm3": []
+ }
+}

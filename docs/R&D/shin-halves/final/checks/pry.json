@@ -1,0 +1,167 @@
+{
+ "shin_crest": {
+  "place": "upper rim of the crest at the bottom of the knee V, open from the knee side",
+  "tip_F_shin": [
+   1.5,
+   1.6,
+   -38.6
+  ],
+  "tip_world": [
+   -57.3,
+   12.1,
+   106.8
+  ],
+  "blade_comes_from": [
+   0.0,
+   0.41,
+   0.91
+  ],
+  "after_removing": [],
+  "pose": {
+   "ankle_pitch": -18.0,
+   "knee": 60.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.97,
+  "ok": true
+ },
+ "calf_spear": {
+  "place": "upper rim of the spear in the rear notch, open from the knee side",
+  "tip_F_shin": [
+   5.1,
+   -36.9,
+   -21.1
+  ],
+  "tip_world": [
+   -48.7,
+   -25.8,
+   123.8
+  ],
+  "blade_comes_from": [
+   0.05,
+   0.17,
+   0.98
+  ],
+  "after_removing": [],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.0,
+  "ok": true
+ },
+ "shin_front_plate": {
+  "place": "notch in shin_half_inn above the upper edge of the plate, under the crest",
+  "tip_F_shin": [
+   -0.8,
+   -1.5,
+   -50.4
+  ],
+  "tip_world": [
+   -56.0,
+   9.5,
+   94.8
+  ],
+  "blade_comes_from": [
+   0.06,
+   0.73,
+   0.68
+  ],
+  "after_removing": [
+   "shin_crest"
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.08,
+  "ok": true
+ },
+ "calf_strip": {
+  "place": "notch in shin_half_inn above the upper edge of the strip, under the spear",
+  "tip_F_shin": [
+   6.4,
+   -39.9,
+   -32.4
+  ],
+  "tip_world": [
+   -50.8,
+   -29.2,
+   112.7
+  ],
+  "blade_comes_from": [
+   0.38,
+   -0.86,
+   0.34
+  ],
+  "after_removing": [
+   "calf_spear"
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.01,
+  "ok": true
+ },
+ "shin_half_out": {
+  "place": "notch across the front joint under the plate; twist the blade",
+  "tip_F_shin": [
+   1.9,
+   -4.0,
+   -79.0
+  ],
+  "tip_world": [
+   -62.1,
+   6.0,
+   66.8
+  ],
+  "blade_comes_from": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "after_removing": [
+   "shin_crest",
+   "shin_front_plate",
+   "calf_spear",
+   "calf_strip"
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.4,
+  "ok": true
+ },
+ "shin_half_inn": {
+  "place": "notch across the rear joint under the strip; twist the blade",
+  "tip_F_shin": [
+   6.6,
+   -38.0,
+   -60.0
+  ],
+  "tip_world": [
+   -55.5,
+   -27.8,
+   85.5
+  ],
+  "blade_comes_from": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "after_removing": [
+   "shin_crest",
+   "shin_front_plate",
+   "calf_spear",
+   "calf_strip"
+  ],
+  "pose": {
+   "ankle_pitch": -18.0
+  },
+  "blade_overlap_mm3": 0.0,
+  "gap_to_part_mm": 0.4,
+  "ok": true
+ }
+}

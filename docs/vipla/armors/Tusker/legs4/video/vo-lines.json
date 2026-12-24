@@ -1,0 +1,112 @@
+{
+ "lines": [
+  {
+   "id": "E2-01",
+   "text": "Lần trước, chúng tôi dừng lại ở một con số: 86 phần trăm. Và một lời thú thật: chưa có gì được in ra cả."
+  },
+  {
+   "id": "E2-02",
+   "text": "Muốn một con robot thành hiện thực thì phải bắt đầu từ đâu đó. Chúng tôi chọn đi từ dưới lên. Đây là đôi chân của Tusker."
+  },
+  {
+   "id": "E2-03",
+   "text": "Chúng tôi dựng lại đôi chân cho sát với concept. Đứng yên thì đẹp đấy. Nhưng thử gập gối xem… chưa tới hai mươi độ đã kẹt cứng. Mũi chân thì gần như không nhúc nhích."
+  },
+  {
+   "id": "E2-04",
+   "text": "Một con robot không cử động được… thì chỉ là một bức tượng. Mà chúng tôi đâu có định làm tượng."
+  },
+  {
+   "id": "E2-05",
+   "text": "Thủ phạm nằm ngay ở khớp: các mảnh cấn vào nhau khi gối vừa quay. Nên chúng tôi khoét bớt phần sau gối và mép giáp trên mu bàn chân. Riêng tấm giáp trước gối thì biết tự trượt xuống, nhường chỗ khi gối gập."
+  },
+  {
+   "id": "E2-06",
+   "text": "Đổi lại, nhìn từ phía sau, khe gối hở ra thêm một chút."
+  },
+  {
+   "id": "E2-07",
+   "text": "Rồi thêm một luật chơi mới: không keo, không ốc vít. Mọi mảnh phải tự bấm vào nhau bằng chốt và ngàm. Nghe thì đơn giản… cho tới lúc phải thiết kế lại từ đầu."
+  },
+  {
+   "id": "E2-08",
+   "text": "78 mảnh mỗi chân. Không một con vít."
+  },
+  {
+   "id": "E2-08n",
+   "text": "78 mảnh mỗi chân."
+  },
+  {
+   "id": "E2-08b",
+   "text": "Ba servo cho mỗi chân. Một cái lo gối."
+  },
+  {
+   "id": "E2-08c1",
+   "text": "Hai cái lo cổ chân. Đẩy cùng chiều thì gập."
+  },
+  {
+   "id": "E2-08c2",
+   "text": "Ngược chiều thì nghiêng."
+  },
+  {
+   "id": "E2-08d",
+   "text": "Bắt đầu từ bản vẽ."
+  },
+  {
+   "id": "E2-09",
+   "text": "Ống chân trước."
+  },
+  {
+   "id": "E2-09b",
+   "text": "Rồi lớp vỏ ôm lấy khung."
+  },
+  {
+   "id": "E2-10a",
+   "text": "Gối."
+  },
+  {
+   "id": "E2-10b",
+   "text": "Cổ chân."
+  },
+  {
+   "id": "E2-10c",
+   "text": "Bàn chân."
+  },
+  {
+   "id": "E2-11",
+   "text": "Rồi tới đùi."
+  },
+  {
+   "id": "E2-11b",
+   "text": "Hai nửa gặp nhau ở gối."
+  },
+  {
+   "id": "E2-12",
+   "text": "Cuối cùng, khoác giáp."
+  },
+  {
+   "id": "E2-13",
+   "text": "Và chân còn lại."
+  },
+  {
+   "id": "E2-17a",
+   "text": "Tập trước chúng tôi hỏi: tại sao không thử làm cho nó chuyển động thật? Đây là câu trả lời đầu tiên."
+  },
+  {
+   "id": "E2-17b",
+   "text": "Gối gập chín mươi độ."
+  },
+  {
+   "id": "E2-17c",
+   "text": "Mũi chân lên xuống mười tám độ."
+  },
+  {
+   "id": "E2-17d",
+   "text": "Bàn chân nghiêng chín độ, theo mặt đất."
+  },
+  {
+   "id": "E2-18",
+   "text": "Tất cả mới chỉ là mô phỏng. Vẫn chưa in. Nhưng lần trước, Tusker là một bức hình. Hôm nay, nó có đôi chân biết gập. Trạm tiếp theo: hông và khung chậu."
+  }
+ ]
+}

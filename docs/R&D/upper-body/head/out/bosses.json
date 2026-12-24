@@ -1,0 +1,906 @@
+{
+ "units": "mm, world, straight pose",
+ "rule": "point = centre of the hole on the face, out = away from the frame; the peg goes in along -out",
+ "bosses": [
+  {
+   "name": "ear_left_low",
+   "for_part": "ear disc left",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    -17.1,
+    3.68,
+    428.45
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": true,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 6.4
+  },
+  {
+   "name": "ear_left_high",
+   "for_part": "ear disc left",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    -17.1,
+    -3.68,
+    443.55
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": true,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.5
+  },
+  {
+   "name": "ear_right_centre",
+   "for_part": "ear disc right",
+   "body": "neck",
+   "part": "h_neck_cheek",
+   "point": [
+    20.45,
+    0.0,
+    436.0
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": true,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.6
+  },
+  {
+   "name": "ear_right_index",
+   "for_part": "ear disc right",
+   "body": "neck",
+   "part": "h_neck_cheek",
+   "point": [
+    20.45,
+    0.0,
+    442.6
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": true,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "note": "only 2.6 deep: plain locating stub d 2.0 x 2.3, no catch",
+   "room_to_skin_mm": 1.8
+  },
+  {
+   "name": "neck_left_front",
+   "for_part": "neck sleeve or rods",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    -8.6,
+    7.5,
+    413.2
+   ],
+   "out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 25.5
+  },
+  {
+   "name": "neck_left_rear",
+   "for_part": "neck sleeve or rods",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    -8.6,
+    -7.5,
+    413.2
+   ],
+   "out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 19.8
+  },
+  {
+   "name": "neck_right_front",
+   "for_part": "neck sleeve or rods",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    8.6,
+    7.5,
+    413.2
+   ],
+   "out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 27.1
+  },
+  {
+   "name": "neck_right_rear",
+   "for_part": "neck sleeve or rods",
+   "body": "neck",
+   "part": "h_neck_post",
+   "point": [
+    8.6,
+    -7.5,
+    413.2
+   ],
+   "out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 20.2
+  },
+  {
+   "name": "helmet_left_rear",
+   "for_part": "helmet left half",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -15.0,
+    -7.0,
+    450.0
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 6.3
+  },
+  {
+   "name": "helmet_left_front",
+   "for_part": "helmet left half",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -15.0,
+    26.0,
+    450.0
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 5.1
+  },
+  {
+   "name": "helmet_left_chin",
+   "for_part": "helmet left half, or jaw side",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -11.5,
+    31.8,
+    430.7
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 4.0
+  },
+  {
+   "name": "ear_barrel_left_front",
+   "for_part": "ear barrel (left); spare on the right",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -14.6,
+    3.0,
+    455.0
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 6.0
+  },
+  {
+   "name": "ear_barrel_left_rear",
+   "for_part": "ear barrel (left); spare on the right",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -14.6,
+    -5.0,
+    456.3
+   ],
+   "out": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 6.9
+  },
+  {
+   "name": "visor_left",
+   "for_part": "visor",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -4.2,
+    38.4,
+    430.3
+   ],
+   "out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.8
+  },
+  {
+   "name": "jaw_left",
+   "for_part": "jaw",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -7.8,
+    32.2,
+    424.0
+   ],
+   "out": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 20.7
+  },
+  {
+   "name": "mouth_barrel_left",
+   "for_part": "mouth barrel, through the jaw",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -1.9,
+    35.0,
+    424.0
+   ],
+   "out": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 23.3
+  },
+  {
+   "name": "rear_panel_left",
+   "for_part": "rear carbon panel",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    -7.0,
+    -12.6,
+    450.0
+   ],
+   "out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 2.8
+  },
+  {
+   "name": "helmet_right_rear",
+   "for_part": "helmet right half",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    15.0,
+    -7.0,
+    450.0
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 7.1
+  },
+  {
+   "name": "helmet_right_front",
+   "for_part": "helmet right half",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    15.0,
+    26.0,
+    450.0
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 5.7
+  },
+  {
+   "name": "helmet_right_chin",
+   "for_part": "helmet right half, or jaw side",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    11.5,
+    31.8,
+    430.7
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.6,
+    "length": 5.0,
+    "hole_depth": 5.3,
+    "through": false,
+    "free_length_mm": 3.9,
+    "strain_percent": 0.89
+   },
+   "room_to_skin_mm": 4.8
+  },
+  {
+   "name": "ear_barrel_right_front",
+   "for_part": "ear barrel (left); spare on the right",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    14.6,
+    3.0,
+    455.0
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 6.7
+  },
+  {
+   "name": "ear_barrel_right_rear",
+   "for_part": "ear barrel (left); spare on the right",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    14.6,
+    -5.0,
+    456.3
+   ],
+   "out": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 7.6
+  },
+  {
+   "name": "visor_right",
+   "for_part": "visor",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    4.2,
+    38.4,
+    430.3
+   ],
+   "out": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 4.0
+  },
+  {
+   "name": "jaw_right",
+   "for_part": "jaw",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    7.8,
+    32.2,
+    424.0
+   ],
+   "out": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 21.1
+  },
+  {
+   "name": "mouth_barrel_right",
+   "for_part": "mouth barrel, through the jaw",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    1.9,
+    35.0,
+    424.0
+   ],
+   "out": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "halves_bend_along": [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 23.5
+  },
+  {
+   "name": "rear_panel_right",
+   "for_part": "rear carbon panel",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    7.0,
+    -12.6,
+    450.0
+   ],
+   "out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.3
+  },
+  {
+   "name": "rear_panel_low",
+   "for_part": "rear carbon panel",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    0.0,
+    -15.1,
+    440.6
+   ],
+   "out": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.2
+  },
+  {
+   "name": "crown_rear",
+   "for_part": "gold crown strip",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    0.0,
+    2.0,
+    463.34
+   ],
+   "out": [
+    -0.0,
+    -0.0618,
+    0.9981
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.2
+  },
+  {
+   "name": "crown_front",
+   "for_part": "gold crown strip",
+   "body": "head",
+   "part": "h_skull",
+   "point": [
+    0.0,
+    21.0,
+    462.77
+   ],
+   "out": [
+    -0.0,
+    0.3102,
+    0.9507
+   ],
+   "halves_bend_along": [
+    -1.0,
+    0.0,
+    -0.0
+   ],
+   "peg": {
+    "kind": "split_peg",
+    "d": 2.0,
+    "length": 4.0,
+    "hole_depth": 4.3,
+    "through": false,
+    "free_length_mm": 2.9,
+    "strain_percent": 1.25
+   },
+   "room_to_skin_mm": 3.2
+  }
+ ]
+}

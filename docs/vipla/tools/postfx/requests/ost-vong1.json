@@ -1,0 +1,58 @@
+[
+ {
+  "id": "colossus",
+  "bpm": 138,
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Epic Hybrid Trailer Soundtrack, half-time feel.\nGlobal Emotional Progression: Opens in ominous near-silence, tightens step by step with mechanical patience, then detonates into a colossal, proud, unstoppable main theme, falls back to a tense breath, and returns even larger before one final resolved hit.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a unison of low French horns, trombones and tuba, answered by cellos and double basses.\nArrangement\nIntro: a deep sub drone on D, distant low taiko heartbeat, breathing contrabass swells.\nBuild: staccato cello and double bass ostinato in eighth notes enters, low toms thicken the pulse, analog bass synth swells underneath, a full half-bar of silence right before the drop.\nMain theme: enormous low brass theme in long heroic notes over half-time taiko and orchestral bass drum hits, distorted synth bass doubling every root note, sub bass sustained under each chord, giant braams on every downbeat.\nBreak: everything drops to a lone cello line and sub drone, slow heartbeat drum.\nFinal theme: the brass theme returns with full low strings, bigger drums, thicker bass, low male choir texture without words far in the background.\nOutro: one gigantic final hit on D with long rumbling sub tail.",
+  "engine": "minimax",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Solo]\n\n[Instrumental]\n\n[Outro]",
+  "seconds": 80,
+  "seeds": [
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": "forge",
+  "bpm": 138,
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Industrial Electronic / Cinematic Hybrid Soundtrack, half-time feel.\nGlobal Emotional Progression: Cold and mechanical at first, a machine powering up with growing menace, then a brutal, swaggering, confident groove that feels huge and cool, with a short suspended break and a heavier return.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a growling distorted analog bass riff in the low register, joined by low brass stabs.\nArrangement\nIntro: low electrical hum, deep sub pulses, slow metallic thuds in a huge hangar.\nBuild: a sequenced analog bass pulse in eighth notes opens its filter slowly, low toms and anvil-like dull metal hits build, then a sudden half-bar of silence.\nMain groove: massive half-time kick and snare with a heavy distorted bass riff, long 808-style sub bass notes, trombone and tuba stabs on the downbeats, double basses chugging.\nBreak: only the sub bass and a filtered low pulse, tension rising.\nFinal groove: the bass riff returns doubled by the full low brass and taiko ensemble, the heaviest moment of the track.\nOutro: the riff stops on one crushing D hit, sub bass falls away slowly.",
+  "engine": "minimax",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Solo]\n\n[Instrumental]\n\n[Outro]",
+  "seconds": 80,
+  "seeds": [
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": "titan-choir",
+  "bpm": 138,
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Dark Epic Choral Soundtrack, half-time feel.\nGlobal Emotional Progression: Solemn and ancient at first, growing with grave determination, then a monumental, awe-inspiring, noble climax, a hushed moment of reverence, and a final victorious surge.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by a low brass choir of horns and trombones, coloured by a deep wordless bass male choir humming long vowels as a texture.\nArrangement\nIntro: contrabass drone, very low wordless male hum, slow bass drum.\nBuild: low strings marcato pulse in quarter notes, taiko ensemble joins, horns climb in long notes, then half a bar of silence.\nMain theme: noble minor-key brass theme in long notes over sustained low strings, deep organ pedal and sub bass, thunderous half-time taikos and orchestral bass drum.\nBreak: bare cello solo over the organ pedal.\nFinal theme: full low orchestra, wordless bass choir pad, huge percussion, thick synth bass on every root.\nOutro: a final sustained D minor chord with giant bass drum hit and long hall decay.",
+  "engine": "minimax",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Solo]\n\n[Instrumental]\n\n[Outro]",
+  "seconds": 80,
+  "seeds": [
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ {
+  "id": "march",
+  "bpm": 138,
+  "prompt": "Global Metadata\nBasic Attributes: bpm is 138. key is D, and scale is minor. Cinematic Orchestral / Hybrid Action Score.\nGlobal Emotional Progression: Restless and focused from the start, momentum keeps accumulating like armor being bolted on piece by piece, bursting into a triumphant heavy march with real swagger, and ending on a decisive stop.\nApplication Scenarios & Imagery: Main theme of a giant armored robot film: plates of heavy armor locking together in a dark hangar, a colossal machine waking up, its emblem igniting.\nSonics & Production Profile: Very dark, heavy, bottom-weighted cinematic mix. The low end dominates: huge sustained sub bass, thick 60 to 120 Hz bass body, chest-hitting kick and taiko fundamentals. Highs are rolled off and soft, no bright cymbals, no hi-hats, no shimmering synths, no shrill violins. Wide, deep, cavernous hall, high dynamic contrast between hushed sections and massive impacts.\nVocal Details\nPurely instrumental score, no singing, no lyrics, no spoken words. The lead melodic role is carried by low French horns and cellos in unison playing a short, memorable rising four-note motif.\nArrangement\nIntro: muted low string pulse and soft deep kick on every beat, the four-note motif hinted once by solo horn.\nBuild: double basses and cellos chug in eighth notes, taiko patterns grow denser, bass synth drone rises, half a bar of silence.\nMain theme: the four-note motif blasted by horns and trombones over pounding taikos, driving low string ostinato, fat analog bass and sub bass locked to the kick.\nBreak: drums stop, motif played slowly by solo cello over a deep drone.\nFinal theme: motif returns in full low brass with doubled bass weight and giant drum hits on every downbeat.\nOutro: three unison hits, the last one long, with a deep sub boom.",
+  "engine": "minimax",
+  "structure": "[Intro]\n\n[Instrumental]\n\n[Instrumental]\n\n[Solo]\n\n[Instrumental]\n\n[Outro]",
+  "seconds": 80,
+  "seeds": [
+   11,
+   12,
+   13,
+   14
+  ]
+ }
+]

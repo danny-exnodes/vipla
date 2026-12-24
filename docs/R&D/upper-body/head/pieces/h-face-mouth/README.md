@@ -1,0 +1,1 @@
+Not in the robot since 24 Dec 2026, 07:00. The owner pointed out that this barrel is a weapon on the shoulder in the concept, not a part of the chin. The two parts are kept for the day the shoulder weapon is designed. The holes for it in lip and chin plate are gone.

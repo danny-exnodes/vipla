@@ -1,0 +1,6 @@
+neck_yaw h_neck_pin_2 slide in mm (None = more than 9): [(-60, 1.2), (-45, 4.8), (-30, 5.4), (-15, 8.0), (0, 8.0), (15, 8.0), (30, 5.4), (45, 4.8), (60, 1.2)]
+neck_yaw h_neck_pin_3 slide in mm (None = more than 9): [(-60, 1.2), (-45, 1.2), (-30, 1.2), (-15, 1.2), (0, 1.2), (15, 1.2), (30, 1.2), (45, 1.2), (60, 1.2)]
+neck_pitch h_pitch_pin_2 slide in mm (None = more than 9): [(-20, 1.2), (-10, 1.2), (0, 1.2), (10, 1.2), (20, 1.2)]
+neck_pitch h_pitch_pin_3 slide in mm (None = more than 9): [(-20, 1.2), (-10, 1.2), (0, 1.2), (10, 1.2), (20, 1.2)]
+elbow a_elbow_pin_2 slide in mm (None = more than 9): [(-90, 6.6), (-60, 5.2), (-30, 1.2), (0, 1.2), (35, 1.2), (70, 1.2)]
+elbow a_elbow_pin_3 slide in mm (None = more than 9): [(-90, 1.2), (-60, 1.2), (-30, 1.2), (0, 1.2), (35, 5.0), (70, 6.6)]

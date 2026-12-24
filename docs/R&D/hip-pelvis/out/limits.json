@@ -1,0 +1,206 @@
+{
+ "smallest_roll_with_both_knees_alike": {
+  "knee 30 pitch -10": -5,
+  "knee 30 pitch 0": -5,
+  "knee 30 pitch 10": -5,
+  "knee 30 pitch 20": -5,
+  "knee 30 pitch 30": -5,
+  "knee 30 pitch 45": -5,
+  "knee 45 pitch -10": -2,
+  "knee 45 pitch 0": -4,
+  "knee 45 pitch 10": -5,
+  "knee 45 pitch 20": -5,
+  "knee 45 pitch 30": -5,
+  "knee 45 pitch 45": -5,
+  "knee 60 pitch -10": 2,
+  "knee 60 pitch 0": -1,
+  "knee 60 pitch 10": -3,
+  "knee 60 pitch 20": -5,
+  "knee 60 pitch 30": -5,
+  "knee 60 pitch 45": -5,
+  "knee 90 pitch -10": 13,
+  "knee 90 pitch 0": 7,
+  "knee 90 pitch 10": 3,
+  "knee 90 pitch 20": 0,
+  "knee 90 pitch 30": -2,
+  "knee 90 pitch 45": -5
+ },
+ "positive_controls": {
+  "roll 10 inward (known stop at 8)": [
+   [
+    "leg-pelvis",
+    "thigh_inner_black",
+    "front_cover",
+    0.002,
+    0.0
+   ],
+   [
+    "leg-leg",
+    "thigh_carbon_rear",
+    "R_thigh_carbon_rear",
+    123.09,
+    0.0
+   ],
+   [
+    "leg-leg",
+    "thigh_carbon_rear",
+    "R_thigh_inner_black",
+    8.44,
+    0.0
+   ],
+   [
+    "leg-leg",
+    "thigh_inner_black",
+    "R_thigh_carbon_rear",
+    8.44,
+    0.0
+   ],
+   [
+    "leg-leg",
+    "thigh_inner_black",
+    "R_thigh_inner_black",
+    267.15,
+    0.0
+   ],
+   [
+    "yoke-pelvis",
+    "hip_yoke",
+    "pelvis_frame",
+    0.0,
+    0.158
+   ]
+  ],
+  "rearward 14 (known stop at 11)": [
+   [
+    "leg-own yoke",
+    "thigh_inner_black",
+    "buttock_rim",
+    3.43,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_inner_black",
+    "buttock_shell",
+    5.93,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "hip_yoke",
+    28.07,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "pitch_servo",
+    2.97,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "pitch_link",
+    0.0,
+    0.299
+   ],
+   [
+    "yoke-pelvis",
+    "hip_yoke",
+    "pelvis_frame",
+    0.0,
+    0.2
+   ]
+  ],
+  "outward 28 at 45 forward": [
+   [
+    "leg-pelvis",
+    "thigh_carbon_front",
+    "pelvis_frame",
+    0.0,
+    0.054
+   ],
+   [
+    "leg-pelvis",
+    "thigh_carbon_front",
+    "belt_liner",
+    2.32,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "pitch_link",
+    0.0,
+    0.299
+   ],
+   [
+    "yoke-pelvis",
+    "hip_yoke",
+    "pelvis_frame",
+    0.0,
+    0.2
+   ],
+   [
+    "yoke-pelvis",
+    "buttock_rim",
+    "pelvis_frame",
+    0.0,
+    0.3
+   ],
+   [
+    "yoke-pelvis",
+    "buttock_rim",
+    "belt_gold",
+    0.0,
+    0.04
+   ]
+  ],
+  "forward 52": [
+   [
+    "leg-pelvis",
+    "hip_strut",
+    "front_cover",
+    1.5,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_carbon_front",
+    "hip_drum",
+    1.85,
+    0.0
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "pitch_link",
+    0.0,
+    0.299
+   ],
+   [
+    "leg-own yoke",
+    "thigh_bone",
+    "pitch_crank_pin",
+    0.0,
+    0.3
+   ],
+   [
+    "yoke-pelvis",
+    "hip_yoke",
+    "pelvis_frame",
+    0.0,
+    0.2
+   ],
+   [
+    "yoke-pelvis",
+    "buttock_rim",
+    "pelvis_frame",
+    0.0,
+    0.3
+   ]
+  ]
+ }
+}

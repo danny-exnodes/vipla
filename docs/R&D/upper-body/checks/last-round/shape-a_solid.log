@@ -1,0 +1,17 @@
+D:\Projects\Danny\en-gunpla\env\venv\Lib\site-packages\trimesh\triangles.py:313: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+PLANTED hollow box: shells [np.float64(1000.0), np.float64(-64.0)] manifold No error 936.0
+PLANTED open box watertight: False
+PLANTED clash 10 mm3: 9.999999999999957
+161 files; tri 5332718 max 542344
+{'name': 'a_hand', 'tri': 145400, 'open_edges': 0, 'odd': 8, 'watertight': False, 'winding': True, 'status': 'NoError', 'vol': 9212.185890498937, 'solids': 1, 'tvol': 9212.185890498937, 'shells': [9212.1859, 0.0, 0.0, 0.0, 0.0], 'nshell': 5, 'hollow': [], 'ext': [35.0, 32.3, 61.0], 'deg': 0, 's': 1.0}
+{'name': 'a_roll_wires', 'tri': 1520, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 53.04246027545786, 'solids': 4, 'tvol': 53.04246027545788, 'shells': [13.2607, 13.2607, 13.2606, 13.2606], 'nshell': 4, 'hollow': [], 'ext': [13.2, 6.6, 13.2], 'deg': 0, 's': 0.0}
+{'name': 'h_helmet', 'tri': 542344, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 5333.689023483589, 'solids': 1, 'tvol': 5333.689023483589, 'shells': [5333.689, -0.0], 'nshell': 2, 'hollow': [], 'ext': [41.0, 57.0, 48.6], 'deg': 0, 's': 3.7}
+{'name': 't_abdomen_side', 'tri': 69330, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 1694.8653990358262, 'solids': 1, 'tvol': 1694.865399035826, 'shells': [1694.8662, -0.0008, -0.0], 'nshell': 3, 'hollow': [-0.0008], 'ext': [26.1, 52.5, 36.6], 'deg': 0, 's': 0.4}
+{'name': 't_arch_lip', 'tri': 164426, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 590.6743667246773, 'solids': 1, 'tvol': 590.6743667246773, 'shells': [590.6744, -0.0, -0.0], 'nshell': 3, 'hollow': [], 'ext': [58.0, 18.9, 30.1], 'deg': 0, 's': 1.0}
+{'name': 't_crunch_wires', 'tri': 1520, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 53.042277307254366, 'solids': 4, 'tvol': 53.04227730725439, 'shells': [13.2606, 13.2606, 13.2606, 13.2606], 'nshell': 4, 'hollow': [], 'ext': [6.6, 10.1, 10.1], 'deg': 0, 's': 0.0}
+{'name': 't_shoulder_wires', 'tri': 1520, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 53.0423940493517, 'solids': 4, 'tvol': 53.04239404935166, 'shells': [13.2607, 13.2607, 13.2605, 13.2605], 'nshell': 4, 'hollow': [], 'ext': [6.6, 10.1, 10.1], 'deg': 0, 's': 0.0}
+{'name': 't_waist_wires', 'tri': 1520, 'open_edges': 0, 'odd': 0, 'watertight': True, 'winding': True, 'status': 'NoError', 'vol': 53.04251064794653, 'solids': 4, 'tvol': 53.04251064794652, 'shells': [13.2606, 13.2606, 13.2606, 13.2606], 'nshell': 4, 'hollow': [], 'ext': [10.1, 10.1, 6.6], 'deg': 0, 's': 0.0}
+largest: [(185.6, 'a_blade', [26.2, 59.2, 185.6]), (94.1, 't_chest_core', [88.1, 88.4, 94.1]), (91.1, 'a_forearm', [38.2, 50.1, 91.1]), (90.4, 't_lower', [48.7, 90.4, 51.3]), (87.8, 't_collar', [87.8, 49.1, 26.3]), (78.5, 't_back', [32.9, 47.8, 78.5])]
+smallest vol: [(11.97, 'a_roll_pin_2'), (11.97, 'a_shoulder_pin_2'), (11.97, 't_crunch_pin_2'), (11.97, 't_waist_pin_2'), (14.01, 'a_elbow_pin_2'), (14.01, 'h_neck_pin_2'), (14.01, 'h_pitch_pin_2'), (14.23, 'h_visor_strut_l')]
+degenerate: []

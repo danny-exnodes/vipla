@@ -1,0 +1,151 @@
+{
+ "zone": "upper body",
+ "stance": "view",
+ "views": {
+  "full": {
+   "area_mm2": 27102,
+   "sil": 0.9173744151508507,
+   "colour": 0.710750468499849,
+   "dark": 0.7398408962102189,
+   "covers": 0.7352613877524005,
+   "outline": [
+    1.72,
+    6.11
+   ],
+   "border": [
+    1.65,
+    5.08
+   ],
+   "seam": [
+    4.69,
+    10.0
+   ]
+  },
+  "side2": {
+   "area_mm2": 16712,
+   "sil": 0.9444624090541633,
+   "colour": 0.7585084882780921,
+   "dark": 0.7771692266235516,
+   "covers": 0.774905685798976,
+   "outline": [
+    1.97,
+    10.0
+   ],
+   "border": [
+    1.37,
+    3.97
+   ],
+   "seam": [
+    3.4,
+    10.0
+   ]
+  },
+  "back": {
+   "area_mm2": 28563,
+   "sil": 0.8897391092482403,
+   "colour": 0.727494222943006,
+   "dark": 0.7452650974390601,
+   "covers": 0.748508624660705,
+   "outline": [
+    2.23,
+    9.53
+   ],
+   "border": [
+    1.93,
+    7.58
+   ],
+   "seam": [
+    5.61,
+    10.0
+   ]
+  }
+ },
+ "mean": {
+  "sil": 0.9172,
+  "colour": 0.7323,
+  "dark": 0.7541,
+  "covers": 0.7529
+ },
+ "spots": [
+  {
+   "view": "side2",
+   "px": [
+    584,
+    238
+   ],
+   "mm2": 927.1,
+   "want": "armhole_liner",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "side2",
+   "px": [
+    683,
+    424
+   ],
+   "mm2": 904.0,
+   "want": "elbow_disc",
+   "got": "armhole_liner"
+  },
+  {
+   "view": "back",
+   "px": [
+    814,
+    449
+   ],
+   "mm2": 889.7,
+   "want": "elbow_disc",
+   "got": "a_forearm"
+  },
+  {
+   "view": "full",
+   "px": [
+    797,
+    548
+   ],
+   "mm2": 824.8,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    305,
+    459
+   ],
+   "mm2": 606.4,
+   "want": "elbow_disc",
+   "got": "a_elbow_ring_out"
+  },
+  {
+   "view": "back",
+   "px": [
+    248,
+    624
+   ],
+   "mm2": 509.7,
+   "want": "blade",
+   "got": "nothing"
+  },
+  {
+   "view": "full",
+   "px": [
+    689,
+    520
+   ],
+   "mm2": 508.7,
+   "want": "upper_arm_rear",
+   "got": "belly_plate_1"
+  },
+  {
+   "view": "back",
+   "px": [
+    838,
+    682
+   ],
+   "mm2": 481.7,
+   "want": "blade",
+   "got": "forearm_shell"
+  }
+ ]
+}

@@ -1,0 +1,820 @@
+{
+ "frame": "world mm, left leg, mean concept stance; the right side is its mirror image",
+ "body": "shin (kinematics.json) for every part here",
+ "new": [
+  "shin_half_out",
+  "shin_half_inn",
+  "collar_half_out",
+  "collar_half_inn",
+  "shin_front_plate",
+  "calf_spear",
+  "shin_crest"
+ ],
+ "changed": [
+  "calf_strip",
+  "shin_bone",
+  "cup_liner_out",
+  "cup_liner_inn"
+ ],
+ "removed": {
+  "shin_shell": "now shin_half_out, shin_half_inn, shin_front_plate, shin_crest, calf_spear",
+  "ankle_core": "now collar_half_out, collar_half_inn"
+ },
+ "parts": [
+  {
+   "file": "shin_half_out.stl",
+   "name": "shin_half_out",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; round peg and split peg from the side into shin_bone; fork for the stub of cup_liner_out; carries collar_half_out",
+   "volume_mm3": 4696.5,
+   "triangles": 57628,
+   "paint": {
+    "shin_half_out": [
+     "white",
+     "shin_shell"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new, half of shin_shell"
+  },
+  {
+   "file": "shin_half_inn.stl",
+   "name": "shin_half_inn",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; round peg and split peg from the side into shin_bone; fork for the stub of cup_liner_inn; carries collar_half_inn",
+   "volume_mm3": 5662.6,
+   "triangles": 74178,
+   "paint": {
+    "shin_half_inn": [
+     "white",
+     "shin_shell"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new, half of shin_shell"
+  },
+  {
+   "file": "collar_half_out.stl",
+   "name": "collar_half_out",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "ankle_core",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; round button in shin_half_out, pushed in on the bench; shut in by the pegs of front plate and calf strip",
+   "volume_mm3": 1211.2,
+   "triangles": 31572,
+   "paint": {
+    "collar_half_out": [
+     "mesh",
+     "ankle_core"
+    ],
+    "ankle_fork": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "ankle_fork_in": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "shin_lining": [
+     "mesh",
+     "ankle_core"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new, half of ankle_core"
+  },
+  {
+   "file": "collar_half_inn.stl",
+   "name": "collar_half_inn",
+   "colour": "mesh",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "ankle_core",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; round button in shin_half_inn, pushed in on the bench; shut in by the pegs of front plate and calf strip",
+   "volume_mm3": 1766.2,
+   "triangles": 32924,
+   "paint": {
+    "collar_half_inn": [
+     "mesh",
+     "ankle_core"
+    ],
+    "ankle_fork": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "ankle_fork_in": [
+     "gunmetal",
+     "ankle_fork"
+    ],
+    "shin_lining": [
+     "mesh",
+     "ankle_core"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new, half of ankle_core"
+  },
+  {
+   "file": "shin_front_plate.stl",
+   "name": "shin_front_plate",
+   "colour": "white",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "shin_shell",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; four split pegs into both shin halves and both collar halves; upper edge shut in by shin_crest",
+   "volume_mm3": 2441.7,
+   "triangles": 44532,
+   "paint": {
+    "shin_front_plate": [
+     "white",
+     "shin_shell"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new, front of shin_shell"
+  },
+  {
+   "file": "calf_strip.stl",
+   "name": "calf_strip",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "calf_strip",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; two split pegs into both collar halves; upper tongue under calf_spear",
+   "volume_mm3": 703.4,
+   "triangles": 46116,
+   "paint": {
+    "calf_strip": [
+     "carbon",
+     "calf_strip"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: from outside"
+  },
+  {
+   "file": "calf_spear.stl",
+   "name": "calf_spear",
+   "colour": "gunmetal",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; three split pegs: one into each shin half, one into calf_strip",
+   "volume_mm3": 186.7,
+   "triangles": 12842,
+   "paint": {
+    "calf_spear": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new overlay"
+  },
+  {
+   "file": "shin_crest.stl",
+   "name": "shin_crest",
+   "colour": "carbon",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; three split pegs: one into each shin half, one into shin_front_plate",
+   "volume_mm3": 460.2,
+   "triangles": 38362,
+   "paint": {
+    "shin_crest": [
+     "carbon",
+     ""
+    ],
+    "crest_blade": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new overlay, with inlay crest_blade in one piece"
+  },
+  {
+   "file": "shin_bone.stl",
+   "name": "shin_bone",
+   "colour": "black",
+   "zone": "shin",
+   "link": "shin",
+   "ref": "",
+   "bodies": 1,
+   "kind": "frame",
+   "what": "tough resin; one piece; pockets carry both ankle servos, two hooks close the lower one; two holes on each side for the pegs of the shin halves",
+   "volume_mm3": 13004.0,
+   "triangles": 60928,
+   "paint": {
+    "shin_bone": [
+     "black",
+     ""
+    ],
+    "shin_head": [
+     "black",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: four peg holes"
+  },
+  {
+   "file": "cup_liner_out.stl",
+   "name": "cup_liner_out",
+   "colour": "black",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "cup_liner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; rail on shin_bone, stub in the fork of shin_half_out; closed by cup_plug_out",
+   "volume_mm3": 606.1,
+   "triangles": 9112,
+   "paint": {
+    "cup_liner_out": [
+     "black",
+     "cup_liner"
+    ],
+    "cup_rim_out": [
+     "light",
+     "cup_rim"
+    ],
+    "cup_strut_out": [
+     "light",
+     "cup_strut"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: snap prong cut to a plain stub"
+  },
+  {
+   "file": "cup_liner_inn.stl",
+   "name": "cup_liner_inn",
+   "colour": "black",
+   "zone": "knee",
+   "link": "shin",
+   "ref": "cup_liner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; rail on shin_bone, stub in the fork of shin_half_inn; closed by cup_plug_in",
+   "volume_mm3": 569.3,
+   "triangles": 10184,
+   "paint": {
+    "cup_liner_inn": [
+     "black",
+     "cup_liner"
+    ],
+    "cup_rim_inn": [
+     "light",
+     "cup_rim"
+    ],
+    "cup_strut_inn": [
+     "light",
+     "cup_strut"
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: snap prong cut to a plain stub"
+  }
+ ],
+ "split_pegs": [
+  {
+   "hook": "split peg shin_front_plate -74 out",
+   "part": "shin_front_plate",
+   "holes": [
+    "shin_half_out"
+   ],
+   "p": [
+    -64.2315,
+    7.0175,
+    72.1363
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.2,
+   "L": 4.66,
+   "end": 7.0,
+   "reach": 1.45,
+   "bend": 0.1871,
+   "catch": 0.2,
+   "strain": 1.33,
+   "free_length_mm": [
+    4.65,
+    4.58
+   ],
+   "strain_design": 1.28
+  },
+  {
+   "hook": "split peg shin_front_plate -92 out",
+   "part": "shin_front_plate",
+   "holes": [
+    "collar_half_out"
+   ],
+   "p": [
+    -67.2489,
+    8.2522,
+    54.3669
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.6,
+   "L": 3.36,
+   "end": 6.0,
+   "reach": 1.45,
+   "bend": 0.1871,
+   "catch": 0.2,
+   "strain": 2.47,
+   "free_length_mm": [
+    3.35,
+    3.35
+   ],
+   "strain_design": 2.46
+  },
+  {
+   "hook": "split peg shin_crest -44 out",
+   "part": "shin_crest",
+   "holes": [
+    "shin_half_out"
+   ],
+   "p": [
+    -61.1119,
+    12.0121,
+    101.4263
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.1,
+   "L": 3.54,
+   "end": 5.5,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 2.07,
+   "free_length_mm": [
+    3.3,
+    3.32
+   ],
+   "strain_design": 1.8
+  },
+  {
+   "hook": "split peg calf_strip -90 out",
+   "part": "calf_strip",
+   "holes": [
+    "collar_half_out"
+   ],
+   "p": [
+    -60.1438,
+    -25.2011,
+    55.8195
+   ],
+   "d": [
+    -0.247484,
+    0.96863,
+    0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.6,
+   "L": 4.24,
+   "end": 7.0,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 1.57,
+   "free_length_mm": [
+    3.78,
+    4.23
+   ],
+   "strain_design": 1.25
+  },
+  {
+   "hook": "split peg calf_spear -27 out",
+   "part": "calf_spear",
+   "holes": [
+    "shin_half_out"
+   ],
+   "p": [
+    -52.323,
+    -29.4925,
+    118.4102
+   ],
+   "d": [
+    -0.247484,
+    0.96863,
+    0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.05,
+   "L": 2.84,
+   "end": 4.75,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 3.42,
+   "free_length_mm": [
+    2.57,
+    2.82
+   ],
+   "strain_design": 2.8
+  },
+  {
+   "hook": "split peg bone upper out",
+   "part": "shin_half_out",
+   "holes": [
+    "shin_bone"
+   ],
+   "p": [
+    -66.6634,
+    -25.7833,
+    98.2597
+   ],
+   "d": [
+    0.958166,
+    0.248128,
+    -0.142654
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 2.0,
+   "L": 11.106,
+   "end": 14.446,
+   "reach": 1.8,
+   "bend": 0.3078,
+   "catch": 0.3,
+   "strain": 0.42,
+   "free_length_mm": [
+    11.1,
+    10.7
+   ],
+   "strain_design": 0.39
+  },
+  {
+   "hook": "split peg shin_front_plate -74 inn",
+   "part": "shin_front_plate",
+   "holes": [
+    "shin_half_inn"
+   ],
+   "p": [
+    -57.7152,
+    7.7023,
+    71.18
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.2,
+   "L": 4.66,
+   "end": 7.0,
+   "reach": 1.45,
+   "bend": 0.1871,
+   "catch": 0.2,
+   "strain": 1.55,
+   "free_length_mm": [
+    4.23,
+    4.65
+   ],
+   "strain_design": 1.28
+  },
+  {
+   "hook": "split peg shin_front_plate -92 inn",
+   "part": "shin_front_plate",
+   "holes": [
+    "collar_half_inn"
+   ],
+   "p": [
+    -61.6006,
+    10.1348,
+    53.5201
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.6,
+   "L": 3.36,
+   "end": 6.0,
+   "reach": 1.45,
+   "bend": 0.1871,
+   "catch": 0.2,
+   "strain": 2.47,
+   "free_length_mm": [
+    3.35,
+    3.35
+   ],
+   "strain_design": 2.46
+  },
+  {
+   "hook": "split peg shin_crest -44 inn",
+   "part": "shin_crest",
+   "holes": [
+    "shin_half_inn"
+   ],
+   "p": [
+    -55.2762,
+    12.3619,
+    100.5736
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.1,
+   "L": 3.54,
+   "end": 5.5,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 2.32,
+   "free_length_mm": [
+    3.12,
+    3.3
+   ],
+   "strain_design": 1.8
+  },
+  {
+   "hook": "split peg calf_strip -90 inn",
+   "part": "calf_strip",
+   "holes": [
+    "collar_half_inn"
+   ],
+   "p": [
+    -54.7824,
+    -24.5943,
+    55.0321
+   ],
+   "d": [
+    -0.247484,
+    0.96863,
+    0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.6,
+   "L": 4.24,
+   "end": 7.0,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 1.26,
+   "free_length_mm": [
+    4.23,
+    4.23
+   ],
+   "strain_design": 1.25
+  },
+  {
+   "hook": "split peg calf_spear -27 inn",
+   "part": "calf_spear",
+   "holes": [
+    "shin_half_inn"
+   ],
+   "p": [
+    -48.2173,
+    -29.5683,
+    117.8147
+   ],
+   "d": [
+    -0.247484,
+    0.96863,
+    0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.05,
+   "L": 2.84,
+   "end": 4.75,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 2.84,
+   "free_length_mm": [
+    2.82,
+    2.82
+   ],
+   "strain_design": 2.8
+  },
+  {
+   "hook": "split peg bone upper inn",
+   "part": "shin_half_inn",
+   "holes": [
+    "shin_bone"
+   ],
+   "p": [
+    -33.7549,
+    -17.2613,
+    93.3602
+   ],
+   "d": [
+    -0.958166,
+    -0.248128,
+    0.142654
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 2.0,
+   "L": 11.56,
+   "end": 14.9,
+   "reach": 1.8,
+   "bend": 0.3078,
+   "catch": 0.3,
+   "strain": 0.39,
+   "free_length_mm": [
+    11.08,
+    11.55
+   ],
+   "strain_design": 0.36
+  },
+  {
+   "hook": "split peg shin_crest -54 low",
+   "part": "shin_crest",
+   "holes": [
+    "shin_front_plate"
+   ],
+   "p": [
+    -59.0543,
+    10.0781,
+    91.5535
+   ],
+   "d": [
+    0.247484,
+    -0.96863,
+    -0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.0,
+   "L": 2.94,
+   "end": 4.8,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 3.29,
+   "free_length_mm": [
+    2.62,
+    2.82
+   ],
+   "strain_design": 2.61
+  },
+  {
+   "hook": "split peg calf_spear -35 low",
+   "part": "calf_spear",
+   "holes": [
+    "calf_strip"
+   ],
+   "p": [
+    -51.2988,
+    -32.0033,
+    109.7061
+   ],
+   "d": [
+    -0.247484,
+    0.96863,
+    0.022529
+   ],
+   "side": [
+    0.143769,
+    0.013718,
+    0.989516
+   ],
+   "root": 1.0,
+   "L": 2.94,
+   "end": 4.8,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 2.84,
+   "free_length_mm": [
+    2.82,
+    2.92
+   ],
+   "strain_design": 2.61
+  }
+ ],
+ "lost": {},
+ "cut_off_the_prong_mm3": {
+  "cup_liner_out": 14.3,
+  "cup_liner_inn": 13.4
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "failed": [],
+ "seconds": 0.3,
+ "tests": {
+  "key": {
+   "goes_in": true,
+   "holds": true,
+   "play_mm": 0.12,
+   "worst_mm3": 0.0,
+   "strain_percent": 0.44,
+   "problems": []
+  },
+  "one body: key": {
+   "ok": true,
+   "volumes": [
+    100.91
+   ]
+  },
+  "one body: host": {
+   "ok": true,
+   "volumes": [
+    284.22
+   ]
+  },
+  "walls on the mesh": {
+   "ok": true,
+   "least_mm_and_samples_under_058_and_place": {
+    "key": [
+     0.8,
+     0,
+     [
+      0.5,
+      -3.2,
+      10.01
+     ]
+    ],
+    "host": [
+     0.6,
+     0,
+     [
+      0.05,
+      4.25,
+      0.6
+     ]
+    ]
+   }
+  }
+ }
+}

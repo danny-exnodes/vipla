@@ -1,0 +1,116 @@
+{
+ "finished": false,
+ "parts": [
+  {
+   "name": "a_cap_pin",
+   "body": "shoulder",
+   "kind": "frame",
+   "colour": "steel",
+   "what": "steel; plain pin 2 x 13.8, hinge of the shoulder cap, light press fit in the lug of the yoke"
+  },
+  {
+   "name": "a_cap",
+   "body": "shoulder",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; one dome, two clips on the hinge pin, carried by the cheeks of the arm; rim and block painted",
+   "paint": {
+    "cap": [
+     "white",
+     "shoulder_pad"
+    ],
+    "lip": [
+     "black",
+     "pad_lip"
+    ],
+    "a_cap_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_yoke",
+   "add": [
+    "yoke_lug.stl"
+   ],
+   "subtract": [
+    "yoke_cuts.stl"
+   ]
+  },
+  {
+   "part": "a_upper_arm",
+   "add": [
+    "arm_lobe.stl"
+   ],
+   "subtract": [
+    "arm_cuts.stl"
+   ]
+  },
+  {
+   "part": "a_upper_rear",
+   "subtract": [
+    "arm_cuts.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "hinge pin through the lug of the yoke",
+   "parts": [
+    "a_cap_pin"
+   ],
+   "way_out_world": [
+    0.0,
+    -1,
+    0
+   ]
+  },
+  {
+   "step": "shoulder cap from above with the arm raised to 81 deg, two clips snap onto the pin",
+   "parts": [
+    "a_cap"
+   ],
+   "way_out_world": [
+    0.0,
+    0,
+    1
+   ],
+   "pose_deg": {
+    "shoulder_roll": 81.0
+   },
+   "snap": [
+    {
+     "part": "a_cap",
+     "hook": "clip rear on the hinge pin",
+     "bend_mm": 0.2,
+     "strain_percent": 2.87,
+     "overlap_between": [
+      [
+       "a_cap",
+       "a_cap_pin"
+      ]
+     ]
+    },
+    {
+     "part": "a_cap",
+     "hook": "clip front on the hinge pin",
+     "bend_mm": 0.2,
+     "strain_percent": 2.87,
+     "overlap_between": [
+      [
+       "a_cap",
+       "a_cap_pin"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "a_cap_pin",
+    "a_shoulder_cover"
+   ]
+  }
+ ]
+}

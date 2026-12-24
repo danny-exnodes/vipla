@@ -1,0 +1,28 @@
+{
+ "modules": [
+  {
+   "module": "lower-body",
+   "folder": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\lower-body\\out",
+   "parts": 140
+  },
+  {
+   "module": "torso",
+   "folder": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\torso\\out",
+   "parts": 61
+  },
+  {
+   "module": "arm",
+   "folder": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\arm\\out",
+   "parts": 55
+  },
+  {
+   "module": "head",
+   "folder": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\head\\out",
+   "parts": 46
+  }
+ ],
+ "remarks": [
+  "torso: waist_horn is the same part as in an earlier module, kept once",
+  "waist_horn now moves with abdomen"
+ ]
+}

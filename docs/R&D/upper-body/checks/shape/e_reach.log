@@ -1,0 +1,7 @@
+191 waist {'tool 3 mm': (6, 'smallest angle to the axis', 48.0), 'finger 10 mm': (1, 'smallest angle to the axis', 81.0)}
+151 crunch {'tool 3 mm': (77, 'smallest angle to the axis', 13.0), 'finger 10 mm': (45, 'smallest angle to the axis', 13.0)}
+239 shoulder {'tool 3 mm': (0, 'smallest angle to the axis', None), 'finger 10 mm': (1, 'smallest angle to the axis', 80.0)}
+200 roll {'tool 3 mm': (99, 'smallest angle to the axis', 6.0), 'finger 10 mm': (85, 'smallest angle to the axis', 6.0)}
+208 elbow {'tool 3 mm': (99, 'smallest angle to the axis', 2.0), 'finger 10 mm': (65, 'smallest angle to the axis', 2.0)}
+270 neck {'tool 3 mm': (5, 'smallest angle to the axis', 35.0), 'finger 10 mm': (2, 'smallest angle to the axis', 70.0)}
+244 pitch {'tool 3 mm': (101, 'smallest angle to the axis', 4.0), 'finger 10 mm': (68, 'smallest angle to the axis', 4.0)}

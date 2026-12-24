@@ -1,0 +1,238 @@
+[
+{
+"parts": [
+"front_crest"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.25,
+"positions": 197,
+"stopped_by": [
+"half_out"
+]
+},
+{
+"parts": [
+"rear_spear"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.25,
+"positions": 197,
+"stopped_by": [
+"half_out",
+"half_in"
+]
+},
+{
+"parts": [
+"calf_strip"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.11,
+"positions": 119,
+"stopped_by": [
+"collar_out",
+"rear_spear",
+"half_in",
+"half_out"
+]
+},
+{
+"parts": [
+"front_plate"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.21,
+"positions": 116,
+"stopped_by": [
+"half_in",
+"half_out",
+"collar_out"
+]
+},
+{
+"parts": [
+"front_crest"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 0.52,
+"positions": 5001,
+"stopped_by": [
+"half_in",
+"half_out"
+]
+},
+{
+"parts": [
+"rear_spear"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 0.46,
+"positions": 5002,
+"stopped_by": [
+"half_in",
+"half_out",
+"calf_strip"
+]
+},
+{
+"parts": [
+"calf_strip"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.17,
+"positions": 1217,
+"stopped_by": [
+"collar_out",
+"collar_in",
+"half_out",
+"rear_spear"
+]
+},
+{
+"parts": [
+"front_plate"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.21,
+"positions": 415,
+"stopped_by": [
+"half_in",
+"half_out",
+"collar_out",
+"collar_in"
+]
+},
+{
+"parts": [
+"half_out",
+"collar_out"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.05,
+"positions": 53,
+"stopped_by": [
+"shin_bone",
+"front_plate",
+"calf_strip"
+]
+},
+{
+"parts": [
+"half_out",
+"collar_out"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.05,
+"positions": 43,
+"stopped_by": [
+"front_plate",
+"shin_bone",
+"calf_strip"
+]
+},
+{
+"parts": [
+"half_in",
+"collar_in"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.07,
+"positions": 74,
+"stopped_by": [
+"front_plate",
+"shin_bone"
+]
+},
+{
+"parts": [
+"half_in",
+"collar_in"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.07,
+"positions": 71,
+"stopped_by": [
+"front_plate",
+"rear_spear",
+"shin_bone"
+]
+},
+{
+"parts": [
+"half_out"
+],
+"without": [
+"front_crest",
+"rear_spear",
+"calf_strip",
+"front_plate",
+"half_in",
+"collar_in"
+],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 0.46,
+"positions": 5001,
+"stopped_by": [
+"shin_bone",
+"collar_out",
+"knee_skirt",
+"knee_post_frame"
+]
+},
+{
+"parts": [
+"calf_strip"
+],
+"without": [
+"rear_spear"
+],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 0.97,
+"positions": 5002,
+"stopped_by": [
+"collar_in",
+"collar_out",
+"half_out"
+]
+}
+]

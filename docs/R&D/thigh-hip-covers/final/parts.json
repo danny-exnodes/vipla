@@ -1,0 +1,312 @@
+{
+ "frame": "world mm, left leg and middle, mean concept stance; the right side is the mirror image of the left",
+ "body": {
+  "thigh_shell_outer": "thigh",
+  "thigh_shell_inner": "thigh",
+  "rear_plate": "pelvis",
+  "stand_plug": "pelvis",
+  "thigh_spear": "thigh"
+ },
+ "new": [
+  "thigh_spear"
+ ],
+ "changed": [
+  "thigh_shell_outer",
+  "thigh_shell_inner",
+  "rear_plate",
+  "stand_plug"
+ ],
+ "parts": [
+  {
+   "file": "thigh_shell_outer.stl",
+   "name": "thigh_shell_outer",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_shell_outer",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; three hexagonal press pegs 3.0 with crush ribs, 0.05 per side, into thigh_bone",
+   "volume_mm3": 10901.6,
+   "triangles": 64528,
+   "paint": {
+    "thigh_shell_outer": [
+     "white",
+     "thigh_shell_outer"
+    ],
+    "hip_shell_u": [
+     "white",
+     "hip_shell_u"
+    ],
+    "thigh_shell_outer_inside": [
+     "black",
+     ""
+    ],
+    "thigh_shell_outer_pegs": [
+     "black",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: pocket for thigh_spear"
+  },
+  {
+   "file": "thigh_shell_inner.stl",
+   "name": "thigh_shell_inner",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "thigh_shell_inner",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; two hexagonal press pegs 3.0 with crush ribs, 0.05 per side, into thigh_bone",
+   "volume_mm3": 1737.0,
+   "triangles": 22520,
+   "paint": {
+    "thigh_shell_inner": [
+     "white",
+     "thigh_shell_inner"
+    ],
+    "thigh_shell_inner_pegs": [
+     "black",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "changed: pocket for thigh_spear, two peg holes"
+  },
+  {
+   "file": "rear_plate.stl",
+   "name": "rear_plate",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; two 3 mm pegs with crush ribs in pelvis_frame, through both belt_liner wings; spring arm at the neckline hooks over the block of pelvis_frame",
+   "volume_mm3": 1912.2,
+   "triangles": 99122,
+   "paint": {
+    "rear_plate": [
+     "white",
+     ""
+    ],
+    "rear_plate_seat": [
+     "gunmetal",
+     ""
+    ],
+    "rear_plate_arm": [
+     "black",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "state": "changed: seat for the trapezoid plug, spring arm"
+  },
+  {
+   "file": "stand_plug.stl",
+   "name": "stand_plug",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "resin; closes the stand socket when the robot is off the stand; square skirt in the socket, spring tongue of pelvis_frame clicks into it; trapezoid cover in a seat of rear_plate, nail groove below",
+   "volume_mm3": 726.8,
+   "triangles": 46980,
+   "paint": {
+    "stand_plug": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "hip",
+   "side": "middle",
+   "copies": 1,
+   "watertight": true,
+   "state": "changed: trapezoid cover"
+  },
+  {
+   "file": "thigh_spear.stl",
+   "name": "thigh_spear",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "thigh",
+   "ref": "",
+   "bodies": 1,
+   "kind": "shell",
+   "what": "tough resin; three split pegs from behind: one into thigh_shell_outer, two into thigh_shell_inner; comes off before both shells, pry notch behind the tip",
+   "volume_mm3": 202.6,
+   "triangles": 12768,
+   "paint": {
+    "thigh_spear": [
+     "gunmetal",
+     ""
+    ]
+   },
+   "module": "leg",
+   "side": "left, mirror x -> -x for the right",
+   "copies": 2,
+   "watertight": true,
+   "state": "new"
+  }
+ ],
+ "split_pegs": [
+  {
+   "hook": "split peg thigh_spear outer",
+   "part": "thigh_spear",
+   "holes": [
+    "thigh_shell_outer"
+   ],
+   "p": [
+    -40.0558,
+    -20.449,
+    189.5686
+   ],
+   "d": [
+    -0.123725,
+    0.992307,
+    0.004222
+   ],
+   "side": [
+    0.14377,
+    0.01372,
+    0.98952
+   ],
+   "root": 1.1,
+   "L": 3.54,
+   "end": 5.6,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 1.95,
+   "free_length_mm": [
+    3.4,
+    3.52
+   ],
+   "strain_design": 1.8
+  },
+  {
+   "hook": "split peg thigh_spear inner",
+   "part": "thigh_spear",
+   "holes": [
+    "thigh_shell_inner"
+   ],
+   "p": [
+    -36.3491,
+    -20.5861,
+    183.8779
+   ],
+   "d": [
+    -0.123725,
+    0.992307,
+    0.004222
+   ],
+   "side": [
+    0.14377,
+    0.01372,
+    0.98952
+   ],
+   "root": 1.1,
+   "L": 3.54,
+   "end": 5.6,
+   "reach": 1.28,
+   "bend": 0.1635,
+   "catch": 0.18,
+   "strain": 1.78,
+   "free_length_mm": [
+    3.47,
+    3.52
+   ],
+   "strain_design": 1.71
+  },
+  {
+   "hook": "split peg thigh_spear low",
+   "part": "thigh_spear",
+   "holes": [
+    "thigh_shell_inner"
+   ],
+   "p": [
+    -39.8677,
+    -19.8156,
+    177.7085
+   ],
+   "d": [
+    -0.123725,
+    0.992307,
+    0.004222
+   ],
+   "side": [
+    0.14377,
+    0.01372,
+    0.98952
+   ],
+   "root": 1.1,
+   "L": 3.84,
+   "end": 5.9,
+   "reach": 1.33,
+   "bend": 0.1633,
+   "catch": 0.18,
+   "strain": 1.69,
+   "free_length_mm": [
+    3.65,
+    3.82
+   ],
+   "strain_design": 1.53
+  }
+ ],
+ "snaps": [
+  {
+   "part": "pelvis_frame",
+   "catches": "stand_plug",
+   "hook": "spring tongue under the stand socket",
+   "bend_mm": 0.55,
+   "hook_depth_mm": 0.55,
+   "free_length_mm": 11.0,
+   "thickness_mm": 1.45,
+   "strain_percent": 0.98,
+   "releases": "by pulling: the catch is a cone"
+  },
+  {
+   "part": "pelvis_frame",
+   "catches": "stand_tube",
+   "hook": "spring tongue under the stand socket",
+   "bend_mm": 0.6,
+   "hook_depth_mm": 0.6,
+   "free_length_mm": 11.0,
+   "thickness_mm": 1.45,
+   "strain_percent": 1.08,
+   "releases": "by pulling: the catch is a cone"
+  },
+  {
+   "part": "rear_plate",
+   "catches": "pelvis_frame",
+   "hook": "spring arm of the rear plate",
+   "bend_mm": 0.6,
+   "hook_depth_mm": 0.55,
+   "free_length_mm": 12.41,
+   "thickness_mm": 0.8,
+   "strain_percent": 0.47,
+   "play_to_the_rear_mm": 0.11,
+   "air_over_the_block_mm": 0.15,
+   "releases": "only by lifting the tooth 0.6 mm from above, abdomen off"
+  }
+ ],
+ "way_off_spear_world": [
+  0.12372,
+  -0.99231,
+  -0.00422
+ ],
+ "order": "both thigh shells, then thigh_spear; opening the reverse"
+}

@@ -1,0 +1,334 @@
+{
+ "note": "gap measured up to 2 mm; pose = hip pitch, hip roll, knee, ankle pitch, ankle roll",
+ "groups": {
+  "both legs alike on the border, worst ankle angles": {
+   "pose_pairs": 135,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 0.681,
+   "smallest_distance_from_the_middle_plane_mm": 0.34,
+   "part_pairs_calculated": 13,
+   "contacts": []
+  },
+  "nearly alike on the border, worst ankle angles": {
+   "pose_pairs": 152,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 1.456,
+   "smallest_distance_from_the_middle_plane_mm": 0.34,
+   "part_pairs_calculated": 20,
+   "contacts": []
+  },
+  "two different poses on the border, worst ankle angles": {
+   "pose_pairs": 150,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 1.982,
+   "smallest_distance_from_the_middle_plane_mm": 0.34,
+   "part_pairs_calculated": 16,
+   "contacts": []
+  },
+  "random, on the border": {
+   "pose_pairs": 150,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 2.0,
+   "smallest_distance_from_the_middle_plane_mm": 1.856,
+   "part_pairs_calculated": 0,
+   "contacts": []
+  },
+  "random, inside": {
+   "pose_pairs": 100,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 2.0,
+   "smallest_distance_from_the_middle_plane_mm": 2.496,
+   "part_pairs_calculated": 0,
+   "contacts": []
+  },
+  "contacts of the independent check, roll raised to the rule": {
+   "pose_pairs": 81,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 0.504,
+   "smallest_distance_from_the_middle_plane_mm": 0.252,
+   "part_pairs_calculated": 10,
+   "contacts": []
+  },
+  "both alike on the border of ankles_at_0": {
+   "pose_pairs": 135,
+   "with_contact": 0,
+   "smallest_gap_between_the_legs_mm": 1.156,
+   "smallest_distance_from_the_middle_plane_mm": 0.578,
+   "part_pairs_calculated": 12,
+   "contacts": []
+  },
+  "CONTROL: 2 deg less than the rule": {
+   "pose_pairs": 52,
+   "with_contact": 52,
+   "smallest_gap_between_the_legs_mm": 0.0,
+   "smallest_distance_from_the_middle_plane_mm": -6.177,
+   "part_pairs_calculated": 2429,
+   "contacts": [
+    {
+     "left": [
+      -10.0,
+      5.5,
+      75.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      -10.0,
+      5.5,
+      75.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       687.455,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       3.041,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       3.041,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      -10.0,
+      -3.0,
+      45.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      -10.0,
+      -3.0,
+      45.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       1226.398,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       224.607,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       224.607,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      0.0,
+      6.0,
+      90.0,
+      -13.5,
+      -9.0
+     ],
+     "right": [
+      0.0,
+      6.0,
+      90.0,
+      -13.5,
+      -9.0
+     ],
+     "mm3": [
+      [
+       510.708,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       0.0,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       0.0,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      10.0,
+      2.0,
+      90.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      10.0,
+      2.0,
+      90.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       880.579,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       87.477,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       87.477,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      10.0,
+      -1.5,
+      75.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      10.0,
+      -1.5,
+      75.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       1070.26,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       171.531,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       171.531,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      -5.0,
+      -4.0,
+      45.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      -5.0,
+      -4.0,
+      45.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       1229.687,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       222.593,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       222.593,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      -10.0,
+      -3.8333333333333335,
+      40.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      -10.0,
+      -3.8333333333333335,
+      40.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       1227.135,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       212.476,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       212.476,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    },
+    {
+     "left": [
+      10.0,
+      -0.33333333333333326,
+      80.0,
+      -18.0,
+      -9.0
+     ],
+     "right": [
+      10.0,
+      -0.33333333333333326,
+      80.0,
+      -18.0,
+      -9.0
+     ],
+     "mm3": [
+      [
+       981.006,
+       "sole_outsole",
+       "sole_outsole"
+      ],
+      [
+       129.841,
+       "sole_welt",
+       "sole_outsole"
+      ],
+      [
+       129.841,
+       "sole_outsole",
+       "sole_welt"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8468 @@
+{
+ "tool": "docs/vipla/tools/lower-body/check_motion.py",
+ "input": "docs/vipla/armors/Tusker/vpii-modular/lower-body",
+ "input_sha256_12": "53984100fc0a",
+ "passed": true,
+ "threshold_mm3": 0.05,
+ "touch_recorded_from_mm3": 0.005,
+ "limits_deg": {
+  "fwd": [
+   -10,
+   45
+  ],
+  "out": [
+   -5,
+   20
+  ],
+  "knee": [
+   -1,
+   90
+  ],
+  "toe": [
+   -18,
+   18
+  ],
+  "roll": [
+   -9,
+   9
+  ]
+ },
+ "why_not_passed": {
+  "broken_parts": [],
+  "static_unexplained": 0,
+  "kinematics": [],
+  "waist": 0,
+  "single_joint": 0,
+  "one_leg_combined": 0,
+  "two_legs": {},
+  "leg_over_middle_plane": []
+ },
+ "static": {
+  "parts": 271,
+  "part_types": 140,
+  "broken": {},
+  "pairs_near": 1426,
+  "overlaps": [
+   {
+    "a": "M:stand_tube",
+    "b": "M:stand_plug",
+    "mm3": 392.218,
+    "thick_mm": 0.88,
+    "reason": "hai khối dùng thay nhau, không lắp cùng lúc"
+   },
+   {
+    "a": "R:roll_servo",
+    "b": "R:roll_horn",
+    "mm3": 4.06,
+    "thick_mm": 0.097,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "R:pitch_servo",
+    "b": "R:pitch_horn",
+    "mm3": 4.06,
+    "thick_mm": 0.097,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "M:waist_servo",
+    "b": "M:waist_horn",
+    "mm3": 4.06,
+    "thick_mm": 0.097,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:roll_servo",
+    "b": "L:roll_horn",
+    "mm3": 4.06,
+    "thick_mm": 0.097,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:pitch_servo",
+    "b": "L:pitch_horn",
+    "mm3": 4.06,
+    "thick_mm": 0.097,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "R:front_plate",
+    "b": "R:slide_rod_1",
+    "mm3": 0.35,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:front_plate",
+    "b": "L:slide_rod_1",
+    "mm3": 0.35,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:front_plate",
+    "b": "R:slide_rod_2",
+    "mm3": 0.337,
+    "thick_mm": 0.027,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:front_plate",
+    "b": "L:slide_rod_2",
+    "mm3": 0.337,
+    "thick_mm": 0.027,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:ankle_horn_upper",
+    "b": "R:ankle_ball_pin_upper",
+    "mm3": 0.313,
+    "thick_mm": 0.023,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:ankle_horn_lower",
+    "b": "R:ankle_ball_pin_lower",
+    "mm3": 0.313,
+    "thick_mm": 0.023,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:ankle_horn_upper",
+    "b": "L:ankle_ball_pin_upper",
+    "mm3": 0.313,
+    "thick_mm": 0.023,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:ankle_horn_lower",
+    "b": "L:ankle_ball_pin_lower",
+    "mm3": 0.313,
+    "thick_mm": 0.023,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_shell_outer",
+    "b": "R:thigh_bone",
+    "mm3": 0.312,
+    "thick_mm": 0.029,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_shell_outer",
+    "b": "L:thigh_bone",
+    "mm3": 0.312,
+    "thick_mm": 0.029,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:ankle_pin_roll",
+    "b": "R:foot_riser",
+    "mm3": 0.285,
+    "thick_mm": 0.03,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:ankle_pin_roll",
+    "b": "L:foot_riser",
+    "mm3": 0.285,
+    "thick_mm": 0.03,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "M:rear_plate",
+    "mm3": 0.284,
+    "thick_mm": 0.05,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "M:front_cover",
+    "mm3": 0.276,
+    "thick_mm": 0.05,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:foot_riser",
+    "b": "R:ball_stud_lo",
+    "mm3": 0.267,
+    "thick_mm": 0.026,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:foot_riser",
+    "b": "L:ball_stud_lo",
+    "mm3": 0.267,
+    "thick_mm": 0.026,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:foot_riser",
+    "b": "R:ball_stud_up",
+    "mm3": 0.266,
+    "thick_mm": 0.026,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:foot_riser",
+    "b": "L:ball_stud_up",
+    "mm3": 0.266,
+    "thick_mm": 0.026,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_shell_inner",
+    "b": "R:thigh_bone",
+    "mm3": 0.204,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_carbon_front",
+    "b": "R:thigh_bone",
+    "mm3": 0.204,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_shell_inner",
+    "b": "L:thigh_bone",
+    "mm3": 0.204,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_carbon_front",
+    "b": "L:thigh_bone",
+    "mm3": 0.204,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_carbon_rear",
+    "b": "R:thigh_bone",
+    "mm3": 0.201,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_carbon_rear",
+    "b": "L:thigh_bone",
+    "mm3": 0.201,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "R:crotch_strut",
+    "mm3": 0.138,
+    "thick_mm": 0.05,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "M:pelvis_frame",
+    "b": "L:crotch_strut",
+    "mm3": 0.138,
+    "thick_mm": 0.05,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_cap",
+    "b": "R:knee_block",
+    "mm3": 0.133,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_cap",
+    "b": "L:knee_block",
+    "mm3": 0.133,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_gold",
+    "b": "R:thigh_bone",
+    "mm3": 0.126,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_gold",
+    "b": "L:thigh_bone",
+    "mm3": 0.126,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:thigh_gap",
+    "b": "R:thigh_bone",
+    "mm3": 0.121,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_gap",
+    "b": "L:thigh_bone",
+    "mm3": 0.121,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_hub_out",
+    "b": "R:knee_block",
+    "mm3": 0.117,
+    "thick_mm": 0.034,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_hub_in",
+    "b": "R:knee_block",
+    "mm3": 0.117,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_hub_out",
+    "b": "L:knee_block",
+    "mm3": 0.117,
+    "thick_mm": 0.034,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_hub_in",
+    "b": "L:knee_block",
+    "mm3": 0.117,
+    "thick_mm": 0.035,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_disc_out",
+    "b": "R:carrier_out",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_disc_in",
+    "b": "R:carrier_in",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_disc_out",
+    "b": "L:carrier_out",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_disc_in",
+    "b": "L:carrier_in",
+    "mm3": 0.103,
+    "thick_mm": 0.028,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_barrel",
+    "b": "R:knee_block",
+    "mm3": 0.096,
+    "thick_mm": 0.015,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_barrel",
+    "b": "L:knee_block",
+    "mm3": 0.096,
+    "thick_mm": 0.015,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_drum_in",
+    "b": "R:carrier_in",
+    "mm3": 0.077,
+    "thick_mm": 0.033,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_drum_in",
+    "b": "L:carrier_in",
+    "mm3": 0.077,
+    "thick_mm": 0.033,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:carrier_out",
+    "b": "R:knee_pin_upper",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:carrier_out",
+    "b": "R:knee_pin_lower",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:carrier_in",
+    "b": "R:knee_pin_upper",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:carrier_out",
+    "b": "L:knee_pin_upper",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:carrier_out",
+    "b": "L:knee_pin_lower",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:carrier_in",
+    "b": "L:knee_pin_upper",
+    "mm3": 0.038,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:carrier_in",
+    "b": "R:knee_pin_lower",
+    "mm3": 0.037,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:carrier_in",
+    "b": "L:knee_pin_lower",
+    "mm3": 0.037,
+    "thick_mm": 0.021,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_hub_out",
+    "b": "R:knee_drum_out",
+    "mm3": 0.032,
+    "thick_mm": 0.05,
+    "reason": null
+   },
+   {
+    "a": "R:knee_drum_out",
+    "b": "R:knee_block",
+    "mm3": 0.032,
+    "thick_mm": 0.012,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_hub_out",
+    "b": "L:knee_drum_out",
+    "mm3": 0.032,
+    "thick_mm": 0.05,
+    "reason": null
+   },
+   {
+    "a": "L:knee_drum_out",
+    "b": "L:knee_block",
+    "mm3": 0.032,
+    "thick_mm": 0.012,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "R:knee_link_bar",
+    "b": "R:knee_block",
+    "mm3": 0.018,
+    "thick_mm": 0.031,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:knee_link_bar",
+    "b": "L:knee_block",
+    "mm3": 0.018,
+    "thick_mm": 0.031,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "M:front_cover",
+    "b": "M:crotch_plate",
+    "mm3": 0.009,
+    "thick_mm": 0.001,
+    "reason": null
+   },
+   {
+    "a": "R:thigh_shell_outer",
+    "b": "R:thigh_slot",
+    "mm3": 0.007,
+    "thick_mm": 0.022,
+    "reason": "ép (press_fit)"
+   },
+   {
+    "a": "L:thigh_shell_outer",
+    "b": "L:thigh_slot",
+    "mm3": 0.007,
+    "thick_mm": 0.022,
+    "reason": "ép (press_fit)"
+   }
+  ],
+  "unexplained": [],
+  "press_fit_without_interference": [
+   {
+    "a": "belt_liner",
+    "b": "crotch_strut",
+    "gap_mm": 0.074,
+    "source": "ép (press_fit)"
+   },
+   {
+    "a": "flange_pin_2",
+    "b": "hip_flange",
+    "gap_mm": 0.0,
+    "source": "ép, chỉ manifest ghi"
+   },
+   {
+    "a": "flange_pin_3",
+    "b": "hip_flange",
+    "gap_mm": 0.0,
+    "source": "ép, chỉ manifest ghi"
+   },
+   {
+    "a": "hip_flange",
+    "b": "pitch_shaft",
+    "gap_mm": 0.0,
+    "source": "ép, chỉ manifest ghi"
+   },
+   {
+    "a": "hip_flange",
+    "b": "pitch_arm_pin",
+    "gap_mm": 0.0,
+    "source": "ép, chỉ manifest ghi"
+   },
+   {
+    "a": "pelvis_frame",
+    "b": "roll_shaft",
+    "gap_mm": 0.0,
+    "source": "ép, chỉ manifest ghi"
+   }
+  ]
+ },
+ "wall": {
+  "method": "12000 tia mỗi khối; p1 = chiều dày của 1 % mỏng nhất (tính cả mép vát, móc, gân ép); thin_walls = chỗ hai mặt gần song song mà dày dưới 0,5 mm; reach_mm = chỗ mỏng vươn xa phần dày bao nhiêu (tia cách nhau khoảng 0,3 mm nên số này hơi lớn): khoảng 0,6 trở xuống chỉ là gờ ở mép, không phải màng",
+  "printed_part_types": 96,
+  "p1_below_05": {
+   "ankle_cup_lower_foot": 0.051,
+   "ankle_cup_lower_horn": 0.056,
+   "ankle_cup_upper_foot": 0.063,
+   "ankle_cup_upper_horn": 0.066,
+   "cup_plug_in": 0.066,
+   "cup_plug_out": 0.068,
+   "knee_drum_out": 0.076,
+   "arch_side_out": 0.079,
+   "ankle_ring_inn": 0.125,
+   "arch_side_in": 0.133,
+   "thigh_spear": 0.145,
+   "foot_disc_out": 0.158,
+   "knee_post_frame": 0.159,
+   "calf_spear": 0.159,
+   "foot_disc_in": 0.163,
+   "knee_post_insert": 0.181,
+   "slide_stop": 0.184,
+   "heel_tab": 0.229,
+   "shin_crest": 0.248,
+   "belt_white": 0.253,
+   "cup_liner_out": 0.273,
+   "collar_half_out": 0.275,
+   "hip_strut": 0.283,
+   "knee_barrel_gap": 0.304,
+   "hip_drum": 0.313,
+   "hip_disc": 0.326,
+   "belt_gold": 0.334,
+   "ankle_horn_upper": 0.343,
+   "ankle_ring_out": 0.343,
+   "hip_well": 0.347,
+   "thigh_shell_inner": 0.356,
+   "crotch_plate": 0.358,
+   "collar_half_inn": 0.371,
+   "foot_strap": 0.386,
+   "calf_strip": 0.389,
+   "knee_barrel": 0.393,
+   "knee_disc_out": 0.396,
+   "knee_disc_in": 0.396,
+   "cup_liner_inn": 0.398,
+   "sole_outsole": 0.428,
+   "knee_skirt": 0.472,
+   "buttock_shell": 0.475
+  },
+  "thin_walls": {
+   "hip_well": [
+    {
+     "area_mm2": 5.16,
+     "median": 0.349,
+     "min": 0.346,
+     "reach_mm": 0.48,
+     "at": [
+      -55.9,
+      17.6,
+      238.6
+     ],
+     "size": [
+      1.0,
+      1.1,
+      3.9
+     ]
+    },
+    {
+     "area_mm2": 4.9,
+     "median": 0.35,
+     "min": 0.348,
+     "reach_mm": 0.55,
+     "at": [
+      -53.1,
+      -3.2,
+      238.2
+     ],
+     "size": [
+      1.0,
+      0.9,
+      3.2
+     ]
+    },
+    {
+     "area_mm2": 1.68,
+     "median": 0.249,
+     "min": 0.248,
+     "reach_mm": 0.47,
+     "at": [
+      -53.1,
+      16.2,
+      253.4
+     ],
+     "size": [
+      0.4,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "area_mm2": 1.29,
+     "median": 0.25,
+     "min": 0.25,
+     "reach_mm": 0.36,
+     "at": [
+      -50.7,
+      -1.1,
+      253.5
+     ],
+     "size": [
+      0.4,
+      0.7,
+      1.1
+     ]
+    }
+   ],
+   "knee_skirt": [
+    {
+     "area_mm2": 0.66,
+     "median": 0.255,
+     "min": 0.193,
+     "reach_mm": 0.35,
+     "at": [
+      -40.3,
+      24.9,
+      144.6
+     ],
+     "size": [
+      0.3,
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "area_mm2": 0.33,
+     "median": 0.441,
+     "min": 0.441,
+     "reach_mm": 0.38,
+     "at": [
+      -45.0,
+      29.2,
+      134.0
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.33,
+     "median": 0.473,
+     "min": 0.473,
+     "reach_mm": 0.07,
+     "at": [
+      -62.1,
+      25.2,
+      142.5
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.33,
+     "median": 0.457,
+     "min": 0.457,
+     "reach_mm": 0.16,
+     "at": [
+      -45.3,
+      31.2,
+      144.2
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "knee_disc_out": [
+    {
+     "area_mm2": 27.27,
+     "median": 0.396,
+     "min": 0.391,
+     "reach_mm": 0.39,
+     "at": [
+      -63.8,
+      0.3,
+      147.0
+     ],
+     "size": [
+      7.0,
+      21.2,
+      21.4
+     ]
+    }
+   ],
+   "knee_disc_in": [
+    {
+     "area_mm2": 25.22,
+     "median": 0.395,
+     "min": 0.391,
+     "reach_mm": 0.37,
+     "at": [
+      -32.4,
+      8.0,
+      140.6
+     ],
+     "size": [
+      6.8,
+      20.7,
+      20.8
+     ]
+    }
+   ],
+   "knee_hub_out": [
+    {
+     "area_mm2": 0.14,
+     "median": 0.493,
+     "min": 0.487,
+     "reach_mm": 0.24,
+     "at": [
+      -56.6,
+      -9.8,
+      146.5
+     ],
+     "size": [
+      0.2,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "area_mm2": 0.14,
+     "median": 0.488,
+     "min": 0.485,
+     "reach_mm": 0.2,
+     "at": [
+      -59.0,
+      -6.9,
+      139.3
+     ],
+     "size": [
+      0.3,
+      0.1,
+      0.4
+     ]
+    },
+    {
+     "area_mm2": 0.07,
+     "median": 0.49,
+     "min": 0.49,
+     "reach_mm": 0.11,
+     "at": [
+      -58.3,
+      -8.0,
+      140.4
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.07,
+     "median": 0.488,
+     "min": 0.488,
+     "reach_mm": 0.28,
+     "at": [
+      -60.4,
+      -3.7,
+      137.2
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "knee_drum_out": [
+    {
+     "area_mm2": 1.99,
+     "median": 0.222,
+     "min": 0.007,
+     "reach_mm": 0.77,
+     "at": [
+      -56.3,
+      -3.3,
+      139.2
+     ],
+     "size": [
+      1.2,
+      1.9,
+      1.4
+     ]
+    },
+    {
+     "area_mm2": 0.01,
+     "median": 0.044,
+     "min": 0.044,
+     "reach_mm": 0.13,
+     "at": [
+      -54.3,
+      -1.7,
+      146.3
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "knee_barrel_gap": [
+    {
+     "area_mm2": 1.87,
+     "median": 0.327,
+     "min": 0.282,
+     "reach_mm": 0.49,
+     "at": [
+      -47.8,
+      -2.6,
+      150.1
+     ],
+     "size": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    },
+    {
+     "area_mm2": 0.2,
+     "median": 0.092,
+     "min": 0.09,
+     "reach_mm": 0.16,
+     "at": [
+      -41.1,
+      -0.4,
+      141.8
+     ],
+     "size": [
+      0.2,
+      0.1,
+      0.8
+     ]
+    }
+   ],
+   "knee_post_frame": [
+    {
+     "area_mm2": 0.52,
+     "median": 0.052,
+     "min": 0.029,
+     "reach_mm": 0.31,
+     "at": [
+      -47.9,
+      -10.3,
+      138.8
+     ],
+     "size": [
+      4.1,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "cup_liner_out": [
+    {
+     "area_mm2": 7.49,
+     "median": 0.393,
+     "min": 0.391,
+     "reach_mm": 0.37,
+     "at": [
+      -58.9,
+      -12.2,
+      131.2
+     ],
+     "size": [
+      1.9,
+      5.4,
+      6.7
+     ]
+    },
+    {
+     "area_mm2": 0.47,
+     "median": 0.095,
+     "min": 0.086,
+     "reach_mm": 0.18,
+     "at": [
+      -61.0,
+      -15.5,
+      130.6
+     ],
+     "size": [
+      0.6,
+      0.3,
+      1.1
+     ]
+    }
+   ],
+   "cup_liner_inn": [
+    {
+     "area_mm2": 8.01,
+     "median": 0.398,
+     "min": 0.393,
+     "reach_mm": 0.4,
+     "at": [
+      -37.5,
+      -5.7,
+      125.8
+     ],
+     "size": [
+      3.7,
+      6.2,
+      5.7
+     ]
+    },
+    {
+     "area_mm2": 0.09,
+     "median": 0.497,
+     "min": 0.497,
+     "reach_mm": 0.02,
+     "at": [
+      -37.1,
+      -9.0,
+      133.7
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "foot_disc_out": [
+    {
+     "area_mm2": 0.44,
+     "median": 0.485,
+     "min": 0.416,
+     "reach_mm": 0.25,
+     "at": [
+      -70.3,
+      -6.3,
+      14.2
+     ],
+     "size": [
+      1.3,
+      0.9,
+      1.4
+     ]
+    }
+   ],
+   "foot_core": [
+    {
+     "area_mm2": 7.9,
+     "median": 0.479,
+     "min": 0.465,
+     "reach_mm": 1.43,
+     "at": [
+      -63.6,
+      12.6,
+      32.2
+     ],
+     "size": [
+      2.3,
+      1.3,
+      1.2
+     ]
+    },
+    {
+     "area_mm2": 4.86,
+     "median": 0.328,
+     "min": 0.028,
+     "reach_mm": 1.17,
+     "at": [
+      -53.4,
+      0.5,
+      15.4
+     ],
+     "size": [
+      0.4,
+      0.9,
+      3.6
+     ]
+    },
+    {
+     "area_mm2": 0.61,
+     "median": 0.293,
+     "min": 0.293,
+     "reach_mm": 0.91,
+     "at": [
+      -69.4,
+      25.0,
+      18.1
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.61,
+     "median": 0.281,
+     "min": 0.281,
+     "reach_mm": 0.57,
+     "at": [
+      -53.7,
+      0.6,
+      12.2
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "thigh_bone": [
+    {
+     "area_mm2": 16.81,
+     "median": 0.399,
+     "min": 0.295,
+     "reach_mm": 1.31,
+     "at": [
+      -54.9,
+      12.0,
+      237.1
+     ],
+     "size": [
+      1.0,
+      2.3,
+      2.4
+     ]
+    },
+    {
+     "area_mm2": 7.84,
+     "median": 0.399,
+     "min": 0.395,
+     "reach_mm": 0.97,
+     "at": [
+      -51.3,
+      7.5,
+      253.8
+     ],
+     "size": [
+      0.7,
+      1.2,
+      1.6
+     ]
+    }
+   ],
+   "shin_bone": [
+    {
+     "area_mm2": 0.83,
+     "median": 0.181,
+     "min": 0.181,
+     "reach_mm": 0.35,
+     "at": [
+      -50.2,
+      -7.6,
+      135.0
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.83,
+     "median": 0.466,
+     "min": 0.466,
+     "reach_mm": 0.24,
+     "at": [
+      -45.5,
+      -2.1,
+      130.6
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "servo_clamp_mid": [
+    {
+     "area_mm2": 0.11,
+     "median": 0.222,
+     "min": 0.222,
+     "reach_mm": 0.04,
+     "at": [
+      -63.1,
+      -7.9,
+      106.1
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.11,
+     "median": 0.432,
+     "min": 0.432,
+     "reach_mm": 0.17,
+     "at": [
+      -63.7,
+      -5.2,
+      108.2
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "foot_base": [
+    {
+     "area_mm2": 4.37,
+     "median": 0.318,
+     "min": 0.308,
+     "reach_mm": 0.9,
+     "at": [
+      -68.4,
+      -5.7,
+      14.6
+     ],
+     "size": [
+      0.6,
+      1.3,
+      1.7
+     ]
+    }
+   ],
+   "arch_side_in": [
+    {
+     "area_mm2": 1.05,
+     "median": 0.102,
+     "min": 0.008,
+     "reach_mm": 0.28,
+     "at": [
+      -23.6,
+      2.5,
+      162.8
+     ],
+     "size": [
+      0.4,
+      2.4,
+      1.4
+     ]
+    },
+    {
+     "area_mm2": 0.81,
+     "median": 0.034,
+     "min": 0.006,
+     "reach_mm": 0.24,
+     "at": [
+      -25.4,
+      13.3,
+      161.0
+     ],
+     "size": [
+      0.7,
+      2.3,
+      1.4
+     ]
+    },
+    {
+     "area_mm2": 0.58,
+     "median": 0.026,
+     "min": 0.016,
+     "reach_mm": 0.32,
+     "at": [
+      -27.6,
+      -4.6,
+      157.4
+     ],
+     "size": [
+      0.3,
+      2.0,
+      2.4
+     ]
+    },
+    {
+     "area_mm2": 0.47,
+     "median": 0.243,
+     "min": 0.01,
+     "reach_mm": 0.29,
+     "at": [
+      -25.3,
+      0.5,
+      158.6
+     ],
+     "size": [
+      1.0,
+      0.3,
+      1.9
+     ]
+    }
+   ],
+   "arch_side_out": [
+    {
+     "area_mm2": 0.87,
+     "median": 0.03,
+     "min": 0.008,
+     "reach_mm": 0.23,
+     "at": [
+      -62.6,
+      0.5,
+      167.3
+     ],
+     "size": [
+      0.8,
+      2.6,
+      0.7
+     ]
+    },
+    {
+     "area_mm2": 0.81,
+     "median": 0.064,
+     "min": 0.025,
+     "reach_mm": 0.26,
+     "at": [
+      -61.2,
+      -4.3,
+      167.7
+     ],
+     "size": [
+      0.8,
+      2.0,
+      0.4
+     ]
+    },
+    {
+     "area_mm2": 0.68,
+     "median": 0.476,
+     "min": 0.014,
+     "reach_mm": 0.23,
+     "at": [
+      -57.4,
+      -10.1,
+      163.6
+     ],
+     "size": [
+      1.8,
+      1.0,
+      3.0
+     ]
+    },
+    {
+     "area_mm2": 0.68,
+     "median": 0.446,
+     "min": 0.008,
+     "reach_mm": 0.33,
+     "at": [
+      -59.7,
+      -7.1,
+      166.7
+     ],
+     "size": [
+      1.3,
+      1.4,
+      0.8
+     ]
+    }
+   ],
+   "slide_stop": [
+    {
+     "area_mm2": 1.3,
+     "median": 0.166,
+     "min": 0.121,
+     "reach_mm": 0.23,
+     "at": [
+      -52.1,
+      22.3,
+      155.4
+     ],
+     "size": [
+      0.6,
+      1.4,
+      0.3
+     ]
+    },
+    {
+     "area_mm2": 1.22,
+     "median": 0.168,
+     "min": 0.122,
+     "reach_mm": 0.25,
+     "at": [
+      -45.8,
+      23.8,
+      154.1
+     ],
+     "size": [
+      0.6,
+      1.3,
+      0.2
+     ]
+    }
+   ],
+   "ankle_cup_lower_foot": [
+    {
+     "area_mm2": 0.15,
+     "median": 0.034,
+     "min": 0.01,
+     "reach_mm": 0.07,
+     "at": [
+      -60.3,
+      5.5,
+      34.8
+     ],
+     "size": [
+      0.3,
+      0.1,
+      0.2
+     ]
+    }
+   ],
+   "collar_half_out": [
+    {
+     "area_mm2": 0.81,
+     "median": 0.429,
+     "min": 0.415,
+     "reach_mm": 0.34,
+     "at": [
+      -71.7,
+      -8.8,
+      45.6
+     ],
+     "size": [
+      0.9,
+      2.0,
+      0.3
+     ]
+    },
+    {
+     "area_mm2": 0.48,
+     "median": 0.491,
+     "min": 0.49,
+     "reach_mm": 0.25,
+     "at": [
+      -68.1,
+      -13.5,
+      52.9
+     ],
+     "size": [
+      0.6,
+      0.2,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.32,
+     "median": 0.435,
+     "min": 0.434,
+     "reach_mm": 0.28,
+     "at": [
+      -66.9,
+      3.6,
+      55.4
+     ],
+     "size": [
+      0.2,
+      0.2,
+      0.4
+     ]
+    },
+    {
+     "area_mm2": 0.32,
+     "median": 0.419,
+     "min": 0.411,
+     "reach_mm": 0.37,
+     "at": [
+      -71.4,
+      -5.4,
+      52.0
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "collar_half_inn": [
+    {
+     "area_mm2": 0.64,
+     "median": 0.235,
+     "min": 0.157,
+     "reach_mm": 0.31,
+     "at": [
+      -50.3,
+      -2.6,
+      48.9
+     ],
+     "size": [
+      0.2,
+      0.1,
+      0.6
+     ]
+    }
+   ],
+   "ankle_ring_inn": [
+    {
+     "area_mm2": 5.31,
+     "median": 0.319,
+     "min": 0.263,
+     "reach_mm": 0.52,
+     "at": [
+      -56.5,
+      -11.5,
+      43.9
+     ],
+     "size": [
+      0.6,
+      1.2,
+      2.5
+     ]
+    },
+    {
+     "area_mm2": 2.16,
+     "median": 0.066,
+     "min": 0.012,
+     "reach_mm": 1.18,
+     "at": [
+      -56.5,
+      1.8,
+      40.2
+     ],
+     "size": [
+      0.3,
+      0.8,
+      0.7
+     ]
+    },
+    {
+     "area_mm2": 1.49,
+     "median": 0.268,
+     "min": 0.202,
+     "reach_mm": 0.68,
+     "at": [
+      -57.1,
+      3.6,
+      35.1
+     ],
+     "size": [
+      0.4,
+      0.6,
+      1.5
+     ]
+    },
+    {
+     "area_mm2": 0.33,
+     "median": 0.118,
+     "min": 0.108,
+     "reach_mm": 0.32,
+     "at": [
+      -63.9,
+      -13.7,
+      34.6
+     ],
+     "size": [
+      0.1,
+      0.1,
+      0.1
+     ]
+    }
+   ],
+   "ankle_ring_out": [
+    {
+     "area_mm2": 0.56,
+     "median": 0.245,
+     "min": 0.046,
+     "reach_mm": 0.17,
+     "at": [
+      -68.3,
+      -0.0,
+      31.3
+     ],
+     "size": [
+      0.2,
+      0.6,
+      1.1
+     ]
+    }
+   ],
+   "hip_yoke": [
+    {
+     "area_mm2": 5.13,
+     "median": 0.3,
+     "min": 0.3,
+     "reach_mm": 0.9,
+     "at": [
+      -23.7,
+      -12.7,
+      257.7
+     ],
+     "size": [
+      1.4,
+      0.3,
+      1.2
+     ]
+    }
+   ],
+   "hip_drum": [
+    {
+     "area_mm2": 2.65,
+     "median": 0.321,
+     "min": 0.035,
+     "reach_mm": 1.22,
+     "at": [
+      -35.5,
+      23.9,
+      238.1
+     ],
+     "size": [
+      2.2,
+      0.8,
+      1.6
+     ]
+    },
+    {
+     "area_mm2": 1.54,
+     "median": 0.472,
+     "min": 0.394,
+     "reach_mm": 0.52,
+     "at": [
+      -39.3,
+      3.5,
+      253.5
+     ],
+     "size": [
+      0.5,
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "area_mm2": 1.43,
+     "median": 0.201,
+     "min": 0.124,
+     "reach_mm": 1.67,
+     "at": [
+      -39.1,
+      23.2,
+      238.2
+     ],
+     "size": [
+      2.9,
+      0.4,
+      1.9
+     ]
+    }
+   ],
+   "buttock_shell": [
+    {
+     "area_mm2": 0.48,
+     "median": 0.2,
+     "min": 0.2,
+     "reach_mm": 0.48,
+     "at": [
+      -41.6,
+      -16.1,
+      267.0
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.4
+     ]
+    }
+   ],
+   "front_cover": [
+    {
+     "area_mm2": 3.8,
+     "median": 0.242,
+     "min": 0.219,
+     "reach_mm": 1.15,
+     "at": [
+      -0.3,
+      15.8,
+      228.4
+     ],
+     "size": [
+      1.3,
+      0.4,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 1.08,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.41,
+     "at": [
+      4.0,
+      30.8,
+      258.5
+     ],
+     "size": [
+      0.2,
+      0.1,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 1.08,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.47,
+     "at": [
+      -5.3,
+      29.5,
+      260.8
+     ],
+     "size": [
+      0.1,
+      0.2,
+      0.2
+     ]
+    },
+    {
+     "area_mm2": 0.54,
+     "median": 0.405,
+     "min": 0.405,
+     "reach_mm": 0.45,
+     "at": [
+      1.6,
+      11.3,
+      228.5
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "belt_liner": [
+    {
+     "area_mm2": 1.54,
+     "median": 0.043,
+     "min": 0.006,
+     "reach_mm": 0.35,
+     "at": [
+      -27.9,
+      -19.6,
+      275.1
+     ],
+     "size": [
+      0.8,
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.92,
+     "median": 0.107,
+     "min": 0.103,
+     "reach_mm": 0.42,
+     "at": [
+      -24.7,
+      -18.2,
+      280.1
+     ],
+     "size": [
+      0.1,
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.62,
+     "median": 0.027,
+     "min": 0.026,
+     "reach_mm": 0.59,
+     "at": [
+      -38.0,
+      7.0,
+      286.2
+     ],
+     "size": [
+      0.1,
+      0.4,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.31,
+     "median": 0.453,
+     "min": 0.453,
+     "reach_mm": 0.54,
+     "at": [
+      -10.7,
+      -26.6,
+      263.1
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "rear_plate": [
+    {
+     "area_mm2": 1.21,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.56,
+     "at": [
+      -10.2,
+      -24.2,
+      261.7
+     ],
+     "size": [
+      0.2,
+      2.9,
+      0.2
+     ]
+    },
+    {
+     "area_mm2": 1.21,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.31,
+     "at": [
+      -12.8,
+      -23.3,
+      261.8
+     ],
+     "size": [
+      0.2,
+      1.8,
+      0.2
+     ]
+    },
+    {
+     "area_mm2": 0.97,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.28,
+     "at": [
+      11.4,
+      -23.0,
+      259.5
+     ],
+     "size": [
+      0.0,
+      2.0,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.97,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.25,
+     "at": [
+      10.2,
+      -23.7,
+      261.8
+     ],
+     "size": [
+      0.2,
+      2.2,
+      0.2
+     ]
+    }
+   ],
+   "crotch_strut": [
+    {
+     "area_mm2": 0.82,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.17,
+     "at": [
+      -14.0,
+      22.3,
+      270.5
+     ],
+     "size": [
+      0.3,
+      2.8,
+      0.1
+     ]
+    },
+    {
+     "area_mm2": 0.82,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.2,
+     "at": [
+      -15.3,
+      23.1,
+      272.8
+     ],
+     "size": [
+      0.2,
+      3.2,
+      0.3
+     ]
+    },
+    {
+     "area_mm2": 0.56,
+     "median": 0.251,
+     "min": 0.251,
+     "reach_mm": 0.24,
+     "at": [
+      -12.7,
+      22.6,
+      272.7
+     ],
+     "size": [
+      0.1,
+      3.1,
+      0.3
+     ]
+    }
+   ],
+   "belt_white": [
+    {
+     "area_mm2": 0.13,
+     "median": 0.2,
+     "min": 0.2,
+     "reach_mm": 0.15,
+     "at": [
+      -33.3,
+      -3.0,
+      286.5
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.13,
+     "median": 0.307,
+     "min": 0.307,
+     "reach_mm": 0.09,
+     "at": [
+      -32.3,
+      -5.0,
+      286.8
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "belt_gold": [
+    {
+     "area_mm2": 0.14,
+     "median": 0.023,
+     "min": 0.023,
+     "reach_mm": 0.18,
+     "at": [
+      -38.2,
+      6.9,
+      286.5
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "area_mm2": 0.14,
+     "median": 0.2,
+     "min": 0.2,
+     "reach_mm": 0.36,
+     "at": [
+      -28.4,
+      -18.7,
+      274.2
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "parts": {
+   "thigh_shell_outer": {
+    "p1": 0.792,
+    "below_05_pct": 0.33,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_shell_inner": {
+    "p1": 0.356,
+    "below_05_pct": 1.82,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "thigh_gold": {
+    "p1": 1.252,
+    "below_05_pct": 0.01,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_carbon_rear": {
+    "p1": 1.173,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_carbon_front": {
+    "p1": 1.136,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_inner_black": {
+    "p1": 0.627,
+    "below_05_pct": 0.71,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_gap": {
+    "p1": 0.962,
+    "below_05_pct": 0.01,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "hip_well": {
+    "p1": 0.347,
+    "below_05_pct": 1.73,
+    "thin_walls": [
+     {
+      "area_mm2": 5.16,
+      "median": 0.349,
+      "min": 0.346,
+      "reach_mm": 0.48,
+      "at": [
+       -55.9,
+       17.6,
+       238.6
+      ],
+      "size": [
+       1.0,
+       1.1,
+       3.9
+      ]
+     },
+     {
+      "area_mm2": 4.9,
+      "median": 0.35,
+      "min": 0.348,
+      "reach_mm": 0.55,
+      "at": [
+       -53.1,
+       -3.2,
+       238.2
+      ],
+      "size": [
+       1.0,
+       0.9,
+       3.2
+      ]
+     },
+     {
+      "area_mm2": 1.68,
+      "median": 0.249,
+      "min": 0.248,
+      "reach_mm": 0.47,
+      "at": [
+       -53.1,
+       16.2,
+       253.4
+      ],
+      "size": [
+       0.4,
+       0.5,
+       1.0
+      ]
+     },
+     {
+      "area_mm2": 1.29,
+      "median": 0.25,
+      "min": 0.25,
+      "reach_mm": 0.36,
+      "at": [
+       -50.7,
+       -1.1,
+       253.5
+      ],
+      "size": [
+       0.4,
+       0.7,
+       1.1
+      ]
+     }
+    ],
+    "rays_missed": 3
+   },
+   "hip_disc": {
+    "p1": 0.326,
+    "below_05_pct": 1.97,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "thigh_slot": {
+    "p1": 0.777,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "hip_strut": {
+    "p1": 0.283,
+    "below_05_pct": 2.98,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "knee_cap": {
+    "p1": 1.381,
+    "below_05_pct": 0.02,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "knee_skirt": {
+    "p1": 0.472,
+    "below_05_pct": 1.17,
+    "thin_walls": [
+     {
+      "area_mm2": 0.66,
+      "median": 0.255,
+      "min": 0.193,
+      "reach_mm": 0.35,
+      "at": [
+       -40.3,
+       24.9,
+       144.6
+      ],
+      "size": [
+       0.3,
+       0.5,
+       0.2
+      ]
+     },
+     {
+      "area_mm2": 0.33,
+      "median": 0.441,
+      "min": 0.441,
+      "reach_mm": 0.38,
+      "at": [
+       -45.0,
+       29.2,
+       134.0
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.33,
+      "median": 0.473,
+      "min": 0.473,
+      "reach_mm": 0.07,
+      "at": [
+       -62.1,
+       25.2,
+       142.5
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.33,
+      "median": 0.457,
+      "min": 0.457,
+      "reach_mm": 0.16,
+      "at": [
+       -45.3,
+       31.2,
+       144.2
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 1
+   },
+   "knee_disc_out": {
+    "p1": 0.396,
+    "below_05_pct": 1.77,
+    "thin_walls": [
+     {
+      "area_mm2": 27.27,
+      "median": 0.396,
+      "min": 0.391,
+      "reach_mm": 0.39,
+      "at": [
+       -63.8,
+       0.3,
+       147.0
+      ],
+      "size": [
+       7.0,
+       21.2,
+       21.4
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "knee_disc_in": {
+    "p1": 0.396,
+    "below_05_pct": 1.68,
+    "thin_walls": [
+     {
+      "area_mm2": 25.22,
+      "median": 0.395,
+      "min": 0.391,
+      "reach_mm": 0.37,
+      "at": [
+       -32.4,
+       8.0,
+       140.6
+      ],
+      "size": [
+       6.8,
+       20.7,
+       20.8
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "knee_hub_out": {
+    "p1": 0.54,
+    "below_05_pct": 0.26,
+    "thin_walls": [
+     {
+      "area_mm2": 0.14,
+      "median": 0.493,
+      "min": 0.487,
+      "reach_mm": 0.24,
+      "at": [
+       -56.6,
+       -9.8,
+       146.5
+      ],
+      "size": [
+       0.2,
+       0.0,
+       1.0
+      ]
+     },
+     {
+      "area_mm2": 0.14,
+      "median": 0.488,
+      "min": 0.485,
+      "reach_mm": 0.2,
+      "at": [
+       -59.0,
+       -6.9,
+       139.3
+      ],
+      "size": [
+       0.3,
+       0.1,
+       0.4
+      ]
+     },
+     {
+      "area_mm2": 0.07,
+      "median": 0.49,
+      "min": 0.49,
+      "reach_mm": 0.11,
+      "at": [
+       -58.3,
+       -8.0,
+       140.4
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.07,
+      "median": 0.488,
+      "min": 0.488,
+      "reach_mm": 0.28,
+      "at": [
+       -60.4,
+       -3.7,
+       137.2
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "knee_hub_in": {
+    "p1": 1.185,
+    "below_05_pct": 0.09,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "knee_drum_out": {
+    "p1": 0.076,
+    "below_05_pct": 6.98,
+    "thin_walls": [
+     {
+      "area_mm2": 1.99,
+      "median": 0.222,
+      "min": 0.007,
+      "reach_mm": 0.77,
+      "at": [
+       -56.3,
+       -3.3,
+       139.2
+      ],
+      "size": [
+       1.2,
+       1.9,
+       1.4
+      ]
+     },
+     {
+      "area_mm2": 0.01,
+      "median": 0.044,
+      "min": 0.044,
+      "reach_mm": 0.13,
+      "at": [
+       -54.3,
+       -1.7,
+       146.3
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 9
+   },
+   "knee_drum_in": {
+    "p1": 0.769,
+    "below_05_pct": 0.12,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "knee_barrel": {
+    "p1": 0.393,
+    "below_05_pct": 1.28,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "knee_link_bar": {
+    "p1": 0.916,
+    "below_05_pct": 0.04,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "knee_barrel_gap": {
+    "p1": 0.304,
+    "below_05_pct": 1.83,
+    "thin_walls": [
+     {
+      "area_mm2": 1.87,
+      "median": 0.327,
+      "min": 0.282,
+      "reach_mm": 0.49,
+      "at": [
+       -47.8,
+       -2.6,
+       150.1
+      ],
+      "size": [
+       1.0,
+       1.0,
+       0.5
+      ]
+     },
+     {
+      "area_mm2": 0.2,
+      "median": 0.092,
+      "min": 0.09,
+      "reach_mm": 0.16,
+      "at": [
+       -41.1,
+       -0.4,
+       141.8
+      ],
+      "size": [
+       0.2,
+       0.1,
+       0.8
+      ]
+     }
+    ],
+    "rays_missed": 3
+   },
+   "knee_post_frame": {
+    "p1": 0.159,
+    "below_05_pct": 3.37,
+    "thin_walls": [
+     {
+      "area_mm2": 0.52,
+      "median": 0.052,
+      "min": 0.029,
+      "reach_mm": 0.31,
+      "at": [
+       -47.9,
+       -10.3,
+       138.8
+      ],
+      "size": [
+       4.1,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "rays_missed": 1
+   },
+   "knee_post_insert": {
+    "p1": 0.181,
+    "below_05_pct": 3.82,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "cup_liner_out": {
+    "p1": 0.273,
+    "below_05_pct": 2.64,
+    "thin_walls": [
+     {
+      "area_mm2": 7.49,
+      "median": 0.393,
+      "min": 0.391,
+      "reach_mm": 0.37,
+      "at": [
+       -58.9,
+       -12.2,
+       131.2
+      ],
+      "size": [
+       1.9,
+       5.4,
+       6.7
+      ]
+     },
+     {
+      "area_mm2": 0.47,
+      "median": 0.095,
+      "min": 0.086,
+      "reach_mm": 0.18,
+      "at": [
+       -61.0,
+       -15.5,
+       130.6
+      ],
+      "size": [
+       0.6,
+       0.3,
+       1.1
+      ]
+     }
+    ],
+    "rays_missed": 6
+   },
+   "cup_liner_inn": {
+    "p1": 0.398,
+    "below_05_pct": 1.4,
+    "thin_walls": [
+     {
+      "area_mm2": 8.01,
+      "median": 0.398,
+      "min": 0.393,
+      "reach_mm": 0.4,
+      "at": [
+       -37.5,
+       -5.7,
+       125.8
+      ],
+      "size": [
+       3.7,
+       6.2,
+       5.7
+      ]
+     },
+     {
+      "area_mm2": 0.09,
+      "median": 0.497,
+      "min": 0.497,
+      "reach_mm": 0.02,
+      "at": [
+       -37.1,
+       -9.0,
+       133.7
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 5
+   },
+   "calf_strip": {
+    "p1": 0.389,
+    "below_05_pct": 1.57,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "toe_cap": {
+    "p1": 0.839,
+    "below_05_pct": 0.3,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "instep_plate": {
+    "p1": 0.538,
+    "below_05_pct": 0.89,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "heel_shell": {
+    "p1": 0.594,
+    "below_05_pct": 0.46,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "heel_tab": {
+    "p1": 0.229,
+    "below_05_pct": 4.3,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "foot_disc_out": {
+    "p1": 0.158,
+    "below_05_pct": 5.31,
+    "thin_walls": [
+     {
+      "area_mm2": 0.44,
+      "median": 0.485,
+      "min": 0.416,
+      "reach_mm": 0.25,
+      "at": [
+       -70.3,
+       -6.3,
+       14.2
+      ],
+      "size": [
+       1.3,
+       0.9,
+       1.4
+      ]
+     }
+    ],
+    "rays_missed": 3
+   },
+   "foot_disc_in": {
+    "p1": 0.163,
+    "below_05_pct": 6.04,
+    "thin_walls": [],
+    "rays_missed": 2
+   },
+   "foot_strap": {
+    "p1": 0.386,
+    "below_05_pct": 1.88,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "foot_core": {
+    "p1": 0.517,
+    "below_05_pct": 0.93,
+    "thin_walls": [
+     {
+      "area_mm2": 7.9,
+      "median": 0.479,
+      "min": 0.465,
+      "reach_mm": 1.43,
+      "at": [
+       -63.6,
+       12.6,
+       32.2
+      ],
+      "size": [
+       2.3,
+       1.3,
+       1.2
+      ]
+     },
+     {
+      "area_mm2": 4.86,
+      "median": 0.328,
+      "min": 0.028,
+      "reach_mm": 1.17,
+      "at": [
+       -53.4,
+       0.5,
+       15.4
+      ],
+      "size": [
+       0.4,
+       0.9,
+       3.6
+      ]
+     },
+     {
+      "area_mm2": 0.61,
+      "median": 0.293,
+      "min": 0.293,
+      "reach_mm": 0.91,
+      "at": [
+       -69.4,
+       25.0,
+       18.1
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.61,
+      "median": 0.281,
+      "min": 0.281,
+      "reach_mm": 0.57,
+      "at": [
+       -53.7,
+       0.6,
+       12.2
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "sole_welt": {
+    "p1": 0.801,
+    "below_05_pct": 0.06,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "sole_outsole": {
+    "p1": 0.428,
+    "below_05_pct": 1.28,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "ankle_disc_out": {
+    "p1": 0.54,
+    "below_05_pct": 0.72,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "ankle_disc_in": {
+    "p1": 0.534,
+    "below_05_pct": 0.73,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "thigh_bone": {
+    "p1": 0.823,
+    "below_05_pct": 0.3,
+    "thin_walls": [
+     {
+      "area_mm2": 16.81,
+      "median": 0.399,
+      "min": 0.295,
+      "reach_mm": 1.31,
+      "at": [
+       -54.9,
+       12.0,
+       237.1
+      ],
+      "size": [
+       1.0,
+       2.3,
+       2.4
+      ]
+     },
+     {
+      "area_mm2": 7.84,
+      "median": 0.399,
+      "min": 0.395,
+      "reach_mm": 0.97,
+      "at": [
+       -51.3,
+       7.5,
+       253.8
+      ],
+      "size": [
+       0.7,
+       1.2,
+       1.6
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "knee_block": {
+    "p1": 1.09,
+    "below_05_pct": 0.23,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "carrier_out": {
+    "p1": 1.1,
+    "below_05_pct": 0.14,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "carrier_in": {
+    "p1": 1.1,
+    "below_05_pct": 0.01,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "shin_bone": {
+    "p1": 0.803,
+    "below_05_pct": 0.28,
+    "thin_walls": [
+     {
+      "area_mm2": 0.83,
+      "median": 0.181,
+      "min": 0.181,
+      "reach_mm": 0.35,
+      "at": [
+       -50.2,
+       -7.6,
+       135.0
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.83,
+      "median": 0.466,
+      "min": 0.466,
+      "reach_mm": 0.24,
+      "at": [
+       -45.5,
+       -2.1,
+       130.6
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 1
+   },
+   "ankle_horn_upper": {
+    "p1": 0.343,
+    "below_05_pct": 1.2,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "ankle_horn_lower": {
+    "p1": 0.723,
+    "below_05_pct": 0.98,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "servo_clamp_top": {
+    "p1": 0.696,
+    "below_05_pct": 0.33,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "servo_clamp_mid": {
+    "p1": 1.136,
+    "below_05_pct": 0.12,
+    "thin_walls": [
+     {
+      "area_mm2": 0.11,
+      "median": 0.222,
+      "min": 0.222,
+      "reach_mm": 0.04,
+      "at": [
+       -63.1,
+       -7.9,
+       106.1
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.11,
+      "median": 0.432,
+      "min": 0.432,
+      "reach_mm": 0.17,
+      "at": [
+       -63.7,
+       -5.2,
+       108.2
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "ankle_cross": {
+    "p1": 1.194,
+    "below_05_pct": 0.03,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "ankle_hub_out": {
+    "p1": 0.834,
+    "below_05_pct": 0.09,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "ankle_hub_in": {
+    "p1": 0.836,
+    "below_05_pct": 0.11,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "foot_riser": {
+    "p1": 0.5,
+    "below_05_pct": 1.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "foot_base": {
+    "p1": 0.955,
+    "below_05_pct": 0.2,
+    "thin_walls": [
+     {
+      "area_mm2": 4.37,
+      "median": 0.318,
+      "min": 0.308,
+      "reach_mm": 0.9,
+      "at": [
+       -68.4,
+       -5.7,
+       14.6
+      ],
+      "size": [
+       0.6,
+       1.3,
+       1.7
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "front_plate": {
+    "p1": 0.585,
+    "below_05_pct": 0.61,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "arch_side_in": {
+    "p1": 0.133,
+    "below_05_pct": 3.21,
+    "thin_walls": [
+     {
+      "area_mm2": 1.05,
+      "median": 0.102,
+      "min": 0.008,
+      "reach_mm": 0.28,
+      "at": [
+       -23.6,
+       2.5,
+       162.8
+      ],
+      "size": [
+       0.4,
+       2.4,
+       1.4
+      ]
+     },
+     {
+      "area_mm2": 0.81,
+      "median": 0.034,
+      "min": 0.006,
+      "reach_mm": 0.24,
+      "at": [
+       -25.4,
+       13.3,
+       161.0
+      ],
+      "size": [
+       0.7,
+       2.3,
+       1.4
+      ]
+     },
+     {
+      "area_mm2": 0.58,
+      "median": 0.026,
+      "min": 0.016,
+      "reach_mm": 0.32,
+      "at": [
+       -27.6,
+       -4.6,
+       157.4
+      ],
+      "size": [
+       0.3,
+       2.0,
+       2.4
+      ]
+     },
+     {
+      "area_mm2": 0.47,
+      "median": 0.243,
+      "min": 0.01,
+      "reach_mm": 0.29,
+      "at": [
+       -25.3,
+       0.5,
+       158.6
+      ],
+      "size": [
+       1.0,
+       0.3,
+       1.9
+      ]
+     }
+    ],
+    "rays_missed": 1
+   },
+   "arch_side_out": {
+    "p1": 0.079,
+    "below_05_pct": 4.11,
+    "thin_walls": [
+     {
+      "area_mm2": 0.87,
+      "median": 0.03,
+      "min": 0.008,
+      "reach_mm": 0.23,
+      "at": [
+       -62.6,
+       0.5,
+       167.3
+      ],
+      "size": [
+       0.8,
+       2.6,
+       0.7
+      ]
+     },
+     {
+      "area_mm2": 0.81,
+      "median": 0.064,
+      "min": 0.025,
+      "reach_mm": 0.26,
+      "at": [
+       -61.2,
+       -4.3,
+       167.7
+      ],
+      "size": [
+       0.8,
+       2.0,
+       0.4
+      ]
+     },
+     {
+      "area_mm2": 0.68,
+      "median": 0.476,
+      "min": 0.014,
+      "reach_mm": 0.23,
+      "at": [
+       -57.4,
+       -10.1,
+       163.6
+      ],
+      "size": [
+       1.8,
+       1.0,
+       3.0
+      ]
+     },
+     {
+      "area_mm2": 0.68,
+      "median": 0.446,
+      "min": 0.008,
+      "reach_mm": 0.33,
+      "at": [
+       -59.7,
+       -7.1,
+       166.7
+      ],
+      "size": [
+       1.3,
+       1.4,
+       0.8
+      ]
+     }
+    ],
+    "rays_missed": 7
+   },
+   "servo_lock": {
+    "p1": 1.1,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "horn_cap": {
+    "p1": 0.982,
+    "below_05_pct": 0.28,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "slide_stop": {
+    "p1": 0.184,
+    "below_05_pct": 1.6,
+    "thin_walls": [
+     {
+      "area_mm2": 1.3,
+      "median": 0.166,
+      "min": 0.121,
+      "reach_mm": 0.23,
+      "at": [
+       -52.1,
+       22.3,
+       155.4
+      ],
+      "size": [
+       0.6,
+       1.4,
+       0.3
+      ]
+     },
+     {
+      "area_mm2": 1.22,
+      "median": 0.168,
+      "min": 0.122,
+      "reach_mm": 0.25,
+      "at": [
+       -45.8,
+       23.8,
+       154.1
+      ],
+      "size": [
+       0.6,
+       1.3,
+       0.2
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "ankle_cup_upper_horn": {
+    "p1": 0.066,
+    "below_05_pct": 12.01,
+    "thin_walls": [],
+    "rays_missed": 4
+   },
+   "ankle_cup_upper_foot": {
+    "p1": 0.063,
+    "below_05_pct": 11.52,
+    "thin_walls": [],
+    "rays_missed": 7
+   },
+   "ankle_cup_lower_horn": {
+    "p1": 0.056,
+    "below_05_pct": 11.66,
+    "thin_walls": [],
+    "rays_missed": 2
+   },
+   "ankle_cup_lower_foot": {
+    "p1": 0.051,
+    "below_05_pct": 12.22,
+    "thin_walls": [
+     {
+      "area_mm2": 0.15,
+      "median": 0.034,
+      "min": 0.01,
+      "reach_mm": 0.07,
+      "at": [
+       -60.3,
+       5.5,
+       34.8
+      ],
+      "size": [
+       0.3,
+       0.1,
+       0.2
+      ]
+     }
+    ],
+    "rays_missed": 11
+   },
+   "cup_plug_out": {
+    "p1": 0.068,
+    "below_05_pct": 11.32,
+    "thin_walls": [],
+    "rays_missed": 4
+   },
+   "cup_plug_in": {
+    "p1": 0.066,
+    "below_05_pct": 11.97,
+    "thin_walls": [],
+    "rays_missed": 4
+   },
+   "hip_lock": {
+    "p1": 1.248,
+    "below_05_pct": 0.14,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "shin_half_out": {
+    "p1": 0.684,
+    "below_05_pct": 0.49,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "shin_half_inn": {
+    "p1": 0.708,
+    "below_05_pct": 0.39,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "collar_half_out": {
+    "p1": 0.275,
+    "below_05_pct": 2.24,
+    "thin_walls": [
+     {
+      "area_mm2": 0.81,
+      "median": 0.429,
+      "min": 0.415,
+      "reach_mm": 0.34,
+      "at": [
+       -71.7,
+       -8.8,
+       45.6
+      ],
+      "size": [
+       0.9,
+       2.0,
+       0.3
+      ]
+     },
+     {
+      "area_mm2": 0.48,
+      "median": 0.491,
+      "min": 0.49,
+      "reach_mm": 0.25,
+      "at": [
+       -68.1,
+       -13.5,
+       52.9
+      ],
+      "size": [
+       0.6,
+       0.2,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.32,
+      "median": 0.435,
+      "min": 0.434,
+      "reach_mm": 0.28,
+      "at": [
+       -66.9,
+       3.6,
+       55.4
+      ],
+      "size": [
+       0.2,
+       0.2,
+       0.4
+      ]
+     },
+     {
+      "area_mm2": 0.32,
+      "median": 0.419,
+      "min": 0.411,
+      "reach_mm": 0.37,
+      "at": [
+       -71.4,
+       -5.4,
+       52.0
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "collar_half_inn": {
+    "p1": 0.371,
+    "below_05_pct": 1.6,
+    "thin_walls": [
+     {
+      "area_mm2": 0.64,
+      "median": 0.235,
+      "min": 0.157,
+      "reach_mm": 0.31,
+      "at": [
+       -50.3,
+       -2.6,
+       48.9
+      ],
+      "size": [
+       0.2,
+       0.1,
+       0.6
+      ]
+     }
+    ],
+    "rays_missed": 2
+   },
+   "shin_front_plate": {
+    "p1": 0.53,
+    "below_05_pct": 0.92,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "calf_spear": {
+    "p1": 0.159,
+    "below_05_pct": 5.1,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "shin_crest": {
+    "p1": 0.248,
+    "below_05_pct": 2.91,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "ankle_ring_inn": {
+    "p1": 0.125,
+    "below_05_pct": 3.36,
+    "thin_walls": [
+     {
+      "area_mm2": 5.31,
+      "median": 0.319,
+      "min": 0.263,
+      "reach_mm": 0.52,
+      "at": [
+       -56.5,
+       -11.5,
+       43.9
+      ],
+      "size": [
+       0.6,
+       1.2,
+       2.5
+      ]
+     },
+     {
+      "area_mm2": 2.16,
+      "median": 0.066,
+      "min": 0.012,
+      "reach_mm": 1.18,
+      "at": [
+       -56.5,
+       1.8,
+       40.2
+      ],
+      "size": [
+       0.3,
+       0.8,
+       0.7
+      ]
+     },
+     {
+      "area_mm2": 1.49,
+      "median": 0.268,
+      "min": 0.202,
+      "reach_mm": 0.68,
+      "at": [
+       -57.1,
+       3.6,
+       35.1
+      ],
+      "size": [
+       0.4,
+       0.6,
+       1.5
+      ]
+     },
+     {
+      "area_mm2": 0.33,
+      "median": 0.118,
+      "min": 0.108,
+      "reach_mm": 0.32,
+      "at": [
+       -63.9,
+       -13.7,
+       34.6
+      ],
+      "size": [
+       0.1,
+       0.1,
+       0.1
+      ]
+     }
+    ],
+    "rays_missed": 5
+   },
+   "ankle_ring_out": {
+    "p1": 0.343,
+    "below_05_pct": 1.37,
+    "thin_walls": [
+     {
+      "area_mm2": 0.56,
+      "median": 0.245,
+      "min": 0.046,
+      "reach_mm": 0.17,
+      "at": [
+       -68.3,
+       -0.0,
+       31.3
+      ],
+      "size": [
+       0.2,
+       0.6,
+       1.1
+      ]
+     }
+    ],
+    "rays_missed": 2
+   },
+   "thigh_spear": {
+    "p1": 0.145,
+    "below_05_pct": 6.24,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "pelvis_frame": {
+    "p1": 0.66,
+    "below_05_pct": 0.18,
+    "thin_walls": [],
+    "rays_missed": 19
+   },
+   "waist_key": {
+    "p1": 0.6,
+    "below_05_pct": 0.06,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "roll_cover": {
+    "p1": 0.75,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "roll_key": {
+    "p1": 0.8,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "hip_yoke": {
+    "p1": 0.7,
+    "below_05_pct": 0.1,
+    "thin_walls": [
+     {
+      "area_mm2": 5.13,
+      "median": 0.3,
+      "min": 0.3,
+      "reach_mm": 0.9,
+      "at": [
+       -23.7,
+       -12.7,
+       257.7
+      ],
+      "size": [
+       1.4,
+       0.3,
+       1.2
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "pitch_cover": {
+    "p1": 1.45,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "spacer_pitch": {
+    "p1": 1.197,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "spacer_roll": {
+    "p1": 1.197,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "hip_flange": {
+    "p1": 0.7,
+    "below_05_pct": 0.48,
+    "thin_walls": [],
+    "rays_missed": 2
+   },
+   "hip_drum": {
+    "p1": 0.313,
+    "below_05_pct": 1.93,
+    "thin_walls": [
+     {
+      "area_mm2": 2.65,
+      "median": 0.321,
+      "min": 0.035,
+      "reach_mm": 1.22,
+      "at": [
+       -35.5,
+       23.9,
+       238.1
+      ],
+      "size": [
+       2.2,
+       0.8,
+       1.6
+      ]
+     },
+     {
+      "area_mm2": 1.54,
+      "median": 0.472,
+      "min": 0.394,
+      "reach_mm": 0.52,
+      "at": [
+       -39.3,
+       3.5,
+       253.5
+      ],
+      "size": [
+       0.5,
+       1.4,
+       1.4
+      ]
+     },
+     {
+      "area_mm2": 1.43,
+      "median": 0.201,
+      "min": 0.124,
+      "reach_mm": 1.67,
+      "at": [
+       -39.1,
+       23.2,
+       238.2
+      ],
+      "size": [
+       2.9,
+       0.4,
+       1.9
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "buttock_rim": {
+    "p1": 0.613,
+    "below_05_pct": 0.51,
+    "thin_walls": [],
+    "rays_missed": 0
+   },
+   "buttock_shell": {
+    "p1": 0.475,
+    "below_05_pct": 1.13,
+    "thin_walls": [
+     {
+      "area_mm2": 0.48,
+      "median": 0.2,
+      "min": 0.2,
+      "reach_mm": 0.48,
+      "at": [
+       -41.6,
+       -16.1,
+       267.0
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.4
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "front_cover": {
+    "p1": 0.713,
+    "below_05_pct": 0.39,
+    "thin_walls": [
+     {
+      "area_mm2": 3.8,
+      "median": 0.242,
+      "min": 0.219,
+      "reach_mm": 1.15,
+      "at": [
+       -0.3,
+       15.8,
+       228.4
+      ],
+      "size": [
+       1.3,
+       0.4,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 1.08,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.41,
+      "at": [
+       4.0,
+       30.8,
+       258.5
+      ],
+      "size": [
+       0.2,
+       0.1,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 1.08,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.47,
+      "at": [
+       -5.3,
+       29.5,
+       260.8
+      ],
+      "size": [
+       0.1,
+       0.2,
+       0.2
+      ]
+     },
+     {
+      "area_mm2": 0.54,
+      "median": 0.405,
+      "min": 0.405,
+      "reach_mm": 0.45,
+      "at": [
+       1.6,
+       11.3,
+       228.5
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "belt_liner": {
+    "p1": 0.663,
+    "below_05_pct": 0.43,
+    "thin_walls": [
+     {
+      "area_mm2": 1.54,
+      "median": 0.043,
+      "min": 0.006,
+      "reach_mm": 0.35,
+      "at": [
+       -27.9,
+       -19.6,
+       275.1
+      ],
+      "size": [
+       0.8,
+       0.5,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.92,
+      "median": 0.107,
+      "min": 0.103,
+      "reach_mm": 0.42,
+      "at": [
+       -24.7,
+       -18.2,
+       280.1
+      ],
+      "size": [
+       0.1,
+       0.1,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.62,
+      "median": 0.027,
+      "min": 0.026,
+      "reach_mm": 0.59,
+      "at": [
+       -38.0,
+       7.0,
+       286.2
+      ],
+      "size": [
+       0.1,
+       0.4,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.31,
+      "median": 0.453,
+      "min": 0.453,
+      "reach_mm": 0.54,
+      "at": [
+       -10.7,
+       -26.6,
+       263.1
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "rear_plate": {
+    "p1": 0.777,
+    "below_05_pct": 0.47,
+    "thin_walls": [
+     {
+      "area_mm2": 1.21,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.56,
+      "at": [
+       -10.2,
+       -24.2,
+       261.7
+      ],
+      "size": [
+       0.2,
+       2.9,
+       0.2
+      ]
+     },
+     {
+      "area_mm2": 1.21,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.31,
+      "at": [
+       -12.8,
+       -23.3,
+       261.8
+      ],
+      "size": [
+       0.2,
+       1.8,
+       0.2
+      ]
+     },
+     {
+      "area_mm2": 0.97,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.28,
+      "at": [
+       11.4,
+       -23.0,
+       259.5
+      ],
+      "size": [
+       0.0,
+       2.0,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.97,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.25,
+      "at": [
+       10.2,
+       -23.7,
+       261.8
+      ],
+      "size": [
+       0.2,
+       2.2,
+       0.2
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "crotch_strut": {
+    "p1": 0.541,
+    "below_05_pct": 0.79,
+    "thin_walls": [
+     {
+      "area_mm2": 0.82,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.17,
+      "at": [
+       -14.0,
+       22.3,
+       270.5
+      ],
+      "size": [
+       0.3,
+       2.8,
+       0.1
+      ]
+     },
+     {
+      "area_mm2": 0.82,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.2,
+      "at": [
+       -15.3,
+       23.1,
+       272.8
+      ],
+      "size": [
+       0.2,
+       3.2,
+       0.3
+      ]
+     },
+     {
+      "area_mm2": 0.56,
+      "median": 0.251,
+      "min": 0.251,
+      "reach_mm": 0.24,
+      "at": [
+       -12.7,
+       22.6,
+       272.7
+      ],
+      "size": [
+       0.1,
+       3.1,
+       0.3
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "crotch_plate": {
+    "p1": 0.358,
+    "below_05_pct": 1.92,
+    "thin_walls": [],
+    "rays_missed": 1
+   },
+   "belt_white": {
+    "p1": 0.253,
+    "below_05_pct": 2.71,
+    "thin_walls": [
+     {
+      "area_mm2": 0.13,
+      "median": 0.2,
+      "min": 0.2,
+      "reach_mm": 0.15,
+      "at": [
+       -33.3,
+       -3.0,
+       286.5
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.13,
+      "median": 0.307,
+      "min": 0.307,
+      "reach_mm": 0.09,
+      "at": [
+       -32.3,
+       -5.0,
+       286.8
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "belt_gold": {
+    "p1": 0.334,
+    "below_05_pct": 2.01,
+    "thin_walls": [
+     {
+      "area_mm2": 0.14,
+      "median": 0.023,
+      "min": 0.023,
+      "reach_mm": 0.18,
+      "at": [
+       -38.2,
+       6.9,
+       286.5
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "area_mm2": 0.14,
+      "median": 0.2,
+      "min": 0.2,
+      "reach_mm": 0.36,
+      "at": [
+       -28.4,
+       -18.7,
+       274.2
+      ],
+      "size": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "rays_missed": 0
+   },
+   "stand_plug": {
+    "p1": 0.748,
+    "below_05_pct": 0.0,
+    "thin_walls": [],
+    "rays_missed": 0
+   }
+  }
+ },
+ "changed_parts": {
+  "what": "13 khối đã đổi + thigh_spear, so với bộ 139",
+  "thin_places": {
+   "method": "20 tia mỗi mm², cùng cách đo cho bản cũ và bản mới; thin_05/03 = diện tích có hai mặt gần song song mà dày dưới 0,5/0,3 mm (tính cả hai mặt); old_places: chỗ mỏng của bản cũ, thin_there_in_other_mm2 = phần còn mỏng ở đúng chỗ đó trong bản mới; places_now: chỗ mỏng của bản mới, thin_there_in_other_mm2 = phần đã mỏng sẵn trong bản cũ (0 là chỗ mới). reach_mm khoảng 0,6 trở xuống chỉ là gờ ở mép",
+   "parts": {
+    "belt_liner": {
+     "before": {
+      "volume_mm3": 1895.89,
+      "p1": 0.604,
+      "thin_05_mm2": 9.9,
+      "thin_03_mm2": 8.2,
+      "under_03_with_edges_mm2": 14.85,
+      "places": 11
+     },
+     "after": {
+      "volume_mm3": 1894.86,
+      "p1": 0.655,
+      "thin_05_mm2": 4.0,
+      "thin_03_mm2": 3.1,
+      "under_03_with_edges_mm2": 8.8,
+      "places": 9
+     },
+     "old_places": [
+      {
+       "area_mm2": 3.35,
+       "median": 0.039,
+       "min": 0.005,
+       "reach_mm": 0.54,
+       "at": [
+        -27.8,
+        -20.3,
+        274.3
+       ],
+       "size": [
+        1.5,
+        1.6,
+        1.8
+       ],
+       "thin_there_in_other_mm2": 1.25,
+       "median_there_in_other": 0.022,
+       "surface_kept_pct": 37
+      },
+      {
+       "area_mm2": 1.8,
+       "median": 0.05,
+       "min": 0.007,
+       "reach_mm": 0.39,
+       "at": [
+        -30.1,
+        34.0,
+        272.1
+       ],
+       "size": [
+        1.5,
+        1.0,
+        1.8
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": 2.75,
+       "surface_kept_pct": 3
+      },
+      {
+       "area_mm2": 1.3,
+       "median": 0.031,
+       "min": 0.007,
+       "reach_mm": 0.31,
+       "at": [
+        -32.4,
+        -4.5,
+        286.8
+       ],
+       "size": [
+        1.0,
+        1.2,
+        1.3
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": null,
+       "surface_kept_pct": 0
+      },
+      {
+       "area_mm2": 0.85,
+       "median": 0.023,
+       "min": 0.007,
+       "reach_mm": 0.39,
+       "at": [
+        -38.1,
+        6.7,
+        286.2
+       ],
+       "size": [
+        0.6,
+        1.0,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.85,
+       "median_there_in_other": 0.022,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.377,
+       "min": 0.304,
+       "reach_mm": 0.47,
+       "at": [
+        -1.9,
+        -26.3,
+        261.2
+       ],
+       "size": [
+        1.2,
+        0.5,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.377,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.077,
+       "min": 0.006,
+       "reach_mm": 0.22,
+       "at": [
+        -25.0,
+        -18.1,
+        280.1
+       ],
+       "size": [
+        1.3,
+        0.4,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.068,
+       "surface_kept_pct": 83
+      },
+      {
+       "area_mm2": 0.55,
+       "median": 0.127,
+       "min": 0.114,
+       "reach_mm": 0.2,
+       "at": [
+        -29.6,
+        31.9,
+        272.1
+       ],
+       "size": [
+        0.3,
+        0.2,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.129,
+       "surface_kept_pct": 91
+      },
+      {
+       "area_mm2": 0.35,
+       "median": 0.125,
+       "min": 0.009,
+       "reach_mm": 0.3,
+       "at": [
+        -24.1,
+        -17.5,
+        281.8
+       ],
+       "size": [
+        1.3,
+        0.3,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.35,
+       "median_there_in_other": 0.125,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.3,
+       "median": 0.483,
+       "min": 0.461,
+       "reach_mm": 0.31,
+       "at": [
+        -10.9,
+        -26.5,
+        262.8
+       ],
+       "size": [
+        0.4,
+        0.5,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.3,
+       "median_there_in_other": 0.483,
+       "surface_kept_pct": 100
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 1.15,
+       "median": 0.027,
+       "min": 0.007,
+       "reach_mm": 0.41,
+       "at": [
+        -27.8,
+        -19.7,
+        275.1
+       ],
+       "size": [
+        1.0,
+        0.5,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 1.15,
+       "median_there_in_other": 0.027,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.85,
+       "median": 0.403,
+       "min": 0.321,
+       "reach_mm": 0.32,
+       "at": [
+        -1.8,
+        -26.3,
+        261.1
+       ],
+       "size": [
+        1.1,
+        0.5,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.85,
+       "median_there_in_other": 0.403,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.8,
+       "median": 0.033,
+       "min": 0.009,
+       "reach_mm": 0.44,
+       "at": [
+        -38.0,
+        6.8,
+        286.2
+       ],
+       "size": [
+        0.5,
+        1.5,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.8,
+       "median_there_in_other": 0.033,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.65,
+       "median": 0.099,
+       "min": 0.012,
+       "reach_mm": 0.23,
+       "at": [
+        -24.9,
+        -18.1,
+        280.1
+       ],
+       "size": [
+        1.4,
+        0.4,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.65,
+       "median_there_in_other": 0.099,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.25,
+       "median": 0.045,
+       "min": 0.017,
+       "reach_mm": 0.17,
+       "at": [
+        -24.3,
+        -17.5,
+        281.9
+       ],
+       "size": [
+        1.4,
+        0.3,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.25,
+       "median_there_in_other": 0.045,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.15,
+       "median": 0.13,
+       "min": 0.12,
+       "reach_mm": 0.2,
+       "at": [
+        -29.5,
+        31.9,
+        272.2
+       ],
+       "size": [
+        0.2,
+        0.2,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.15,
+       "median_there_in_other": 0.13,
+       "surface_kept_pct": 100
+      }
+     ]
+    },
+    "buttock_rim": {
+     "before": {
+      "volume_mm3": 1800.0,
+      "p1": 0.574,
+      "thin_05_mm2": 3.2,
+      "thin_03_mm2": 2.9,
+      "under_03_with_edges_mm2": 11.2,
+      "places": 4
+     },
+     "after": {
+      "volume_mm3": 1799.04,
+      "p1": 0.608,
+      "thin_05_mm2": 0.2,
+      "thin_03_mm2": 0.2,
+      "under_03_with_edges_mm2": 6.6,
+      "places": 2
+     },
+     "old_places": [
+      {
+       "area_mm2": 1.95,
+       "median": 0.023,
+       "min": 0.006,
+       "reach_mm": 0.56,
+       "at": [
+        -43.2,
+        -14.3,
+        267.2
+       ],
+       "size": [
+        1.3,
+        1.6,
+        1.9
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": 2.026,
+       "surface_kept_pct": 3
+      },
+      {
+       "area_mm2": 0.8,
+       "median": 0.027,
+       "min": 0.006,
+       "reach_mm": 0.42,
+       "at": [
+        -13.5,
+        -25.1,
+        229.0
+       ],
+       "size": [
+        1.3,
+        0.6,
+        1.5
+       ],
+       "thin_there_in_other_mm2": 0.05,
+       "median_there_in_other": 0.001,
+       "surface_kept_pct": 6
+      },
+      {
+       "area_mm2": 0.35,
+       "median": 0.007,
+       "min": 0.006,
+       "reach_mm": 0.15,
+       "at": [
+        -25.3,
+        -27.2,
+        253.5
+       ],
+       "size": [
+        0.3,
+        0.1,
+        0.9
+       ],
+       "thin_there_in_other_mm2": 0.35,
+       "median_there_in_other": 0.007,
+       "surface_kept_pct": 100
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 0.15,
+       "median": 0.008,
+       "min": 0.005,
+       "reach_mm": 0.14,
+       "at": [
+        -25.3,
+        -27.2,
+        253.2
+       ],
+       "size": [
+        0.0,
+        0.1,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.1,
+       "median_there_in_other": 0.005,
+       "surface_kept_pct": 67
+      }
+     ]
+    },
+    "front_cover": {
+     "before": {
+      "volume_mm3": 4215.99,
+      "p1": 0.68,
+      "thin_05_mm2": 15.05,
+      "thin_03_mm2": 11.4,
+      "under_03_with_edges_mm2": 19.7,
+      "places": 16
+     },
+     "after": {
+      "volume_mm3": 4215.45,
+      "p1": 0.71,
+      "thin_05_mm2": 9.35,
+      "thin_03_mm2": 6.3,
+      "under_03_with_edges_mm2": 15.25,
+      "places": 14
+     },
+     "old_places": [
+      {
+       "area_mm2": 2.95,
+       "median": 0.318,
+       "min": 0.187,
+       "reach_mm": 0.95,
+       "at": [
+        -0.0,
+        15.9,
+        228.3
+       ],
+       "size": [
+        2.2,
+        0.8,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 2.95,
+       "median_there_in_other": 0.318,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 1.5,
+       "median": 0.294,
+       "min": 0.243,
+       "reach_mm": 1.36,
+       "at": [
+        0.3,
+        11.2,
+        228.3
+       ],
+       "size": [
+        3.3,
+        0.4,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 1.5,
+       "median_there_in_other": 0.294,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 1.45,
+       "median": 0.022,
+       "min": 0.006,
+       "reach_mm": 0.67,
+       "at": [
+        4.7,
+        33.9,
+        234.8
+       ],
+       "size": [
+        1.3,
+        0.9,
+        0.8
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": null,
+       "surface_kept_pct": 0
+      },
+      {
+       "area_mm2": 1.3,
+       "median": 0.034,
+       "min": 0.006,
+       "reach_mm": 0.42,
+       "at": [
+        -4.7,
+        33.9,
+        234.8
+       ],
+       "size": [
+        1.1,
+        1.0,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": null,
+       "surface_kept_pct": 0
+      },
+      {
+       "area_mm2": 1.3,
+       "median": 0.014,
+       "min": 0.006,
+       "reach_mm": 0.23,
+       "at": [
+        9.1,
+        40.2,
+        260.5
+       ],
+       "size": [
+        1.0,
+        0.4,
+        1.6
+       ],
+       "thin_there_in_other_mm2": 0.75,
+       "median_there_in_other": 0.012,
+       "surface_kept_pct": 58
+      },
+      {
+       "area_mm2": 1.1,
+       "median": 0.012,
+       "min": 0.006,
+       "reach_mm": 0.21,
+       "at": [
+        -9.1,
+        40.2,
+        260.4
+       ],
+       "size": [
+        1.1,
+        0.5,
+        2.0
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.012,
+       "surface_kept_pct": 64
+      },
+      {
+       "area_mm2": 0.9,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.21,
+       "at": [
+        4.0,
+        29.4,
+        258.5
+       ],
+       "size": [
+        0.3,
+        2.7,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.8,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 89
+      },
+      {
+       "area_mm2": 0.8,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.19,
+       "at": [
+        -4.1,
+        29.4,
+        258.5
+       ],
+       "size": [
+        0.3,
+        2.6,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.75,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 94
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.16,
+       "at": [
+        2.7,
+        29.5,
+        260.8
+       ],
+       "size": [
+        0.2,
+        2.8,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.22,
+       "at": [
+        -5.2,
+        29.8,
+        260.8
+       ],
+       "size": [
+        0.2,
+        3.1,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.55,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 79
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.381,
+       "min": 0.357,
+       "reach_mm": 0.32,
+       "at": [
+        -5.4,
+        33.3,
+        236.8
+       ],
+       "size": [
+        0.5,
+        0.9,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.381,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.2,
+       "at": [
+        5.4,
+        29.6,
+        260.7
+       ],
+       "size": [
+        0.1,
+        2.5,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.55,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 92
+      },
+      {
+       "area_mm2": 0.5,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.26,
+       "at": [
+        -2.7,
+        29.8,
+        260.7
+       ],
+       "size": [
+        0.2,
+        2.3,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.45,
+       "median": 0.396,
+       "min": 0.361,
+       "reach_mm": 0.28,
+       "at": [
+        5.3,
+        33.2,
+        236.9
+       ],
+       "size": [
+        0.5,
+        0.7,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.45,
+       "median_there_in_other": 0.396,
+       "surface_kept_pct": 100
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 2.15,
+       "median": 0.278,
+       "min": 0.202,
+       "reach_mm": 0.88,
+       "at": [
+        -0.0,
+        15.9,
+        228.4
+       ],
+       "size": [
+        2.0,
+        0.6,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 2.15,
+       "median_there_in_other": 0.278,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 1.35,
+       "median": 0.306,
+       "min": 0.248,
+       "reach_mm": 1.39,
+       "at": [
+        0.1,
+        11.2,
+        228.3
+       ],
+       "size": [
+        3.3,
+        0.3,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 1.35,
+       "median_there_in_other": 0.306,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.85,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.19,
+       "at": [
+        -2.7,
+        29.4,
+        260.8
+       ],
+       "size": [
+        0.2,
+        2.8,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.85,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.419,
+       "min": 0.358,
+       "reach_mm": 0.31,
+       "at": [
+        -5.3,
+        33.3,
+        236.8
+       ],
+       "size": [
+        0.6,
+        1.0,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.419,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.65,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.2,
+       "at": [
+        -5.3,
+        29.1,
+        260.8
+       ],
+       "size": [
+        0.2,
+        2.9,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.65,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.65,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.22,
+       "at": [
+        5.3,
+        29.7,
+        260.7
+       ],
+       "size": [
+        0.2,
+        2.7,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 77
+      },
+      {
+       "area_mm2": 0.65,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.23,
+       "at": [
+        2.7,
+        29.2,
+        260.8
+       ],
+       "size": [
+        0.2,
+        2.8,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.6,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 92
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.012,
+       "min": 0.005,
+       "reach_mm": 0.2,
+       "at": [
+        -8.9,
+        40.1,
+        260.3
+       ],
+       "size": [
+        1.1,
+        0.2,
+        2.0
+       ],
+       "thin_there_in_other_mm2": 0.55,
+       "median_there_in_other": 0.011,
+       "surface_kept_pct": 92
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.2,
+       "at": [
+        3.9,
+        29.6,
+        258.5
+       ],
+       "size": [
+        0.3,
+        2.9,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.6,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.383,
+       "min": 0.357,
+       "reach_mm": 0.24,
+       "at": [
+        5.4,
+        33.3,
+        236.8
+       ],
+       "size": [
+        0.6,
+        1.0,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.6,
+       "median_there_in_other": 0.383,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.25,
+       "median": 0.007,
+       "min": 0.006,
+       "reach_mm": 0.12,
+       "at": [
+        9.1,
+        40.1,
+        260.3
+       ],
+       "size": [
+        0.3,
+        0.2,
+        1.4
+       ],
+       "thin_there_in_other_mm2": 0.2,
+       "median_there_in_other": 0.007,
+       "surface_kept_pct": 80
+      },
+      {
+       "area_mm2": 0.2,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.24,
+       "at": [
+        -4.1,
+        29.5,
+        258.5
+       ],
+       "size": [
+        0.3,
+        3.1,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.2,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      }
+     ]
+    },
+    "knee_barrel": {
+     "before": {
+      "volume_mm3": 251.7,
+      "p1": 0.645,
+      "thin_05_mm2": 0.13,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 0.71,
+      "places": 2
+     },
+     "after": {
+      "volume_mm3": 242.07,
+      "p1": 0.393,
+      "thin_05_mm2": 0.04,
+      "thin_03_mm2": 0.04,
+      "under_03_with_edges_mm2": 3.27,
+      "places": 0
+     },
+     "old_places": [],
+     "places_now": []
+    },
+    "knee_barrel_gap": {
+     "before": {
+      "volume_mm3": 162.54,
+      "p1": 0.059,
+      "thin_05_mm2": 13.43,
+      "thin_03_mm2": 11.23,
+      "under_03_with_edges_mm2": 30.04,
+      "places": 2
+     },
+     "after": {
+      "volume_mm3": 171.98,
+      "p1": 0.304,
+      "thin_05_mm2": 2.07,
+      "thin_03_mm2": 0.74,
+      "under_03_with_edges_mm2": 4.52,
+      "places": 2
+     },
+     "old_places": [
+      {
+       "area_mm2": 7.3,
+       "median": 0.095,
+       "min": 0.054,
+       "reach_mm": 0.49,
+       "at": [
+        -43.7,
+        -1.3,
+        148.6
+       ],
+       "size": [
+        14.4,
+        3.8,
+        4.2
+       ],
+       "thin_there_in_other_mm2": 1.28,
+       "median_there_in_other": 0.339,
+       "surface_kept_pct": 27
+      },
+      {
+       "area_mm2": 6.14,
+       "median": 0.093,
+       "min": 0.008,
+       "reach_mm": 0.56,
+       "at": [
+        -43.2,
+        -1.0,
+        140.5
+       ],
+       "size": [
+        14.4,
+        3.4,
+        6.9
+       ],
+       "thin_there_in_other_mm2": 0.08,
+       "median_there_in_other": 3.592,
+       "surface_kept_pct": 22
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 1.87,
+       "median": 0.327,
+       "min": 0.282,
+       "reach_mm": 0.49,
+       "at": [
+        -47.8,
+        -2.6,
+        150.1
+       ],
+       "size": [
+        1.0,
+        1.0,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 1.4,
+       "median_there_in_other": 0.346,
+       "surface_kept_pct": 75
+      },
+      {
+       "area_mm2": 0.2,
+       "median": 0.092,
+       "min": 0.09,
+       "reach_mm": 0.16,
+       "at": [
+        -41.1,
+        -0.4,
+        141.8
+       ],
+       "size": [
+        0.2,
+        0.1,
+        0.8
+       ],
+       "thin_there_in_other_mm2": 0.2,
+       "median_there_in_other": 0.092,
+       "surface_kept_pct": 100
+      }
+     ]
+    },
+    "knee_block": {
+     "before": {
+      "volume_mm3": 4834.66,
+      "p1": 1.05,
+      "thin_05_mm2": 0.35,
+      "thin_03_mm2": 0.35,
+      "under_03_with_edges_mm2": 5.15,
+      "places": 1
+     },
+     "after": {
+      "volume_mm3": 4834.55,
+      "p1": 1.05,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 3.45,
+      "places": 0
+     },
+     "old_places": [
+      {
+       "area_mm2": 0.35,
+       "median": 0.022,
+       "min": 0.009,
+       "reach_mm": 0.2,
+       "at": [
+        -43.0,
+        12.6,
+        142.3
+       ],
+       "size": [
+        0.2,
+        0.1,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": null,
+       "surface_kept_pct": 0
+      }
+     ],
+     "places_now": []
+    },
+    "rear_plate": {
+     "before": {
+      "volume_mm3": 1899.73,
+      "p1": 1.446,
+      "thin_05_mm2": 4.0,
+      "thin_03_mm2": 4.0,
+      "under_03_with_edges_mm2": 4.25,
+      "places": 6
+     },
+     "after": {
+      "volume_mm3": 1912.16,
+      "p1": 0.8,
+      "thin_05_mm2": 3.85,
+      "thin_03_mm2": 3.85,
+      "under_03_with_edges_mm2": 7.15,
+      "places": 6
+     },
+     "old_places": [
+      {
+       "area_mm2": 0.85,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.2,
+       "at": [
+        -12.8,
+        -23.7,
+        261.8
+       ],
+       "size": [
+        0.2,
+        3.3,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.8,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 94
+      },
+      {
+       "area_mm2": 0.8,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.2,
+       "at": [
+        10.2,
+        -24.3,
+        261.8
+       ],
+       "size": [
+        0.2,
+        2.7,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.8,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.75,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.24,
+       "at": [
+        -11.5,
+        -23.6,
+        259.5
+       ],
+       "size": [
+        0.3,
+        2.8,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.65,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 87
+      },
+      {
+       "area_mm2": 0.7,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.25,
+       "at": [
+        11.5,
+        -23.7,
+        259.5
+       ],
+       "size": [
+        0.3,
+        3.0,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.65,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 93
+      },
+      {
+       "area_mm2": 0.5,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.24,
+       "at": [
+        -10.1,
+        -23.8,
+        261.7
+       ],
+       "size": [
+        0.2,
+        2.5,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.4,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.25,
+       "at": [
+        12.8,
+        -23.7,
+        261.8
+       ],
+       "size": [
+        0.1,
+        2.8,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.3,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 75
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 0.85,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.19,
+       "at": [
+        -11.5,
+        -23.9,
+        259.5
+       ],
+       "size": [
+        0.2,
+        3.2,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.75,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 88
+      },
+      {
+       "area_mm2": 0.75,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.19,
+       "at": [
+        -10.1,
+        -23.6,
+        261.7
+       ],
+       "size": [
+        0.2,
+        3.2,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.7,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 93
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.15,
+       "at": [
+        11.4,
+        -23.6,
+        259.5
+       ],
+       "size": [
+        0.3,
+        3.2,
+        0.1
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 83
+      },
+      {
+       "area_mm2": 0.6,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.21,
+       "at": [
+        10.2,
+        -24.0,
+        261.8
+       ],
+       "size": [
+        0.2,
+        3.3,
+        0.2
+       ],
+       "thin_there_in_other_mm2": 0.6,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 100
+      },
+      {
+       "area_mm2": 0.55,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.19,
+       "at": [
+        -12.8,
+        -24.2,
+        261.8
+       ],
+       "size": [
+        0.2,
+        2.7,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.5,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 91
+      },
+      {
+       "area_mm2": 0.5,
+       "median": 0.251,
+       "min": 0.251,
+       "reach_mm": 0.23,
+       "at": [
+        12.8,
+        -23.1,
+        261.8
+       ],
+       "size": [
+        0.2,
+        2.1,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.45,
+       "median_there_in_other": 0.251,
+       "surface_kept_pct": 90
+      }
+     ]
+    },
+    "roll_cover": {
+     "before": {
+      "volume_mm3": 577.54,
+      "p1": 1.2,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 0.0,
+      "places": 0
+     },
+     "after": {
+      "volume_mm3": 565.06,
+      "p1": 0.75,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 0.0,
+      "places": 0
+     },
+     "old_places": [],
+     "places_now": []
+    },
+    "shin_bone": {
+     "before": {
+      "volume_mm3": 13004.0,
+      "p1": 0.81,
+      "thin_05_mm2": 2.95,
+      "thin_03_mm2": 2.5,
+      "under_03_with_edges_mm2": 20.2,
+      "places": 4
+     },
+     "after": {
+      "volume_mm3": 13003.68,
+      "p1": 0.818,
+      "thin_05_mm2": 1.9,
+      "thin_03_mm2": 1.75,
+      "under_03_with_edges_mm2": 18.45,
+      "places": 4
+     },
+     "old_places": [
+      {
+       "area_mm2": 1.45,
+       "median": 0.15,
+       "min": 0.015,
+       "reach_mm": 0.69,
+       "at": [
+        -49.9,
+        -7.8,
+        135.1
+       ],
+       "size": [
+        1.5,
+        1.0,
+        0.7
+       ],
+       "thin_there_in_other_mm2": 1.2,
+       "median_there_in_other": 0.158,
+       "surface_kept_pct": 83
+      },
+      {
+       "area_mm2": 1.05,
+       "median": 0.04,
+       "min": 0.011,
+       "reach_mm": 0.5,
+       "at": [
+        -48.9,
+        -9.9,
+        136.8
+       ],
+       "size": [
+        1.3,
+        0.4,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": null,
+       "surface_kept_pct": 0
+      },
+      {
+       "area_mm2": 0.35,
+       "median": 0.425,
+       "min": 0.421,
+       "reach_mm": 0.18,
+       "at": [
+        -45.6,
+        -2.2,
+        130.3
+       ],
+       "size": [
+        0.2,
+        0.4,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.35,
+       "median_there_in_other": 0.425,
+       "surface_kept_pct": 100
+      }
+     ],
+     "places_now": [
+      {
+       "area_mm2": 1.55,
+       "median": 0.169,
+       "min": 0.008,
+       "reach_mm": 0.46,
+       "at": [
+        -49.7,
+        -7.8,
+        135.2
+       ],
+       "size": [
+        2.5,
+        2.2,
+        1.8
+       ],
+       "thin_there_in_other_mm2": 1.4,
+       "median_there_in_other": 0.172,
+       "surface_kept_pct": 90
+      },
+      {
+       "area_mm2": 0.15,
+       "median": 0.435,
+       "min": 0.421,
+       "reach_mm": 0.17,
+       "at": [
+        -45.6,
+        -2.2,
+        130.4
+       ],
+       "size": [
+        0.3,
+        0.5,
+        0.3
+       ],
+       "thin_there_in_other_mm2": 0.15,
+       "median_there_in_other": 0.435,
+       "surface_kept_pct": 100
+      }
+     ]
+    },
+    "stand_plug": {
+     "before": {
+      "volume_mm3": 553.53,
+      "p1": 0.939,
+      "thin_05_mm2": 6.85,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 0.0,
+      "places": 1
+     },
+     "after": {
+      "volume_mm3": 726.77,
+      "p1": 0.746,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 0.0,
+      "places": 0
+     },
+     "old_places": [
+      {
+       "area_mm2": 6.85,
+       "median": 0.496,
+       "min": 0.496,
+       "reach_mm": 0.81,
+       "at": [
+        -0.0,
+        -25.0,
+        245.8
+       ],
+       "size": [
+        1.9,
+        1.9,
+        0.5
+       ],
+       "thin_there_in_other_mm2": 0.0,
+       "median_there_in_other": 1.0,
+       "surface_kept_pct": 50
+      }
+     ],
+     "places_now": []
+    },
+    "thigh_shell_inner": {
+     "before": {
+      "volume_mm3": 1779.2,
+      "p1": 0.356,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 21.6,
+      "places": 0
+     },
+     "after": {
+      "volume_mm3": 1737.02,
+      "p1": 0.363,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 20.2,
+      "places": 0
+     },
+     "old_places": [],
+     "places_now": []
+    },
+    "thigh_shell_outer": {
+     "before": {
+      "volume_mm3": 10931.25,
+      "p1": 0.916,
+      "thin_05_mm2": 0.15,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 14.7,
+      "places": 1
+     },
+     "after": {
+      "volume_mm3": 10901.63,
+      "p1": 0.848,
+      "thin_05_mm2": 0.05,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 19.5,
+      "places": 0
+     },
+     "old_places": [
+      {
+       "area_mm2": 0.15,
+       "median": 0.454,
+       "min": 0.438,
+       "reach_mm": 0.16,
+       "at": [
+        -49.1,
+        14.1,
+        266.2
+       ],
+       "size": [
+        0.2,
+        0.2,
+        0.4
+       ],
+       "thin_there_in_other_mm2": 0.15,
+       "median_there_in_other": 0.454,
+       "surface_kept_pct": 100
+      }
+     ],
+     "places_now": []
+    },
+    "thigh_spear": {
+     "after": {
+      "volume_mm3": 202.62,
+      "p1": 0.145,
+      "thin_05_mm2": 0.0,
+      "thin_03_mm2": 0.0,
+      "under_03_with_edges_mm2": 11.47,
+      "places": 0
+     },
+     "places_now": []
+    }
+   }
+  },
+  "gaps": {
+   "poses": 202,
+   "reach_mm": "2; 5 cho L:roll_cover, L:thigh_spear, M:rear_plate_arm, M:stand_plug",
+   "parts": {
+    "L:belt_liner": {
+     "moving": [
+      {
+       "other": "L:roll_horn",
+       "gap_mm": 0.302,
+       "at": "hông: fwd-10 out+10"
+      },
+      {
+       "other": "L:buttock_rim",
+       "gap_mm": 0.533,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:buttock_shell",
+       "gap_mm": 0.6,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:thigh_carbon_front",
+       "gap_mm": 0.621,
+       "at": "hông: fwd+45 out+20"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:roll_servo",
+       "gap_mm": 0.011,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:rear_plate",
+       "gap_mm": 0.027,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_white",
+       "gap_mm": 0.029,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_gold",
+       "gap_mm": 0.034,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:crotch_strut",
+       "gap_mm": 0.074,
+       "overlap_mm3": 0.0,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:roll_horn",
+       "gap_mm": 0.306,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_liner",
+       "gap_mm": 0.382,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:buttock_rim",
+       "gap_mm": 0.935,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:bearing_roll_front",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:buttock_rim": {
+     "moving": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.3,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:thigh_inner_black",
+       "gap_mm": 0.507,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 0.533,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "M:rear_plate",
+       "gap_mm": 0.896,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:belt_gold",
+       "gap_mm": 1.126,
+       "at": "hông: fwd-10 out+20"
+      },
+      {
+       "other": "L:thigh_carbon_front",
+       "gap_mm": 1.299,
+       "at": "hông: fwd+45 out-5"
+      },
+      {
+       "other": "L:roll_shaft",
+       "gap_mm": 1.873,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "M:stand_plug",
+       "gap_mm": 4.102,
+       "at": "hông: fwd-10 out-5"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:hip_yoke",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:buttock_shell",
+       "gap_mm": 0.037,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:hip_drum",
+       "gap_mm": 0.063,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.3,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:pitch_cover",
+       "gap_mm": 0.7,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_inner_black",
+       "gap_mm": 0.844,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 0.935,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:bearing_roll_rear",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_gold",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:pitch_servo",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "M:front_cover": {
+     "moving": [
+      {
+       "other": "L:hip_strut",
+       "gap_mm": 0.511,
+       "at": "hông: fwd+45 out-5"
+      },
+      {
+       "other": "L:thigh_inner_black",
+       "gap_mm": 0.667,
+       "at": "hông: fwd+30 out-5"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "M:crotch_plate",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.009,
+       "reason": null
+      },
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.276,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:crotch_strut",
+       "gap_mm": 0.125,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:crotch_strut",
+       "gap_mm": 0.125,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_white",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:waist_servo",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_white",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "M:rear_plate": {
+     "moving": [
+      {
+       "other": "L:buttock_shell",
+       "gap_mm": 0.461,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:buttock_rim",
+       "gap_mm": 0.896,
+       "at": "hông: fwd-10 out-5"
+      }
+     ],
+     "touches_beyond_limits": {
+      "L:buttock_shell": [
+       "hông: out-7",
+       "hông: out-6.5",
+       "hông: out-6"
+      ]
+     },
+     "same_body": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.284,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 0.027,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_liner",
+       "gap_mm": 0.034,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:stand_tube",
+       "gap_mm": 0.056,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:stand_plug",
+       "gap_mm": 0.084,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_white",
+       "gap_mm": 0.103,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_white",
+       "gap_mm": 0.103,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_gold",
+       "gap_mm": 0.126,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_gold",
+       "gap_mm": 0.126,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:buttock_rim",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:roll_cover": {
+     "moving": [],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.05,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:roll_servo",
+       "gap_mm": 0.15,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_gold",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_white",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "M:stand_plug": {
+     "moving": [
+      {
+       "other": "L:buttock_shell",
+       "gap_mm": 2.868,
+       "at": "hông: fwd-10 out-5"
+      },
+      {
+       "other": "L:buttock_rim",
+       "gap_mm": 4.102,
+       "at": "hông: fwd-10 out-5"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "M:stand_tube",
+       "gap_mm": 0.0,
+       "overlap_mm3": 392.218,
+       "reason": "hai khối dùng thay nhau, không lắp cùng lúc"
+      },
+      {
+       "other": "M:rear_plate",
+       "gap_mm": 0.084,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:thigh_shell_inner": {
+     "moving": [
+      {
+       "other": "L:knee_disc_in",
+       "gap_mm": 0.305,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:calf_spear",
+       "gap_mm": 0.336,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:shin_half_inn",
+       "gap_mm": 0.686,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:knee_hub_in",
+       "gap_mm": 0.764,
+       "at": "hông: fwd-10 out-5 knee+90"
+      }
+     ],
+     "touches_beyond_limits": {
+      "L:calf_spear": [
+       "gối: knee+91",
+       "gối: knee+92",
+       "gối: knee+94",
+       "gối: knee+96"
+      ],
+      "L:shin_half_inn": [
+       "gối: knee+92",
+       "gối: knee+94",
+       "gối: knee+96"
+      ]
+     },
+     "same_body": [
+      {
+       "other": "L:arch_side_in",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.002,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.204,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:thigh_spear",
+       "gap_mm": 0.048,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_carbon_rear",
+       "gap_mm": 0.18,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:arch_side_out",
+       "gap_mm": 0.19,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_shell_outer",
+       "gap_mm": 0.194,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_gold",
+       "gap_mm": 0.3,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:horn_cap",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_horn",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_link",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:thigh_shell_outer": {
+     "moving": [
+      {
+       "other": "L:knee_disc_out",
+       "gap_mm": 0.321,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:shin_half_out",
+       "gap_mm": 0.567,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:calf_spear",
+       "gap_mm": 0.589,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:knee_hub_out",
+       "gap_mm": 0.652,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:cup_liner_out",
+       "gap_mm": 0.969,
+       "at": "gối: knee+86"
+      },
+      {
+       "other": "L:hip_drum",
+       "gap_mm": 1.907,
+       "at": "hông: fwd+45 out-5"
+      }
+     ],
+     "touches_beyond_limits": {
+      "L:calf_spear": [
+       "gối: knee+92",
+       "gối: knee+94",
+       "gối: knee+96"
+      ],
+      "L:shin_half_out": [
+       "gối: knee+92",
+       "gối: knee+94",
+       "gối: knee+96"
+      ],
+      "L:knee_disc_out": [
+       "gối: knee+96"
+      ],
+      "L:knee_post_frame": [
+       "gối: knee+96"
+      ]
+     },
+     "same_body": [
+      {
+       "other": "L:arch_side_out",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.001,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_slot",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.007,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.312,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:thigh_spear",
+       "gap_mm": 0.049,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_carbon_front",
+       "gap_mm": 0.126,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:hip_well",
+       "gap_mm": 0.139,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_shell_inner",
+       "gap_mm": 0.194,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_carbon_rear",
+       "gap_mm": 0.201,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_hub_out",
+       "gap_mm": 0.701,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_disc_out",
+       "gap_mm": 0.958,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:thigh_spear": {
+     "moving": [
+      {
+       "other": "L:calf_spear",
+       "gap_mm": 0.651,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:shin_half_inn",
+       "gap_mm": 2.371,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:shin_half_out",
+       "gap_mm": 3.143,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:knee_post_frame",
+       "gap_mm": 3.398,
+       "at": "hông: fwd-10 out-5 knee+90"
+      },
+      {
+       "other": "L:knee_post_insert",
+       "gap_mm": 3.977,
+       "at": "hông: fwd-10 out-5 knee+90"
+      }
+     ],
+     "touches_beyond_limits": {
+      "L:calf_spear": [
+       "gối: knee+92",
+       "gối: knee+94",
+       "gối: knee+96",
+       "nẹp đùi, gối: knee+92",
+       "nẹp đùi, gối: knee+93",
+       "nẹp đùi, gối: knee+94",
+       "nẹp đùi, gối: knee+95",
+       "nẹp đùi, gối: knee+96"
+      ],
+      "L:shin_half_inn": [
+       "gối: knee+96",
+       "nẹp đùi, gối: knee+95",
+       "nẹp đùi, gối: knee+96"
+      ],
+      "L:shin_half_out": [
+       "gối: knee+96",
+       "nẹp đùi, gối: knee+96"
+      ]
+     },
+     "same_body": [
+      {
+       "other": "L:thigh_shell_inner",
+       "gap_mm": 0.048,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_shell_outer",
+       "gap_mm": 0.049,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_carbon_rear",
+       "gap_mm": 0.852,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:arch_side_out",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "M:rear_plate_arm": {
+     "moving": [
+      {
+       "other": "L:roll_horn",
+       "gap_mm": 4.0,
+       "at": "hông: fwd-10 out-5"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "M:pelvis_frame",
+       "gap_mm": 0.027,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "R:belt_liner",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:knee_barrel": {
+     "moving": [
+      {
+       "other": "L:knee_post_frame",
+       "gap_mm": 0.332,
+       "at": "gối: knee+89"
+      },
+      {
+       "other": "L:shin_bone",
+       "gap_mm": 0.508,
+       "at": "gối: knee+90"
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.591,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:knee_post_insert",
+       "gap_mm": 0.632,
+       "at": "gối: knee+90"
+      },
+      {
+       "other": "L:cup_liner_inn",
+       "gap_mm": 0.78,
+       "at": "gối: knee+90"
+      },
+      {
+       "other": "L:arch_side_in",
+       "gap_mm": 1.719,
+       "at": "gối: knee+90"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:knee_block",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.096,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_barrel_gap",
+       "gap_mm": 0.052,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_drum_out",
+       "gap_mm": 0.093,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_link_bar",
+       "gap_mm": 0.446,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.614,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:shin_bone",
+       "gap_mm": 0.677,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_drum_in",
+       "gap_mm": 0.797,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:carrier_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_hub_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_pin_upper",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:knee_barrel_gap": {
+     "moving": [
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.331,
+       "at": "gối: knee+84"
+      },
+      {
+       "other": "L:shin_bone",
+       "gap_mm": 0.541,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:cup_liner_inn",
+       "gap_mm": 0.651,
+       "at": "gối: knee+90"
+      },
+      {
+       "other": "L:knee_post_frame",
+       "gap_mm": 1.694,
+       "at": "gối: knee+90"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:knee_barrel",
+       "gap_mm": 0.052,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_link_bar",
+       "gap_mm": 0.133,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_drum_out",
+       "gap_mm": 0.227,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_drum_in",
+       "gap_mm": 0.331,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_block",
+       "gap_mm": 0.397,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.547,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:shin_bone",
+       "gap_mm": 0.582,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:carrier_in",
+       "gap_mm": 0.584,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:arch_side_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_disc_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:knee_block": {
+     "moving": [
+      {
+       "other": "L:slide_wire",
+       "gap_mm": 0.033,
+       "at": "gối: knee+5"
+      },
+      {
+       "other": "L:knee_link",
+       "gap_mm": 0.176,
+       "at": "gối: knee+25"
+      },
+      {
+       "other": "L:shin_bone",
+       "gap_mm": 0.29,
+       "at": "gối: knee+45"
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.29,
+       "at": "gối: knee+82"
+      },
+      {
+       "other": "L:thigh_carbon_front",
+       "gap_mm": 0.67,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:cup_liner_out",
+       "gap_mm": 0.697,
+       "at": "gối: knee+84"
+      },
+      {
+       "other": "L:cup_liner_inn",
+       "gap_mm": 0.705,
+       "at": "gối: knee+15"
+      },
+      {
+       "other": "L:arch_side_out",
+       "gap_mm": 1.214,
+       "at": "gối: knee-1"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:link_dowel",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_link_bar",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.018,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_drum_out",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.032,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_barrel",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.096,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_hub_in",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.117,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_hub_out",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.117,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_cap",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.133,
+       "reason": "ép (press_fit)"
+      },
+      {
+       "other": "L:knee_pin_lower",
+       "gap_mm": 0.001,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_pin_upper",
+       "gap_mm": 0.003,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:carrier_in",
+       "gap_mm": 0.022,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:link_dowel": {
+     "moving": [
+      {
+       "other": "L:knee_link",
+       "gap_mm": 0.045,
+       "at": "gối: knee+5"
+      },
+      {
+       "other": "L:front_plate",
+       "gap_mm": 1.038,
+       "at": "gối: knee+30"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:knee_block",
+       "gap_mm": 0.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_link",
+       "gap_mm": 0.047,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_hub_in",
+       "gap_mm": 0.099,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:carrier_in",
+       "gap_mm": 0.875,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:arch_side_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_disc_in",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:thigh_carbon_front",
+       "gap_mm": 1.0,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    },
+    "L:shin_bone": {
+     "moving": [
+      {
+       "other": "L:ankle_pin_pitch",
+       "gap_mm": 0.03,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:knee_pin_lower",
+       "gap_mm": 0.043,
+       "at": "gối: knee+15"
+      },
+      {
+       "other": "L:thigh_bone",
+       "gap_mm": 0.095,
+       "at": "gối: knee+70"
+      },
+      {
+       "other": "L:knee_block",
+       "gap_mm": 0.29,
+       "at": "gối: knee+45"
+      },
+      {
+       "other": "L:ankle_cross",
+       "gap_mm": 0.293,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:knee_drum_out",
+       "gap_mm": 0.314,
+       "at": "gối: knee+5"
+      },
+      {
+       "other": "L:ankle_hub_in",
+       "gap_mm": 0.442,
+       "at": "gối: knee-1"
+      },
+      {
+       "other": "L:ankle_hub_out",
+       "gap_mm": 0.443,
+       "at": "gối: knee-1"
+      }
+     ],
+     "touches_beyond_limits": {},
+     "same_body": [
+      {
+       "other": "L:knee_post_insert",
+       "gap_mm": 0.009,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:servo_clamp_mid",
+       "gap_mm": 0.016,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:ankle_pin_pitch",
+       "gap_mm": 0.03,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:cup_plug_in",
+       "gap_mm": 0.033,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:cup_plug_out",
+       "gap_mm": 0.033,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:cup_liner_out",
+       "gap_mm": 0.035,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:knee_pin_lower",
+       "gap_mm": 0.045,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:shin_half_inn",
+       "gap_mm": 0.049,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:shin_half_out",
+       "gap_mm": 0.049,
+       "overlap_mm3": 0.0,
+       "reason": null
+      },
+      {
+       "other": "L:ankle_servo_lower",
+       "gap_mm": 0.081,
+       "overlap_mm3": 0.0,
+       "reason": null
+      }
+     ]
+    }
+   },
+   "thigh_spear_to_calf_spear_by_knee": {
+    "70.0": ">5",
+    "71.0": ">5",
+    "72.0": ">5",
+    "73.0": ">5",
+    "74.0": ">5",
+    "75.0": ">5",
+    "76.0": ">5",
+    "77.0": ">5",
+    "78.0": ">5",
+    "79.0": ">5",
+    "80.0": ">5",
+    "81.0": ">5",
+    "82.0": 4.742,
+    "83.0": 4.207,
+    "84.0": 3.669,
+    "85.0": 3.142,
+    "86.0": 2.621,
+    "87.0": 2.105,
+    "88.0": 1.612,
+    "89.0": 1.128,
+    "90.0": 0.651,
+    "91.0": 0.169,
+    "92.0": 0.0,
+    "93.0": 0.0,
+    "94.0": 0.0,
+    "95.0": 0.0,
+    "96.0": 0.0
+   },
+   "rear_plate_to_buttock_shell_by_out": {
+    "-7.0": 0.0,
+    "-6.5": 0.0,
+    "-6.0": 0.0,
+    "-5.5": 0.192,
+    "-5.0": 0.461,
+    "-4.0": 1.0,
+    "-2.5": 1.819,
+    "0.0": ">2",
+    "5.0": ">2",
+    "10.0": ">2",
+    "15.0": ">2",
+    "20.0": ">2"
+   }
+  }
+ },
+ "kinematics": {
+  "axes": {
+   "hip_roll": {
+    "part": "roll_shaft",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "hip_pitch": {
+    "part": "pitch_shaft",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   },
+   "knee_upper": {
+    "part": "knee_pin_upper",
+    "off_mm": 0.0,
+    "tilt_deg": 0.002
+   },
+   "knee_lower": {
+    "part": "knee_pin_lower",
+    "off_mm": 0.0,
+    "tilt_deg": 0.002
+   },
+   "ankle_pitch": {
+    "part": "ankle_pin_pitch",
+    "off_mm": 0.0,
+    "tilt_deg": 0.005
+   },
+   "ankle_roll": {
+    "part": "ankle_pin_roll",
+    "off_mm": 0.0,
+    "tilt_deg": 0.002
+   },
+   "roll_servo_shaft": {
+    "part": "roll_horn",
+    "off_mm": 0.048,
+    "tilt_deg": 0.0
+   },
+   "pitch_servo_shaft": {
+    "part": "pitch_horn",
+    "off_mm": 0.048,
+    "tilt_deg": 0.0
+   },
+   "waist_yaw": {
+    "part": "waist_horn",
+    "off_mm": 0.0,
+    "tilt_deg": 0.0
+   }
+  },
+  "points": {
+   "knee_link.on_horn": {
+    "part": "link_pin",
+    "off_mm": 0.0
+   },
+   "knee_link.on_block": {
+    "part": "link_dowel",
+    "off_mm": 0.0
+   },
+   "pitch_link.on_horn": {
+    "part": "pitch_crank_pin",
+    "off_mm": 0.0
+   },
+   "pitch_link.on_flange": {
+    "part": "pitch_arm_pin",
+    "off_mm": 0.0
+   },
+   "roll_link.on_horn": {
+    "part": "roll_crank_pin",
+    "off_mm": 0.0
+   },
+   "roll_link.on_yoke": {
+    "part": "roll_arm_pin",
+    "off_mm": 0.0
+   },
+   "ankle_rod_upper.ball_on_horn": {
+    "part": "ankle_ball_pin_upper",
+    "off_mm": 0.001,
+    "vertices": 270
+   },
+   "ankle_rod_upper.ball_on_foot": {
+    "part": "ball_stud_up",
+    "off_mm": 0.001,
+    "vertices": 271
+   },
+   "ankle_rod_lower.ball_on_horn": {
+    "part": "ankle_ball_pin_lower",
+    "off_mm": 0.001,
+    "vertices": 274
+   },
+   "ankle_rod_lower.ball_on_foot": {
+    "part": "ball_stud_lo",
+    "off_mm": 0.001,
+    "vertices": 274
+   }
+  },
+  "signs": {
+   "fwd+30": "cổ chân ra trước (+y): +106.5 mm",
+   "out+15": "cổ chân ra ngoài (-x): -58.2 mm",
+   "knee+60": "cổ chân ra sau (-y): -89.2 mm",
+   "toe+15": "mũi chân lên (+z): +12.0 mm",
+   "roll+8": "đế ra ngoài (-x): -3.3 mm"
+  },
+  "wrong_signs": [],
+  "tables": {
+   "pitch_forward_to_servo": {
+    "rows": [
+     [
+      -10,
+      -14.48,
+      -14.48
+     ],
+     [
+      -5,
+      -7.15,
+      -7.15
+     ],
+     [
+      0,
+      0.0,
+      0.0
+     ],
+     [
+      5,
+      7.04,
+      7.04
+     ],
+     [
+      10,
+      14.05,
+      14.05
+     ],
+     [
+      15,
+      21.07,
+      21.07
+     ],
+     [
+      20,
+      28.16,
+      28.16
+     ],
+     [
+      25,
+      35.38,
+      35.38
+     ],
+     [
+      30,
+      42.82,
+      42.82
+     ],
+     [
+      35,
+      50.59,
+      50.59
+     ],
+     [
+      40,
+      58.91,
+      58.92
+     ],
+     [
+      45,
+      68.22,
+      68.22
+     ]
+    ],
+    "sign": -1,
+    "worst_deg": 0.005
+   },
+   "roll_outward_to_servo": {
+    "rows": [
+     [
+      -5,
+      -7.28,
+      -7.28
+     ],
+     [
+      0,
+      -0.0,
+      0.0
+     ],
+     [
+      5,
+      7.6,
+      7.6
+     ],
+     [
+      10,
+      15.66,
+      15.66
+     ],
+     [
+      15,
+      24.41,
+      24.41
+     ],
+     [
+      20,
+      34.4,
+      34.4
+     ]
+    ],
+    "sign": 1,
+    "worst_deg": 0.005
+   },
+   "knee_horn_to_block": {
+    "rows": [
+     [
+      -90.0,
+      -52.78,
+      -52.78
+     ],
+     [
+      -80.0,
+      -47.38,
+      -47.38
+     ],
+     [
+      -70.0,
+      -41.5,
+      -41.5
+     ],
+     [
+      -60.0,
+      -35.37,
+      -35.36
+     ],
+     [
+      -50.0,
+      -29.11,
+      -29.11
+     ],
+     [
+      -40.0,
+      -22.87,
+      -22.87
+     ],
+     [
+      -30.0,
+      -16.74,
+      -16.73
+     ],
+     [
+      -20.0,
+      -10.81,
+      -10.81
+     ],
+     [
+      -10.0,
+      -5.2,
+      -5.2
+     ],
+     [
+      0.0,
+      -0.0,
+      -0.0
+     ],
+     [
+      10.0,
+      4.68,
+      4.68
+     ],
+     [
+      20.0,
+      8.74,
+      8.74
+     ],
+     [
+      30.0,
+      12.06,
+      12.06
+     ],
+     [
+      40.0,
+      14.56,
+      14.56
+     ]
+    ],
+    "monotonic": true,
+    "worst_deg": 0.005
+   }
+  },
+  "reach": {
+   "fwd-10": {
+    "pitch": 14.48
+   },
+   "fwd+45": {
+    "pitch": -68.22
+   },
+   "out-5": {
+    "roll": -7.28
+   },
+   "out+20": {
+    "roll": 34.4
+   },
+   "knee-1": {
+    "knee": -1.01,
+    "slide_mm": 0.1
+   },
+   "knee+90": {
+    "knee": 75.88,
+    "slide_mm": -11.9
+   },
+   "toe-18": {
+    "ankle_upper": -20.82,
+    "ankle_lower": 20.29
+   },
+   "toe+18": {
+    "ankle_upper": 20.53,
+    "ankle_lower": -21.75
+   },
+   "roll-9": {
+    "ankle_upper": -5.49,
+    "ankle_lower": -3.48
+   },
+   "roll+9": {
+    "ankle_upper": 4.43,
+    "ankle_lower": 4.38
+   },
+   "toe-18 roll-9": {
+    "ankle_upper": -26.89,
+    "ankle_lower": 16.72
+   },
+   "toe-18 roll+9": {
+    "ankle_upper": -16.14,
+    "ankle_lower": 25.0
+   },
+   "toe+18 roll-9": {
+    "ankle_upper": 15.15,
+    "ankle_lower": -25.42
+   },
+   "toe+18 roll+9": {
+    "ankle_upper": 25.05,
+    "ankle_lower": -17.29
+   }
+  },
+  "lengths": {
+   "knee_link": {
+    "stated": 40.253,
+    "measured": 40.253
+   },
+   "ankle_rod_upper": {
+    "stated": 85.751,
+    "measured": 85.751
+   },
+   "ankle_rod_lower": {
+    "stated": 62.989,
+    "measured": 62.989
+   },
+   "pitch_link": {
+    "stated": 15.042,
+    "measured": 15.042
+   },
+   "roll_link": {
+    "stated": 16.62,
+    "measured": 16.62
+   },
+   "slide_wire": {
+    "stated": 13.966,
+    "measured": 13.966
+   }
+  },
+  "closure_error_mm": 0.00026,
+  "faults": []
+ },
+ "waist_horn": {
+  "range": [
+   -30,
+   30
+  ],
+  "overlaps": [
+   [
+    4.06,
+    30,
+    "M:waist_servo"
+   ],
+   [
+    4.06,
+    25,
+    "M:waist_servo"
+   ],
+   [
+    4.06,
+    20,
+    "M:waist_servo"
+   ],
+   [
+    4.06,
+    15,
+    "M:waist_servo"
+   ],
+   [
+    4.06,
+    10,
+    "M:waist_servo"
+   ]
+  ],
+  "contacts": []
+ },
+ "single_joint": {
+  "poses": 571,
+  "poses_inside_limits": 451,
+  "first_contact": {
+   "fwd-": {
+    "limit": -10,
+    "first_touch": -11.5,
+    "margin_deg": 1.5,
+    "pairs": [
+     {
+      "a": "L:thigh_bone",
+      "b": "L:hip_yoke",
+      "gap_at_limit_mm": 0.318
+     }
+    ],
+    "overlap_2deg_beyond": [
+     [
+      2.802,
+      "L:thigh_bone",
+      "L:hip_yoke"
+     ],
+     [
+      0.092,
+      "L:thigh_bone",
+      "L:pitch_servo"
+     ]
+    ]
+   },
+   "fwd+": {
+    "limit": 45,
+    "first_touch": 48.4,
+    "margin_deg": 3.4,
+    "pairs": [
+     {
+      "a": "L:thigh_carbon_front",
+      "b": "L:hip_drum",
+      "gap_at_limit_mm": 0.497
+     }
+    ],
+    "overlap_2deg_beyond": []
+   },
+   "out-": {
+    "limit": -5,
+    "first_touch": -5.9,
+    "margin_deg": 0.9,
+    "pairs": [
+     {
+      "a": "L:buttock_shell",
+      "b": "M:rear_plate",
+      "gap_at_limit_mm": 0.461
+     }
+    ],
+    "overlap_2deg_beyond": [
+     [
+      2.534,
+      "L:buttock_shell",
+      "M:rear_plate"
+     ]
+    ]
+   },
+   "out+": {
+    "limit": 20,
+    "first_touch": 23.6,
+    "margin_deg": 3.6,
+    "pairs": [
+     {
+      "a": "L:thigh_carbon_front",
+      "b": "L:belt_gold",
+      "gap_at_limit_mm": 0.933
+     }
+    ],
+    "overlap_2deg_beyond": []
+   },
+   "knee-": {
+    "limit": -1,
+    "first_touch": -5.2,
+    "margin_deg": 4.2,
+    "pairs": [
+     {
+      "a": "L:knee_skirt",
+      "b": "L:shin_half_inn",
+      "gap_at_limit_mm": 0.324
+     }
+    ],
+    "overlap_2deg_beyond": []
+   },
+   "knee+": {
+    "limit": 90,
+    "first_touch": 90.7,
+    "margin_deg": 0.7,
+    "pairs": [
+     {
+      "a": "L:thigh_shell_inner",
+      "b": "L:calf_spear",
+      "gap_at_limit_mm": 0.336
+     }
+    ],
+    "overlap_2deg_beyond": [
+     [
+      1.1,
+      "L:thigh_shell_inner",
+      "L:calf_spear"
+     ],
+     [
+      0.769,
+      "L:thigh_shell_inner",
+      "L:shin_half_inn"
+     ],
+     [
+      0.416,
+      "L:thigh_shell_outer",
+      "L:calf_spear"
+     ],
+     [
+      0.376,
+      "L:calf_spear",
+      "L:thigh_spear"
+     ]
+    ]
+   },
+   "toe-": {
+    "limit": -18,
+    "first_touch": -19.3,
+    "margin_deg": 1.3,
+    "pairs": [
+     {
+      "a": "L:collar_half_out",
+      "b": "L:ankle_ring_out",
+      "gap_at_limit_mm": 0.333
+     }
+    ],
+    "overlap_2deg_beyond": [
+     [
+      0.932,
+      "L:collar_half_out",
+      "L:ankle_ring_out"
+     ]
+    ]
+   },
+   "toe+": {
+    "limit": 18,
+    "first_touch": 19.4,
+    "margin_deg": 1.4,
+    "pairs": [
+     {
+      "a": "L:collar_half_out",
+      "b": "L:ankle_ring_out",
+      "gap_at_limit_mm": 0.346
+     },
+     {
+      "a": "L:instep_plate",
+      "b": "L:collar_half_out",
+      "gap_at_limit_mm": 0.419
+     }
+    ],
+    "overlap_2deg_beyond": [
+     [
+      0.484,
+      "L:collar_half_out",
+      "L:ankle_ring_out"
+     ],
+     [
+      0.344,
+      "L:instep_plate",
+      "L:collar_half_out"
+     ],
+     [
+      0.085,
+      "L:instep_plate",
+      "L:shin_front_plate"
+     ]
+    ]
+   },
+   "roll-": {
+    "limit": -9,
+    "first_touch": -11.1,
+    "margin_deg": 2.1,
+    "pairs": [
+     {
+      "a": "L:foot_core",
+      "b": "L:ankle_disc_in",
+      "gap_at_limit_mm": 0.366
+     }
+    ],
+    "overlap_2deg_beyond": []
+   },
+   "roll+": {
+    "limit": 9,
+    "first_touch": 11.2,
+    "margin_deg": 2.2,
+    "pairs": [
+     {
+      "a": "L:foot_core",
+      "b": "L:ankle_disc_out",
+      "gap_at_limit_mm": 0.339
+     }
+    ],
+    "overlap_2deg_beyond": []
+   }
+  },
+  "contacts_inside_limits": {}
+ },
+ "one_leg_combined": {
+  "poses": 800,
+  "sampled": "512 tư thế Sobol trong giới hạn + 32 góc của miền giới hạn + 256 tư thế có out -5..-4, gối 80..90",
+  "poses_with_contact": 0,
+  "contacts": {},
+  "pairs": [],
+  "light_touch": [],
+  "intended": [
+   {
+    "a": "L:roll_servo",
+    "b": "L:roll_horn",
+    "max_mm3": 4.06,
+    "at": "fwd-1.45 out+9.72 knee+54.29 toe-9.27 roll+6.22",
+    "poses": 800,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:pitch_servo",
+    "b": "L:pitch_horn",
+    "max_mm3": 4.06,
+    "at": "fwd-1.45 out+9.72 knee+54.29 toe-9.27 roll+6.22",
+    "poses": 800,
+    "reason": "hai khối mua vẽ chồng 0,1 mm dọc trục: mặt tay quay lún vào vai tròn bán kính 3,6 của servo; khoảng cách thật là ?"
+   },
+   {
+    "a": "L:roll_shaft",
+    "b": "L:bearing_roll_rear",
+    "max_mm3": 0.054,
+    "at": "fwd-4.52 out-3.86 knee+46.1 toe+17.4 roll+2.58",
+    "poses": 779,
+    "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+   },
+   {
+    "a": "L:roll_shaft",
+    "b": "L:bearing_roll_front",
+    "max_mm3": 0.054,
+    "at": "fwd-4.52 out-3.86 knee+46.1 toe+17.4 roll+2.58",
+    "poses": 779,
+    "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+   },
+   {
+    "a": "L:bearing_pitch_out",
+    "b": "L:pitch_shaft",
+    "max_mm3": 0.054,
+    "at": "fwd+18.76 out+11.55 knee+23.93 toe+9.92 roll-5.38",
+    "poses": 747,
+    "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+   },
+   {
+    "a": "L:bearing_pitch_in",
+    "b": "L:pitch_shaft",
+    "max_mm3": 0.054,
+    "at": "fwd+18.76 out+11.55 knee+23.93 toe+9.92 roll-5.38",
+    "poses": 748,
+    "reason": "trục 4 trong lỗ vòng bi 4: hai mặt trùng nhau, khi quay lưới 48 cạnh chồng sâu tối đa 0,004 mm"
+   },
+   {
+    "a": "L:roll_link",
+    "b": "L:roll_arm_pin",
+    "max_mm3": 0.008,
+    "at": "fwd-1.45 out+9.72 knee+54.29 toe-9.27 roll+6.22",
+    "poses": 613,
+    "reason": "chốt trong lỗ thanh kéo cùng đường kính: chỉ là sai số lưới đa giác"
+   },
+   {
+    "a": "L:pitch_link",
+    "b": "L:pitch_arm_pin",
+    "max_mm3": 0.008,
+    "at": "fwd+18.76 out+11.55 knee+23.93 toe+9.92 roll-5.38",
+    "poses": 502,
+    "reason": "chốt trong lỗ thanh kéo cùng đường kính: chỉ là sai số lưới đa giác"
+   },
+   {
+    "a": "L:roll_crank_pin",
+    "b": "L:roll_link",
+    "max_mm3": 0.005,
+    "at": "fwd+27.1 out+6.56 knee+12.29 toe+15.95 roll-8.92",
+    "poses": 82,
+    "reason": "chốt trong lỗ thanh kéo cùng đường kính: chỉ là sai số lưới đa giác"
+   },
+   {
+    "a": "L:pitch_crank_pin",
+    "b": "L:pitch_link",
+    "max_mm3": 0.005,
+    "at": "fwd+7.96 out+14.05 knee+0.23 toe+1.19 roll+3.32",
+    "poses": 136,
+    "reason": "chốt trong lỗ thanh kéo cùng đường kính: chỉ là sai số lưới đa giác"
+   }
+  ]
+ },
+ "two_legs": {
+  "entries_alike_every_ankle_corner": {
+   "poses": 378,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.252,
+   "poses_closer_than_3_mm": 32,
+   "smallest_gap_between_legs_mm": 0.504,
+   "smallest_gap_at": "fwd+30 out-1 knee+90 toe-18 roll-9 | fwd+30 out-1 knee+90 toe-18 roll-9",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "between_entries_alike_worst_ankle": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.599,
+   "poses_closer_than_3_mm": 57,
+   "smallest_gap_between_legs_mm": 1.198,
+   "smallest_gap_at": "fwd+31.99 out-1.345 knee+89.4 toe-18 roll-9 | fwd+31.99 out-1.345 knee+89.4 toe-18 roll-9",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "nearly_alike_5_to_15_deg_worst_ankle": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.348,
+   "poses_closer_than_3_mm": 6,
+   "smallest_gap_between_legs_mm": 1.843,
+   "smallest_gap_at": "fwd-9 out-2.27 knee+38.45 toe-18 roll-9 | fwd-9 out-1.25 knee+44.7 toe-18 roll-9",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "nearly_alike_5_to_15_deg_random_ankle": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 1.202,
+   "poses_closer_than_3_mm": 0,
+   "smallest_gap_between_legs_mm": null,
+   "smallest_gap_at": null,
+   "smallest_gap_parts": null,
+   "contacts": []
+  },
+  "closest_of_8192_independent": {
+   "poses": 384,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.515,
+   "poses_closer_than_3_mm": 275,
+   "smallest_gap_between_legs_mm": 1.415,
+   "smallest_gap_at": "fwd+20.14 out-0.533 knee+89.97 | fwd+19.41 out-0.4271 knee+89.39",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "between_entries_alike_ankle_0": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.799,
+   "poses_closer_than_3_mm": 48,
+   "smallest_gap_between_legs_mm": 1.599,
+   "smallest_gap_at": "fwd+8.76 out-0.5579 knee+75.29 | fwd+8.76 out-0.5579 knee+75.29",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "nearly_alike_ankle_0": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.519,
+   "poses_closer_than_3_mm": 3,
+   "smallest_gap_between_legs_mm": 2.475,
+   "smallest_gap_at": "fwd+31.12 out-3.14 knee+86.1 | fwd+31.12 out-2.649 knee+90",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "independent_on_rule": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 1.763,
+   "poses_closer_than_3_mm": 0,
+   "smallest_gap_between_legs_mm": null,
+   "smallest_gap_at": null,
+   "smallest_gap_parts": null,
+   "contacts": []
+  },
+  "independent_above_rule": {
+   "poses": 256,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 2.108,
+   "poses_closer_than_3_mm": 0,
+   "smallest_gap_between_legs_mm": null,
+   "smallest_gap_at": null,
+   "smallest_gap_parts": null,
+   "contacts": []
+  },
+  "one_bent_one_straight": {
+   "poses": 96,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.537,
+   "poses_closer_than_3_mm": 0,
+   "smallest_gap_between_legs_mm": null,
+   "smallest_gap_at": null,
+   "smallest_gap_parts": null,
+   "contacts": []
+  },
+  "contacts_of_the_139_check_raised_to_rule": {
+   "poses": 185,
+   "poses_with_contact": 0,
+   "smallest_distance_to_mid_plane_mm": 0.252,
+   "poses_closer_than_3_mm": 27,
+   "smallest_gap_between_legs_mm": 0.504,
+   "smallest_gap_at": "fwd+30 out-1 knee+90 toe-18 roll-9 | fwd+30 out-1 knee+90 toe-18 roll-9",
+   "smallest_gap_parts": [
+    "L:sole_outsole",
+    "R:sole_outsole"
+   ],
+   "contacts": []
+  },
+  "CONTROL_2_deg_under_the_rule": {
+   "poses": 35,
+   "poses_with_contact": 35,
+   "smallest_distance_to_mid_plane_mm": -6.694,
+   "poses_closer_than_3_mm": 35,
+   "smallest_gap_between_legs_mm": 0.0,
+   "smallest_gap_at": "fwd+0.88 out-3.887 knee+51.32 toe-18 roll-9 | fwd+0.88 out-3.887 knee+51.32 toe-18 roll-9",
+   "smallest_gap_parts": [
+    "L:foot_core",
+    "R:foot_core"
+   ],
+   "contacts": [
+    {
+     "pose_left_right": "out-5 knee+45 toe-18 roll-9 | out-5 knee+45 toe-18 roll-9",
+     "worst": [
+      1258.161,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 42
+    },
+    {
+     "pose_left_right": "fwd-10 out-3 knee+45 toe-18 roll-9 | fwd-10 out-3 knee+45 toe-18 roll-9",
+     "worst": [
+      1226.398,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 34
+    },
+    {
+     "pose_left_right": "fwd-8.59 out-2.821 knee+46.79 toe-18 roll-9 | fwd-8.59 out-2.821 knee+46.79 toe-18 roll-9",
+     "worst": [
+      1190.003,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 27
+    },
+    {
+     "pose_left_right": "fwd+0.88 out-3.887 knee+51.32 toe-18 roll-9 | fwd+0.88 out-3.887 knee+51.32 toe-18 roll-9",
+     "worst": [
+      1168.236,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd+3.86 out-3.558 knee+55.8 toe-18 roll-9 | fwd+3.86 out-3.558 knee+55.8 toe-18 roll-9",
+     "worst": [
+      1105.004,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd+10 out-4 knee+60 toe-18 roll-9 | fwd+10 out-4 knee+60 toe-18 roll-9",
+     "worst": [
+      1091.259,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 31
+    },
+    {
+     "pose_left_right": "out-2 knee+60 toe-18 roll-9 | out-2 knee+60 toe-18 roll-9",
+     "worst": [
+      1089.646,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 25
+    },
+    {
+     "pose_left_right": "fwd+8.23 out-3.812 knee+59.04 toe-18 roll-9 | fwd+8.23 out-3.812 knee+59.04 toe-18 roll-9",
+     "worst": [
+      1083.386,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 27
+    },
+    {
+     "pose_left_right": "fwd+21.2 out-3.97 knee+73.22 toe-18 roll-9 | fwd+21.2 out-3.97 knee+73.22 toe-18 roll-9",
+     "worst": [
+      1075.956,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 33
+    },
+    {
+     "pose_left_right": "fwd+20 out-3.5 knee+75 toe-18 roll-9 | fwd+20 out-3.5 knee+75 toe-18 roll-9",
+     "worst": [
+      1073.61,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 33
+    },
+    {
+     "pose_left_right": "fwd+10 out-1.5 knee+75 toe-18 roll-9 | fwd+10 out-1.5 knee+75 toe-18 roll-9",
+     "worst": [
+      1070.26,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd-1.63 out-2.076 knee+57.32 toe-18 roll-9 | fwd-1.63 out-2.076 knee+57.32 toe-18 roll-9",
+     "worst": [
+      1066.964,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 23
+    },
+    {
+     "pose_left_right": "fwd+10.83 out-3.096 knee+66.42 toe-18 roll-9 | fwd+10.83 out-3.096 knee+66.42 toe-18 roll-9",
+     "worst": [
+      1065.053,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 27
+    },
+    {
+     "pose_left_right": "fwd+11.96 out-1.692 knee+75.88 toe-18 roll-9 | fwd+11.96 out-1.692 knee+75.88 toe-18 roll-9",
+     "worst": [
+      1039.889,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd+30 out-3 knee+90 toe-18 roll-9 | fwd+30 out-3 knee+90 toe-18 roll-9",
+     "worst": [
+      1028.544,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 34
+    },
+    {
+     "pose_left_right": "fwd+30 out-5 knee+75 toe-18 roll-9 | fwd+30 out-5 knee+75 toe-18 roll-9",
+     "worst": [
+      1008.9,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd+7.64 out-1.361 knee+71.88 toe-18 roll-9 | fwd+7.64 out-1.361 knee+71.88 toe-18 roll-9",
+     "worst": [
+      1005.976,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 27
+    },
+    {
+     "pose_left_right": "fwd+31.99 out-3.345 knee+89.4 toe-18 roll-9 | fwd+31.99 out-3.345 knee+89.4 toe-18 roll-9",
+     "worst": [
+      990.812,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 32
+    },
+    {
+     "pose_left_right": "fwd+28.08 out-3.213 knee+85.26 toe-18 roll-9 | fwd+28.08 out-3.213 knee+85.26 toe-18 roll-9",
+     "worst": [
+      967.146,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "out+1.5 knee+75 toe-18 roll-9 | out+1.5 knee+75 toe-18 roll-9",
+     "worst": [
+      916.37,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 16
+    },
+    {
+     "pose_left_right": "fwd+18.66 out-1.915 knee+81.44 toe-18 roll-9 | fwd+18.66 out-1.915 knee+81.44 toe-18 roll-9",
+     "worst": [
+      912.234,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 27
+    },
+    {
+     "pose_left_right": "fwd+10 out+2 knee+90 toe-18 roll-9 | fwd+10 out+2 knee+90 toe-18 roll-9",
+     "worst": [
+      880.579,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 24
+    },
+    {
+     "pose_left_right": "fwd-10 out+1 knee+60 toe-18 roll-9 | fwd-10 out+1 knee+60 toe-18 roll-9",
+     "worst": [
+      874.354,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 11
+    },
+    {
+     "pose_left_right": "fwd+14.58 out-0.4316 knee+84.1 toe-18 roll-9 | fwd+14.58 out-0.4316 knee+84.1 toe-18 roll-9",
+     "worst": [
+      846.145,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 24
+    },
+    {
+     "pose_left_right": "fwd-5.95 out+0.3392 knee+62.03 toe-18 roll-9 | fwd-5.95 out+0.3392 knee+62.03 toe-18 roll-9",
+     "worst": [
+      827.099,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 11
+    },
+    {
+     "pose_left_right": "fwd+45 out-5 knee+90 toe-18 roll-9 | fwd+45 out-5 knee+90 toe-18 roll-9",
+     "worst": [
+      819.55,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 29
+    },
+    {
+     "pose_left_right": "fwd+20 out-0.5 knee+90 toe-18 roll-9 | fwd+20 out-0.5 knee+90 toe-18 roll-9",
+     "worst": [
+      770.566,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 24
+    },
+    {
+     "pose_left_right": "fwd-3.08 out+0.9346 knee+67.92 toe-18 roll-9 | fwd-3.08 out+0.9346 knee+67.92 toe-18 roll-9",
+     "worst": [
+      766.808,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 11
+    },
+    {
+     "pose_left_right": "fwd-10 out+5.5 knee+75 toe-18 roll-9 | fwd-10 out+5.5 knee+75 toe-18 roll-9",
+     "worst": [
+      687.455,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 4
+    },
+    {
+     "pose_left_right": "out+6 knee+90 toe-18 roll-9 | out+6 knee+90 toe-18 roll-9",
+     "worst": [
+      660.596,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 6
+    },
+    {
+     "pose_left_right": "fwd+5.1 out+3.407 knee+87.92 toe-18 roll-9 | fwd+5.1 out+3.407 knee+87.92 toe-18 roll-9",
+     "worst": [
+      642.855,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 13
+    },
+    {
+     "pose_left_right": "fwd-5.68 out+3.658 knee+74.58 toe-18 roll-9 | fwd-5.68 out+3.658 knee+74.58 toe-18 roll-9",
+     "worst": [
+      627.206,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 4
+    },
+    {
+     "pose_left_right": "fwd+1.26 out+4.54 knee+86.72 toe-18 roll-9 | fwd+1.26 out+4.54 knee+86.72 toe-18 roll-9",
+     "worst": [
+      597.231,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 7
+    },
+    {
+     "pose_left_right": "fwd-9.94 out+7.905 knee+79.87 toe-18 roll-9 | fwd-9.94 out+7.905 knee+79.87 toe-18 roll-9",
+     "worst": [
+      246.93,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 1
+    },
+    {
+     "pose_left_right": "fwd-10 out+13 knee+90 toe-18 roll-9 | fwd-10 out+13 knee+90 toe-18 roll-9",
+     "worst": [
+      99.228,
+      "L:sole_outsole",
+      "R:sole_outsole"
+     ],
+     "pairs": 1
+    }
+   ]
+  }
+ },
+ "rule": {
+  "source": "kinematics.json own_side_smallest_roll, nội suy tuyến tính theo gối và hông",
+  "distance_to_middle_plane_on_the_rule": {
+   "any_ankle": {
+    "poses": 32376,
+    "min_mm": 0.252,
+    "at": "fwd+30 out-1 knee+90 toe-18 roll-9",
+    "stated_mm": 0.252,
+    "min_mm_by_knee": {
+     "knee-1": 1.962,
+     "knee+0": 1.962,
+     "knee+2.5": 1.962,
+     "knee+5": 1.962,
+     "knee+7.5": 1.962,
+     "knee+10": 1.962,
+     "knee+12.5": 1.962,
+     "knee+15": 1.962,
+     "knee+17.5": 1.962,
+     "knee+20": 2.054,
+     "knee+22.5": 2.314,
+     "knee+25": 2.314,
+     "knee+27.5": 1.495,
+     "knee+30": 1.41,
+     "knee+32.5": 1.279,
+     "knee+35": 1.102,
+     "knee+37.5": 0.826,
+     "knee+40": 0.593,
+     "knee+42.5": 0.365,
+     "knee+45": 0.358,
+     "knee+47.5": 0.358,
+     "knee+50": 0.647,
+     "knee+52.5": 0.945,
+     "knee+55": 1.157,
+     "knee+57.5": 0.894,
+     "knee+60": 0.808,
+     "knee+62.5": 0.863,
+     "knee+65": 1.0,
+     "knee+67.5": 0.929,
+     "knee+70": 0.577,
+     "knee+72.5": 0.347,
+     "knee+75": 0.34,
+     "knee+77.5": 0.347,
+     "knee+80": 0.69,
+     "knee+82.5": 0.901,
+     "knee+85": 0.62,
+     "knee+87.5": 0.259,
+     "knee+90": 0.252
+    }
+   },
+   "ankles_at_0": {
+    "poses": 12274,
+    "min_mm": 0.499,
+    "at": "fwd+20 out-0.5 knee+90",
+    "stated_mm": 0.499,
+    "min_mm_by_knee": {
+     "knee-1": 1.962,
+     "knee+0": 1.962,
+     "knee+2.5": 1.962,
+     "knee+5": 1.962,
+     "knee+7.5": 1.962,
+     "knee+10": 1.962,
+     "knee+12.5": 1.962,
+     "knee+15": 1.962,
+     "knee+17.5": 1.962,
+     "knee+20": 1.962,
+     "knee+22.5": 1.962,
+     "knee+25": 1.962,
+     "knee+27.5": 0.727,
+     "knee+30": 0.725,
+     "knee+32.5": 0.728,
+     "knee+35": 0.949,
+     "knee+37.5": 1.175,
+     "knee+40": 1.344,
+     "knee+42.5": 1.455,
+     "knee+45": 1.488,
+     "knee+47.5": 1.488,
+     "knee+50": 1.496,
+     "knee+52.5": 1.255,
+     "knee+55": 1.03,
+     "knee+57.5": 0.9,
+     "knee+60": 0.896,
+     "knee+62.5": 0.903,
+     "knee+65": 0.999,
+     "knee+67.5": 0.88,
+     "knee+70": 0.727,
+     "knee+72.5": 0.582,
+     "knee+75": 0.578,
+     "knee+77.5": 0.585,
+     "knee+80": 0.692,
+     "knee+82.5": 0.728,
+     "knee+85": 0.626,
+     "knee+87.5": 0.5,
+     "knee+90": 0.499
+    }
+   }
+  },
+  "own_table": {
+   "what": "góc nhỏ nhất tự tính (bước 0,5 độ, khe 0 mm) để cả chân ở bên mình; given_minus_mine_deg >= 0 nghĩa là bảng của researcher không thiếu",
+   "ankles_at_0": {
+    "mine": {
+     "0": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "15": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "30": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "45": [
+      -2.0,
+      -4.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "60": [
+      1.0,
+      -1.5,
+      -3.5,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "75": [
+      6.0,
+      2.0,
+      -1.0,
+      -3.0,
+      -4.5,
+      -5.0
+     ],
+     "90": [
+      12.5,
+      6.5,
+      2.5,
+      -0.5,
+      -2.5,
+      -5.0
+     ]
+    },
+    "given_minus_mine_deg": [
+     0.0,
+     0.5
+    ]
+   },
+   "any_ankle": {
+    "mine": {
+     "0": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "15": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "30": [
+      -3.5,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "45": [
+      -1.0,
+      -3.0,
+      -4.5,
+      -5.0,
+      -5.0,
+      -5.0
+     ],
+     "60": [
+      2.5,
+      0.0,
+      -2.5,
+      -4.0,
+      -5.0,
+      -5.0
+     ],
+     "75": [
+      7.5,
+      3.5,
+      0.5,
+      -1.5,
+      -3.5,
+      -5.0
+     ],
+     "90": [
+      14.5,
+      8.0,
+      4.0,
+      1.0,
+      -1.0,
+      -3.0
+     ]
+    },
+    "given_minus_mine_deg": [
+     0.0,
+     0.5
+    ]
+   }
+  }
+ },
+ "smallest_gaps": [
+  {
+   "a": "L:thigh_shell_inner",
+   "b": "L:knee_disc_in",
+   "gap_mm": 0.305,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_disc_out",
+   "b": "L:arch_side_out",
+   "gap_mm": 0.307,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:ankle_disc_in",
+   "b": "L:collar_half_inn",
+   "gap_mm": 0.308,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:instep_plate",
+   "b": "L:ankle_disc_out",
+   "gap_mm": 0.309,
+   "at": "toe-18 roll+9",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_drum_out",
+   "b": "L:shin_bone",
+   "gap_mm": 0.314,
+   "at": "knee+5",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_disc_in",
+   "b": "L:arch_side_in",
+   "gap_mm": 0.315,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:ankle_disc_out",
+   "b": "L:collar_half_out",
+   "gap_mm": 0.318,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_riser",
+   "b": "L:ankle_ring_inn",
+   "gap_mm": 0.321,
+   "at": "toe-18 roll-9",
+   "both_armour": false
+  },
+  {
+   "a": "L:thigh_shell_outer",
+   "b": "L:knee_disc_out",
+   "gap_mm": 0.321,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_hub_in",
+   "b": "L:arch_side_in",
+   "gap_mm": 0.322,
+   "at": "knee+60",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_skirt",
+   "b": "L:shin_half_inn",
+   "gap_mm": 0.324,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:shin_bone",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 0.325,
+   "at": "toe-18 roll-9",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_hub_in",
+   "b": "L:front_plate",
+   "gap_mm": 0.326,
+   "at": "knee+30",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_barrel_gap",
+   "b": "L:thigh_bone",
+   "gap_mm": 0.331,
+   "at": "knee+85",
+   "both_armour": false
+  },
+  {
+   "a": "L:foot_riser",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 0.332,
+   "at": "toe-18 roll+9",
+   "both_armour": false
+  },
+  {
+   "a": "L:collar_half_out",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 0.333,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_drum_in",
+   "b": "L:cup_liner_inn",
+   "gap_mm": 0.333,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_barrel",
+   "b": "L:knee_post_frame",
+   "gap_mm": 0.335,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:thigh_shell_inner",
+   "b": "L:calf_spear",
+   "gap_mm": 0.336,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_core",
+   "b": "L:ankle_disc_out",
+   "gap_mm": 0.339,
+   "at": "toe-18 roll+9",
+   "both_armour": true
+  },
+  {
+   "a": "L:shin_bone",
+   "b": "L:ankle_ring_inn",
+   "gap_mm": 0.345,
+   "at": "toe-18 roll-9",
+   "both_armour": false
+  },
+  {
+   "a": "L:arch_side_in",
+   "b": "L:shin_half_inn",
+   "gap_mm": 0.351,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:instep_plate",
+   "b": "L:shin_front_plate",
+   "gap_mm": 0.354,
+   "at": "toe+18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_core",
+   "b": "L:ankle_ring_inn",
+   "gap_mm": 0.355,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_riser",
+   "b": "L:collar_half_inn",
+   "gap_mm": 0.355,
+   "at": "toe+18 roll+9",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_drum_out",
+   "b": "L:cup_liner_out",
+   "gap_mm": 0.357,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_drum_out",
+   "b": "L:thigh_bone",
+   "gap_mm": 0.359,
+   "at": "knee+90",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_hub_out",
+   "b": "L:cup_liner_out",
+   "gap_mm": 0.363,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_core",
+   "b": "L:ankle_disc_in",
+   "gap_mm": 0.366,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:cup_liner_inn",
+   "b": "L:arch_side_in",
+   "gap_mm": 0.368,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_drum_out",
+   "b": "L:knee_post_frame",
+   "gap_mm": 0.37,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:instep_plate",
+   "b": "L:collar_half_inn",
+   "gap_mm": 0.381,
+   "at": "toe+18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_core",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 0.384,
+   "at": "toe-18 roll+9",
+   "both_armour": true
+  },
+  {
+   "a": "L:instep_plate",
+   "b": "L:collar_half_out",
+   "gap_mm": 0.387,
+   "at": "toe+18 roll+9",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_skirt",
+   "b": "L:shin_crest",
+   "gap_mm": 0.391,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_drum_in",
+   "b": "L:arch_side_in",
+   "gap_mm": 0.396,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:collar_half_inn",
+   "b": "L:ankle_ring_inn",
+   "gap_mm": 0.399,
+   "at": "toe+18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_hub_out",
+   "b": "L:arch_side_out",
+   "gap_mm": 0.403,
+   "at": "knee+90",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_hub_in",
+   "b": "L:cup_liner_inn",
+   "gap_mm": 0.405,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_skirt",
+   "b": "L:cup_liner_inn",
+   "gap_mm": 0.415,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_skirt",
+   "b": "L:front_plate",
+   "gap_mm": 0.433,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:foot_core",
+   "b": "L:collar_half_inn",
+   "gap_mm": 0.459,
+   "at": "roll+9",
+   "both_armour": true
+  },
+  {
+   "a": "L:shin_front_plate",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 0.479,
+   "at": "toe-18 roll-9",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_skirt",
+   "b": "L:shin_half_out",
+   "gap_mm": 0.507,
+   "at": "knee+10",
+   "both_armour": true
+  },
+  {
+   "a": "L:knee_barrel",
+   "b": "L:shin_bone",
+   "gap_mm": 0.508,
+   "at": "knee+90",
+   "both_armour": false
+  },
+  {
+   "a": "L:ankle_pin_roll",
+   "b": "L:ankle_ring_inn",
+   "gap_mm": 0.531,
+   "at": "knee-1",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_barrel_gap",
+   "b": "L:shin_bone",
+   "gap_mm": 0.541,
+   "at": "knee-1",
+   "both_armour": false
+  },
+  {
+   "a": "L:knee_barrel",
+   "b": "L:thigh_bone",
+   "gap_mm": 0.591,
+   "at": "knee-1",
+   "both_armour": false
+  },
+  {
+   "a": "L:thigh_shell_outer",
+   "b": "L:knee_hub_out",
+   "gap_mm": 0.652,
+   "at": "knee-1",
+   "both_armour": true
+  },
+  {
+   "a": "L:cup_liner_out",
+   "b": "L:knee_block",
+   "gap_mm": 0.703,
+   "at": "knee+80",
+   "both_armour": false
+  },
+  {
+   "a": "L:cup_liner_inn",
+   "b": "L:knee_block",
+   "gap_mm": 0.706,
+   "at": "knee+70",
+   "both_armour": false
+  },
+  {
+   "a": "L:cup_liner_out",
+   "b": "L:carrier_out",
+   "gap_mm": 0.805,
+   "at": "knee+70",
+   "both_armour": false
+  },
+  {
+   "a": "L:cup_liner_inn",
+   "b": "L:carrier_in",
+   "gap_mm": 0.812,
+   "at": "knee+30",
+   "both_armour": false
+  },
+  {
+   "a": "L:ball_stud_up",
+   "b": "L:ankle_ring_out",
+   "gap_mm": 1.238,
+   "at": "knee+20",
+   "both_armour": false
+  }
+ ],
+ "not_checked": [
+  "chân phải với khối giữa: chỉ quay chân trái, coi khối giữa là đối xứng; front_cover lệch hai bên khoảng 40 mm³ (đo rời 21 tư thế: khe của chân phải không nhỏ hơn chân trái)",
+  "dung sai in, độ rơ của ổ và bánh răng, biến dạng của nhựa khi chịu lực",
+  "dây điện servo",
+  "thân trên và khớp eo: chỉ có tay quay servo eo, chưa có bụng",
+  "độ xoay tự do của thanh đẩy cổ chân quanh trục của nó: lấy đường quay ngắn nhất",
+  "đường đi giữa hai tư thế: chỉ kiểm từng tư thế; đi thẳng từ tư thế này sang tư thế kia có thể xuống dưới quy tắc, phần mềm phải nâng hông trước",
+  "độ rơ khi lắp (researcher đo tới 0,5 mm) không được trừ vào các khe",
+  "hai chân cùng tì sàn",
+  "trụ đỡ phía sau y = -60 (stand_tube chỉ vẽ tới đó; bàn chân lùi tới y = -166 khi hông -10, gối 90)"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_ear_disc_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; two split pegs into h_side_panel_l; off before the pitch lock is opened",
+   "ref": "ear_disc",
+   "paint": {
+    "h_ear_disc_l": [
+     "gunmetal",
+     "ear_disc"
+    ],
+    "h_ear_disc_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_ear_disc_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; two split pegs into h_side_panel_r; off before the pitch lock is opened",
+   "ref": "ear_disc",
+   "paint": {
+    "h_ear_disc_r": [
+     "gunmetal",
+     "ear_disc"
+    ],
+    "h_ear_disc_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "ear disc left",
+   "parts": [
+    "h_ear_disc_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "after": [
+    "h_side_panel_l",
+    "h-helmet-rear"
+   ],
+   "snap": [
+    {
+     "part": "h_ear_disc_l",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "h_ear_disc_l",
+       "h_side_panel_l"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "ear disc right",
+   "parts": [
+    "h_ear_disc_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "after": [
+    "h_side_panel_r",
+    "h-helmet-rear"
+   ],
+   "snap": [
+    {
+     "part": "h_ear_disc_r",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "h_ear_disc_r",
+       "h_side_panel_r"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

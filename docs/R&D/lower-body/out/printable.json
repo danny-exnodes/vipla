@@ -1,0 +1,336 @@
+{
+ "thigh_slot": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 18.012,
+  "volume_mm3": [
+   1479.22,
+   1497.23
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   176.02,
+   0.0
+  ]
+ },
+ "hip_drum": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.007,
+  "added_mm3": 2.783,
+  "volume_mm3": [
+   1084.28,
+   1087.06
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   57.7,
+   0.12
+  ]
+ },
+ "collar_half_inn": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.002,
+  "added_mm3": 6.742,
+  "volume_mm3": [
+   1766.22,
+   1772.96
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   43.79,
+   0.06
+  ]
+ },
+ "collar_half_out": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.002,
+  "added_mm3": 5.486,
+  "volume_mm3": [
+   1211.22,
+   1216.7
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   37.51,
+   0.18
+  ]
+ },
+ "ankle_ring_inn": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.002,
+  "added_mm3": 2.594,
+  "volume_mm3": [
+   1282.61,
+   1285.2
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   21.66,
+   0.11
+  ]
+ },
+ "arch_side_in": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 1.494,
+  "volume_mm3": [
+   1009.44,
+   1010.93
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   12.44,
+   0.0
+  ]
+ },
+ "arch_side_out": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 1.278,
+  "volume_mm3": [
+   422.13,
+   423.41
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   10.66,
+   0.02
+  ]
+ },
+ "knee_skirt": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.001,
+  "added_mm3": 2.107,
+  "volume_mm3": [
+   3083.24,
+   3085.34
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   17.18,
+   0.91
+  ]
+ },
+ "front_plate": {
+  "why": "slits under 0.15 mm between two walls of this part filled, flush with their mouth",
+  "membrane_only": false,
+  "taken_off_mm3": 0.001,
+  "added_mm3": 1.382,
+  "volume_mm3": [
+   737.08,
+   738.46
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0,
+  "slit_area_under_015_mm2": [
+   10.32,
+   0.09
+  ]
+ },
+ "knee_drum_out": {
+  "why": "thin horn at the lower end (0.16 mm at its thinnest) thickened on its upper side",
+  "membrane_only": false,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 0.835,
+  "volume_mm3": [
+   71.81,
+   72.65
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "ankle_cup_upper_horn": {
+  "why": "hole behind the ball 2.77 instead of 2.0: lip 0.6 mm instead of 0.12",
+  "membrane_only": false,
+  "taken_off_mm3": 1.001,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   37.26,
+   36.26
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "ankle_cup_upper_foot": {
+  "why": "hole behind the ball 2.77 instead of 2.0: lip 0.6 mm instead of 0.12",
+  "membrane_only": false,
+  "taken_off_mm3": 1.0,
+  "added_mm3": -0.0,
+  "volume_mm3": [
+   37.61,
+   36.61
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "ankle_cup_lower_horn": {
+  "why": "hole behind the ball 2.77 instead of 2.0: lip 0.6 mm instead of 0.12",
+  "membrane_only": false,
+  "taken_off_mm3": 1.055,
+  "added_mm3": -0.0,
+  "volume_mm3": [
+   37.11,
+   36.05
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "ankle_cup_lower_foot": {
+  "why": "hole behind the ball 2.77 instead of 2.0: lip 0.6 mm instead of 0.12",
+  "membrane_only": false,
+  "taken_off_mm3": 1.027,
+  "added_mm3": -0.0,
+  "volume_mm3": [
+   37.12,
+   36.09
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "hip_yoke": {
+  "why": "four bearing seats 9.03 instead of 9.00",
+  "membrane_only": false,
+  "taken_off_mm3": 23.538,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   5329.53,
+   5305.99
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "roll_link": {
+  "why": "holes 1.65 and 2.05 instead of 1.6 and 2.0",
+  "membrane_only": false,
+  "taken_off_mm3": 0.714,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   199.28,
+   198.57
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "pitch_link": {
+  "why": "holes 1.65 and 2.05 instead of 1.6 and 2.0",
+  "membrane_only": false,
+  "taken_off_mm3": 0.714,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   182.87,
+   182.16
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_pin_upper": {
+  "why": "standard length 25.0 instead of 25.4",
+  "membrane_only": false,
+  "taken_off_mm3": 2.809,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   178.39,
+   175.58
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_pin_lower": {
+  "why": "standard length 25.0 instead of 25.4",
+  "membrane_only": false,
+  "taken_off_mm3": 2.809,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   178.39,
+   175.58
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "sole_pin_1": {
+  "why": "standard length 6.0 instead of 5.9",
+  "membrane_only": false,
+  "taken_off_mm3": 0.009,
+  "added_mm3": 0.454,
+  "volume_mm3": [
+   18.35,
+   18.8
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "sole_pin_2": {
+  "why": "standard length 6.0 instead of 5.9",
+  "membrane_only": false,
+  "taken_off_mm3": 0.009,
+  "added_mm3": 0.452,
+  "volume_mm3": [
+   18.35,
+   18.8
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "sole_pin_3": {
+  "why": "standard length 6.0 instead of 5.9",
+  "membrane_only": false,
+  "taken_off_mm3": 0.011,
+  "added_mm3": 0.432,
+  "volume_mm3": [
+   18.38,
+   18.8
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "thigh_carbon_front": {
+  "why": "hidden tip cut back 0.3 mm: the peg of thigh_gold passes without a snag",
+  "membrane_only": false,
+  "taken_off_mm3": 0.16,
+  "added_mm3": 0.0,
+  "volume_mm3": [
+   3542.35,
+   3542.19
+  ],
+  "crumbs_dropped_mm3": [],
+  "needles_merged_within_mm": 0
+ },
+ "knee_barrel_gap": {
+  "why": "paint only: straight border between black and gunmetal",
+  "membrane_only": false,
+  "paint_only": true,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 0.0,
+  "paint_areas_mm2": [
+   408.8,
+   59.2
+  ]
+ },
+ "buttock_shell": {
+  "why": "paint only: the stud behind the small hole of buttock_rim and the ring round it are gunmetal, no white spot shows through",
+  "membrane_only": false,
+  "paint_only": true,
+  "taken_off_mm3": 0.0,
+  "added_mm3": 0.0,
+  "paint_areas_mm2": [
+   2812.6,
+   48.3
+  ]
+ }
+}

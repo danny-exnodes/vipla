@@ -1,0 +1,73 @@
+"""One text per part for the manifest: material, then the kind of connection. Metal parts never carry the word 'resin' (the mass in motion/combined.py and the wall check read it)."""
+R, F = "tough resin; ", "crush ribs, 0.05 per side"
+CUP = "tough resin or POM; snap cup: mouth 2.90 over the ball 3.0, C-shaped neck clipped on the bent wire end from the side"
+STUD = "slit stud with a catch, snaps into foot_base"
+BALL = "steel; ball 3.0 and plain shank 1.6 in one turned piece, pressed into "
+WHAT = {
+    # thigh
+    "thigh_bone": R + "one piece; hip plate plugs onto the two steel pins of hip_flange, closed by hip_lock; four lips for servo_lock, rails for the hooks of horn_cap, sockets for the pegs of the covers",
+    "thigh_shell_outer": R + f"three hexagonal press pegs 3.0 with {F}, into thigh_bone",
+    "thigh_shell_inner": R + f"two hexagonal press pegs 3.0 with {F}, into thigh_bone",
+    "thigh_carbon_front": R + f"two hexagonal press pegs 3.0 with {F}, into thigh_bone",
+    "thigh_carbon_rear": R + f"two hexagonal press pegs 3.0 with {F}, into thigh_bone",
+    "thigh_gold": R + f"one round press peg 2.0 with {F}, into thigh_bone; neighbours stop it from turning",
+    "thigh_gap": R + f"one round press peg 2.0 with {F}, into thigh_bone; lies behind the joint of the two carbon panels",
+    "thigh_slot": R + "pushed into the opening of thigh_shell_outer from inside, crush ribs; four feet stand before the case of the knee servo",
+    "arch_side_out": R + "three split pegs of thigh_shell_outer snap behind a step in it, ends black and below its face",
+    "arch_side_in": R + "three split pegs of thigh_shell_inner snap behind a step in it, ends black and below its face",
+    "front_plate": R + "slides on two steel rods, pulled by slide_wire",
+    "slide_stop": R + "clip under both slide rods, two hooks snap over the lower lug of front_plate: the rods cannot leave downwards",
+    "slide_rod_1": "steel rod 1.5, plain; pressed into both lugs of front_plate, 0.03 per side; upper lug closed but for a push-out hole 0.8, slide_stop below",
+    "slide_rod_2": "steel rod 1.5, plain; pressed into both lugs of front_plate, 0.03 per side; upper lug closed but for a push-out hole 0.8, slide_stop below",
+    "slide_wire": "spring steel wire 1.0; lower end bent like a Z and hooked through the eye of knee_block, upper end springs into the eye of front_plate",
+    # hip connection
+    "thigh_inner_black": R + "slit hexagonal stud with a catch, snaps into thigh_bone; hidden edge cut for the yoke", "hip_strut": R + "slit round stud with a catch, snaps into thigh_bone",
+    "hip_well": R + "collar in the hip hole of thigh_shell_outer from inside; trapped between that shell and the hip plate of thigh_bone",
+    "hip_disc": R + "two split pegs snap into the hip plate of thigh_bone; two keys behind it hold hip_lock closed", "hip_lock": R + "bayonet ring, quarter turn on the hub of hip_flange, clicks into the hip plate; keeps the leg on, trapped by hip_disc",
+    # knee drive
+    "knee_servo": "bought: Feetech STS3032, uncut; case in the window of thigh_bone, ears closed in by servo_lock",
+    "servo_lock": R + "slides 2.4 under four lips of thigh_bone, finger with a barb drops into a notch",
+    "knee_horn": "bought: metal horn 18 x 2 of the servo, on its spline; centre hole empty, horn_cap stands 0.15 in front of it",
+    "horn_cap": R + "bridge in front of horn and link; two hooks snap behind the rails of thigh_bone",
+    "knee_link": "brass or steel strip 1.5, holes 3.1, 40.25 apart, blackened; turns on link_pin and link_dowel, horn_cap in front",
+    "link_pin": "steel pin 3.0 / 1.56, stepped, plain; stands in one hole of the horn, held by horn_cap",
+    "link_dowel": "steel pin 3 x 7.6, plain; in a blind hole of knee_block, knee_hub_in closes it",
+    "knee_pin_upper": "steel pin 3 x 25.4, plain; ends in blind seats of both carriers",
+    "knee_pin_lower": "steel pin 3 x 25.4, plain; ends in blind seats of both carriers",
+    "knee_block": R + "one piece; turns on both knee pins",
+    "carrier_out": R + "blind seats with crush ribs on both knee pins, one hook snaps into the front wall of knee_block",
+    "carrier_in": R + "blind seats with crush ribs on both knee pins, one hook snaps into the front wall of knee_block",
+    # knee covers
+    "knee_cap": R + f"two hexagonal press pegs with {F}, through knee_skirt into knee_block", "knee_skirt": R + "trapped between knee_cap and knee_block by the two pegs of the cap",
+    "knee_disc_out": R + f"one hexagonal press peg with {F}, into carrier_out", "knee_disc_in": R + f"one hexagonal press peg with {F}, into carrier_in",
+    "knee_hub_out": R + f"one press peg with {F}, into knee_block; trapped by carrier_out", "knee_hub_in": R + f"one press peg with {F}, into knee_block; trapped by carrier_in",
+    "knee_drum_out": R + f"one press peg with {F}, into knee_block", "knee_drum_in": R + f"one press peg with {F}, into carrier_in",
+    "knee_barrel": R + f"one hexagonal press peg with {F}, into knee_block", "knee_barrel_gap": R + "trapped by knee_barrel and its peg", "knee_link_bar": R + f"one short press peg with {F}, into knee_block",
+    "knee_post_frame": R + "trapped by knee_post_insert", "knee_post_insert": R + "slit hexagonal stud with a catch, through knee_post_frame, snaps into shin_bone",
+    # shin
+    "shin_bone": R + "one piece; pockets carry both ankle servos, two hooks close the lower one",
+    "ankle_servo_upper": "bought: Feetech SCS0009, both ears cut off flush; in the pocket of shin_bone, closed by servo_clamp_top and servo_clamp_mid; output shaft drawn as its core, the 20 teeth are not drawn",
+    "ankle_servo_lower": "bought: Feetech SCS0009, upper ear cut off flush; peg in the hole of the lower ear, two hooks over it; output shaft drawn as its core, the 20 teeth are not drawn",
+    "servo_clamp_top": R + "clip: two tongues snap into the plates of shin_bone; bridle 0.15 in front of the upper crank",
+    "servo_clamp_mid": R + "yoke: two legs snap over the plates of shin_bone; finger 0.15 in front of the lower crank",
+    "ankle_horn_upper": R + "crank 9.4 with 20 teeth in its bore, plugged on the spline of the servo (tooth depth and clearance ASSUMED, see out/test-pieces); held by servo_clamp_top",
+    "ankle_horn_lower": R + "crank 9.4 with 20 teeth in its bore, plugged on the spline of the servo (tooth depth and clearance ASSUMED, see out/test-pieces); held by servo_clamp_mid",
+    "ankle_ball_pin_upper": BALL + "ankle_horn_upper", "ankle_ball_pin_lower": BALL + "ankle_horn_lower",
+    "ankle_rod_upper": "spring steel wire 1.2, both ends bent square, blackened; 85.75 between the balls; ends clipped into the cups", "ankle_rod_lower": "spring steel wire 1.2, both ends bent square, blackened; 62.99 between the balls; ends clipped into the cups",
+    **{f"ankle_cup_{a}_{b}": CUP for a in ("upper", "lower") for b in ("horn", "foot")},
+    "shin_shell": R + "two eyes inside, the prongs of the two knee cups snap through them; stops on shin_bone and servo_clamp_mid",
+    "calf_strip": R + "trapped behind the window of shin_shell, in front of ankle_core and shin_bone",
+    "cup_liner_out": R + "rail on shin_bone; prong snaps through an eye of shin_shell; closed by cup_plug_out", "cup_liner_inn": R + "rail on shin_bone; prong snaps through an eye of shin_shell; closed by cup_plug_in",
+    "cup_plug_out": R + "split push plug, two lobes snap into a groove of shin_bone; low head on the floor of the cup well", "cup_plug_in": R + "split push plug, two lobes snap into a groove of shin_bone; low head on the floor of the cup well",
+    "ankle_core": R + "collar, closed at the top and open below; two bumps snap into recesses behind the closed dimples of shin_shell",
+    # ankle and foot
+    "ankle_cross": R + "one piece; pitch axis 33.1, roll axis 26.1 above the floor; turns on the hubs, carries ankle_pin_roll",
+    "ankle_column": R + "trapped: both hubs pass through it", "ankle_hub_out": R + "or brass; hexagon 5.0 with a flange on the inner side of ankle_cross", "ankle_hub_in": R + "or brass; hexagon 5.0 with a flange on the inner side of ankle_cross",
+    "ankle_disc_out": R + "hexagonal seat on ankle_hub_out, split peg snaps into it", "ankle_disc_in": R + "hexagonal seat on ankle_hub_in, split peg snaps into it",
+    "ankle_pin_pitch": "steel pin 3 x 13.4, plain; shut in between the pegs of the two ankle discs", "ankle_pin_roll": "steel pin 3 x 12.1, plain; pushed through riser and cross, light press in foot_riser, shut in by ankle_column",
+    "foot_riser": R + "three posts through foot_base, a plain steel pin through each", "ball_stud_up": BALL + "the lever of foot_riser", "ball_stud_lo": BALL + "the lever of foot_riser",
+    **{f"sole_pin_{i}": "steel pin 2 x 5.9, plain; through a post of foot_riser under foot_base, carries the shoe; locked by a rib of sole_welt" for i in (1, 2, 3)},
+    "foot_base": R + "one piece; sockets for the studs of the foot shells and for the pegs of the outsole", "foot_core": R + "trapped by the studs of toe, heel, instep and strap and by sole_welt",
+    **{n: R + STUD for n in ("toe_cap", "heel_shell", "foot_strap", "heel_tab", "foot_disc_out", "foot_disc_in")}, "instep_plate": R + "two slit studs with a catch, snap into foot_base",
+    "sole_welt": R + "trapped between foot_base and sole_outsole; three ribs lock the steel pins", "sole_outsole": R + "five split pegs snap through sole_welt into foot_base",
+}

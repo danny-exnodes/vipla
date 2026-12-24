@@ -1,0 +1,1826 @@
+{
+ "leg_added_pieces_as_white_shell": {
+  "mean": {
+   "sil": 0.9659,
+   "colour": 0.9078,
+   "dark": 0.9172,
+   "outline": [
+    0.612,
+    1.912
+   ],
+   "border": [
+    0.635,
+    2.178
+   ],
+   "seam": [
+    2.446,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.917,
+    "carbon": 0.878,
+    "black": 0.704,
+    "gunmetal": 0.787,
+    "mesh": 0.742,
+    "light": 0.507,
+    "gold": 0.859
+   },
+   "class_mm2": {
+    "white": 34559.4,
+    "carbon": 7538.4,
+    "mesh": 3644.9,
+    "black": 7246.2,
+    "gunmetal": 5376.8,
+    "light": 460.8,
+    "gold": 298.4
+   },
+   "part_iou": {
+    "shin_shell": 0.937,
+    "thigh_shell_outer": 0.854,
+    "thigh_carbon_front": 0.818,
+    "thigh_carbon_rear": 0.941,
+    "hip_shell_u": 0.611,
+    "thigh_inner_black": 0.917,
+    "knee_cap": 0.919,
+    "toe_cap": 0.921,
+    "instep_plate": 0.911,
+    "thigh_shell_inner": 0.799,
+    "heel_shell": 0.869,
+    "ankle_core": 0.613,
+    "knee_arch": 0.208,
+    "calf_strip": 0.875,
+    "knee_disc_out": 0.835,
+    "sole_outsole": 0.727,
+    "knee_skirt": 0.822,
+    "ankle_disc_out": 0.872,
+    "hip_disc": 0.808,
+    "knee_disc_in": 0.813,
+    "ankle_disc_in": 0.848,
+    "sole_welt": 0.498,
+    "foot_core": 0.612,
+    "cup_liner": 0.476,
+    "foot_strap": 0.749,
+    "knee_hub_out": 0.54,
+    "knee_post_frame": 0.618,
+    "thigh_gold": 0.864,
+    "knee_barrel": 0.818,
+    "heel_tab": 0.867,
+    "thigh_slot": 0.307,
+    "hip_well": 0.504,
+    "knee_post_insert": 0.711,
+    "ankle_rear_plate": 0.556,
+    "knee_cap_slot": 0.398,
+    "cup_rim": 0.394,
+    "thigh_slot_insert": 0.862,
+    "knee_hub_in": 0.368,
+    "hip_strut": 0.837,
+    "knee_drum_out": 0.67,
+    "knee_barrel_gap": 0.193,
+    "knee_drum_in": 0.496,
+    "cup_strut": 0.43,
+    "knee_link_bar": 0.687,
+    "foot_disc_out": 0.843,
+    "ankle_fork": 0.116,
+    "foot_disc_in": 0.904,
+    "knee_cap_bracket": 0.196,
+    "thigh_gap": 0.716,
+    "heel_liner": 0.294,
+    "knee_cap_seat": 0.238
+   },
+   "part_mm2": {
+    "thigh_carbon_front": 3186.6,
+    "knee_arch": 1466.7,
+    "cup_liner": 493.4,
+    "cup_strut": 67.9,
+    "cup_rim": 176.0,
+    "knee_hub_out": 391.7,
+    "knee_skirt": 1049.4,
+    "knee_cap_slot": 181.8,
+    "knee_cap_bracket": 36.3,
+    "ankle_core": 1509.4,
+    "ankle_fork": 50.4,
+    "foot_core": 498.7,
+    "foot_strap": 415.7,
+    "sole_outsole": 1113.6,
+    "sole_welt": 511.1,
+    "toe_cap": 1840.9,
+    "instep_plate": 1826.7,
+    "heel_shell": 1551.4,
+    "shin_shell": 13770.9,
+    "ankle_disc_out": 939.0,
+    "knee_disc_out": 1169.5,
+    "hip_shell_u": 2503.7,
+    "thigh_shell_outer": 10306.5,
+    "thigh_shell_inner": 1609.5,
+    "thigh_gold": 296.6,
+    "thigh_slot": 217.2,
+    "thigh_slot_insert": 170.9,
+    "hip_well": 191.1,
+    "hip_disc": 622.1,
+    "knee_cap": 1876.1,
+    "thigh_inner_black": 1893.2,
+    "hip_strut": 154.5,
+    "thigh_gap": 35.1,
+    "thigh_carbon_rear": 2922.8,
+    "knee_hub_in": 170.6,
+    "foot_disc_in": 47.3,
+    "ankle_disc_in": 543.3,
+    "knee_disc_in": 593.8,
+    "knee_cap_seat": 4.8,
+    "foot_disc_out": 53.7,
+    "heel_liner": 30.3,
+    "knee_barrel": 265.6,
+    "knee_link_bar": 61.4,
+    "knee_drum_out": 124.0,
+    "knee_drum_in": 115.9,
+    "knee_post_frame": 299.3,
+    "knee_barrel_gap": 117.1,
+    "knee_post_insert": 184.4,
+    "ankle_rear_plate": 182.5,
+    "calf_strip": 1413.3,
+    "heel_tab": 230.4
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.939,
+    "area_mm2": 11550.1,
+    "sil": 0.9828001993024414,
+    "colour": 0.939412057797708,
+    "dark": 0.9468460388639761,
+    "outline": [
+     0.377,
+     1.076
+    ],
+    "border": [
+     0.406,
+     1.203
+    ],
+    "seam": [
+     1.321,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.779,
+    "area_mm2": 11559.5,
+    "sil": 0.93993309326458,
+    "colour": 0.8984466557286229,
+    "dark": 0.9084400502865909,
+    "outline": [
+     0.985,
+     6.512
+    ],
+    "border": [
+     0.41,
+     1.297
+    ],
+    "seam": [
+     2.042,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.959,
+    "area_mm2": 11771.6,
+    "sil": 0.9687401537212966,
+    "colour": 0.9170668830858835,
+    "dark": 0.9244187711844178,
+    "outline": [
+     0.603,
+     2.027
+    ],
+    "border": [
+     0.857,
+     3.022
+    ],
+    "seam": [
+     2.878,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.732,
+    "area_mm2": 3311.3,
+    "sil": 0.88216535739286,
+    "colour": 0.7423971377459749,
+    "dark": 0.7601695574395271,
+    "outline": [
+     1.38,
+     2.787
+    ],
+    "border": [
+     1.387,
+     5.49
+    ],
+    "seam": [
+     1.505,
+     5.31
+    ]
+   },
+   "back_L": {
+    "px_per_mm": 2.922,
+    "area_mm2": 10134.1,
+    "sil": 0.9692879186192708,
+    "colour": 0.8888215796090981,
+    "dark": 0.8998399817121957,
+    "outline": [
+     0.546,
+     1.411
+    ],
+    "border": [
+     0.745,
+     2.536
+    ],
+    "seam": [
+     2.886,
+     8.981
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.909,
+    "area_mm2": 9817.3,
+    "sil": 0.9689813057506168,
+    "colour": 0.8953786297210097,
+    "dark": 0.9062915164167774,
+    "outline": [
+     0.55,
+     1.77
+    ],
+    "border": [
+     0.758,
+     2.538
+    ],
+    "seam": [
+     3.104,
+     10.0
+    ]
+   }
+  }
+ },
+ "leg_rigid_added_pieces_as_white_shell": {
+  "mean": {
+   "sil": 0.8999,
+   "colour": 0.7838,
+   "dark": 0.7995,
+   "outline": [
+    1.865,
+    4.659
+   ],
+   "border": [
+    1.343,
+    3.924
+   ],
+   "seam": [
+    3.327,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.794,
+    "carbon": 0.661,
+    "black": 0.555,
+    "gunmetal": 0.571,
+    "mesh": 0.567,
+    "light": 0.327,
+    "gold": 0.628
+   },
+   "class_mm2": {
+    "white": 36880.0,
+    "carbon": 8494.7,
+    "mesh": 4033.0,
+    "black": 7972.3,
+    "gunmetal": 6083.7,
+    "light": 524.8,
+    "gold": 341.9
+   },
+   "part_iou": {
+    "shin_shell": 0.826,
+    "thigh_shell_outer": 0.668,
+    "thigh_carbon_front": 0.579,
+    "thigh_carbon_rear": 0.748,
+    "hip_shell_u": 0.36,
+    "thigh_inner_black": 0.68,
+    "knee_cap": 0.829,
+    "toe_cap": 0.876,
+    "instep_plate": 0.854,
+    "thigh_shell_inner": 0.585,
+    "ankle_core": 0.462,
+    "heel_shell": 0.81,
+    "calf_strip": 0.675,
+    "knee_arch": 0.194,
+    "knee_disc_out": 0.633,
+    "knee_skirt": 0.677,
+    "sole_outsole": 0.69,
+    "ankle_disc_out": 0.731,
+    "hip_disc": 0.374,
+    "knee_disc_in": 0.575,
+    "ankle_disc_in": 0.69,
+    "sole_welt": 0.403,
+    "foot_core": 0.541,
+    "cup_liner": 0.462,
+    "knee_hub_out": 0.234,
+    "foot_strap": 0.627,
+    "knee_post_frame": 0.182,
+    "thigh_gold": 0.634,
+    "knee_barrel": 0.526,
+    "thigh_slot": 0.059,
+    "thigh_slot_insert": 0.207,
+    "knee_post_insert": 0.296,
+    "heel_tab": 0.791,
+    "hip_well": 0.256,
+    "knee_hub_in": 0.12,
+    "ankle_rear_plate": 0.43,
+    "knee_drum_out": 0.067,
+    "knee_cap_slot": 0.356,
+    "cup_rim": 0.322,
+    "hip_strut": 0.573,
+    "knee_drum_in": 0.002,
+    "knee_barrel_gap": 0.108,
+    "knee_link_bar": 0.517,
+    "cup_strut": 0.467,
+    "thigh_gap": 0.04,
+    "foot_disc_out": 0.848,
+    "foot_disc_in": 0.779,
+    "ankle_fork": 0.143,
+    "knee_cap_bracket": 0.117,
+    "heel_liner": 0.271,
+    "knee_cap_seat": 0.19
+   },
+   "part_mm2": {
+    "thigh_carbon_front": 3648.7,
+    "knee_arch": 1483.2,
+    "cup_liner": 491.4,
+    "cup_strut": 66.1,
+    "cup_rim": 184.5,
+    "knee_hub_out": 488.1,
+    "knee_skirt": 1137.3,
+    "knee_cap_slot": 187.7,
+    "knee_cap_bracket": 38.9,
+    "ankle_core": 1659.1,
+    "ankle_fork": 49.0,
+    "foot_core": 516.7,
+    "foot_strap": 446.5,
+    "sole_outsole": 1135.2,
+    "sole_welt": 544.7,
+    "toe_cap": 1886.0,
+    "instep_plate": 1882.8,
+    "heel_shell": 1599.2,
+    "shin_shell": 14592.9,
+    "ankle_disc_out": 1008.4,
+    "knee_disc_out": 1307.6,
+    "hip_shell_u": 2928.2,
+    "thigh_shell_outer": 11449.7,
+    "thigh_shell_inner": 1821.8,
+    "thigh_gold": 338.8,
+    "thigh_slot": 264.2,
+    "thigh_slot_insert": 258.1,
+    "hip_well": 225.6,
+    "hip_disc": 812.4,
+    "knee_cap": 1974.2,
+    "thigh_inner_black": 2208.5,
+    "hip_strut": 182.1,
+    "thigh_gap": 57.6,
+    "thigh_carbon_rear": 3236.9,
+    "knee_hub_in": 206.9,
+    "foot_disc_in": 50.4,
+    "ankle_disc_in": 592.1,
+    "knee_disc_in": 680.6,
+    "knee_cap_seat": 4.8,
+    "foot_disc_out": 53.6,
+    "heel_liner": 30.8,
+    "knee_barrel": 316.4,
+    "knee_link_bar": 68.3,
+    "knee_drum_out": 193.7,
+    "knee_drum_in": 172.0,
+    "knee_post_frame": 408.8,
+    "knee_barrel_gap": 126.7,
+    "knee_post_insert": 244.2,
+    "ankle_rear_plate": 199.4,
+    "calf_strip": 1579.2,
+    "heel_tab": 238.9
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.945,
+    "area_mm2": 11501.1,
+    "sil": 0.8808794825672625,
+    "colour": 0.7489953691300854,
+    "dark": 0.7614623598300738,
+    "outline": [
+     2.458,
+     4.199
+    ],
+    "border": [
+     1.623,
+     3.569
+    ],
+    "seam": [
+     3.239,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.779,
+    "area_mm2": 11557.9,
+    "sil": 0.9317427915284512,
+    "colour": 0.8582333928723314,
+    "dark": 0.8732244620226248,
+    "outline": [
+     1.184,
+     6.186
+    ],
+    "border": [
+     0.749,
+     1.799
+    ],
+    "seam": [
+     2.21,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.955,
+    "area_mm2": 11806.5,
+    "sil": 0.9698900657309337,
+    "colour": 0.9163102653156903,
+    "dark": 0.9234765636212291,
+    "outline": [
+     0.576,
+     1.914
+    ],
+    "border": [
+     0.878,
+     2.921
+    ],
+    "seam": [
+     2.808,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.734,
+    "area_mm2": 3306.4,
+    "sil": 0.7767386091127099,
+    "colour": 0.6164268585131895,
+    "dark": 0.6216227018385292,
+    "outline": [
+     2.523,
+     4.754
+    ],
+    "border": [
+     1.943,
+     9.102
+    ],
+    "seam": [
+     1.467,
+     4.633
+    ]
+   },
+   "back_L": {
+    "px_per_mm": 2.92,
+    "area_mm2": 10148.2,
+    "sil": 0.8370968767890083,
+    "colour": 0.6677586243453555,
+    "dark": 0.6899158238449632,
+    "outline": [
+     2.925,
+     5.2
+    ],
+    "border": [
+     1.944,
+     4.789
+    ],
+    "seam": [
+     4.186,
+     9.252
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.911,
+    "area_mm2": 9801.8,
+    "sil": 0.8799801806265625,
+    "colour": 0.7278101844553051,
+    "dark": 0.7495101461678791,
+    "outline": [
+     2.18,
+     4.345
+    ],
+    "border": [
+     1.52,
+     3.917
+    ],
+    "seam": [
+     4.194,
+     10.0
+    ]
+   }
+  }
+ },
+ "leg_without_added_pieces": {
+  "mean": {
+   "sil": 0.9662,
+   "colour": 0.9034,
+   "dark": 0.9128,
+   "outline": [
+    0.607,
+    1.912
+   ],
+   "border": [
+    0.726,
+    2.607
+   ],
+   "seam": [
+    2.39,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.91,
+    "carbon": 0.876,
+    "black": 0.693,
+    "gunmetal": 0.781,
+    "mesh": 0.727,
+    "light": 0.494,
+    "gold": 0.859
+   },
+   "class_mm2": {
+    "white": 34505.1,
+    "carbon": 7571.7,
+    "mesh": 3723.7,
+    "black": 7358.2,
+    "gunmetal": 5415.8,
+    "light": 473.2,
+    "gold": 298.4
+   },
+   "part_iou": {
+    "shin_shell": 0.921,
+    "thigh_shell_outer": 0.865,
+    "thigh_carbon_front": 0.818,
+    "thigh_carbon_rear": 0.94,
+    "hip_shell_u": 0.611,
+    "thigh_inner_black": 0.917,
+    "knee_cap": 0.919,
+    "toe_cap": 0.921,
+    "instep_plate": 0.911,
+    "heel_shell": 0.869,
+    "ankle_core": 0.613,
+    "thigh_shell_inner": 0.865,
+    "knee_arch": 0.208,
+    "calf_strip": 0.863,
+    "knee_disc_out": 0.835,
+    "knee_skirt": 0.768,
+    "sole_outsole": 0.727,
+    "ankle_disc_out": 0.872,
+    "hip_disc": 0.808,
+    "knee_disc_in": 0.813,
+    "ankle_disc_in": 0.848,
+    "sole_welt": 0.498,
+    "foot_core": 0.612,
+    "cup_liner": 0.476,
+    "foot_strap": 0.749,
+    "knee_hub_out": 0.54,
+    "knee_post_frame": 0.552,
+    "thigh_gold": 0.864,
+    "knee_barrel": 0.818,
+    "heel_tab": 0.867,
+    "thigh_slot": 0.307,
+    "hip_well": 0.504,
+    "knee_post_insert": 0.711,
+    "ankle_rear_plate": 0.556,
+    "knee_cap_slot": 0.398,
+    "cup_rim": 0.394,
+    "thigh_slot_insert": 0.862,
+    "knee_hub_in": 0.368,
+    "hip_strut": 0.837,
+    "knee_drum_out": 0.67,
+    "knee_barrel_gap": 0.193,
+    "knee_drum_in": 0.496,
+    "cup_strut": 0.43,
+    "knee_link_bar": 0.687,
+    "foot_disc_out": 0.843,
+    "ankle_fork": 0.116,
+    "foot_disc_in": 0.904,
+    "knee_cap_bracket": 0.196,
+    "thigh_gap": 0.716,
+    "heel_liner": 0.294,
+    "knee_cap_seat": 0.238
+   },
+   "part_mm2": {
+    "thigh_carbon_front": 3186.6,
+    "knee_arch": 1467.5,
+    "cup_liner": 493.4,
+    "cup_strut": 67.9,
+    "cup_rim": 176.0,
+    "knee_hub_out": 391.7,
+    "knee_skirt": 1127.6,
+    "knee_cap_slot": 181.8,
+    "knee_cap_bracket": 36.3,
+    "ankle_core": 1509.4,
+    "ankle_fork": 50.4,
+    "foot_core": 498.7,
+    "foot_strap": 415.7,
+    "sole_outsole": 1113.6,
+    "sole_welt": 511.1,
+    "toe_cap": 1840.9,
+    "instep_plate": 1826.7,
+    "heel_shell": 1551.4,
+    "shin_shell": 13722.8,
+    "ankle_disc_out": 939.0,
+    "knee_disc_out": 1169.5,
+    "hip_shell_u": 2503.7,
+    "thigh_shell_outer": 10311.2,
+    "thigh_shell_inner": 1470.5,
+    "thigh_gold": 296.6,
+    "thigh_slot": 217.2,
+    "thigh_slot_insert": 170.9,
+    "hip_well": 191.1,
+    "hip_disc": 622.1,
+    "knee_cap": 1876.1,
+    "thigh_inner_black": 1893.2,
+    "hip_strut": 154.5,
+    "thigh_gap": 35.1,
+    "thigh_carbon_rear": 2925.0,
+    "knee_hub_in": 170.6,
+    "foot_disc_in": 47.3,
+    "ankle_disc_in": 543.3,
+    "knee_disc_in": 593.8,
+    "knee_cap_seat": 4.8,
+    "foot_disc_out": 53.7,
+    "heel_liner": 30.3,
+    "knee_barrel": 265.6,
+    "knee_link_bar": 61.4,
+    "knee_drum_out": 124.0,
+    "knee_drum_in": 115.9,
+    "knee_post_frame": 338.4,
+    "knee_barrel_gap": 117.1,
+    "knee_post_insert": 184.4,
+    "ankle_rear_plate": 182.5,
+    "calf_strip": 1444.3,
+    "heel_tab": 230.4
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.939,
+    "area_mm2": 11550.1,
+    "sil": 0.9828001993024414,
+    "colour": 0.9344992526158445,
+    "dark": 0.9420926756352765,
+    "outline": [
+     0.377,
+     1.076
+    ],
+    "border": [
+     0.52,
+     1.443
+    ],
+    "seam": [
+     1.445,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.779,
+    "area_mm2": 11559.5,
+    "sil": 0.9398075632132468,
+    "colour": 0.895726113224435,
+    "dark": 0.905720892071306,
+    "outline": [
+     0.987,
+     6.512
+    ],
+    "border": [
+     0.443,
+     1.609
+    ],
+    "seam": [
+     2.128,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.959,
+    "area_mm2": 11771.6,
+    "sil": 0.9703393075980392,
+    "colour": 0.9152113970588235,
+    "dark": 0.9225834865196079,
+    "outline": [
+     0.573,
+     2.027
+    ],
+    "border": [
+     0.876,
+     3.206
+    ],
+    "seam": [
+     2.633,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.732,
+    "area_mm2": 3311.3,
+    "sil": 0.8721708018977988,
+    "colour": 0.7311970133001477,
+    "dark": 0.7489694329936999,
+    "outline": [
+     1.485,
+     3.159
+    ],
+    "border": [
+     1.387,
+     5.49
+    ],
+    "seam": [
+     1.505,
+     5.31
+    ]
+   },
+   "back_L": {
+    "px_per_mm": 2.922,
+    "area_mm2": 10134.1,
+    "sil": 0.9692879186192708,
+    "colour": 0.8826837352840324,
+    "dark": 0.8937249971425306,
+    "outline": [
+     0.546,
+     1.411
+    ],
+    "border": [
+     0.886,
+     3.032
+    ],
+    "seam": [
+     2.734,
+     9.265
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.909,
+    "area_mm2": 9817.3,
+    "sil": 0.9689813057506168,
+    "colour": 0.8888664832036439,
+    "dark": 0.8999098500664263,
+    "outline": [
+     0.55,
+     1.77
+    ],
+    "border": [
+     0.902,
+     3.094
+    ],
+    "seam": [
+     3.009,
+     10.0
+    ]
+   }
+  }
+ },
+ "pelvis_rigid_robot": {
+  "mean": {
+   "sil": 0.9592,
+   "colour": 0.6772,
+   "dark": 0.6854
+  },
+  "views": {
+   "full": {
+    "area_mm2": 2933.1,
+    "sil": 0.9169,
+    "colour": 0.3855,
+    "dark": 0.3968,
+    "leg_covers_mm2": 503.3,
+    "part_iou": {
+     "hip_core": [
+      676.3,
+      0.0
+     ],
+     "belt_liner": [
+      77.3,
+      0.019
+     ],
+     "belt_rail": [
+      22.4,
+      0.0
+     ],
+     "hip_drum": [
+      46.2,
+      0.192
+     ],
+     "hip_drum_rim": [
+      13.9,
+      0.0
+     ],
+     "hip_rod_front": [
+      75.3,
+      0.149
+     ],
+     "hip_hose": [
+      26.6,
+      0.0
+     ],
+     "hip_piston": [
+      130.4,
+      0.002
+     ],
+     "hip_piston_eye": [
+      3.9,
+      0.0
+     ],
+     "crotch_side": [
+      75.6,
+      0.0
+     ],
+     "crotch_strut": [
+      150.0,
+      0.097
+     ],
+     "crotch_upper": [
+      262.9,
+      0.0
+     ],
+     "crotch_lower": [
+      414.2,
+      0.0
+     ],
+     "belt_gold": [
+      385.1,
+      0.21
+     ],
+     "belt_white": [
+      336.7,
+      0.021
+     ]
+    },
+    "border_mm": [
+     2.28,
+     6.14
+    ]
+   },
+   "side2": {
+    "area_mm2": 1378.3,
+    "sil": 0.978,
+    "colour": 0.8286,
+    "dark": 0.8417,
+    "leg_covers_mm2": 45.2,
+    "part_iou": {
+     "hip_core": [
+      314.0,
+      0.0
+     ],
+     "belt_liner": [
+      55.6,
+      0.31
+     ],
+     "belt_rail": [
+      23.5,
+      0.0
+     ],
+     "hip_rod_front": [
+      21.3,
+      0.0
+     ],
+     "crotch_strut": [
+      38.6,
+      0.444
+     ],
+     "crotch_upper": [
+      43.4,
+      0.0
+     ],
+     "crotch_lower": [
+      73.5,
+      0.0
+     ],
+     "buttock_shell": [
+      103.8,
+      0.623
+     ],
+     "belt_gold": [
+      389.0,
+      0.925
+     ],
+     "belt_white": [
+      245.9,
+      0.873
+     ]
+    },
+    "border_mm": [
+     0.99,
+     4.49
+    ]
+   },
+   "back": {
+    "area_mm2": 4823.8,
+    "sil": 0.9827,
+    "colour": 0.8176,
+    "dark": 0.8176,
+    "leg_covers_mm2": 15.8,
+    "part_iou": {
+     "hip_core": [
+      250.8,
+      0.0
+     ],
+     "belt_liner": [
+      70.0,
+      0.219
+     ],
+     "rear_plate": [
+      1178.1,
+      0.766
+     ],
+     "buttock_rim": [
+      135.0,
+      0.448
+     ],
+     "buttock_shell": [
+      2041.1,
+      0.807
+     ],
+     "belt_gold": [
+      375.9,
+      0.835
+     ],
+     "belt_white": [
+      366.0,
+      0.881
+     ]
+    },
+    "border_mm": [
+     1.96,
+     10.0
+    ]
+   }
+  }
+ },
+ "pelvis_rigid_robot_plug_as_white": {
+  "mean": {
+   "sil": 0.9592,
+   "colour": 0.6943,
+   "dark": 0.7024
+  },
+  "views": {
+   "full": {
+    "area_mm2": 2933.1,
+    "sil": 0.9169,
+    "colour": 0.3855,
+    "dark": 0.3968,
+    "leg_covers_mm2": 503.3,
+    "part_iou": {
+     "hip_core": [
+      676.3,
+      0.0
+     ],
+     "belt_liner": [
+      77.3,
+      0.019
+     ],
+     "belt_rail": [
+      22.4,
+      0.0
+     ],
+     "hip_drum": [
+      46.2,
+      0.192
+     ],
+     "hip_drum_rim": [
+      13.9,
+      0.0
+     ],
+     "hip_rod_front": [
+      75.3,
+      0.149
+     ],
+     "hip_hose": [
+      26.6,
+      0.0
+     ],
+     "hip_piston": [
+      130.4,
+      0.002
+     ],
+     "hip_piston_eye": [
+      3.9,
+      0.0
+     ],
+     "crotch_side": [
+      75.6,
+      0.0
+     ],
+     "crotch_strut": [
+      150.0,
+      0.097
+     ],
+     "crotch_upper": [
+      262.9,
+      0.0
+     ],
+     "crotch_lower": [
+      414.2,
+      0.0
+     ],
+     "belt_gold": [
+      385.1,
+      0.21
+     ],
+     "belt_white": [
+      336.7,
+      0.021
+     ]
+    },
+    "border_mm": [
+     2.28,
+     6.14
+    ]
+   },
+   "side2": {
+    "area_mm2": 1378.3,
+    "sil": 0.978,
+    "colour": 0.8286,
+    "dark": 0.8417,
+    "leg_covers_mm2": 45.2,
+    "part_iou": {
+     "hip_core": [
+      314.0,
+      0.0
+     ],
+     "belt_liner": [
+      55.6,
+      0.31
+     ],
+     "belt_rail": [
+      23.5,
+      0.0
+     ],
+     "hip_rod_front": [
+      21.3,
+      0.0
+     ],
+     "crotch_strut": [
+      38.6,
+      0.444
+     ],
+     "crotch_upper": [
+      43.4,
+      0.0
+     ],
+     "crotch_lower": [
+      73.5,
+      0.0
+     ],
+     "buttock_shell": [
+      103.8,
+      0.623
+     ],
+     "belt_gold": [
+      389.0,
+      0.925
+     ],
+     "belt_white": [
+      245.9,
+      0.873
+     ]
+    },
+    "border_mm": [
+     0.99,
+     4.49
+    ]
+   },
+   "back": {
+    "area_mm2": 4823.8,
+    "sil": 0.9827,
+    "colour": 0.8688,
+    "dark": 0.8688,
+    "leg_covers_mm2": 15.8,
+    "part_iou": {
+     "hip_core": [
+      250.8,
+      0.0
+     ],
+     "belt_liner": [
+      70.0,
+      0.219
+     ],
+     "rear_plate": [
+      1178.1,
+      0.766
+     ],
+     "buttock_rim": [
+      135.0,
+      0.448
+     ],
+     "buttock_shell": [
+      2041.1,
+      0.807
+     ],
+     "belt_gold": [
+      375.9,
+      0.835
+     ],
+     "belt_white": [
+      366.0,
+      0.881
+     ]
+    },
+    "border_mm": [
+     1.86,
+     10.0
+    ]
+   }
+  }
+ },
+ "pelvis_fitted_per_view": {
+  "mean": {
+   "sil": 0.9838,
+   "colour": 0.8227,
+   "dark": 0.832
+  },
+  "views": {
+   "full": {
+    "area_mm2": 3033.4,
+    "sil": 0.9837,
+    "colour": 0.8137,
+    "dark": 0.8278,
+    "leg_covers_mm2": 296.1,
+    "part_iou": {
+     "hip_core": [
+      816.6,
+      0.0
+     ],
+     "belt_liner": [
+      78.1,
+      0.399
+     ],
+     "belt_rail": [
+      33.6,
+      0.014
+     ],
+     "hip_drum": [
+      55.4,
+      0.23
+     ],
+     "hip_drum_rim": [
+      8.0,
+      0.0
+     ],
+     "hip_rod_front": [
+      92.0,
+      0.349
+     ],
+     "hip_hose": [
+      26.6,
+      0.617
+     ],
+     "hip_piston": [
+      130.4,
+      0.147
+     ],
+     "hip_piston_eye": [
+      9.6,
+      0.0
+     ],
+     "crotch_side": [
+      90.2,
+      0.0
+     ],
+     "crotch_strut": [
+      149.8,
+      0.813
+     ],
+     "crotch_upper": [
+      262.9,
+      0.0
+     ],
+     "crotch_lower": [
+      431.8,
+      0.0
+     ],
+     "belt_gold": [
+      382.3,
+      0.838
+     ],
+     "belt_white": [
+      336.7,
+      0.781
+     ]
+    },
+    "border_mm": [
+     1.06,
+     4.12
+    ]
+   },
+   "side2": {
+    "area_mm2": 1377.4,
+    "sil": 0.9778,
+    "colour": 0.8278,
+    "dark": 0.8414,
+    "leg_covers_mm2": 44.6,
+    "part_iou": {
+     "hip_core": [
+      314.4,
+      0.0
+     ],
+     "belt_liner": [
+      55.6,
+      0.31
+     ],
+     "belt_rail": [
+      23.5,
+      0.0
+     ],
+     "hip_rod_front": [
+      21.3,
+      0.0
+     ],
+     "crotch_strut": [
+      38.6,
+      0.444
+     ],
+     "crotch_upper": [
+      43.4,
+      0.0
+     ],
+     "crotch_lower": [
+      73.7,
+      0.0
+     ],
+     "buttock_shell": [
+      103.8,
+      0.589
+     ],
+     "belt_gold": [
+      389.0,
+      0.925
+     ],
+     "belt_white": [
+      245.9,
+      0.873
+     ]
+    },
+    "border_mm": [
+     0.98,
+     4.47
+    ]
+   },
+   "back": {
+    "area_mm2": 4469.8,
+    "sil": 0.9898,
+    "colour": 0.8267,
+    "dark": 0.8267,
+    "leg_covers_mm2": 56.5,
+    "part_iou": {
+     "hip_core": [
+      217.1,
+      0.0
+     ],
+     "belt_liner": [
+      70.0,
+      0.162
+     ],
+     "rear_plate": [
+      1178.1,
+      0.744
+     ],
+     "buttock_rim": [
+      135.0,
+      0.153
+     ],
+     "buttock_shell": [
+      2034.2,
+      0.836
+     ],
+     "belt_gold": [
+      375.9,
+      0.835
+     ],
+     "belt_white": [
+      366.0,
+      0.881
+     ]
+    },
+    "border_mm": [
+     1.52,
+     5.12
+    ]
+   }
+  }
+ },
+ "leg": {
+  "mean": {
+   "sil": 0.9659,
+   "colour": 0.888,
+   "dark": 0.8978,
+   "outline": [
+    0.612,
+    1.912
+   ],
+   "border": [
+    0.894,
+    3.438
+   ],
+   "seam": [
+    2.516,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.887,
+    "carbon": 0.825,
+    "black": 0.704,
+    "gunmetal": 0.699,
+    "mesh": 0.742,
+    "light": 0.507,
+    "gold": 0.859
+   },
+   "class_mm2": {
+    "white": 34482.4,
+    "carbon": 8019.0,
+    "mesh": 3644.9,
+    "black": 7246.2,
+    "gunmetal": 6055.1,
+    "light": 460.8,
+    "gold": 298.4
+   },
+   "part_iou": {
+    "shin_shell": 0.884,
+    "thigh_shell_outer": 0.854,
+    "thigh_carbon_front": 0.818,
+    "thigh_carbon_rear": 0.941,
+    "hip_shell_u": 0.611,
+    "thigh_inner_black": 0.917,
+    "knee_cap": 0.919,
+    "toe_cap": 0.921,
+    "instep_plate": 0.911,
+    "heel_shell": 0.869,
+    "ankle_core": 0.613,
+    "knee_arch": 0.208,
+    "thigh_shell_inner": 0.791,
+    "calf_strip": 0.875,
+    "knee_disc_out": 0.835,
+    "sole_outsole": 0.727,
+    "knee_skirt": 0.822,
+    "ankle_disc_out": 0.872,
+    "hip_disc": 0.808,
+    "knee_disc_in": 0.813,
+    "ankle_disc_in": 0.848,
+    "sole_welt": 0.498,
+    "foot_core": 0.612,
+    "cup_liner": 0.476,
+    "foot_strap": 0.749,
+    "knee_hub_out": 0.54,
+    "knee_post_frame": 0.618,
+    "thigh_gold": 0.864,
+    "knee_barrel": 0.818,
+    "heel_tab": 0.867,
+    "thigh_slot": 0.307,
+    "hip_well": 0.504,
+    "knee_post_insert": 0.711,
+    "ankle_rear_plate": 0.556,
+    "knee_cap_slot": 0.398,
+    "cup_rim": 0.394,
+    "thigh_slot_insert": 0.862,
+    "knee_hub_in": 0.368,
+    "hip_strut": 0.837,
+    "knee_drum_out": 0.67,
+    "knee_barrel_gap": 0.193,
+    "knee_drum_in": 0.496,
+    "cup_strut": 0.43,
+    "knee_link_bar": 0.687,
+    "foot_disc_out": 0.843,
+    "ankle_fork": 0.116,
+    "foot_disc_in": 0.904,
+    "knee_cap_bracket": 0.196,
+    "thigh_gap": 0.716,
+    "heel_liner": 0.294,
+    "knee_cap_seat": 0.238
+   },
+   "part_mm2": {
+    "thigh_carbon_front": 3186.6,
+    "knee_arch": 1466.7,
+    "cup_liner": 493.4,
+    "cup_strut": 67.9,
+    "cup_rim": 176.0,
+    "knee_hub_out": 391.7,
+    "knee_skirt": 1049.4,
+    "knee_cap_slot": 181.8,
+    "knee_cap_bracket": 36.3,
+    "ankle_core": 1509.4,
+    "ankle_fork": 50.4,
+    "foot_core": 498.7,
+    "foot_strap": 415.7,
+    "sole_outsole": 1113.6,
+    "sole_welt": 511.1,
+    "toe_cap": 1840.9,
+    "instep_plate": 1826.7,
+    "heel_shell": 1551.4,
+    "shin_shell": 13700.1,
+    "ankle_disc_out": 939.0,
+    "knee_disc_out": 1169.5,
+    "hip_shell_u": 2503.7,
+    "thigh_shell_outer": 10306.5,
+    "thigh_shell_inner": 1457.5,
+    "thigh_gold": 296.6,
+    "thigh_slot": 217.2,
+    "thigh_slot_insert": 170.9,
+    "hip_well": 191.1,
+    "hip_disc": 622.1,
+    "knee_cap": 1876.1,
+    "thigh_inner_black": 1893.2,
+    "hip_strut": 154.5,
+    "thigh_gap": 35.1,
+    "thigh_carbon_rear": 2922.8,
+    "knee_hub_in": 170.6,
+    "foot_disc_in": 47.3,
+    "ankle_disc_in": 543.3,
+    "knee_disc_in": 593.8,
+    "knee_cap_seat": 4.8,
+    "foot_disc_out": 53.7,
+    "heel_liner": 30.3,
+    "knee_barrel": 265.6,
+    "knee_link_bar": 61.4,
+    "knee_drum_out": 124.0,
+    "knee_drum_in": 115.9,
+    "knee_post_frame": 299.3,
+    "knee_barrel_gap": 117.1,
+    "knee_post_insert": 184.4,
+    "ankle_rear_plate": 182.5,
+    "calf_strip": 1413.3,
+    "heel_tab": 230.4
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.939,
+    "area_mm2": 11550.1,
+    "sil": 0.9828001993024414,
+    "colour": 0.9187045341305431,
+    "dark": 0.9281514698555058,
+    "outline": [
+     0.377,
+     1.076
+    ],
+    "border": [
+     0.736,
+     2.041
+    ],
+    "seam": [
+     1.319,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.779,
+    "area_mm2": 11559.5,
+    "sil": 0.93993309326458,
+    "colour": 0.8826042487907779,
+    "dark": 0.8929918390829089,
+    "outline": [
+     0.985,
+     6.512
+    ],
+    "border": [
+     0.723,
+     2.845
+    ],
+    "seam": [
+     2.065,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.959,
+    "area_mm2": 11771.6,
+    "sil": 0.9687401537212966,
+    "colour": 0.9087888480450661,
+    "dark": 0.916150284050222,
+    "outline": [
+     0.603,
+     2.027
+    ],
+    "border": [
+     1.194,
+     9.871
+    ],
+    "seam": [
+     2.633,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.732,
+    "area_mm2": 3311.3,
+    "sil": 0.88216535739286,
+    "colour": 0.7307303414482383,
+    "dark": 0.7485027611417905,
+    "outline": [
+     1.38,
+     2.787
+    ],
+    "border": [
+     1.387,
+     5.49
+    ],
+    "seam": [
+     1.505,
+     5.31
+    ]
+   },
+   "back_L": {
+    "px_per_mm": 2.922,
+    "area_mm2": 10134.1,
+    "sil": 0.9692879186192708,
+    "colour": 0.8619727968910733,
+    "dark": 0.8729911989941708,
+    "outline": [
+     0.546,
+     1.411
+    ],
+    "border": [
+     0.902,
+     3.08
+    ],
+    "seam": [
+     3.154,
+     10.0
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.909,
+    "area_mm2": 9817.3,
+    "sil": 0.9689813057506168,
+    "colour": 0.8678117289808313,
+    "dark": 0.878724615676599,
+    "outline": [
+     0.55,
+     1.77
+    ],
+    "border": [
+     0.913,
+     3.16
+    ],
+    "seam": [
+     3.409,
+     10.0
+    ]
+   }
+  }
+ },
+ "leg_rigid": {
+  "mean": {
+   "sil": 0.8999,
+   "colour": 0.765,
+   "dark": 0.7815,
+   "outline": [
+    1.865,
+    4.659
+   ],
+   "border": [
+    1.583,
+    4.795
+   ],
+   "seam": [
+    3.31,
+    10.0
+   ],
+   "class_iou": {
+    "white": 0.767,
+    "carbon": 0.625,
+    "black": 0.555,
+    "gunmetal": 0.514,
+    "mesh": 0.567,
+    "light": 0.327,
+    "gold": 0.628
+   },
+   "class_mm2": {
+    "white": 36790.4,
+    "carbon": 8978.9,
+    "mesh": 4033.0,
+    "black": 7972.3,
+    "gunmetal": 6759.2,
+    "light": 524.8,
+    "gold": 341.9
+   },
+   "part_iou": {
+    "shin_shell": 0.777,
+    "thigh_shell_outer": 0.668,
+    "thigh_carbon_front": 0.579,
+    "thigh_carbon_rear": 0.748,
+    "hip_shell_u": 0.36,
+    "thigh_inner_black": 0.68,
+    "knee_cap": 0.829,
+    "toe_cap": 0.876,
+    "instep_plate": 0.854,
+    "ankle_core": 0.462,
+    "heel_shell": 0.81,
+    "calf_strip": 0.675,
+    "thigh_shell_inner": 0.679,
+    "knee_arch": 0.194,
+    "knee_disc_out": 0.633,
+    "knee_skirt": 0.677,
+    "sole_outsole": 0.69,
+    "ankle_disc_out": 0.731,
+    "hip_disc": 0.374,
+    "knee_disc_in": 0.575,
+    "ankle_disc_in": 0.69,
+    "sole_welt": 0.403,
+    "foot_core": 0.541,
+    "cup_liner": 0.462,
+    "knee_hub_out": 0.234,
+    "foot_strap": 0.627,
+    "knee_post_frame": 0.182,
+    "thigh_gold": 0.634,
+    "knee_barrel": 0.526,
+    "thigh_slot": 0.059,
+    "thigh_slot_insert": 0.207,
+    "knee_post_insert": 0.296,
+    "heel_tab": 0.791,
+    "hip_well": 0.256,
+    "knee_hub_in": 0.12,
+    "ankle_rear_plate": 0.43,
+    "knee_drum_out": 0.067,
+    "knee_cap_slot": 0.356,
+    "cup_rim": 0.322,
+    "hip_strut": 0.573,
+    "knee_drum_in": 0.002,
+    "knee_barrel_gap": 0.108,
+    "knee_link_bar": 0.517,
+    "cup_strut": 0.467,
+    "thigh_gap": 0.04,
+    "foot_disc_out": 0.848,
+    "foot_disc_in": 0.779,
+    "ankle_fork": 0.143,
+    "knee_cap_bracket": 0.117,
+    "heel_liner": 0.271,
+    "knee_cap_seat": 0.19
+   },
+   "part_mm2": {
+    "thigh_carbon_front": 3648.7,
+    "knee_arch": 1483.2,
+    "cup_liner": 491.4,
+    "cup_strut": 66.1,
+    "cup_rim": 184.5,
+    "knee_hub_out": 488.1,
+    "knee_skirt": 1137.3,
+    "knee_cap_slot": 187.7,
+    "knee_cap_bracket": 38.9,
+    "ankle_core": 1659.1,
+    "ankle_fork": 49.0,
+    "foot_core": 516.7,
+    "foot_strap": 446.5,
+    "sole_outsole": 1135.2,
+    "sole_welt": 544.7,
+    "toe_cap": 1886.0,
+    "instep_plate": 1882.8,
+    "heel_shell": 1599.2,
+    "shin_shell": 14504.5,
+    "ankle_disc_out": 1008.4,
+    "knee_disc_out": 1307.6,
+    "hip_shell_u": 2928.2,
+    "thigh_shell_outer": 11449.7,
+    "thigh_shell_inner": 1550.7,
+    "thigh_gold": 338.8,
+    "thigh_slot": 264.2,
+    "thigh_slot_insert": 258.1,
+    "hip_well": 225.6,
+    "hip_disc": 812.4,
+    "knee_cap": 1974.2,
+    "thigh_inner_black": 2208.5,
+    "hip_strut": 182.1,
+    "thigh_gap": 57.6,
+    "thigh_carbon_rear": 3236.9,
+    "knee_hub_in": 206.9,
+    "foot_disc_in": 50.4,
+    "ankle_disc_in": 592.1,
+    "knee_disc_in": 680.6,
+    "knee_cap_seat": 4.8,
+    "foot_disc_out": 53.6,
+    "heel_liner": 30.8,
+    "knee_barrel": 316.4,
+    "knee_link_bar": 68.3,
+    "knee_drum_out": 193.7,
+    "knee_drum_in": 172.0,
+    "knee_post_frame": 408.8,
+    "knee_barrel_gap": 126.7,
+    "knee_post_insert": 244.2,
+    "ankle_rear_plate": 199.4,
+    "calf_strip": 1579.2,
+    "heel_tab": 238.9
+   }
+  },
+  "views": {
+   "full_R": {
+    "px_per_mm": 2.945,
+    "area_mm2": 11501.1,
+    "sil": 0.8808794825672625,
+    "colour": 0.7301465804278771,
+    "dark": 0.7454935129549543,
+    "outline": [
+     2.458,
+     4.199
+    ],
+    "border": [
+     1.899,
+     4.294
+    ],
+    "seam": [
+     3.244,
+     10.0
+    ]
+   },
+   "full_L": {
+    "px_per_mm": 2.779,
+    "area_mm2": 11557.9,
+    "sil": 0.9317427915284512,
+    "colour": 0.8426044058858553,
+    "dark": 0.8584141362592498,
+    "outline": [
+     1.184,
+     6.186
+    ],
+    "border": [
+     1.049,
+     3.307
+    ],
+    "seam": [
+     2.231,
+     10.0
+    ]
+   },
+   "side2": {
+    "px_per_mm": 2.955,
+    "area_mm2": 11806.5,
+    "sil": 0.9698900657309337,
+    "colour": 0.9076418190342241,
+    "dark": 0.9148559564472766,
+    "outline": [
+     0.576,
+     1.914
+    ],
+    "border": [
+     1.207,
+     9.452
+    ],
+    "seam": [
+     2.57,
+     10.0
+    ]
+   },
+   "side2_far": {
+    "px_per_mm": 2.734,
+    "area_mm2": 3306.4,
+    "sil": 0.7767386091127099,
+    "colour": 0.60603517186251,
+    "dark": 0.6112310151878497,
+    "outline": [
+     2.523,
+     4.754
+    ],
+    "border": [
+     1.943,
+     9.102
+    ],
+    "seam": [
+     1.467,
+     4.633
+    ]
+   },
+   "back_L": {
+    "px_per_mm": 2.92,
+    "area_mm2": 10148.2,
+    "sil": 0.8370968767890083,
+    "colour": 0.642643597735513,
+    "dark": 0.6649704217288976,
+    "outline": [
+     2.925,
+     5.2
+    ],
+    "border": [
+     2.088,
+     5.222
+    ],
+    "seam": [
+     4.209,
+     10.0
+    ]
+   },
+   "back_R": {
+    "px_per_mm": 2.911,
+    "area_mm2": 9801.8,
+    "sil": 0.8799801806265625,
+    "colour": 0.7019436499177947,
+    "dark": 0.7237224386838135,
+    "outline": [
+     2.18,
+     4.345
+    ],
+    "border": [
+     1.67,
+     4.372
+    ],
+    "seam": [
+     4.298,
+     10.0
+    ]
+   }
+  }
+ },
+ "note": "pelvis_rigid_robot is the real robot. The pelvis score takes the visible leg as given (hip-pelvis/concept/score_pelvis.py)"
+}

@@ -1,0 +1,150 @@
+{
+ "seed": 2,
+ "poses": 600,
+ "whole_g": 1025,
+ "servos": {
+  "hip_pitch": {
+   "joint_turn": 55,
+   "joint_kgcm": [
+    -1.09,
+    1.58
+   ],
+   "servo_now": 0.82,
+   "gear": 2.73,
+   "servo_geared": 0.58,
+   "servo_geared_spring": 0.49
+  },
+  "hip_roll": {
+   "joint_turn": 25,
+   "joint_kgcm": [
+    0.02,
+    1.36
+   ],
+   "servo_now": 0.63,
+   "gear": 6.0,
+   "servo_geared": 0.23,
+   "servo_geared_spring": 0.11
+  },
+  "knee": {
+   "joint_turn": 91,
+   "joint_kgcm": [
+    -0.58,
+    0.79
+   ],
+   "servo_now": 0.97,
+   "gear": 1.65,
+   "servo_geared": 0.48,
+   "servo_geared_spring": 0.41
+  },
+  "ankle_upper": {
+   "joint_turn": 36,
+   "joint_kgcm": [
+    -0.02,
+    0.06
+   ],
+   "servo_now": 0.06,
+   "gear": 4.17,
+   "servo_geared": 0.01,
+   "servo_geared_spring": 0.01
+  },
+  "ankle_lower": {
+   "joint_turn": 36,
+   "joint_kgcm": [
+    -0.06,
+    0.07
+   ],
+   "servo_now": 0.07,
+   "gear": 4.17,
+   "servo_geared": 0.02,
+   "servo_geared_spring": 0.02
+  },
+  "waist_yaw": {
+   "joint_turn": 60,
+   "joint_kgcm": [
+    0.0,
+    0.0
+   ],
+   "servo_now": 0.0,
+   "gear": 2.5,
+   "servo_geared": -0.0,
+   "servo_geared_spring": 0.0
+  },
+  "shoulder_pitch": {
+   "joint_turn": 110,
+   "joint_kgcm": [
+    -0.65,
+    0.76
+   ],
+   "servo_now": 0.76,
+   "gear": 1.36,
+   "servo_geared": 0.56,
+   "servo_geared_spring": 0.52
+  },
+  "shoulder_roll": {
+   "joint_turn": 81,
+   "joint_kgcm": [
+    -0.17,
+    0.7
+   ],
+   "servo_now": 0.7,
+   "gear": 1.85,
+   "servo_geared": 0.38,
+   "servo_geared_spring": 0.23
+  },
+  "elbow": {
+   "joint_turn": 160,
+   "joint_kgcm": [
+    -0.21,
+    0.24
+   ],
+   "servo_now": 0.24,
+   "gear": 1.0,
+   "servo_geared": 0.24,
+   "servo_geared_spring": 0.23
+  },
+  "wrist": {
+   "joint_turn": 180,
+   "joint_kgcm": [
+    -0.01,
+    0.01
+   ],
+   "servo_now": 0.01,
+   "gear": 1.0,
+   "servo_geared": 0.01,
+   "servo_geared_spring": 0.01
+  },
+  "crunch": {
+   "joint_turn": 40,
+   "joint_kgcm": [
+    -1.76,
+    1.71
+   ],
+   "servo_now": 1.76,
+   "gear": 3.75,
+   "servo_geared": 0.47,
+   "servo_geared_spring": 0.46
+  },
+  "neck_yaw": {
+   "joint_turn": 120,
+   "joint_kgcm": [
+    -0.02,
+    0.02
+   ],
+   "servo_now": 0.02,
+   "gear": 1.25,
+   "servo_geared": 0.01,
+   "servo_geared_spring": 0.01
+  },
+  "neck_pitch": {
+   "joint_turn": 40,
+   "joint_kgcm": [
+    0.02,
+    0.05
+   ],
+   "servo_now": 0.05,
+   "gear": 3.75,
+   "servo_geared": 0.01,
+   "servo_geared_spring": 0.0
+  }
+ }
+}

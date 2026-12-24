@@ -1,0 +1,780 @@
+{
+ "frame": "world mm, left leg, mean stance",
+ "parts": [
+  {
+   "file": "pelvis_frame.stl",
+   "name": "pelvis_frame",
+   "body": "pelvis",
+   "side": "middle",
+   "what": "resin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 21067.8,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -36.9,
+    -29.0,
+    243.5,
+    36.9,
+    31.5,
+    283.2
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "waist_servo.stl",
+   "name": "waist_servo",
+   "body": "pelvis",
+   "side": "middle",
+   "what": "bought",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 7927.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -6.0,
+    -2.63,
+    256.4,
+    6.0,
+    29.37,
+    287.6
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "waist_horn.stl",
+   "name": "waist_horn",
+   "body": "pelvis",
+   "side": "middle",
+   "what": "bought",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 507.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -9.0,
+    -1.42,
+    287.5,
+    9.0,
+    16.58,
+    289.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_servo.stl",
+   "name": "roll_servo",
+   "body": "pelvis",
+   "side": "left, mirror x -> -x for the right",
+   "what": "bought",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 7927.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -38.79,
+    -13.6,
+    268.5,
+    -6.79,
+    17.6,
+    280.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "waist_key.stl",
+   "name": "waist_key",
+   "body": "pelvis",
+   "side": "middle",
+   "what": "resin / tube",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 91.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -7.55,
+    25.2,
+    278.5,
+    7.55,
+    29.9,
+    279.9
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "stand_tube.stl",
+   "name": "stand_tube",
+   "body": "pelvis",
+   "side": "middle",
+   "what": "resin / tube",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 2077.4,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -5.0,
+    -60.0,
+    245.0,
+    5.0,
+    -2.1,
+    255.0
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_cover.stl",
+   "name": "roll_cover",
+   "body": "pelvis",
+   "side": "left, mirror x -> -x for the right",
+   "what": "roll cover, 4 mm steel shaft, key",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 577.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -35.6,
+    0.0,
+    280.65,
+    -10.0,
+    18.8,
+    281.85
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_shaft.stl",
+   "name": "roll_shaft",
+   "body": "pelvis",
+   "side": "left, mirror x -> -x for the right",
+   "what": "roll cover, 4 mm steel shaft, key",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 388.4,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -34.0,
+    -21.2,
+    260.0,
+    -30.0,
+    9.8,
+    264.0
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_key.stl",
+   "name": "roll_key",
+   "body": "pelvis",
+   "side": "left, mirror x -> -x for the right",
+   "what": "roll cover, 4 mm steel shaft, key",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 52.7,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -36.6,
+    9.95,
+    259.0,
+    -28.9,
+    11.1,
+    265.55
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_horn.stl",
+   "name": "roll_horn",
+   "body": "roll_horn",
+   "side": "left, mirror x -> -x for the right",
+   "what": "horn, 1.6 mm steel pin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 503.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -26.0,
+    -15.5,
+    265.5,
+    -8.0,
+    -13.5,
+    283.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_crank_pin.stl",
+   "name": "roll_crank_pin",
+   "body": "roll_horn",
+   "side": "left, mirror x -> -x for the right",
+   "what": "horn, 1.6 mm steel pin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 14.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -13.9433,
+    -18.3,
+    269.1037,
+    -12.3433,
+    -11.0,
+    270.7037
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_link.stl",
+   "name": "roll_link",
+   "body": "roll_link",
+   "side": "left, mirror x -> -x for the right",
+   "what": "2.4 mm metal",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 199.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -26.4058,
+    -18.2,
+    255.3,
+    -10.9433,
+    -15.8,
+    272.1037
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "hip_yoke.stl",
+   "name": "hip_yoke",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 5329.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -45.9925,
+    -15.5,
+    222.0001,
+    -8.461,
+    16.9503,
+    268.0
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_cover.stl",
+   "name": "pitch_cover",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 957.1,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -39.1978,
+    -12.5109,
+    223.3294,
+    -8.8801,
+    -6.8873,
+    252.8458
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_servo.stl",
+   "name": "pitch_servo",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "bought",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 7927.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -43.5509,
+    -10.989,
+    223.4566,
+    -8.5137,
+    5.1781,
+    255.2278
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "bearing_pitch_out.stl",
+   "name": "bearing_pitch_out",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 203.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -44.9784,
+    4.096,
+    238.247,
+    -39.0894,
+    13.5527,
+    247.8067
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "bearing_pitch_in.stl",
+   "name": "bearing_pitch_in",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 203.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -31.3243,
+    5.9944,
+    235.8054,
+    -25.4353,
+    15.451,
+    245.3651
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "spacer_pitch.stl",
+   "name": "spacer_pitch",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 282.8,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -41.0064,
+    4.7442,
+    236.6102,
+    -29.4073,
+    14.8028,
+    247.0019
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "bearing_roll_rear.stl",
+   "name": "bearing_roll_rear",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 203.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -36.5,
+    -14.8,
+    257.5,
+    -27.5,
+    -10.8,
+    266.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "bearing_roll_front.stl",
+   "name": "bearing_roll_front",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 203.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -36.5,
+    2.4,
+    257.5,
+    -27.5,
+    6.4,
+    266.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "spacer_roll.stl",
+   "name": "spacer_roll",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "684ZZ and resin sleeves",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 374.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -36.4,
+    -10.75,
+    257.6,
+    -27.6,
+    2.35,
+    266.4
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "roll_arm_pin.stl",
+   "name": "roll_arm_pin",
+   "body": "yoke",
+   "side": "left, mirror x -> -x for the right",
+   "what": "2 mm steel pin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 17.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -25.2058,
+    -18.4,
+    256.5,
+    -23.2058,
+    -12.8,
+    258.5
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_horn.stl",
+   "name": "pitch_horn",
+   "body": "pitch_horn",
+   "side": "left, mirror x -> -x for the right",
+   "what": "horn, 1.6 mm steel pin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 503.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -46.5967,
+    -14.5826,
+    226.4967,
+    -40.6704,
+    3.5171,
+    244.5696
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_crank_pin.stl",
+   "name": "pitch_crank_pin",
+   "body": "pitch_horn",
+   "side": "left, mirror x -> -x for the right",
+   "what": "horn, 1.6 mm steel pin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 13.8,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -48.4553,
+    -6.9709,
+    228.2793,
+    -41.3723,
+    -4.4505,
+    231.0581
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_link.stl",
+   "name": "pitch_link",
+   "body": "pitch_link",
+   "side": "left, mirror x -> -x for the right",
+   "what": "2.4 mm metal",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 182.9,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -49.7424,
+    -8.3576,
+    227.6855,
+    -45.4519,
+    10.3246,
+    237.8524
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "hip_flange.stl",
+   "name": "hip_flange",
+   "body": "flange",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 2532.2,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -55.7409,
+    -9.1801,
+    226.1957,
+    -21.8267,
+    18.1187,
+    255.5899
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_shaft.stl",
+   "name": "pitch_shaft",
+   "body": "flange",
+   "side": "left, mirror x -> -x for the right",
+   "what": "steel",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 401.0,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -55.1545,
+    5.0806,
+    237.7439,
+    -23.0616,
+    13.3817,
+    247.2634
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "flange_pin_3.stl",
+   "name": "flange_pin_3",
+   "body": "flange",
+   "side": "left, mirror x -> -x for the right",
+   "what": "steel",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 70.5,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -54.9413,
+    10.4363,
+    233.812,
+    -44.5258,
+    14.7637,
+    238.51
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "flange_pin_2.stl",
+   "name": "flange_pin_2",
+   "body": "flange",
+   "side": "left, mirror x -> -x for the right",
+   "what": "steel",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 19.4,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -51.2333,
+    6.5855,
+    251.7065,
+    -44.7448,
+    9.4072,
+    254.7571
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "pitch_arm_pin.stl",
+   "name": "pitch_arm_pin",
+   "body": "flange",
+   "side": "left, mirror x -> -x for the right",
+   "what": "steel",
+   "module": "hip",
+   "colour": "gunmetal",
+   "volume_mm3": 17.1,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -52.2569,
+    6.4432,
+    234.248,
+    -46.4998,
+    9.1632,
+    237.1678
+   ],
+   "replaces": ""
+  },
+  {
+   "file": "thigh_bone.stl",
+   "name": "thigh_bone",
+   "body": "thigh",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin, leg module",
+   "module": "leg",
+   "colour": "gunmetal",
+   "volume_mm3": 19385.9,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -63.2515,
+    -17.5609,
+    142.2997,
+    -20.0661,
+    29.4491,
+    256.0259
+   ],
+   "replaces": "thigh_bone"
+  },
+  {
+   "file": "thigh_inner_black.stl",
+   "name": "thigh_inner_black",
+   "body": "thigh",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin, leg module",
+   "module": "leg",
+   "colour": "black",
+   "volume_mm3": 2601.1,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -48.008,
+    -24.6694,
+    201.3002,
+    -5.3831,
+    19.4637,
+    255.3074
+   ],
+   "replaces": "thigh_inner_black"
+  },
+  {
+   "file": "hip_well.stl",
+   "name": "hip_well",
+   "body": "thigh",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin, leg module",
+   "module": "leg",
+   "colour": "black",
+   "volume_mm3": 957.1,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -60.3569,
+    -9.0689,
+    230.4594,
+    -47.7041,
+    23.9349,
+    261.2325
+   ],
+   "replaces": "hip_well"
+  },
+  {
+   "file": "hip_disc.stl",
+   "name": "hip_disc",
+   "body": "thigh",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin, leg module",
+   "module": "leg",
+   "colour": "gunmetal",
+   "volume_mm3": 1435.6,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -60.4266,
+    -5.8214,
+    232.6339,
+    -48.0787,
+    19.7634,
+    258.181
+   ],
+   "replaces": "hip_disc"
+  },
+  {
+   "file": "hip_lock.stl",
+   "name": "hip_lock",
+   "body": "thigh",
+   "side": "left, mirror x -> -x for the right",
+   "what": "resin, leg module",
+   "module": "leg",
+   "colour": "gunmetal",
+   "volume_mm3": 230.3,
+   "bodies": 1,
+   "watertight": true,
+   "box": [
+    -56.3472,
+    -0.2226,
+    237.5802,
+    -50.6888,
+    14.7233,
+    252.5806
+   ],
+   "replaces": "hip_lock"
+  }
+ ],
+ "thigh_parts_changed": [
+  "thigh_bone",
+  "thigh_inner_black",
+  "hip_well",
+  "hip_disc"
+ ],
+ "thigh_parts_new": [
+  "hip_lock"
+ ],
+ "thigh_parts_removed": [
+  "screw_hip_1",
+  "screw_hip_2",
+  "screw_hip_3",
+  "screw_hip_4"
+ ],
+ "thigh_parts_same_but_hip_side": [
+  "hip_strut"
+ ],
+ "trims_mm3": {
+  "thigh_bone": {
+   "before_mm3": 19428.9,
+   "after_mm3": 19385.5,
+   "loose_mm3": []
+  },
+  "thigh_inner_black": {
+   "before_mm3": 2630.0,
+   "after_mm3": 2601.2,
+   "loose_mm3": []
+  },
+  "hip_well": {
+   "before_mm3": 1648.9,
+   "after_mm3": 957.2,
+   "loose_mm3": []
+  },
+  "hip_disc": {
+   "before_mm3": 1720.3,
+   "after_mm3": 1438.4,
+   "loose_mm3": []
+  }
+ }
+}

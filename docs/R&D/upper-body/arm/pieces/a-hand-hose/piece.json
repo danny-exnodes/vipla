@@ -1,0 +1,76 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_elbow_hose",
+   "body": "arm_lower",
+   "kind": "frame",
+   "colour": "gunmetal",
+   "what": "resin, painted; cylinder with two hoses, two split pegs into the pillar of a_arm_lower; the hoses end free beside the elbow",
+   "paint": {
+    "gunmetal": [
+     "gunmetal",
+     "arm_piston"
+    ],
+    "light": [
+     "light",
+     "arm_piston"
+    ],
+    "copper": [
+     "gold",
+     "arm_hose"
+    ],
+    "carbon": [
+     "carbon",
+     "arm_hose"
+    ],
+    "black": [
+     "black",
+     "arm_piston"
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_arm_lower",
+   "add": [
+    "pillar.stl"
+   ],
+   "subtract": [
+    "holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "cylinder and hoses behind the elbow disc",
+   "parts": [
+    "a_elbow_hose"
+   ],
+   "way_out_world": [
+    -0.9485,
+    -0.1044,
+    0.2991
+   ],
+   "snap": [
+    {
+     "part": "a_elbow_hose",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_elbow_hose",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    "a-upper-arm",
+    "a_blade_low"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2921 @@
+[
+{
+"name": "t_abdomen_core",
+"sheets": [
+{
+"area": 4.83,
+"min": 0.1,
+"med": 0.1,
+"half_width": 0.88,
+"at": [
+-28.6,
+13.0,
+305.0
+],
+"ext": [
+0.3,
+2.1,
+1.9
+]
+},
+{
+"area": 4.21,
+"min": 0.063,
+"med": 0.1,
+"half_width": 0.83,
+"at": [
+28.7,
+12.9,
+305.0
+],
+"ext": [
+0.3,
+2.2,
+1.6
+]
+},
+{
+"area": 3.43,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.93,
+"at": [
+-20.7,
+-17.7,
+307.8
+],
+"ext": [
+0.5,
+1.8,
+1.8
+]
+},
+{
+"area": 2.34,
+"min": 0.5,
+"med": 0.5,
+"half_width": 1.02,
+"at": [
+20.7,
+-17.5,
+308.0
+],
+"ext": [
+0.5,
+1.5,
+1.2
+]
+}
+],
+"sheet_area": 14.97,
+"wedge_area": 25.88
+},
+{
+"name": "t_chest_core",
+"sheets": [
+{
+"area": 2.13,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.97,
+"at": [
+0.3,
+-24.3,
+379.9
+],
+"ext": [
+1.4,
+0.4,
+0.7
+]
+}
+],
+"sheet_area": 2.43,
+"wedge_area": 23.07
+},
+{
+"name": "h_skull",
+"sheets": [
+{
+"area": 1.45,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.56,
+"at": [
+-13.2,
+-9.2,
+444.0
+],
+"ext": [
+0.5,
+1.2,
+1.3
+]
+},
+{
+"area": 1.18,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.66,
+"at": [
+12.7,
+-9.4,
+444.2
+],
+"ext": [
+0.5,
+1.2,
+0.9
+]
+},
+{
+"area": 0.91,
+"min": 0.365,
+"med": 0.404,
+"half_width": 0.43,
+"at": [
+11.3,
+26.8,
+451.1
+],
+"ext": [
+0.3,
+1.0,
+0.6
+]
+},
+{
+"area": 0.54,
+"min": 0.477,
+"med": 0.48,
+"half_width": 0.51,
+"at": [
+-13.5,
+-6.0,
+445.4
+],
+"ext": [
+0.4,
+0.8,
+0.6
+]
+},
+{
+"area": 0.45,
+"min": 0.367,
+"med": 0.391,
+"half_width": 0.47,
+"at": [
+-11.5,
+26.5,
+451.2
+],
+"ext": [
+0.4,
+0.7,
+0.5
+]
+},
+{
+"area": 0.36,
+"min": 0.478,
+"med": 0.478,
+"half_width": 0.52,
+"at": [
+13.8,
+-6.4,
+445.6
+],
+"ext": [
+0.1,
+0.6,
+0.9
+]
+},
+{
+"area": 0.36,
+"min": 0.36,
+"med": 0.382,
+"half_width": 0.41,
+"at": [
+0.1,
+-14.7,
+442.0
+],
+"ext": [
+0.1,
+0.5,
+0.4
+]
+}
+],
+"sheet_area": 5.81,
+"wedge_area": 17.26
+},
+{
+"name": "a_blade",
+"sheets": [
+{
+"area": 0.42,
+"min": 0.1,
+"med": 0.1,
+"half_width": 0.46,
+"at": [
+-121.3,
+1.5,
+237.8
+],
+"ext": [
+0.4,
+0.3,
+0.2
+]
+}
+],
+"sheet_area": 0.58,
+"wedge_area": 34.0
+},
+{
+"name": "a_yoke",
+"sheets": [
+{
+"area": 1.17,
+"min": 0.55,
+"med": 0.555,
+"half_width": 0.52,
+"at": [
+-48.7,
+3.5,
+369.1
+],
+"ext": [
+0.6,
+1.6,
+0.5
+]
+},
+{
+"area": 0.83,
+"min": 0.551,
+"med": 0.562,
+"half_width": 0.62,
+"at": [
+-48.7,
+4.5,
+379.9
+],
+"ext": [
+0.6,
+1.8,
+0.6
+]
+}
+],
+"sheet_area": 2.0,
+"wedge_area": 12.67
+},
+{
+"name": "h_helmet",
+"sheets": [
+{
+"area": 2.58,
+"min": 0.578,
+"med": 0.584,
+"half_width": 0.88,
+"at": [
+0.0,
+-3.4,
+463.5
+],
+"ext": [
+1.8,
+1.6,
+1.0
+]
+},
+{
+"area": 0.42,
+"min": 0.433,
+"med": 0.461,
+"half_width": 0.33,
+"at": [
+17.9,
+23.9,
+438.1
+],
+"ext": [
+0.5,
+0.5,
+1.2
+]
+}
+],
+"sheet_area": 4.08,
+"wedge_area": 202.34
+},
+{
+"name": "t_lower",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 129.83
+},
+{
+"name": "a_arm_lower",
+"sheets": [
+{
+"area": 1.5,
+"min": 0.434,
+"med": 0.45,
+"half_width": 0.64,
+"at": [
+-90.0,
+-20.1,
+330.6
+],
+"ext": [
+1.3,
+1.1,
+0.8
+]
+},
+{
+"area": 1.0,
+"min": 0.563,
+"med": 0.579,
+"half_width": 0.54,
+"at": [
+-90.7,
+-20.6,
+327.6
+],
+"ext": [
+1.2,
+0.7,
+0.9
+]
+}
+],
+"sheet_area": 2.58,
+"wedge_area": 27.17
+},
+{
+"name": "a_forearm",
+"sheets": [
+{
+"area": 3.67,
+"min": 0.1,
+"med": 0.1,
+"half_width": 0.88,
+"at": [
+-100.3,
+-16.5,
+311.7
+],
+"ext": [
+0.6,
+1.8,
+1.6
+]
+},
+{
+"area": 2.58,
+"min": 0.1,
+"med": 0.1,
+"half_width": 1.02,
+"at": [
+-98.4,
+-33.9,
+311.7
+],
+"ext": [
+0.6,
+1.9,
+1.4
+]
+},
+{
+"area": 1.08,
+"min": 0.351,
+"med": 0.365,
+"half_width": 0.56,
+"at": [
+-110.4,
+3.8,
+240.9
+],
+"ext": [
+1.2,
+0.7,
+0.6
+]
+},
+{
+"area": 0.75,
+"min": 0.252,
+"med": 0.272,
+"half_width": 0.49,
+"at": [
+-110.1,
+2.6,
+240.0
+],
+"ext": [
+0.4,
+0.5,
+0.5
+]
+},
+{
+"area": 0.33,
+"min": 0.057,
+"med": 0.376,
+"half_width": 0.59,
+"at": [
+-89.2,
+-9.3,
+294.7
+],
+"ext": [
+1.4,
+0.1,
+0.3
+]
+}
+],
+"sheet_area": 9.0,
+"wedge_area": 50.17
+},
+{
+"name": "t_cheek",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 111.84
+},
+{
+"name": "t_back",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 71.17
+},
+{
+"name": "t_neck_sleeve",
+"sheets": [
+{
+"area": 3.25,
+"min": 0.536,
+"med": 0.546,
+"half_width": 0.65,
+"at": [
+-13.4,
+-11.2,
+388.6
+],
+"ext": [
+4.3,
+5.8,
+0.7
+]
+},
+{
+"area": 3.75,
+"min": 0.535,
+"med": 0.545,
+"half_width": 0.53,
+"at": [
+-8.5,
+15.1,
+388.7
+],
+"ext": [
+5.3,
+3.2,
+0.7
+]
+},
+{
+"area": 2.58,
+"min": 0.536,
+"med": 0.544,
+"half_width": 0.67,
+"at": [
+16.4,
+5.5,
+388.7
+],
+"ext": [
+2.7,
+6.8,
+0.7
+]
+},
+{
+"area": 2.92,
+"min": 0.536,
+"med": 0.547,
+"half_width": 0.59,
+"at": [
+-17.0,
+3.9,
+388.6
+],
+"ext": [
+1.2,
+5.6,
+0.7
+]
+},
+{
+"area": 2.75,
+"min": 0.535,
+"med": 0.542,
+"half_width": 0.59,
+"at": [
+10.1,
+13.6,
+388.3
+],
+"ext": [
+4.9,
+4.6,
+0.7
+]
+},
+{
+"area": 2.42,
+"min": 0.536,
+"med": 0.544,
+"half_width": 0.59,
+"at": [
+-16.0,
+6.5,
+388.8
+],
+"ext": [
+2.1,
+3.8,
+0.7
+]
+},
+{
+"area": 1.92,
+"min": 0.536,
+"med": 0.548,
+"half_width": 0.66,
+"at": [
+13.0,
+-11.4,
+388.8
+],
+"ext": [
+2.5,
+2.8,
+0.7
+]
+},
+{
+"area": 1.92,
+"min": 0.535,
+"med": 0.549,
+"half_width": 0.59,
+"at": [
+16.9,
+-1.9,
+388.2
+],
+"ext": [
+0.9,
+4.3,
+0.7
+]
+}
+],
+"sheet_area": 35.75,
+"wedge_area": 126.0
+},
+{
+"name": "t_breast",
+"sheets": [
+{
+"area": 2.42,
+"min": 0.189,
+"med": 0.373,
+"half_width": 0.9,
+"at": [
+-29.8,
+9.4,
+389.5
+],
+"ext": [
+2.3,
+0.9,
+1.2
+]
+},
+{
+"area": 0.75,
+"min": 0.434,
+"med": 0.523,
+"half_width": 0.25,
+"at": [
+-10.7,
+20.5,
+385.4
+],
+"ext": [
+1.1,
+0.6,
+1.0
+]
+}
+],
+"sheet_area": 3.25,
+"wedge_area": 134.67
+},
+{
+"name": "t_collar",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 79.5
+},
+{
+"name": "a_hand",
+"sheets": [],
+"sheet_area": 0.08,
+"wedge_area": 37.0
+},
+{
+"name": "h_neck_post",
+"sheets": [
+{
+"area": 0.5,
+"min": 0.51,
+"med": 0.547,
+"half_width": 0.38,
+"at": [
+-6.5,
+-6.7,
+410.1
+],
+"ext": [
+0.7,
+0.4,
+0.7
+]
+},
+{
+"area": 0.33,
+"min": 0.469,
+"med": 0.497,
+"half_width": 0.27,
+"at": [
+7.1,
+-6.9,
+410.7
+],
+"ext": [
+0.6,
+0.4,
+0.9
+]
+}
+],
+"sheet_area": 0.83,
+"wedge_area": 21.17
+},
+{
+"name": "a_fore_inner",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 57.34
+},
+{
+"name": "t_waist_ring",
+"sheets": [
+{
+"area": 0.42,
+"min": 0.516,
+"med": 0.52,
+"half_width": 0.38,
+"at": [
+-9.6,
+20.1,
+282.4
+],
+"ext": [
+0.0,
+0.3,
+0.1
+]
+}
+],
+"sheet_area": 0.67,
+"wedge_area": 18.33
+},
+{
+"name": "a_pad_top",
+"sheets": [
+{
+"area": 1.83,
+"min": 0.446,
+"med": 0.503,
+"half_width": 0.59,
+"at": [
+-69.7,
+-15.4,
+391.3
+],
+"ext": [
+1.1,
+3.6,
+1.1
+]
+}
+],
+"sheet_area": 1.83,
+"wedge_area": 55.33
+},
+{
+"name": "a_uarm_front",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 75.0
+},
+{
+"name": "a_upper_arm",
+"sheets": [
+{
+"area": 0.42,
+"min": 0.557,
+"med": 0.565,
+"half_width": 0.44,
+"at": [
+-72.6,
+-25.6,
+348.6
+],
+"ext": [
+0.4,
+0.8,
+0.2
+]
+}
+],
+"sheet_area": 0.67,
+"wedge_area": 13.0
+},
+{
+"name": "a_pad_swing",
+"sheets": [
+{
+"area": 3.08,
+"min": 0.05,
+"med": 0.303,
+"half_width": 0.87,
+"at": [
+-72.1,
+-33.7,
+363.4
+],
+"ext": [
+2.0,
+0.5,
+1.6
+]
+},
+{
+"area": 0.92,
+"min": 0.111,
+"med": 0.129,
+"half_width": 0.5,
+"at": [
+-67.5,
+9.0,
+357.8
+],
+"ext": [
+3.0,
+0.5,
+0.3
+]
+}
+],
+"sheet_area": 4.0,
+"wedge_area": 69.84
+},
+{
+"name": "t_spine_upper",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 73.17
+},
+{
+"name": "t_drum",
+"sheets": [
+{
+"area": 0.92,
+"min": 0.53,
+"med": 0.53,
+"half_width": 0.33,
+"at": [
+-42.3,
+-31.0,
+382.2
+],
+"ext": [
+0.5,
+0.3,
+2.7
+]
+},
+{
+"area": 0.67,
+"min": 0.53,
+"med": 0.53,
+"half_width": 0.33,
+"at": [
+-41.8,
+9.3,
+383.0
+],
+"ext": [
+0.5,
+1.1,
+1.4
+]
+},
+{
+"area": 0.33,
+"min": 0.53,
+"med": 0.53,
+"half_width": 0.37,
+"at": [
+-42.3,
+10.7,
+381.3
+],
+"ext": [
+0.0,
+0.3,
+0.7
+]
+}
+],
+"sheet_area": 2.5,
+"wedge_area": 77.34
+},
+{
+"name": "t_belly_1",
+"sheets": [],
+"sheet_area": 0.33,
+"wedge_area": 74.5
+},
+{
+"name": "t_abdomen_side",
+"sheets": [
+{
+"area": 25.67,
+"min": 0.021,
+"med": 0.059,
+"half_width": 0.81,
+"at": [
+-31.8,
+12.6,
+303.8
+],
+"ext": [
+3.5,
+1.2,
+2.0
+]
+},
+{
+"area": 2.42,
+"min": 0.403,
+"med": 0.475,
+"half_width": 0.79,
+"at": [
+-34.9,
+-0.4,
+294.1
+],
+"ext": [
+0.6,
+1.4,
+1.5
+]
+},
+{
+"area": 1.33,
+"min": 0.06,
+"med": 0.145,
+"half_width": 0.64,
+"at": [
+-14.1,
+-34.1,
+328.5
+],
+"ext": [
+1.4,
+1.3,
+1.4
+]
+},
+{
+"area": 1.0,
+"min": 0.021,
+"med": 0.057,
+"half_width": 0.31,
+"at": [
+-34.2,
+11.4,
+313.6
+],
+"ext": [
+0.8,
+1.9,
+0.5
+]
+}
+],
+"sheet_area": 31.17,
+"wedge_area": 123.01
+},
+{
+"name": "a_fore_outer",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 69.17
+},
+{
+"name": "t_spine_screen",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 65.33
+},
+{
+"name": "h_visor",
+"sheets": [
+{
+"area": 3.75,
+"min": 0.2,
+"med": 0.2,
+"half_width": 1.02,
+"at": [
+-2.4,
+32.4,
+415.7
+],
+"ext": [
+0.2,
+2.0,
+1.8
+]
+},
+{
+"area": 2.75,
+"min": 0.2,
+"med": 0.2,
+"half_width": 0.86,
+"at": [
+2.2,
+32.6,
+415.6
+],
+"ext": [
+0.2,
+1.9,
+2.0
+]
+},
+{
+"area": 2.17,
+"min": 0.122,
+"med": 0.387,
+"half_width": 0.54,
+"at": [
+3.2,
+35.9,
+419.9
+],
+"ext": [
+2.1,
+1.2,
+1.1
+]
+},
+{
+"area": 1.67,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.65,
+"at": [
+3.6,
+31.5,
+415.1
+],
+"ext": [
+0.4,
+2.2,
+3.2
+]
+},
+{
+"area": 1.33,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.53,
+"at": [
+-3.6,
+31.2,
+414.5
+],
+"ext": [
+0.4,
+1.6,
+1.7
+]
+},
+{
+"area": 1.08,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.52,
+"at": [
+-3.4,
+33.6,
+416.0
+],
+"ext": [
+0.3,
+0.8,
+1.7
+]
+},
+{
+"area": 1.08,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.51,
+"at": [
+-3.6,
+32.0,
+416.8
+],
+"ext": [
+0.4,
+2.1,
+1.0
+]
+},
+{
+"area": 1.0,
+"min": 0.179,
+"med": 0.234,
+"half_width": 0.51,
+"at": [
+-3.8,
+35.7,
+419.7
+],
+"ext": [
+1.0,
+0.5,
+0.9
+]
+}
+],
+"sheet_area": 17.58,
+"wedge_area": 128.84
+},
+{
+"name": "a_fore_strip",
+"sheets": [
+{
+"area": 1.75,
+"min": 0.522,
+"med": 0.576,
+"half_width": 0.59,
+"at": [
+-101.9,
+9.9,
+252.2
+],
+"ext": [
+0.9,
+1.2,
+1.5
+]
+},
+{
+"area": 0.42,
+"min": 0.258,
+"med": 0.337,
+"half_width": 0.46,
+"at": [
+-111.6,
+4.2,
+254.4
+],
+"ext": [
+0.4,
+0.5,
+1.3
+]
+}
+],
+"sheet_area": 2.17,
+"wedge_area": 127.83
+},
+{
+"name": "a_wrist_post",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 13.33
+},
+{
+"name": "t_belly_3",
+"sheets": [],
+"sheet_area": 0.5,
+"wedge_area": 89.67
+},
+{
+"name": "h_side_panel_l",
+"sheets": [
+{
+"area": 4.25,
+"min": 0.577,
+"med": 0.579,
+"half_width": 0.6,
+"at": [
+-16.9,
+14.5,
+433.2
+],
+"ext": [
+0.4,
+3.5,
+3.4
+]
+},
+{
+"area": 3.83,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.6,
+"at": [
+-16.8,
+12.8,
+441.8
+],
+"ext": [
+0.4,
+3.5,
+3.5
+]
+},
+{
+"area": 1.08,
+"min": 0.257,
+"med": 0.346,
+"half_width": 0.76,
+"at": [
+-17.9,
+-1.0,
+437.8
+],
+"ext": [
+0.8,
+0.5,
+2.4
+]
+}
+],
+"sheet_area": 9.17,
+"wedge_area": 89.33
+},
+{
+"name": "t_waist_filler",
+"sheets": [
+{
+"area": 2.58,
+"min": 0.012,
+"med": 0.205,
+"half_width": 0.79,
+"at": [
+-15.6,
+28.3,
+292.6
+],
+"ext": [
+1.3,
+0.8,
+1.9
+]
+}
+],
+"sheet_area": 2.92,
+"wedge_area": 66.0
+},
+{
+"name": "h_jaw",
+"sheets": [
+{
+"area": 3.58,
+"min": 0.576,
+"med": 0.578,
+"half_width": 0.53,
+"at": [
+-13.3,
+16.0,
+416.0
+],
+"ext": [
+3.5,
+3.3,
+0.4
+]
+},
+{
+"area": 1.58,
+"min": 0.019,
+"med": 0.072,
+"half_width": 0.84,
+"at": [
+16.9,
+7.6,
+421.4
+],
+"ext": [
+0.1,
+1.4,
+0.8
+]
+},
+{
+"area": 1.58,
+"min": 0.036,
+"med": 0.093,
+"half_width": 0.62,
+"at": [
+-16.9,
+8.1,
+421.2
+],
+"ext": [
+0.2,
+1.4,
+0.8
+]
+},
+{
+"area": 1.75,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.55,
+"at": [
+13.9,
+18.8,
+416.0
+],
+"ext": [
+2.5,
+2.8,
+0.4
+]
+},
+{
+"area": 1.67,
+"min": 0.576,
+"med": 0.578,
+"half_width": 0.47,
+"at": [
+-7.1,
+30.4,
+409.4
+],
+"ext": [
+1.7,
+2.8,
+0.4
+]
+},
+{
+"area": 1.75,
+"min": 0.576,
+"med": 0.578,
+"half_width": 0.44,
+"at": [
+7.3,
+30.9,
+409.7
+],
+"ext": [
+1.8,
+2.1,
+0.4
+]
+},
+{
+"area": 1.25,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.48,
+"at": [
+15.2,
+16.4,
+415.9
+],
+"ext": [
+1.7,
+2.4,
+0.3
+]
+},
+{
+"area": 0.83,
+"min": 0.576,
+"med": 0.578,
+"half_width": 0.56,
+"at": [
+7.9,
+29.1,
+409.5
+],
+"ext": [
+2.0,
+1.1,
+0.4
+]
+}
+],
+"sheet_area": 16.33,
+"wedge_area": 110.34
+},
+{
+"name": "h_rear_panel",
+"sheets": [
+{
+"area": 0.33,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.26,
+"at": [
+1.3,
+-15.6,
+443.6
+],
+"ext": [
+0.2,
+0.4,
+0.7
+]
+}
+],
+"sheet_area": 0.67,
+"wedge_area": 117.34
+},
+{
+"name": "h_neck_cheek",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 41.5
+},
+{
+"name": "h_crown_strip",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 46.17
+},
+{
+"name": "a_fore_front",
+"sheets": [
+{
+"area": 0.42,
+"min": 0.519,
+"med": 0.569,
+"half_width": 0.43,
+"at": [
+-109.7,
+-7.4,
+286.0
+],
+"ext": [
+0.4,
+0.5,
+0.7
+]
+}
+],
+"sheet_area": 0.42,
+"wedge_area": 61.5
+},
+{
+"name": "a_fore_piston",
+"sheets": [
+{
+"area": 1.25,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.57,
+"at": [
+-100.2,
+6.9,
+251.5
+],
+"ext": [
+1.8,
+1.7,
+1.1
+]
+},
+{
+"area": 0.67,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.49,
+"at": [
+-100.2,
+3.8,
+255.2
+],
+"ext": [
+0.4,
+1.3,
+0.8
+]
+},
+{
+"area": 0.75,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.38,
+"at": [
+-99.8,
+3.0,
+257.6
+],
+"ext": [
+0.9,
+1.4,
+1.3
+]
+},
+{
+"area": 0.67,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.3,
+"at": [
+-98.7,
+1.8,
+259.0
+],
+"ext": [
+1.5,
+0.8,
+0.8
+]
+},
+{
+"area": 0.67,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.25,
+"at": [
+-99.0,
+4.6,
+257.0
+],
+"ext": [
+0.6,
+1.2,
+0.7
+]
+},
+{
+"area": 0.5,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.32,
+"at": [
+-99.6,
+5.5,
+255.3
+],
+"ext": [
+0.9,
+1.1,
+0.8
+]
+},
+{
+"area": 0.5,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.32,
+"at": [
+-100.1,
+6.7,
+252.6
+],
+"ext": [
+0.5,
+1.3,
+0.8
+]
+},
+{
+"area": 0.42,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.34,
+"at": [
+-98.9,
+3.4,
+259.3
+],
+"ext": [
+0.9,
+0.6,
+0.5
+]
+}
+],
+"sheet_area": 9.83,
+"wedge_area": 82.5
+},
+{
+"name": "h_side_panel_r",
+"sheets": [
+{
+"area": 4.17,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.56,
+"at": [
+16.8,
+14.3,
+431.5
+],
+"ext": [
+0.4,
+3.5,
+3.4
+]
+},
+{
+"area": 3.25,
+"min": 0.577,
+"med": 0.578,
+"half_width": 0.51,
+"at": [
+16.8,
+13.0,
+441.4
+],
+"ext": [
+0.4,
+3.5,
+3.5
+]
+}
+],
+"sheet_area": 7.5,
+"wedge_area": 92.33
+},
+{
+"name": "a_roll_key",
+"sheets": [
+{
+"area": 1.33,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.43,
+"at": [
+-62.1,
+-31.5,
+366.6
+],
+"ext": [
+0.9,
+0.4,
+3.0
+]
+},
+{
+"area": 0.75,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.36,
+"at": [
+-62.4,
+-31.5,
+372.7
+],
+"ext": [
+1.3,
+0.4,
+1.6
+]
+},
+{
+"area": 0.5,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.36,
+"at": [
+-68.2,
+-31.1,
+365.0
+],
+"ext": [
+1.7,
+0.4,
+0.5
+]
+},
+{
+"area": 0.33,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.38,
+"at": [
+-64.1,
+-31.5,
+365.1
+],
+"ext": [
+1.2,
+0.4,
+0.5
+]
+}
+],
+"sheet_area": 3.08,
+"wedge_area": 0.0
+},
+{
+"name": "t_crunch_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.17
+},
+{
+"name": "a_roll_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.17
+},
+{
+"name": "a_elbow_back",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 78.67
+},
+{
+"name": "t_shoulder_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.17
+},
+{
+"name": "t_waist_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.17
+},
+{
+"name": "t_belly_2",
+"sheets": [],
+"sheet_area": 0.33,
+"wedge_area": 56.34
+},
+{
+"name": "a_elbow_key",
+"sheets": [
+{
+"area": 0.92,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.48,
+"at": [
+-72.4,
+-18.6,
+299.4
+],
+"ext": [
+0.6,
+1.2,
+1.0
+]
+},
+{
+"area": 0.42,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.4,
+"at": [
+-70.4,
+-18.3,
+305.8
+],
+"ext": [
+0.6,
+0.8,
+0.5
+]
+},
+{
+"area": 0.58,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.28,
+"at": [
+-70.8,
+-17.2,
+303.6
+],
+"ext": [
+0.8,
+0.2,
+1.5
+]
+},
+{
+"area": 0.33,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.45,
+"at": [
+-71.9,
+-17.5,
+301.4
+],
+"ext": [
+0.4,
+0.1,
+0.4
+]
+},
+{
+"area": 0.42,
+"min": 0.35,
+"med": 0.35,
+"half_width": 0.28,
+"at": [
+-72.4,
+-22.7,
+298.1
+],
+"ext": [
+0.5,
+0.9,
+0.3
+]
+}
+],
+"sheet_area": 3.5,
+"wedge_area": 0.0
+},
+{
+"name": "t_sternum",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 45.5
+},
+{
+"name": "t_arch_lip",
+"sheets": [
+{
+"area": 0.33,
+"min": 0.035,
+"med": 0.071,
+"half_width": 0.27,
+"at": [
+-16.6,
+38.0,
+335.3
+],
+"ext": [
+0.4,
+0.4,
+0.3
+]
+}
+],
+"sheet_area": 0.83,
+"wedge_area": 203.19
+},
+{
+"name": "a_hand_back",
+"sheets": [
+{
+"area": 0.83,
+"min": 0.092,
+"med": 0.351,
+"half_width": 0.39,
+"at": [
+-111.7,
+1.8,
+224.1
+],
+"ext": [
+1.6,
+1.2,
+1.1
+]
+}
+],
+"sheet_area": 0.83,
+"wedge_area": 61.34
+},
+{
+"name": "a_uarm_rear",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 49.0
+},
+{
+"name": "a_elbow_ring_out",
+"sheets": [
+{
+"area": 1.08,
+"min": 0.05,
+"med": 0.4,
+"half_width": 0.36,
+"at": [
+-100.7,
+-26.1,
+323.5
+],
+"ext": [
+0.6,
+1.7,
+0.8
+]
+}
+],
+"sheet_area": 1.08,
+"wedge_area": 48.67
+},
+{
+"name": "t_neck_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 5.5
+},
+{
+"name": "h_pitch_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 5.17
+},
+{
+"name": "a_upper_rear",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 33.5
+},
+{
+"name": "t_spine_lower",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 38.0
+},
+{
+"name": "a_uarm_gold",
+"sheets": [
+{
+"area": 2.83,
+"min": 0.57,
+"med": 0.572,
+"half_width": 0.57,
+"at": [
+-85.0,
+-12.4,
+338.4
+],
+"ext": [
+2.3,
+2.5,
+3.0
+]
+},
+{
+"area": 2.33,
+"min": 0.542,
+"med": 0.571,
+"half_width": 0.65,
+"at": [
+-85.8,
+-13.3,
+336.6
+],
+"ext": [
+1.8,
+2.6,
+3.3
+]
+},
+{
+"area": 0.42,
+"min": 0.571,
+"med": 0.573,
+"half_width": 0.36,
+"at": [
+-85.6,
+-12.5,
+334.9
+],
+"ext": [
+0.4,
+0.8,
+0.6
+]
+}
+],
+"sheet_area": 5.83,
+"wedge_area": 45.34
+},
+{
+"name": "a_elbow_flange",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 5.5
+},
+{
+"name": "t_spine_hose",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 37.67
+},
+{
+"name": "t_shoulder_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "t_crunch_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "a_elbow_drum",
+"sheets": [],
+"sheet_area": 0.58,
+"wedge_area": 63.01
+},
+{
+"name": "h_jaw_lip",
+"sheets": [
+{
+"area": 0.75,
+"min": 0.481,
+"med": 0.517,
+"half_width": 0.37,
+"at": [
+2.3,
+31.5,
+406.1
+],
+"ext": [
+0.7,
+0.3,
+0.5
+]
+},
+{
+"area": 0.42,
+"min": 0.545,
+"med": 0.549,
+"half_width": 0.45,
+"at": [
+-2.7,
+33.6,
+403.4
+],
+"ext": [
+0.4,
+0.7,
+0.6
+]
+},
+{
+"area": 0.33,
+"min": 0.54,
+"med": 0.547,
+"half_width": 0.39,
+"at": [
+2.8,
+33.9,
+403.4
+],
+"ext": [
+0.2,
+0.4,
+0.6
+]
+},
+{
+"area": 0.33,
+"min": 0.482,
+"med": 0.485,
+"half_width": 0.33,
+"at": [
+-2.5,
+31.3,
+406.6
+],
+"ext": [
+0.4,
+0.2,
+0.5
+]
+}
+],
+"sheet_area": 1.83,
+"wedge_area": 102.84
+},
+{
+"name": "a_wrist_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "h_ear_disc_l",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 43.67
+},
+{
+"name": "t_side_badge",
+"sheets": [
+{
+"area": 0.33,
+"min": 0.119,
+"med": 0.123,
+"half_width": 0.31,
+"at": [
+-41.8,
+-18.5,
+321.3
+],
+"ext": [
+0.3,
+0.2,
+0.6
+]
+}
+],
+"sheet_area": 0.5,
+"wedge_area": 31.5
+},
+{
+"name": "h_pitch_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "h_ear_disc_r",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 40.17
+},
+{
+"name": "a_elbow_cheek",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 40.0
+},
+{
+"name": "h_neck_front",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 47.17
+},
+{
+"name": "h_ear_barrel",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 10.67
+},
+{
+"name": "a_elbow_ring_in",
+"sheets": [
+{
+"area": 1.33,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.42,
+"at": [
+-66.8,
+-28.9,
+298.9
+],
+"ext": [
+1.4,
+1.5,
+3.1
+]
+},
+{
+"area": 1.25,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.37,
+"at": [
+-64.9,
+-25.8,
+307.3
+],
+"ext": [
+0.8,
+2.8,
+3.2
+]
+},
+{
+"area": 0.83,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.41,
+"at": [
+-65.8,
+-28.8,
+303.1
+],
+"ext": [
+0.8,
+0.3,
+1.6
+]
+},
+{
+"area": 0.83,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.34,
+"at": [
+-69.4,
+-17.7,
+295.6
+],
+"ext": [
+0.4,
+2.1,
+1.9
+]
+},
+{
+"area": 0.58,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.39,
+"at": [
+-68.1,
+-14.6,
+299.8
+],
+"ext": [
+0.6,
+0.6,
+1.4
+]
+},
+{
+"area": 0.42,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.4,
+"at": [
+-69.1,
+-23.5,
+294.5
+],
+"ext": [
+0.3,
+1.5,
+0.3
+]
+},
+{
+"area": 0.42,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.28,
+"at": [
+-66.4,
+-15.2,
+305.1
+],
+"ext": [
+0.5,
+0.3,
+0.7
+]
+},
+{
+"area": 0.33,
+"min": 0.3,
+"med": 0.3,
+"half_width": 0.33,
+"at": [
+-65.3,
+-19.2,
+308.3
+],
+"ext": [
+0.2,
+0.9,
+0.4
+]
+}
+],
+"sheet_area": 8.42,
+"wedge_area": 43.34
+},
+{
+"name": "a_cuff",
+"sheets": [
+{
+"area": 1.83,
+"min": 0.34,
+"med": 0.492,
+"half_width": 0.56,
+"at": [
+-121.8,
+5.1,
+233.8
+],
+"ext": [
+1.1,
+1.1,
+0.9
+]
+},
+{
+"area": 1.25,
+"min": 0.312,
+"med": 0.511,
+"half_width": 0.6,
+"at": [
+-119.4,
+6.2,
+233.8
+],
+"ext": [
+1.2,
+1.0,
+0.9
+]
+}
+],
+"sheet_area": 3.08,
+"wedge_area": 19.67
+},
+{
+"name": "a_fore_vent",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 50.17
+},
+{
+"name": "h_neck_rear",
+"sheets": [
+{
+"area": 0.33,
+"min": 0.551,
+"med": 0.563,
+"half_width": 0.28,
+"at": [
+7.7,
+-8.4,
+409.0
+],
+"ext": [
+0.2,
+0.8,
+0.6
+]
+}
+],
+"sheet_area": 1.17,
+"wedge_area": 47.17
+},
+{
+"name": "t_neck_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "h_ear_barrel_joint_l",
+"sheets": [],
+"sheet_area": 0.25,
+"wedge_area": 18.33
+},
+{
+"name": "h_mouth_barrel",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 16.17
+},
+{
+"name": "a_elbow_hose",
+"sheets": [
+{
+"area": 1.83,
+"min": 0.5,
+"med": 0.5,
+"half_width": 0.52,
+"at": [
+-91.9,
+-27.1,
+332.7
+],
+"ext": [
+1.2,
+3.1,
+0.8
+]
+}
+],
+"sheet_area": 1.83,
+"wedge_area": 40.01
+},
+{
+"name": "h_ear_barrel_joint_r",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 20.38
+},
+{
+"name": "a_knuckle_plate",
+"sheets": [
+{
+"area": 0.5,
+"min": 0.47,
+"med": 0.482,
+"half_width": 0.4,
+"at": [
+-116.0,
+11.1,
+209.3
+],
+"ext": [
+0.3,
+0.6,
+0.5
+]
+}
+],
+"sheet_area": 0.92,
+"wedge_area": 45.67
+},
+{
+"name": "h_rear_vent",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 14.99
+},
+{
+"name": "a_roll_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.24
+},
+{
+"name": "a_uarm_cylinder",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 34.67
+},
+{
+"name": "h_chin_plate",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 42.53
+},
+{
+"name": "h_ear_barrel_cap",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 12.74
+},
+{
+"name": "t_crunch_lock_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.24
+},
+{
+"name": "a_shoulder_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.24
+},
+{
+"name": "t_waist_lock_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.24
+},
+{
+"name": "a_shoulder_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 2.61
+},
+{
+"name": "a_roll_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 2.61
+},
+{
+"name": "t_crunch_cover_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 2.61
+},
+{
+"name": "t_waist_hose",
+"sheets": [],
+"sheet_area": 0.07,
+"wedge_area": 40.27
+},
+{
+"name": "t_waist_cover_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 2.61
+},
+{
+"name": "a_twist_clip",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "t_side_piston",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 39.43
+},
+{
+"name": "h_pitch_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.36
+},
+{
+"name": "h_neck_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.7
+},
+{
+"name": "h_pitch_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.97
+},
+{
+"name": "a_elbow_ring",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.7
+},
+{
+"name": "a_elbow_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.97
+},
+{
+"name": "h_neck_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 1.97
+},
+{
+"name": "t_side_rod",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 35.73
+},
+{
+"name": "t_hose_sleeve",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 19.37
+},
+{
+"name": "h_rear_band_l",
+"sheets": [
+{
+"area": 0.22,
+"min": 0.013,
+"med": 0.038,
+"half_width": 0.34,
+"at": [
+-17.1,
+-9.2,
+441.5
+],
+"ext": [
+0.5,
+0.0,
+0.2
+]
+}
+],
+"sheet_area": 0.22,
+"wedge_area": 21.74
+},
+{
+"name": "t_crunch_pin_key",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "a_shoulder_cover",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 40.59
+},
+{
+"name": "t_shoulder_label",
+"sheets": [
+{
+"area": 0.21,
+"min": 0.565,
+"med": 0.578,
+"half_width": 0.29,
+"at": [
+-28.5,
+23.6,
+380.1
+],
+"ext": [
+0.5,
+0.4,
+0.3
+]
+},
+{
+"area": 0.14,
+"min": 0.515,
+"med": 0.542,
+"half_width": 0.2,
+"at": [
+-28.5,
+23.0,
+379.9
+],
+"ext": [
+0.2,
+0.2,
+0.2
+]
+}
+],
+"sheet_area": 0.6,
+"wedge_area": 31.46
+},
+{
+"name": "h_mouth_barrel_tip",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 11.43
+},
+{
+"name": "h_rear_band_r",
+"sheets": [
+{
+"area": 0.19,
+"min": 0.525,
+"med": 0.535,
+"half_width": 0.31,
+"at": [
+20.7,
+-1.8,
+447.4
+],
+"ext": [
+0.5,
+0.4,
+0.0
+]
+},
+{
+"area": 0.15,
+"min": 0.515,
+"med": 0.546,
+"half_width": 0.37,
+"at": [
+20.5,
+-1.9,
+446.8
+],
+"ext": [
+0.3,
+0.5,
+0.1
+]
+}
+],
+"sheet_area": 0.34,
+"wedge_area": 23.83
+},
+{
+"name": "t_cheek_disc",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 18.28
+},
+{
+"name": "t_sternum_pin",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 0.0
+},
+{
+"name": "h_jaw_cap_l",
+"sheets": [
+{
+"area": 0.07,
+"min": 0.585,
+"med": 0.592,
+"half_width": 0.17,
+"at": [
+-18.4,
+14.8,
+420.0
+],
+"ext": [
+0.1,
+0.3,
+0.3
+]
+}
+],
+"sheet_area": 0.07,
+"wedge_area": 17.21
+},
+{
+"name": "h_neck_hose_l",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 13.16
+},
+{
+"name": "h_neck_hose_r",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 12.66
+},
+{
+"name": "h_jaw_cap_r",
+"sheets": [],
+"sheet_area": 0.02,
+"wedge_area": 17.81
+},
+{
+"name": "t_sternum_sleeve",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 12.27
+},
+{
+"name": "t_sternum_sleeve_low",
+"sheets": [],
+"sheet_area": 0.0,
+"wedge_area": 11.83
+},
+{
+"name": "h_neck_rod_r",
+"sheets": [
+{
+"area": 0.99,
+"min": 0.515,
+"med": 0.538,
+"half_width": 0.33,
+"at": [
+9.4,
+5.2,
+410.6
+],
+"ext": [
+1.8,
+0.3,
+0.4
+]
+},
+{
+"area": 0.5,
+"min": 0.541,
+"med": 0.548,
+"half_width": 0.33,
+"at": [
+9.6,
+4.4,
+410.5
+],
+"ext": [
+1.8,
+0.0,
+0.4
+]
+},
+{
+"area": 0.31,
+"min": 0.539,
+"med": 0.547,
+"half_width": 0.36,
+"at": [
+9.8,
+5.8,
+410.6
+],
+"ext": [
+1.8,
+0.0,
+0.4
+]
+},
+{
+"area": 0.06,
+"min": 0.542,
+"med": 0.547,
+"half_width": 0.15,
+"at": [
+8.1,
+5.8,
+410.7
+],
+"ext": [
+0.1,
+0.0,
+0.2
+]
+}
+],
+"sheet_area": 1.94,
+"wedge_area": 13.77
+},
+{
+"name": "h_neck_rod_l",
+"sheets": [
+{
+"area": 0.75,
+"min": 0.516,
+"med": 0.542,
+"half_width": 0.32,
+"at": [
+-8.9,
+4.9,
+410.6
+],
+"ext": [
+1.8,
+0.3,
+0.4
+]
+},
+{
+"area": 0.32,
+"min": 0.541,
+"med": 0.548,
+"half_width": 0.32,
+"at": [
+-9.5,
+5.8,
+410.5
+],
+"ext": [
+1.4,
+0.0,
+0.4
+]
+},
+{
+"area": 0.22,
+"min": 0.544,
+"med": 0.548,
+"half_width": 0.33,
+"at": [
+-9.8,
+4.4,
+410.4
+],
+"ext": [
+0.8,
+0.0,
+0.3
+]
+},
+{
+"area": 0.17,
+"min": 0.539,
+"med": 0.548,
+"half_width": 0.32,
+"at": [
+-9.4,
+4.4,
+410.4
+],
+"ext": [
+0.7,
+0.0,
+0.4
+]
+},
+{
+"area": 0.08,
+"min": 0.533,
+"med": 0.54,
+"half_width": 0.19,
+"at": [
+-8.1,
+4.9,
+410.5
+],
+"ext": [
+0.1,
+0.0,
+0.2
+]
+},
+{
+"area": 0.06,
+"min": 0.539,
+"med": 0.546,
+"half_width": 0.15,
+"at": [
+-8.0,
+4.4,
+410.7
+],
+"ext": [
+0.1,
+0.0,
+0.2
+]
+}
+],
+"sheet_area": 1.68,
+"wedge_area": 13.29
+},
+{
+"name": "h_visor_plate_r",
+"sheets": [
+{
+"area": 0.37,
+"min": 0.012,
+"med": 0.03,
+"half_width": 0.25,
+"at": [
+5.8,
+33.1,
+416.9
+],
+"ext": [
+0.4,
+0.9,
+0.4
+]
+}
+],
+"sheet_area": 0.37,
+"wedge_area": 23.45
+},
+{
+"name": "h_visor_plate_l",
+"sheets": [
+{
+"area": 0.29,
+"min": 0.02,
+"med": 0.037,
+"half_width": 0.2,
+"at": [
+-5.9,
+33.3,
+416.9
+],
+"ext": [
+0.3,
+0.9,
+0.4
+]
+}
+],
+"sheet_area": 0.29,
+"wedge_area": 22.08
+}
+]

@@ -1,0 +1,79 @@
+{
+ "limit_mm3": 0.05,
+ "base": "box: stands on the bench, everything is mounted on it",
+ "bought_or_joined_parts": "hinge_pin is a plain steel pin 2.0",
+ "steps": 3,
+ "clear": 3,
+ "worst": 0.0,
+ "parts_not_placed": [],
+ "not_tested": "room for fingers and tools, force of the snaps; not printed yet",
+ "order": [
+  {
+   "group": "demo",
+   "step": "lid from above, finger bent out until its hook snaps into the window",
+   "parts": [
+    "lid"
+   ],
+   "way_out_world": [
+    0,
+    0,
+    1
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "lid",
+     "hook": "front finger",
+     "bend_mm": 0.76,
+     "strain_percent": 1.37
+    }
+   ]
+  },
+  {
+   "group": "demo",
+   "step": "steel pin from the right through ear, lid and ear into the blind hole",
+   "parts": [
+    "hinge_pin"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": []
+  },
+  {
+   "group": "demo",
+   "step": "cap over the end of the pin, its split peg snaps into the ear",
+   "parts": [
+    "hinge_cap"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "hinge_cap",
+     "hook": "split peg",
+     "bend_mm": 0.08,
+     "strain_percent": 0.69
+    }
+   ]
+  }
+ ]
+}

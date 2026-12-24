@@ -1,0 +1,527 @@
+{
+ "set": "mg90s-sg90",
+ "grams": {
+  "large": 13.4,
+  "small": 9.0
+ },
+ "whole_g": 1078,
+ "servos": {
+  "L.hip_pitch": {
+   "servo_kgcm": 0.83,
+   "q": {
+    "L.hip_pitch": 39.5,
+    "L.hip_roll": 0.0,
+    "L.knee": -1.0,
+    "L.ankle_pitch": 18.0,
+    "L.ankle_roll": 0.0,
+    "R.hip_pitch": 39.5,
+    "R.hip_roll": 0.0,
+    "R.knee": -1.0,
+    "R.ankle_pitch": 18.0,
+    "R.ankle_roll": 0.0
+   }
+  },
+  "L.hip_roll": {
+   "servo_kgcm": 0.645,
+   "q": {
+    "L.hip_pitch": 17.5,
+    "L.hip_roll": 17.656,
+    "L.knee": -1.0,
+    "L.ankle_pitch": -18.0,
+    "L.ankle_roll": 9.0,
+    "R.hip_pitch": 17.5,
+    "R.hip_roll": 17.656,
+    "R.knee": -1.0,
+    "R.ankle_pitch": -18.0,
+    "R.ankle_roll": 9.0
+   }
+  },
+  "L.knee": {
+   "servo_kgcm": 1.038,
+   "q": {
+    "L.hip_pitch": -10.0,
+    "L.hip_roll": -5.0,
+    "L.knee": 71.041,
+    "L.ankle_pitch": -18.0,
+    "L.ankle_roll": 9.0,
+    "R.hip_pitch": -10.0,
+    "R.hip_roll": -5.0,
+    "R.knee": 71.041,
+    "R.ankle_pitch": -18.0,
+    "R.ankle_roll": 9.0
+   }
+  },
+  "L.ankle_upper": {
+   "servo_kgcm": 0.061,
+   "q": {
+    "L.hip_pitch": 45.0,
+    "L.hip_roll": 20.0,
+    "L.knee": -1.0,
+    "L.ankle_pitch": 0.0,
+    "L.ankle_roll": 9.0,
+    "R.hip_pitch": 45.0,
+    "R.hip_roll": 20.0,
+    "R.knee": -1.0,
+    "R.ankle_pitch": 0.0,
+    "R.ankle_roll": 9.0
+   }
+  },
+  "L.ankle_lower": {
+   "servo_kgcm": 0.075,
+   "q": {
+    "L.hip_pitch": -10.0,
+    "L.hip_roll": 20.0,
+    "L.knee": 90.0,
+    "L.ankle_pitch": -18.0,
+    "L.ankle_roll": -9.0,
+    "R.hip_pitch": -10.0,
+    "R.hip_roll": 20.0,
+    "R.knee": 90.0,
+    "R.ankle_pitch": -18.0,
+    "R.ankle_roll": -9.0
+   }
+  },
+  "R.hip_pitch": {
+   "servo_kgcm": 0.787,
+   "q": {
+    "R.hip_pitch": 45
+   }
+  },
+  "R.hip_roll": {
+   "servo_kgcm": 0.606,
+   "q": {
+    "R.hip_roll": 20
+   }
+  },
+  "R.knee": {
+   "servo_kgcm": 0.946,
+   "q": {
+    "R.knee": 90
+   }
+  },
+  "R.ankle_upper": {
+   "servo_kgcm": 0.036,
+   "q": {
+    "R.hip_roll": 20
+   }
+  },
+  "R.ankle_lower": {
+   "servo_kgcm": 0.049,
+   "q": {
+    "R.hip_pitch": 45
+   }
+  },
+  "waist_yaw": {
+   "servo_kgcm": 0.0,
+   "q": {}
+  },
+  "L.shoulder_pitch": {
+   "servo_kgcm": 0.754,
+   "q": {
+    "L.shoulder_pitch": 90.0,
+    "L.shoulder_roll": 0.0,
+    "L.arm_twist": -45.0,
+    "L.elbow": -10.0,
+    "L.wrist": 0.0,
+    "R.shoulder_pitch": 90.0,
+    "R.shoulder_roll": 0.0,
+    "R.arm_twist": -45.0,
+    "R.elbow": -10.0,
+    "R.wrist": 0.0,
+    "crunch": 5.0
+   }
+  },
+  "L.shoulder_roll": {
+   "servo_kgcm": 0.738,
+   "q": {
+    "L.shoulder_pitch": 21.25,
+    "L.shoulder_roll": 75.938,
+    "L.arm_twist": -45.0,
+    "L.elbow": -20.0,
+    "L.wrist": 90.0,
+    "R.shoulder_pitch": 21.25,
+    "R.shoulder_roll": 75.938,
+    "R.arm_twist": -45.0,
+    "R.elbow": -20.0,
+    "R.wrist": 90.0,
+    "crunch": -21.25
+   }
+  },
+  "L.elbow": {
+   "servo_kgcm": 0.241,
+   "q": {
+    "L.shoulder_pitch": 90.0,
+    "L.shoulder_roll": 40.5,
+    "L.arm_twist": 0.0,
+    "L.elbow": -15.0,
+    "L.wrist": 90.0,
+    "R.shoulder_pitch": 90.0,
+    "R.shoulder_roll": 40.5,
+    "R.arm_twist": 0.0,
+    "R.elbow": -15.0,
+    "R.wrist": 90.0,
+    "crunch": -10.0
+   }
+  },
+  "L.wrist": {
+   "servo_kgcm": 0.009,
+   "q": {
+    "L.shoulder_pitch": -20.0,
+    "L.shoulder_roll": 0.0,
+    "L.arm_twist": 45.0,
+    "L.elbow": -90.0,
+    "L.wrist": 0.0,
+    "R.shoulder_pitch": -20.0,
+    "R.shoulder_roll": 0.0,
+    "R.arm_twist": 45.0,
+    "R.elbow": -90.0,
+    "R.wrist": 0.0,
+    "crunch": -25.0
+   }
+  },
+  "R.shoulder_pitch": {
+   "servo_kgcm": 0.719,
+   "q": {
+    "R.shoulder_pitch": 90
+   }
+  },
+  "R.shoulder_roll": {
+   "servo_kgcm": 0.712,
+   "q": {
+    "R.shoulder_roll": 81
+   }
+  },
+  "R.elbow": {
+   "servo_kgcm": 0.229,
+   "q": {
+    "R.elbow": 70
+   }
+  },
+  "R.wrist": {
+   "servo_kgcm": 0.008,
+   "q": {
+    "R.elbow": -90
+   }
+  },
+  "crunch": {
+   "servo_kgcm": 2.002,
+   "q": {
+    "L.shoulder_pitch": -20.0,
+    "L.shoulder_roll": 0.0,
+    "L.arm_twist": 0.0,
+    "L.elbow": -90.0,
+    "L.wrist": 90.0,
+    "R.shoulder_pitch": -20.0,
+    "R.shoulder_roll": 0.0,
+    "R.arm_twist": 0.0,
+    "R.elbow": -90.0,
+    "R.wrist": 90.0,
+    "crunch": 15.0
+   }
+  },
+  "neck_yaw": {
+   "servo_kgcm": 0.017,
+   "q": {
+    "crunch": -25.0,
+    "neck_yaw": -60.0,
+    "neck_pitch": -20.0
+   }
+  },
+  "neck_pitch": {
+   "servo_kgcm": 0.048,
+   "q": {
+    "crunch": -25
+   }
+  }
+ },
+ "crunch_angles": [
+  -25,
+  -20,
+  -15,
+  -10,
+  -5,
+  0,
+  5,
+  10,
+  15
+ ],
+ "crunch_by_shoulder_pitch_and_elbow": {
+  "-20": {
+   "-90": [
+    0.84,
+    1.02,
+    1.2,
+    1.36,
+    1.51,
+    1.65,
+    1.78,
+    1.9,
+    2.0
+   ],
+   "-45": [
+    0.84,
+    0.99,
+    1.13,
+    1.27,
+    1.39,
+    1.5,
+    1.6,
+    1.7,
+    1.77
+   ],
+   "0": [
+    0.58,
+    0.71,
+    0.83,
+    0.95,
+    1.06,
+    1.16,
+    1.25,
+    1.33,
+    1.41
+   ],
+   "70": [
+    0.05,
+    0.19,
+    0.33,
+    0.46,
+    0.59,
+    0.72,
+    0.84,
+    0.95,
+    1.06
+   ]
+  },
+  "0": {
+   "-90": [
+    0.65,
+    0.79,
+    0.93,
+    1.05,
+    1.18,
+    1.29,
+    1.39,
+    1.49,
+    1.57
+   ],
+   "-45": [
+    0.52,
+    0.64,
+    0.75,
+    0.85,
+    0.95,
+    1.04,
+    1.12,
+    1.2,
+    1.26
+   ],
+   "0": [
+    0.19,
+    0.29,
+    0.4,
+    0.49,
+    0.58,
+    0.67,
+    0.76,
+    0.83,
+    0.91
+   ],
+   "70": [
+    0.28,
+    0.15,
+    0.02,
+    0.11,
+    0.24,
+    0.36,
+    0.49,
+    0.61,
+    0.72
+   ]
+  },
+  "20": {
+   "-90": [
+    0.31,
+    0.42,
+    0.54,
+    0.64,
+    0.74,
+    0.84,
+    0.93,
+    1.01,
+    1.09
+   ],
+   "-45": [
+    0.08,
+    0.17,
+    0.27,
+    0.35,
+    0.44,
+    0.52,
+    0.6,
+    0.67,
+    0.74
+   ],
+   "0": [
+    0.28,
+    0.19,
+    0.1,
+    0.01,
+    0.09,
+    0.18,
+    0.27,
+    0.36,
+    0.44
+   ],
+   "70": [
+    0.63,
+    0.5,
+    0.37,
+    0.24,
+    0.1,
+    0.04,
+    0.17,
+    0.31,
+    0.44
+   ]
+  },
+  "45": {
+   "-90": [
+    0.24,
+    0.14,
+    0.05,
+    0.05,
+    0.15,
+    0.24,
+    0.34,
+    0.43,
+    0.52
+   ],
+   "-45": [
+    0.56,
+    0.47,
+    0.39,
+    0.3,
+    0.2,
+    0.11,
+    0.01,
+    0.08,
+    0.18
+   ],
+   "0": [
+    0.9,
+    0.81,
+    0.7,
+    0.6,
+    0.48,
+    0.37,
+    0.25,
+    0.13,
+    0.01
+   ],
+   "70": [
+    1.04,
+    0.9,
+    0.75,
+    0.6,
+    0.44,
+    0.28,
+    0.11,
+    0.06,
+    0.22
+   ]
+  },
+  "70": {
+   "-90": [
+    0.84,
+    0.74,
+    0.63,
+    0.52,
+    0.41,
+    0.29,
+    0.17,
+    0.05,
+    0.07
+   ],
+   "-45": [
+    1.19,
+    1.09,
+    0.98,
+    0.86,
+    0.74,
+    0.61,
+    0.48,
+    0.34,
+    0.2
+   ],
+   "0": [
+    1.45,
+    1.32,
+    1.19,
+    1.05,
+    0.89,
+    0.74,
+    0.57,
+    0.4,
+    0.23
+   ],
+   "70": [
+    1.35,
+    1.19,
+    1.0,
+    0.82,
+    0.62,
+    0.43,
+    0.23,
+    0.02,
+    0.18
+   ]
+  },
+  "90": {
+   "-90": [
+    1.27,
+    1.16,
+    1.03,
+    0.89,
+    0.75,
+    0.6,
+    0.45,
+    0.3,
+    0.14
+   ],
+   "-45": [
+    1.6,
+    1.48,
+    1.33,
+    1.18,
+    1.02,
+    0.85,
+    0.68,
+    0.5,
+    0.31
+   ],
+   "0": [
+    1.76,
+    1.6,
+    1.43,
+    1.25,
+    1.05,
+    0.85,
+    0.65,
+    0.43,
+    0.22
+   ],
+   "70": [
+    1.49,
+    1.29,
+    1.08,
+    0.86,
+    0.64,
+    0.41,
+    0.18,
+    0.06,
+    0.29
+   ]
+  }
+ },
+ "seconds": 141
+}

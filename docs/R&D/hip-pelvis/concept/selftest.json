@@ -1,0 +1,44 @@
+{
+ "empty": {
+  "sil": 0.0,
+  "colour": 0.0,
+  "dark": 0.0
+ },
+ "one white body": {
+  "sil": 0.9898,
+  "colour": 0.4622,
+  "dark": 0.4622
+ },
+ "painted envelope, view": {
+  "sil": 0.9898,
+  "colour": 0.9021,
+  "dark": 0.9181
+ },
+ "painted envelope, view, per view": {
+  "full": {
+   "sil": 0.9973,
+   "colour": 0.824,
+   "dark": 0.8551
+  },
+  "side2": {
+   "sil": 0.9746,
+   "colour": 0.9044,
+   "dark": 0.9213
+  },
+  "back": {
+   "sil": 0.9974,
+   "colour": 0.9778,
+   "dark": 0.978
+  }
+ },
+ "painted envelope, mean stance": {
+  "sil": 0.9567,
+  "colour": 0.7243,
+  "dark": 0.7483
+ },
+ "painted envelope 5 mm forward": {
+  "sil": 0.9274,
+  "colour": 0.6721,
+  "dark": 0.6868
+ }
+}

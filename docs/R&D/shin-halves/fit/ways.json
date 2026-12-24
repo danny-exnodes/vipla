@@ -1,0 +1,1063 @@
+[
+ {
+  "side": "outer",
+  "eyes": true,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": true,
+  "against": "same + cups",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "cup_liner_out": {
+    "mm3": 6.07,
+    "first_mm": 0.2,
+    "last_mm": 3.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": true,
+  "against": "same + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": true,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "cup_liner_out": {
+    "mm3": 6.07,
+    "first_mm": 0.2,
+    "last_mm": 3.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": true,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": true,
+  "against": "same + cups",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "cup_liner_inn": {
+    "mm3": 6.12,
+    "first_mm": 0.2,
+    "last_mm": 3.6
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": true,
+  "against": "same + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": true,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "cup_liner_inn": {
+    "mm3": 6.12,
+    "first_mm": 0.2,
+    "last_mm": 3.6
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "servo_clamp_mid": {
+    "mm3": 0.4,
+    "first_mm": 8.6,
+    "last_mm": 11.2
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "servo_clamp_mid": {
+    "mm3": 2.09,
+    "first_mm": 8.0,
+    "last_mm": 12.0
+   },
+   "knee_skirt": {
+    "mm3": 0.54,
+    "first_mm": 2.4,
+    "last_mm": 6.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.31,
+    "first_mm": 0.8,
+    "last_mm": 4.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.69,
+    "first_mm": 1.2,
+    "last_mm": 5.2
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.3,
+    "first_mm": 2.2,
+    "last_mm": 5.4
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 43.52,
+    "first_mm": 0.4,
+    "last_mm": 11.8
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 25.68,
+    "first_mm": 0.4,
+    "last_mm": 9.6
+   },
+   "servo_clamp_mid": {
+    "mm3": 0.4,
+    "first_mm": 8.6,
+    "last_mm": 11.2
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 13.58,
+    "first_mm": 0.4,
+    "last_mm": 8.8
+   },
+   "servo_clamp_mid": {
+    "mm3": 2.09,
+    "first_mm": 8.0,
+    "last_mm": 12.0
+   },
+   "knee_skirt": {
+    "mm3": 0.54,
+    "first_mm": 2.4,
+    "last_mm": 6.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 1.71,
+    "first_mm": 0.4,
+    "last_mm": 7.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 0.23,
+    "first_mm": 0.4,
+    "last_mm": 3.8
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 0.06,
+    "first_mm": 0.4,
+    "last_mm": 1.0
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 0.03,
+    "first_mm": 0.4,
+    "last_mm": 0.8
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.31,
+    "first_mm": 0.8,
+    "last_mm": 4.6
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.69,
+    "first_mm": 1.2,
+    "last_mm": 5.2
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_post_frame": {
+    "mm3": 0.3,
+    "first_mm": 2.2,
+    "last_mm": 5.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "knee_skirt": {
+    "mm3": 0.14,
+    "first_mm": 1.6,
+    "last_mm": 4.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": -15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 0,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_servo_upper": {
+    "mm3": 1.1,
+    "first_mm": 7.4,
+    "last_mm": 10.8
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 62.6,
+    "first_mm": 7.0,
+    "last_mm": 16.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 19.55,
+    "first_mm": 4.2,
+    "last_mm": 12.0
+   },
+   "knee_post_frame": {
+    "mm3": 0.03,
+    "first_mm": 2.2,
+    "last_mm": 3.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 33.1,
+    "first_mm": 6.8,
+    "last_mm": 15.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 12.51,
+    "first_mm": 5.2,
+    "last_mm": 12.0
+   },
+   "knee_disc_in": {
+    "mm3": 3.12,
+    "first_mm": 11.0,
+    "last_mm": 18.0
+   },
+   "knee_hub_in": {
+    "mm3": 0.44,
+    "first_mm": 10.8,
+    "last_mm": 13.0
+   },
+   "knee_post_frame": {
+    "mm3": 0.1,
+    "first_mm": 2.6,
+    "last_mm": 4.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "frame+knee+foot, no cups, no collar",
+  "azimuth": 30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 10.2,
+    "first_mm": 2.6,
+    "last_mm": 16.0
+   },
+   "knee_disc_in": {
+    "mm3": 8.35,
+    "first_mm": 10.2,
+    "last_mm": 20.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 6.5,
+    "first_mm": 6.6,
+    "last_mm": 12.0
+   },
+   "knee_hub_in": {
+    "mm3": 2.42,
+    "first_mm": 9.6,
+    "last_mm": 15.0
+   },
+   "carrier_in": {
+    "mm3": 0.19,
+    "first_mm": 14.0,
+    "last_mm": 16.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 100.34,
+    "first_mm": 0.4,
+    "last_mm": 16.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 72.26,
+    "first_mm": 0.4,
+    "last_mm": 14.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 43.77,
+    "first_mm": 0.4,
+    "last_mm": 13.0
+   },
+   "knee_skirt": {
+    "mm3": 0.14,
+    "first_mm": 1.6,
+    "last_mm": 4.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 16.23,
+    "first_mm": 0.4,
+    "last_mm": 11.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 6.87,
+    "first_mm": 0.4,
+    "last_mm": 7.6
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": -15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 1.92,
+    "first_mm": 0.4,
+    "last_mm": 5.8
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 0.02,
+    "first_mm": 0.6,
+    "last_mm": 0.6
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "ankle_servo_upper": {
+    "mm3": 1.1,
+    "first_mm": 7.4,
+    "last_mm": 10.8
+   },
+   "cup_liner_inn": {
+    "mm3": 0.71,
+    "first_mm": 1.8,
+    "last_mm": 8.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 15,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": -15,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 62.6,
+    "first_mm": 7.0,
+    "last_mm": 16.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 19.55,
+    "first_mm": 4.2,
+    "last_mm": 12.0
+   },
+   "cup_liner_inn": {
+    "mm3": 8.36,
+    "first_mm": 0.8,
+    "last_mm": 15.0
+   },
+   "ankle_core": {
+    "mm3": 1.72,
+    "first_mm": 0.6,
+    "last_mm": 5.2
+   },
+   "knee_post_frame": {
+    "mm3": 0.03,
+    "first_mm": 2.2,
+    "last_mm": 3.0
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": 0,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 33.1,
+    "first_mm": 6.8,
+    "last_mm": 15.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 12.51,
+    "first_mm": 5.2,
+    "last_mm": 12.0
+   },
+   "knee_disc_in": {
+    "mm3": 3.12,
+    "first_mm": 11.0,
+    "last_mm": 18.0
+   },
+   "cup_liner_inn": {
+    "mm3": 1.53,
+    "first_mm": 1.2,
+    "last_mm": 10.2
+   },
+   "ankle_core": {
+    "mm3": 1.36,
+    "first_mm": 0.6,
+    "last_mm": 5.0
+   },
+   "knee_hub_in": {
+    "mm3": 0.44,
+    "first_mm": 10.8,
+    "last_mm": 13.0
+   },
+   "knee_post_frame": {
+    "mm3": 0.1,
+    "first_mm": 2.6,
+    "last_mm": 4.4
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 30,
+  "elevation": 15,
+  "tilt": 0,
+  "blocked_by": {
+   "shin_bone": {
+    "mm3": 10.2,
+    "first_mm": 2.6,
+    "last_mm": 16.0
+   },
+   "knee_disc_in": {
+    "mm3": 8.35,
+    "first_mm": 10.2,
+    "last_mm": 20.0
+   },
+   "ankle_servo_upper": {
+    "mm3": 6.5,
+    "first_mm": 6.6,
+    "last_mm": 12.0
+   },
+   "knee_hub_in": {
+    "mm3": 2.42,
+    "first_mm": 9.6,
+    "last_mm": 15.0
+   },
+   "ankle_core": {
+    "mm3": 1.09,
+    "first_mm": 0.6,
+    "last_mm": 5.0
+   },
+   "carrier_in": {
+    "mm3": 0.19,
+    "first_mm": 14.0,
+    "last_mm": 16.0
+   }
+  }
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": -6,
+  "blocked_by": {}
+ },
+ {
+  "side": "outer",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 6,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 12.84,
+    "first_mm": 1.6,
+    "last_mm": 8.8
+   }
+  }
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": -6,
+  "blocked_by": {}
+ },
+ {
+  "side": "inner",
+  "eyes": false,
+  "against": "same + cups + collar",
+  "azimuth": 0,
+  "elevation": 0,
+  "tilt": 6,
+  "blocked_by": {
+   "ankle_core": {
+    "mm3": 9.47,
+    "first_mm": 1.8,
+    "last_mm": 9.0
+   }
+  }
+ }
+]

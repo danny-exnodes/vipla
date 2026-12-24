@@ -1,0 +1,81 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_helmet",
+   "body": "head",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; two split pegs into the arch of h_skull, two stubs into its cross tube",
+   "ref": "helmet",
+   "paint": {
+    "h_helmet": [
+     "white",
+     "helmet"
+    ],
+    "h_helmet_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "boss_skull.stl"
+   ],
+   "subtract": [
+    "cut_skull.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "helmet in one piece, from the front and above",
+   "parts": [
+    "h_helmet"
+   ],
+   "way_out_world": [
+    0.0,
+    0.58779,
+    0.80902
+   ],
+   "snap": [
+    {
+     "part": "h_helmet",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 0.9,
+     "free_length_mm": [
+      [
+       3.87,
+       3.87
+      ],
+      [
+       3.87,
+       3.87
+      ]
+     ]
+    },
+    {
+     "part": "h_helmet",
+     "hook": "sides of the helmet slide over the visor",
+     "bend_mm": 0.2,
+     "strain_percent": 0.1,
+     "overlap_between": [
+      [
+       "h_helmet",
+       "h_visor"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "h_visor"
+   ]
+  }
+ ]
+}

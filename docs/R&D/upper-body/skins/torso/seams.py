@@ -1,0 +1,28 @@
+"""Writes seams.json: how every torso skin is divided, covered and put on. Colour, body and size come from manifest.json and stl/, not from here."""
+import json
+from skinlib import HERE, lib
+WHITE, DARK, METAL = "white resin", "black resin, carbon-weave surface", "resin, metallic paint"
+P = {   # name: (material, wraps the frame, seam / division, cover of the seam, direction, order, notes for the armour agent)
+ "t_lower": (WHITE, True, "two halves that do not touch: each ends at the border of the breastbone strip, 2.5 mm or more from the middle; at the back each half ends at the faint flank line of the concept (back_flank_line), no seam on the flank", "t_sternum fills the space between the halves; t_breast stands in front of the top edge", "-x (left half), +x (right half)", 1, "hidden bevel inside the lower edge for the crunch joint: do not fill it"),
+ "t_arch_lip": (DARK, False, "one piece, |x| up to 13; open break of about 4 mm to the side pieces, NOT on a line of the concept", "none", "-y (from inside the chest), before t_lower closes", 0, "no room between |x| 13 and 17 when the crunch joint bends forward, therefore three pieces instead of one rim; best made in one piece with a holder behind the lower chest"),
+ "t_arch_lip_side": (DARK, False, "one piece per side", "", "with t_arch_lip", 0, "small, 52 mm3: needs its holder behind t_lower"),
+ "t_side_badge": (METAL, False, "inlaid plate in a pocket of t_lower", "it is a cover itself: can hide the pegs of t_lower", "-x", 2, "plate about 1.1 thick over a pocket 1.6 deep"),
+ "t_back": (WHITE, True, "one plate per side, open spine between; border to t_lower on the faint flank line of the concept", "t_collar at the top edge", "-y", 3, "together with t_lower and t_breast it closes round the shoulder side of the chest"),
+ "t_breast": (WHITE, True, "one plate per side, border = breast line of the concept", "t_collar at the top edge, t_sternum between the two plates", "+y", 4, "goes on 20 degrees from the outside of the front; turned edge 4.7 deep all round, also along the neck opening"),
+ "t_shoulder_label": (METAL, False, "inlaid plate in a pocket of t_breast", "it is a cover itself: can hide a peg of t_breast", "+y and up", 5, "label plate 1.2 thick"),
+ "t_sternum": (DARK, False, "one piece in the middle", "itself the cover piece for the middle of t_lower and of the breast plates; the tip is about 4 mm longer than in the concept so that no split shows", "+y", 6, "last piece in front, locks t_lower and t_breast; 1.7 thicker behind the pins"),
+ "t_sternum_sleeve": (METAL, False, "two sleeves per side, two bodies in one file", "", "+y", 7, "can be one piece with a peg through t_sternum"),
+ "t_sternum_pin": ("resin, gold paint", False, "one pin per side between the sleeves", "", "+y, together with the sleeves", 7, ""),
+ "t_collar": (WHITE, True, "one piece, open in front", "itself the cover piece for the shoulder edges of t_breast and t_back", "+z (from above), before the head", 8, "outermost piece; its front is lower than in the concept because the head needs the room"),
+ "t_cheek": (DARK, False, "one dish per side with a hole of r 14.2 for the shoulder ring", "none needed: one piece, open gap of 0.35 to the white plates", "-x (left part, from outside), before the arm", 9, "one piece; goes on after the white plates, its edge does not hook behind them"),
+ "t_cheek_disc": ("resin, gold paint", False, "one disc per side in a pocket of t_cheek", "it is a cover itself: can hide a peg of t_cheek", "along its axis, back and outward", 10, ""),
+ "t_belly_1": (DARK, False, "one piece in front", "", "+y", 1, "body abdomen"),
+ "t_belly_2": (DARK, False, "one piece in front", "", "+y", 1, "body abdomen"),
+ "t_belly_3": (DARK, False, "one piece in front", "its lower tip goes behind the finished front_cover", "+y, before front_cover", 1, "belongs to the PELVIS (z 262 to 290, under the waist joint), outside the torso territory"),
+ "t_abdomen_side": (DARK, True, "one panel per side, open in front (rods) and at the spine", "upper edge under t_lower", "-x (left part)", 1, "body abdomen; upper edge cut for the crunch joint"),
+}
+V = {"+y": (0, 1, 0), "-y": (0, -1, 0), "+z": (0, 0, 1), "-x": (-1, 0, 0)}
+PATH = {"t_breast": (-.342, .94, 0), "t_shoulder_label": (-.352, .755, .553), "t_cheek_disc": (-.493, -.862, .123), "t_arch_lip_side": (0, -1, 0)}      # tested free; the others along their axis
+D = {p["name"]: p for p in json.loads((HERE / "manifest.json").read_text(encoding="utf-8"))["parts"]}; assert set(D) == set(P), set(D) ^ set(P)
+R = [dict(name=n, copies=D[n]["copies"], body=D[n]["body"], colour=D[n]["colour"], material=m, concept_part=D[n]["ref"], box_mm=lib.bounds(lib.load(HERE / "stl" / D[n]["file"])).round(1).tolist(), wraps_frame=w, division=s, covered_by=c, goes_on=d, path=list(PATH.get(n, V.get(d[:2]))), order=o, note=k) for n, (m, w, s, c, d, o, k) in P.items()]
+(HERE / "seams.json").write_text(json.dumps(dict(frame="world mm, x to the robot's right, y front, z up; copies 2 = left part, the right one is its mirror with mirrored x direction", goes_on="the side the piece comes FROM: +y = from the front, -y = from behind, +z = from above, -x = from the left", path="vector towards that side for the left or middle part, tested on the STL files against all parts with a smaller order", overlap="NONE YET: all neighbours meet edge to edge with a gap of 0.35 mm. Cover pieces are named here, but their hidden ledges under the neighbour (3 mm each side) must still be added by the armour agents", joints="no pegs, snaps or inner faces yet: work of the armour agents", order="proposal inside each body, small numbers first", parts=R), indent=1), encoding="utf-8"); print(len(R), "parts")

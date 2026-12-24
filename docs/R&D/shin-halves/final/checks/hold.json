@@ -1,0 +1,174 @@
+[
+ {
+  "parts": [
+   "calf_spear"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.25,
+  "largest_turn_deg": 3.0,
+  "positions": 25721,
+  "stopped_by": [
+   "calf_strip",
+   "shin_half_out",
+   "shin_half_inn"
+  ]
+ },
+ {
+  "parts": [
+   "shin_crest"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.26,
+  "largest_turn_deg": 2.0,
+  "positions": 11010,
+  "stopped_by": [
+   "shin_front_plate",
+   "shin_half_out",
+   "shin_half_inn"
+  ]
+ },
+ {
+  "parts": [
+   "cup_liner_out"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": false,
+  "largest_shift_mm": 0.61,
+  "largest_turn_deg": 4.25,
+  "positions": 60001,
+  "stopped_by": [
+   "cup_plug_out",
+   "shin_half_out",
+   "shin_bone",
+   "knee_post_frame"
+  ]
+ },
+ {
+  "parts": [
+   "cup_liner_inn"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": false,
+  "largest_shift_mm": 0.27,
+  "largest_turn_deg": 4.25,
+  "positions": 60000,
+  "stopped_by": [
+   "cup_plug_in",
+   "shin_half_inn",
+   "shin_bone"
+  ]
+ },
+ {
+  "parts": [
+   "shin_front_plate"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.16,
+  "largest_turn_deg": 0.75,
+  "positions": 716,
+  "stopped_by": [
+   "shin_crest",
+   "collar_half_inn",
+   "shin_half_out",
+   "shin_half_inn",
+   "collar_half_out"
+  ]
+ },
+ {
+  "parts": [
+   "calf_strip"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.16,
+  "largest_turn_deg": 0.5,
+  "positions": 559,
+  "stopped_by": [
+   "calf_spear",
+   "collar_half_out",
+   "shin_half_out",
+   "shin_half_inn",
+   "collar_half_inn"
+  ]
+ },
+ {
+  "parts": [
+   "collar_half_out"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.09,
+  "largest_turn_deg": 0.25,
+  "positions": 289,
+  "stopped_by": [
+   "calf_strip",
+   "shin_front_plate",
+   "collar_half_inn",
+   "shin_half_out"
+  ]
+ },
+ {
+  "parts": [
+   "collar_half_inn"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.09,
+  "largest_turn_deg": 0.25,
+  "positions": 205,
+  "stopped_by": [
+   "shin_front_plate",
+   "calf_strip",
+   "shin_half_inn",
+   "collar_half_out"
+  ]
+ },
+ {
+  "parts": [
+   "shin_half_out",
+   "collar_half_out"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.07,
+  "largest_turn_deg": 0.0,
+  "positions": 79,
+  "stopped_by": [
+   "shin_bone",
+   "shin_crest",
+   "shin_front_plate",
+   "collar_half_inn",
+   "calf_strip"
+  ]
+ },
+ {
+  "parts": [
+   "shin_half_inn",
+   "collar_half_inn"
+  ],
+  "without": [],
+  "out": false,
+  "all_ways_tried": true,
+  "largest_shift_mm": 0.07,
+  "largest_turn_deg": 0.0,
+  "positions": 79,
+  "stopped_by": [
+   "shin_front_plate",
+   "shin_bone",
+   "calf_strip",
+   "shin_crest"
+  ]
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "part": "ankle_ring_inn",
+  "discs_on": true,
+  "out": false,
+  "all_ways_tried": true,
+  "largest_mm": 0.18,
+  "largest_turn_deg": 2.5,
+  "positions": 15160,
+  "stopped_by": [
+   "ankle_ring_out",
+   "ankle_hub_in",
+   "foot_riser"
+  ]
+ },
+ {
+  "part": "ankle_ring_inn",
+  "discs_on": false,
+  "out": false,
+  "all_ways_tried": true,
+  "largest_mm": 0.18,
+  "largest_turn_deg": 2.5,
+  "positions": 15160,
+  "stopped_by": [
+   "ankle_ring_out",
+   "ankle_hub_in",
+   "foot_riser"
+  ]
+ },
+ {
+  "part": "ankle_ring_out",
+  "discs_on": true,
+  "out": false,
+  "all_ways_tried": true,
+  "largest_mm": 0.27,
+  "largest_turn_deg": 2.75,
+  "positions": 26461,
+  "stopped_by": [
+   "ankle_ring_inn",
+   "ankle_hub_out",
+   "ankle_disc_out"
+  ]
+ },
+ {
+  "part": "ankle_ring_out",
+  "discs_on": false,
+  "out": false,
+  "all_ways_tried": true,
+  "largest_mm": 0.27,
+  "largest_turn_deg": 2.75,
+  "positions": 30099,
+  "stopped_by": [
+   "ankle_ring_inn",
+   "ankle_hub_out"
+  ]
+ }
+]

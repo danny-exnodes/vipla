@@ -1,0 +1,13 @@
+--- head  stance=mean   outline %  colour %  dark %  covers as shell %   outline / border / seam mm (mean, p95)
+full     70.2   46.3   46.5   46.3   [3.73, 10.0] [2.7, 10.0] [9.55, 10.0]
+side2    87.7   66.4   68.9   66.4   [2.49, 10.0] [1.37, 4.24] [8.32, 10.0]
+back     95.1   64.2   75.9   64.2   [1.69, 10.0] [1.46, 4.65] [6.74, 10.0]
+mean     84.3   59.0   63.7   59.0
+   wrong  1678.0 mm2 at full [612, 182]: want neck, got nothing
+   wrong   417.4 mm2 at side2 [606, 127]: want neck_hose, got side_panel
+   wrong   346.1 mm2 at back [587, 153]: want neck, got neck
+   wrong   275.1 mm2 at side2 [490, 222]: want mouth_barrel, got nothing
+   wrong   202.5 mm2 at full [540, 88]: want ear_disc, got nothing
+   wrong    87.3 mm2 at back [515, 65]: want rear_panel, got ear_barrel
+   wrong    86.6 mm2 at side2 [650, 65]: want ear_barrel, got ear_barrel
+   wrong    64.3 mm2 at full [628, 51]: want crown_strip, got helmet

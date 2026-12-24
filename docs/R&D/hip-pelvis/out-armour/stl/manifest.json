@@ -1,0 +1,150 @@
+{
+ "frame": "world mm, left leg, mean concept stance",
+ "note": "",
+ "parts": [
+  {
+   "file": "belt_white.stl",
+   "name": "belt_white",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "belt_gold.stl",
+   "name": "belt_gold",
+   "colour": "gold",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "belt_liner.stl",
+   "name": "belt_liner",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "crotch_plate.stl",
+   "name": "crotch_plate",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "front_cover.stl",
+   "name": "front_cover",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "hip_hose.stl",
+   "name": "hip_hose",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "hip_piston.stl",
+   "name": "hip_piston",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "rear_plate.stl",
+   "name": "rear_plate",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "stand_plug.stl",
+   "name": "stand_plug",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "buttock_shell.stl",
+   "name": "buttock_shell",
+   "colour": "white",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "buttock_rim.stl",
+   "name": "buttock_rim",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "belt_rail.stl",
+   "name": "belt_rail",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "hip_drum.stl",
+   "name": "hip_drum",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "hip_drum_core.stl",
+   "name": "hip_drum_core",
+   "colour": "black",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "hip_rod_front.stl",
+   "name": "hip_rod_front",
+   "colour": "light",
+   "zone": "thigh",
+   "link": "yoke",
+   "ref": "",
+   "bodies": 1
+  },
+  {
+   "file": "crotch_strut.stl",
+   "name": "crotch_strut",
+   "colour": "gunmetal",
+   "zone": "thigh",
+   "link": "pelvis",
+   "ref": "",
+   "bodies": 1
+  }
+ ]
+}

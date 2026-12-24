@@ -5,6 +5,7 @@ import ctypes
 import json
 import os
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 LEG = ROOT / "docs/vipla/armors/Tusker/vpii-modular/leg4_L"
@@ -57,6 +58,12 @@ PRINT = [n for n in MAN if group(n) in "AGH"]
 PAINT = {"white": "Nhựa trắng: lót, sơn trắng, phủ bóng 2 thành phần", "gold": "Nhựa trắng: sơn vàng mờ ánh kim", "carbon": "Nhựa đen: đen bóng, decal carbon, phủ bán bóng", "black": "Nhựa đen: để trần hoặc phủ mờ",
          "mesh": "Nhựa đen: sơn hạt đen mịn (giả lưới)", "gunmetal": "Nhựa đen: đen bóng rồi sơn kim loại tối", "light": "Nhựa đen: sơn kim loại sáng"}
 RESIN = lambda n: "trắng" if MAN[n]["colour"] in ("white", "gold") else "đen"
+
+
+def banned():
+    """Khối trái quy tắc "không keo, không ốc vít" (mem:decisions/no-glue-no-screws): phải rỗng mới được làm bản in và video lắp ráp."""
+    pat = re.compile(r"screw|glue|tapp|thread|filler|\bnuts?\b|\bM\d(\.\d)?\b", re.I)
+    return [n for n, p in MAN.items() if pat.search(n + " " + p["what"])]
 
 
 def low():

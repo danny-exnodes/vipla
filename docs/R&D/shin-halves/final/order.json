@@ -1,0 +1,2529 @@
+{
+ "note": "Same step form as lower-body/out/build-order.json. Way = the way OUT (world); mounting is the reverse. 'pose_deg': joints that must not be straight in that step (ankle_pitch -18 = toe down); 'against' = everything mounted then.",
+ "place_in_lower_body_order": {
+  "drop": [
+   "calf strip into the empty shin shell ...",
+   "ankle collar into the shell from below ...",
+   "finished shin frame with hanging rods into the one-piece shin shell ..."
+  ],
+  "cups_and_post": "stay where they are in group S, now on the open frame; the two cups need no snap any more (stub instead of prong): use go() instead of snap()",
+  "armour": "group F after group E: thigh and foot are already on. Tested with the whole left leg at knee 0 and 45. Not tested against hip and pelvis (they do not reach the shin)"
+ },
+ "for_build_order_py": "split_pegs of parts.json has the form of hip-pelvis/out/split-studs.json: append it to the list that fills FLEX and HOOKS; the four steps with toe down need the foot bodies turned (kinematics.json, ankle_pitch -18)",
+ "on": [
+  {
+   "group": "S shin",
+   "step": "cup_liner_out on the open shin frame",
+   "parts": [
+    "cup_liner_out"
+   ],
+   "way_out_world": [
+    0.0503,
+    0.5233,
+    0.8507
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "snap": [],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone"
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "cup_liner_inn on the open shin frame",
+   "parts": [
+    "cup_liner_inn"
+   ],
+   "way_out_world": [
+    0.0503,
+    0.5233,
+    0.8507
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "snap": [],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone",
+    "cup_liner_out"
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "cup_plug_out on the open shin frame",
+   "parts": [
+    "cup_plug_out"
+   ],
+   "way_out_world": [
+    -0.9526,
+    -0.2306,
+    0.1982
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "snap": [
+    {
+     "part": "cup_plug_out",
+     "hook": "push plug of the out cup",
+     "bend_mm": 0.25,
+     "strain_percent": 1.78
+    }
+   ],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn"
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "cup_plug_in on the open shin frame",
+   "parts": [
+    "cup_plug_in"
+   ],
+   "way_out_world": [
+    0.9526,
+    0.2306,
+    -0.1982
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "snap": [
+    {
+     "part": "cup_plug_in",
+     "hook": "push plug of the in cup",
+     "bend_mm": 0.25,
+     "strain_percent": 1.78
+    }
+   ],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_plug_out"
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "knee_post_frame on the open shin frame",
+   "parts": [
+    "knee_post_frame"
+   ],
+   "way_out_world": [
+    0.0974,
+    0.386,
+    0.9173
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "snap": [],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_plug_out",
+    "cup_plug_in"
+   ]
+  },
+  {
+   "group": "S shin",
+   "step": "knee_post_insert on the open shin frame",
+   "parts": [
+    "knee_post_insert"
+   ],
+   "way_out_world": [
+    0.3041,
+    -0.7125,
+    0.6323
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.078,
+   "between": [
+    "knee_post_insert",
+    "knee_post_frame"
+   ],
+   "at_mm": 0.4,
+   "ok": false,
+   "snap": [
+    {
+     "part": "knee_post_insert",
+     "hook": "stud of knee_post_insert (post)",
+     "bend_mm": 0.16,
+     "strain_percent": 2.71
+    }
+   ],
+   "against": [
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "cup_plug_out",
+    "cup_plug_in",
+    "knee_post_frame"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "collar half pushed on the button hole of the outer shin half (bench)",
+   "parts": [
+    "collar_half_out"
+   ],
+   "way_out_world": [
+    0.9582,
+    0.2481,
+    -0.1427
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [],
+   "hooks_hold": null,
+   "against": [
+    "shin_half_out"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "collar half pushed on the button hole of the inner shin half (bench)",
+   "parts": [
+    "collar_half_inn"
+   ],
+   "way_out_world": [
+    -0.9582,
+    -0.2481,
+    0.1427
+   ],
+   "pose_deg": {},
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [],
+   "hooks_hold": null,
+   "against": [
+    "shin_half_inn"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "outer shin half with its collar half from the side; toe 18 deg down",
+   "parts": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way_out_world": [
+    -0.9582,
+    -0.2481,
+    0.1427
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_out",
+     "hook": "split peg bone upper out",
+     "bend_mm": 0.3078,
+     "strain_percent": 0.42,
+     "free_length_mm": [
+      11.1,
+      10.7
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_half_out"
+    ],
+    "stops": [
+     0.249,
+     "shin_half_out",
+     "shin_bone",
+     0.8
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "inner shin half with its collar half from the side; toe 18 deg down",
+   "parts": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way_out_world": [
+    0.9582,
+    0.2481,
+    -0.1427
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_inn",
+     "hook": "split peg bone upper inn",
+     "bend_mm": 0.3078,
+     "strain_percent": 0.39,
+     "free_length_mm": [
+      11.08,
+      11.55
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_half_inn"
+    ],
+    "stops": [
+     0.249,
+     "shin_half_inn",
+     "shin_bone",
+     0.8
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "front plate from the front",
+   "parts": [
+    "shin_front_plate"
+   ],
+   "way_out_world": [
+    -0.2475,
+    0.9686,
+    0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 out",
+     "bend_mm": 0.1871,
+     "strain_percent": 1.33,
+     "free_length_mm": [
+      4.65,
+      4.58
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 out",
+     "bend_mm": 0.1871,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 inn",
+     "bend_mm": 0.1871,
+     "strain_percent": 1.55,
+     "free_length_mm": [
+      4.23,
+      4.65
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 inn",
+     "bend_mm": 0.1871,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_front_plate"
+    ],
+    "stops": [
+     0.085,
+     "shin_front_plate",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "calf strip from behind",
+   "parts": [
+    "calf_strip"
+   ],
+   "way_out_world": [
+    0.2475,
+    -0.9686,
+    -0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 1.57,
+     "free_length_mm": [
+      3.78,
+      4.23
+     ]
+    },
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 1.26,
+     "free_length_mm": [
+      4.23,
+      4.23
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "calf_strip"
+    ],
+    "stops": [
+     0.062,
+     "calf_strip",
+     "collar_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "spear from behind, over the tongue of the strip",
+   "parts": [
+    "calf_spear"
+   ],
+   "way_out_world": [
+    0.2475,
+    -0.9686,
+    -0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 3.42,
+     "free_length_mm": [
+      2.57,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -35 low",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.92
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "calf_spear"
+    ],
+    "stops": [
+     0.062,
+     "calf_spear",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "Y crest from the front, over the upper edge of the plate",
+   "parts": [
+    "shin_crest"
+   ],
+   "way_out_world": [
+    -0.2475,
+    0.9686,
+    0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.07,
+     "free_length_mm": [
+      3.3,
+      3.32
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.32,
+     "free_length_mm": [
+      3.12,
+      3.3
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -54 low",
+     "bend_mm": 0.1633,
+     "strain_percent": 3.29,
+     "free_length_mm": [
+      2.62,
+      2.82
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_crest"
+    ],
+    "stops": [
+     0.062,
+     "shin_crest",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip",
+    "calf_spear"
+   ]
+  }
+ ],
+ "again_with_knee_45": [
+  {
+   "group": "F shin armour",
+   "step": "outer shin half with its collar half from the side; toe 18 deg down",
+   "parts": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "way_out_world": [
+    -0.9582,
+    -0.2481,
+    0.1427
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_out",
+     "hook": "split peg bone upper out",
+     "bend_mm": 0.3078,
+     "strain_percent": 0.42,
+     "free_length_mm": [
+      11.1,
+      10.7
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_half_out"
+    ],
+    "stops": [
+     0.249,
+     "shin_half_out",
+     "shin_bone",
+     0.8
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "inner shin half with its collar half from the side; toe 18 deg down",
+   "parts": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "way_out_world": [
+    0.9582,
+    0.2481,
+    -0.1427
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_half_inn",
+     "hook": "split peg bone upper inn",
+     "bend_mm": 0.3078,
+     "strain_percent": 0.39,
+     "free_length_mm": [
+      11.08,
+      11.55
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_half_inn"
+    ],
+    "stops": [
+     0.249,
+     "shin_half_inn",
+     "shin_bone",
+     0.8
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "front plate from the front",
+   "parts": [
+    "shin_front_plate"
+   ],
+   "way_out_world": [
+    -0.2475,
+    0.9686,
+    0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 out",
+     "bend_mm": 0.1871,
+     "strain_percent": 1.33,
+     "free_length_mm": [
+      4.65,
+      4.58
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 out",
+     "bend_mm": 0.1871,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -74 inn",
+     "bend_mm": 0.1871,
+     "strain_percent": 1.55,
+     "free_length_mm": [
+      4.23,
+      4.65
+     ]
+    },
+    {
+     "part": "shin_front_plate",
+     "hook": "split peg shin_front_plate -92 inn",
+     "bend_mm": 0.1871,
+     "strain_percent": 2.47,
+     "free_length_mm": [
+      3.35,
+      3.35
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_front_plate"
+    ],
+    "stops": [
+     0.085,
+     "shin_front_plate",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "calf strip from behind",
+   "parts": [
+    "calf_strip"
+   ],
+   "way_out_world": [
+    0.2475,
+    -0.9686,
+    -0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 1.57,
+     "free_length_mm": [
+      3.78,
+      4.23
+     ]
+    },
+    {
+     "part": "calf_strip",
+     "hook": "split peg calf_strip -90 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 1.26,
+     "free_length_mm": [
+      4.23,
+      4.23
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "calf_strip"
+    ],
+    "stops": [
+     0.062,
+     "calf_strip",
+     "collar_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "spear from behind, over the tongue of the strip",
+   "parts": [
+    "calf_spear"
+   ],
+   "way_out_world": [
+    0.2475,
+    -0.9686,
+    -0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 3.42,
+     "free_length_mm": [
+      2.57,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -27 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.82
+     ]
+    },
+    {
+     "part": "calf_spear",
+     "hook": "split peg calf_spear -35 low",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.84,
+     "free_length_mm": [
+      2.82,
+      2.92
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "calf_spear"
+    ],
+    "stops": [
+     0.062,
+     "calf_spear",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip"
+   ]
+  },
+  {
+   "group": "F shin armour",
+   "step": "Y crest from the front, over the upper edge of the plate",
+   "parts": [
+    "shin_crest"
+   ],
+   "way_out_world": [
+    -0.2475,
+    0.9686,
+    0.0225
+   ],
+   "pose_deg": {
+    "ankle_pitch": -18.0,
+    "knee": 45.0
+   },
+   "worst_overlap_mm3": 0.0,
+   "between": null,
+   "at_mm": null,
+   "ok": true,
+   "contacts": [],
+   "snap": [
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 out",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.07,
+     "free_length_mm": [
+      3.3,
+      3.32
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -44 inn",
+     "bend_mm": 0.1633,
+     "strain_percent": 2.32,
+     "free_length_mm": [
+      3.12,
+      3.3
+     ]
+    },
+    {
+     "part": "shin_crest",
+     "hook": "split peg shin_crest -54 low",
+     "bend_mm": 0.1633,
+     "strain_percent": 3.29,
+     "free_length_mm": [
+      2.62,
+      2.82
+     ]
+    }
+   ],
+   "hooks_hold": {
+    "hooks": [
+     "shin_crest"
+    ],
+    "stops": [
+     0.062,
+     "shin_crest",
+     "shin_half_out",
+     0.6
+    ],
+    "ok": true
+   },
+   "against": [
+    "thigh_shell_outer",
+    "thigh_shell_inner",
+    "thigh_gold",
+    "thigh_carbon_rear",
+    "thigh_carbon_front",
+    "thigh_inner_black",
+    "thigh_gap",
+    "hip_well",
+    "hip_disc",
+    "thigh_slot",
+    "hip_strut",
+    "knee_cap",
+    "knee_skirt",
+    "knee_disc_out",
+    "knee_disc_in",
+    "knee_hub_out",
+    "knee_hub_in",
+    "knee_drum_out",
+    "knee_drum_in",
+    "knee_barrel",
+    "knee_link_bar",
+    "knee_barrel_gap",
+    "knee_post_frame",
+    "knee_post_insert",
+    "toe_cap",
+    "instep_plate",
+    "heel_shell",
+    "heel_tab",
+    "foot_disc_out",
+    "foot_disc_in",
+    "foot_strap",
+    "foot_core",
+    "sole_welt",
+    "sole_outsole",
+    "ankle_disc_out",
+    "ankle_disc_in",
+    "ankle_column",
+    "thigh_bone",
+    "knee_block",
+    "carrier_out",
+    "carrier_in",
+    "knee_servo",
+    "knee_horn",
+    "knee_link",
+    "knee_pin_upper",
+    "knee_pin_lower",
+    "link_dowel",
+    "ankle_servo_upper",
+    "ankle_horn_upper",
+    "ankle_rod_upper",
+    "ankle_servo_lower",
+    "ankle_horn_lower",
+    "ankle_rod_lower",
+    "servo_clamp_top",
+    "servo_clamp_mid",
+    "ankle_cross",
+    "ankle_hub_out",
+    "ankle_hub_in",
+    "ankle_pin_pitch",
+    "ankle_pin_roll",
+    "foot_riser",
+    "foot_base",
+    "ball_stud_up",
+    "ball_stud_lo",
+    "front_plate",
+    "slide_rod_1",
+    "slide_rod_2",
+    "slide_wire",
+    "arch_side_in",
+    "arch_side_out",
+    "servo_lock",
+    "horn_cap",
+    "link_pin",
+    "slide_stop",
+    "ankle_ball_pin_upper",
+    "ankle_cup_upper_horn",
+    "ankle_cup_upper_foot",
+    "ankle_ball_pin_lower",
+    "ankle_cup_lower_horn",
+    "ankle_cup_lower_foot",
+    "sole_pin_1",
+    "sole_pin_2",
+    "sole_pin_3",
+    "cup_plug_out",
+    "cup_plug_in",
+    "hip_lock",
+    "shin_bone",
+    "cup_liner_out",
+    "cup_liner_inn",
+    "shin_half_out",
+    "collar_half_out",
+    "shin_half_inn",
+    "collar_half_inn",
+    "shin_front_plate",
+    "calf_strip",
+    "calf_spear"
+   ]
+  }
+ ],
+ "off": [
+  {
+   "part": "shin_crest",
+   "after_removing": [],
+   "pry": {
+    "place": "upper rim of the crest at the bottom of the knee V, open from the knee side",
+    "tip_F_shin": [
+     1.5,
+     1.6,
+     -38.6
+    ],
+    "tip_world": [
+     -57.3,
+     12.1,
+     106.8
+    ],
+    "blade_comes_from": [
+     0.0,
+     0.41,
+     0.91
+    ],
+    "after_removing": [],
+    "pose": {
+     "ankle_pitch": -18.0,
+     "knee": 60.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.97,
+    "ok": true
+   }
+  },
+  {
+   "part": "calf_spear",
+   "after_removing": [],
+   "pry": {
+    "place": "upper rim of the spear in the rear notch, open from the knee side",
+    "tip_F_shin": [
+     5.1,
+     -36.9,
+     -21.1
+    ],
+    "tip_world": [
+     -48.7,
+     -25.8,
+     123.8
+    ],
+    "blade_comes_from": [
+     0.05,
+     0.17,
+     0.98
+    ],
+    "after_removing": [],
+    "pose": {
+     "ankle_pitch": -18.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.01,
+    "ok": true
+   }
+  },
+  {
+   "part": "shin_front_plate",
+   "after_removing": [
+    "shin_crest"
+   ],
+   "pry": {
+    "place": "notch in shin_half_inn above the upper edge of the plate, under the crest",
+    "tip_F_shin": [
+     -0.8,
+     -1.5,
+     -50.4
+    ],
+    "tip_world": [
+     -56.0,
+     9.5,
+     94.8
+    ],
+    "blade_comes_from": [
+     0.06,
+     0.73,
+     0.68
+    ],
+    "after_removing": [
+     "shin_crest"
+    ],
+    "pose": {
+     "ankle_pitch": -18.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.08,
+    "ok": true
+   }
+  },
+  {
+   "part": "calf_strip",
+   "after_removing": [
+    "calf_spear"
+   ],
+   "pry": {
+    "place": "notch in shin_half_inn above the upper edge of the strip, under the spear",
+    "tip_F_shin": [
+     6.4,
+     -39.9,
+     -32.4
+    ],
+    "tip_world": [
+     -50.8,
+     -29.2,
+     112.7
+    ],
+    "blade_comes_from": [
+     0.38,
+     -0.86,
+     0.34
+    ],
+    "after_removing": [
+     "calf_spear"
+    ],
+    "pose": {
+     "ankle_pitch": -18.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.09,
+    "ok": true
+   }
+  },
+  {
+   "part": "shin_half_out",
+   "after_removing": [
+    "shin_crest",
+    "shin_front_plate",
+    "calf_spear",
+    "calf_strip"
+   ],
+   "pry": {
+    "place": "notch across the front joint under the plate; twist the blade",
+    "tip_F_shin": [
+     1.9,
+     -4.0,
+     -79.0
+    ],
+    "tip_world": [
+     -62.1,
+     6.0,
+     66.8
+    ],
+    "blade_comes_from": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "after_removing": [
+     "shin_crest",
+     "shin_front_plate",
+     "calf_spear",
+     "calf_strip"
+    ],
+    "pose": {
+     "ankle_pitch": -18.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.4,
+    "ok": true
+   }
+  },
+  {
+   "part": "shin_half_inn",
+   "after_removing": [
+    "shin_crest",
+    "shin_front_plate",
+    "calf_spear",
+    "calf_strip"
+   ],
+   "pry": {
+    "place": "notch across the rear joint under the strip; twist the blade",
+    "tip_F_shin": [
+     6.6,
+     -38.0,
+     -60.0
+    ],
+    "tip_world": [
+     -55.5,
+     -27.8,
+     85.5
+    ],
+    "blade_comes_from": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "after_removing": [
+     "shin_crest",
+     "shin_front_plate",
+     "calf_spear",
+     "calf_strip"
+    ],
+    "pose": {
+     "ankle_pitch": -18.0
+    },
+    "blade_overlap_mm3": 0.0,
+    "gap_to_part_mm": 0.4,
+    "ok": true
+   }
+  }
+ ],
+ "hold_search": [
+  {
+   "parts": [
+    "calf_spear"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.25,
+   "largest_turn_deg": 3.0,
+   "positions": 26588,
+   "stopped_by": [
+    "calf_strip",
+    "shin_half_out",
+    "shin_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "shin_crest"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.26,
+   "largest_turn_deg": 2.0,
+   "positions": 11115,
+   "stopped_by": [
+    "shin_front_plate",
+    "shin_half_inn",
+    "shin_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "cup_liner_out"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.61,
+   "largest_turn_deg": 4.25,
+   "positions": 81230,
+   "stopped_by": [
+    "cup_plug_out",
+    "shin_half_out",
+    "shin_bone",
+    "knee_post_frame"
+   ]
+  },
+  {
+   "parts": [
+    "cup_liner_inn"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.27,
+   "largest_turn_deg": 4.5,
+   "positions": 76481,
+   "stopped_by": [
+    "cup_plug_in",
+    "shin_half_inn",
+    "shin_bone"
+   ]
+  },
+  {
+   "parts": [
+    "shin_front_plate"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.16,
+   "largest_turn_deg": 0.75,
+   "positions": 754,
+   "stopped_by": [
+    "shin_crest",
+    "collar_half_inn",
+    "shin_half_out",
+    "shin_half_inn",
+    "collar_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "calf_strip"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.16,
+   "largest_turn_deg": 0.5,
+   "positions": 571,
+   "stopped_by": [
+    "calf_spear",
+    "collar_half_out",
+    "shin_half_inn",
+    "shin_half_out",
+    "collar_half_inn"
+   ]
+  },
+  {
+   "parts": [
+    "collar_half_out"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.09,
+   "largest_turn_deg": 0.25,
+   "positions": 289,
+   "stopped_by": [
+    "calf_strip",
+    "shin_front_plate",
+    "collar_half_inn",
+    "shin_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "collar_half_inn"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.09,
+   "largest_turn_deg": 0.25,
+   "positions": 205,
+   "stopped_by": [
+    "shin_front_plate",
+    "calf_strip",
+    "shin_half_inn",
+    "collar_half_out"
+   ]
+  },
+  {
+   "parts": [
+    "shin_half_out",
+    "collar_half_out"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.07,
+   "largest_turn_deg": 0.0,
+   "positions": 79,
+   "stopped_by": [
+    "shin_bone",
+    "shin_crest",
+    "shin_front_plate",
+    "collar_half_inn",
+    "calf_strip"
+   ]
+  },
+  {
+   "parts": [
+    "shin_half_inn",
+    "collar_half_inn"
+   ],
+   "without": [],
+   "out": false,
+   "all_ways_tried": true,
+   "largest_shift_mm": 0.07,
+   "largest_turn_deg": 0.0,
+   "positions": 79,
+   "stopped_by": [
+    "shin_front_plate",
+    "shin_bone",
+    "calf_strip",
+    "shin_crest"
+   ]
+  }
+ ]
+}

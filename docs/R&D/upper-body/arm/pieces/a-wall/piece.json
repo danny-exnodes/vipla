@@ -1,0 +1,40 @@
+{
+ "finished": true,
+ "parts": [],
+ "frame_edits": [
+  {
+   "part": "a_forearm",
+   "subtract": [
+    "cut_a_forearm.stl"
+   ]
+  },
+  {
+   "part": "a_arm_lower",
+   "add": [
+    "add_a_arm_lower.stl"
+   ],
+   "subtract": [
+    "cut_a_arm_lower.stl"
+   ]
+  },
+  {
+   "part": "a_yoke",
+   "add": [
+    "add_a_yoke.stl"
+   ]
+  },
+  {
+   "part": "a_elbow_cheek",
+   "subtract": [
+    "black_a_elbow_cheek.stl"
+   ],
+   "paint": {
+    "black_a_elbow_cheek.stl": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "steps": []
+}

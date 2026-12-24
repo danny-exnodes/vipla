@@ -1,0 +1,3813 @@
+{
+ "root": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\whole\\out",
+ "level": "full",
+ "note": "chưa in thử",
+ "parts": 305,
+ "solids": 519,
+ "ok": false,
+ "problems": [
+  "load: servo crunch must hold 2.235 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}, rated 1.5"
+ ],
+ "not_tested": [
+  "walls: how thick they are is not measured (0.6 mm is wanted)",
+  "motion: shoulder_roll is raised to the table least_angle wherever shoulder_pitch asks for it; less than that was not tried",
+  "motion: shoulder_roll is raised to the table least_angle wherever hip_roll asks for it; less than that was not tried",
+  "motion: arm_twist is raised to the table least_angle wherever elbow asks for it; less than that was not tried",
+  "motion: elbow is raised to the table least_angle wherever shoulder_pitch asks for it; less than that was not tried",
+  "motion: elbow is raised to the table least_angle wherever arm_twist asks for it; less than that was not tried",
+  "motion: neck_pitch is raised to the table least_angle wherever neck_yaw asks for it; less than that was not tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 50, shoulder_roll 48 to 81, elbow -68 to -3; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 58 to 81, elbow -60 to 12; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 40 to 65, arm_twist 15 to 45, elbow -30 to 15; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 30, elbow -26 to 70, arm_twist -45 to -2; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch 15 to 90, shoulder_roll 0 to 66, elbow 5 to 70, arm_twist 15 to 45; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 72, arm_twist -45 to -1; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw -30 to -11; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, crunch -25 to -11; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw 11 to 30; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 45, crunch -25 to -3, arm_twist -45 to -2; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 62, crunch -25 to -5; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_roll 1 to 20, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: knee 30 to 90, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 20, arm_twist 8 to 45, elbow -90 to -30; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 20, waist_yaw 10 to 30, elbow -90 to -30; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 20, waist_yaw -30 to -10, elbow -90 to -30; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: waist_yaw 12 to 30, shoulder_pitch -20 to 30, arm_twist 23 to 45, elbow 5 to 70; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: waist_yaw -30 to -12, shoulder_pitch -20 to 30, arm_twist 23 to 45, elbow 5 to 70; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_roll 8 to 20, shoulder_pitch -20 to 45, crunch -25 to -3; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_roll 1 to 20, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw -30 to -4, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw 4 to 30, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch -10 to -1, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
+  "motion: poses with both knees bent and less outward hip roll than the table both_knees_alike asks for are left out, the legs may meet there; for legs that bend unequally the table says nothing, the larger value of the two is taken",
+  "escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 169 frame parts were not searched",
+  "order: step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in': path not in the file",
+  "order: step 22 'lower crank with its rod along the shaft, crank turned by -20 deg, then turned back': path not in the file",
+  "order: step 35 'wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)': path not in the file",
+  "order: step 43 'hub out from above between the arms, then outwards through the cross (bench)': path not in the file",
+  "order: step 44 'hub in from above between the arms, then outwards through the cross (bench)': path not in the file",
+  "order: step 45 'ankle unit from below until its balls are 3.9 mm under the cups of the hanging rods': path not in the file",
+  "order: step 46 'both rods 2.25 mm aside, unit further up to 4 mm under its place': path not in the file",
+  "order: step 48 'upper rod pushed sideways onto its ball, against all other parts': path not in the file",
+  "order: step 50 'lower rod pushed sideways onto its ball, against all other parts': path not in the file",
+  "order: step 51 'ankle unit lifted into its place, the cranks turn back': path not in the file",
+  "order: step 64 'steel pin 1: into its groove from below, then slid through the post': path not in the file",
+  "order: step 65 'steel pin 2: into its groove from below, then slid through the post': path not in the file",
+  "order: step 66 'steel pin 3: into its groove from below, then slid through the post': path not in the file",
+  "order: step 70 'upper end of the wire springs into the eye of the front plate': path not in the file",
+  "order: step 123 'yoke held by hand at 26 deg outward: arm pin through its hole in the rear wall into the roll link': path not in the file",
+  "order: step 124 'yoke turned back to 0 deg': path not in the file",
+  "order: step 127 'buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end': path not in the file",
+  "order: step 134 'gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)': path not in the file",
+  "order: step 136 'whole leg up beside the flange, then 4.9 mm inward onto its two pins': path not in the file",
+  "order: step 137 'lock ring from outside, a quarter turn from its final position, then turned until it clicks': path not in the file",
+  "order: no step moves pelvis_frame; taken as standing there from the start",
+  "order: what stands there in step 15, 41, 42, 47, 49 is not in the file, it was taken from the list of the old lower body (order_against.json)",
+  "load: weight of this module only, pelvis fixed, legs hanging; standing and moving are not calculated"
+ ],
+ "times": {
+  "load": 152.48,
+  "static": 0.08,
+  "gaps": 0.06,
+  "motion": 109.81,
+  "words": 0.07,
+  "escape": 16.72,
+  "order": 2.39,
+  "total": 293.91
+ },
+ "static": [
+  {
+   "a": "stand_tube",
+   "b": "stand_plug",
+   "mm3": 392.2179,
+   "state": "not mounted",
+   "moving": false
+  },
+  {
+   "a": "waist_horn",
+   "b": "t_waist_wires",
+   "mm3": 16.0735,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "waist_servo",
+   "b": "waist_horn",
+   "mm3": 4.0601,
+   "state": "on record",
+   "moving": true
+  },
+  {
+   "a": "roll_servo",
+   "b": "roll_horn",
+   "mm3": 4.0599,
+   "state": "on record",
+   "moving": true
+  },
+  {
+   "a": "R_roll_servo",
+   "b": "R_roll_horn",
+   "mm3": 4.0599,
+   "state": "on record",
+   "moving": true
+  },
+  {
+   "a": "pitch_servo",
+   "b": "pitch_horn",
+   "mm3": 4.0598,
+   "state": "on record",
+   "moving": true
+  },
+  {
+   "a": "R_pitch_servo",
+   "b": "R_pitch_horn",
+   "mm3": 4.0598,
+   "state": "on record",
+   "moving": true
+  },
+  {
+   "a": "front_plate",
+   "b": "slide_rod_1",
+   "mm3": 0.3495,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_front_plate",
+   "b": "R_slide_rod_1",
+   "mm3": 0.3495,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "front_plate",
+   "b": "slide_rod_2",
+   "mm3": 0.3368,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_front_plate",
+   "b": "R_slide_rod_2",
+   "mm3": 0.3368,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "ankle_horn_lower",
+   "b": "ankle_ball_pin_lower",
+   "mm3": 0.3135,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_ankle_horn_lower",
+   "b": "R_ankle_ball_pin_lower",
+   "mm3": 0.3135,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "ankle_horn_upper",
+   "b": "ankle_ball_pin_upper",
+   "mm3": 0.3129,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_ankle_horn_upper",
+   "b": "R_ankle_ball_pin_upper",
+   "mm3": 0.3129,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_shell_outer",
+   "b": "thigh_bone",
+   "mm3": 0.3117,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_shell_outer",
+   "b": "R_thigh_bone",
+   "mm3": 0.3117,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "ankle_pin_roll",
+   "b": "foot_riser",
+   "mm3": 0.2846,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_ankle_pin_roll",
+   "b": "R_foot_riser",
+   "mm3": 0.2846,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "rear_plate",
+   "mm3": 0.2839,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "front_cover",
+   "mm3": 0.2756,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "foot_riser",
+   "b": "ball_stud_lo",
+   "mm3": 0.2675,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_foot_riser",
+   "b": "R_ball_stud_lo",
+   "mm3": 0.2675,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "foot_riser",
+   "b": "ball_stud_up",
+   "mm3": 0.2657,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_foot_riser",
+   "b": "R_ball_stud_up",
+   "mm3": 0.2657,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_carbon_front",
+   "b": "thigh_bone",
+   "mm3": 0.2041,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_carbon_front",
+   "b": "R_thigh_bone",
+   "mm3": 0.2041,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_shell_inner",
+   "b": "thigh_bone",
+   "mm3": 0.2036,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_shell_inner",
+   "b": "R_thigh_bone",
+   "mm3": 0.2036,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_carbon_rear",
+   "b": "thigh_bone",
+   "mm3": 0.2012,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_carbon_rear",
+   "b": "R_thigh_bone",
+   "mm3": 0.2012,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "crotch_strut",
+   "mm3": 0.1378,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "R_crotch_strut",
+   "mm3": 0.1378,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_cap",
+   "b": "knee_block",
+   "mm3": 0.1325,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_cap",
+   "b": "R_knee_block",
+   "mm3": 0.1325,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_gold",
+   "b": "thigh_bone",
+   "mm3": 0.1257,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_gold",
+   "b": "R_thigh_bone",
+   "mm3": 0.1257,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_gap",
+   "b": "thigh_bone",
+   "mm3": 0.1205,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_gap",
+   "b": "R_thigh_bone",
+   "mm3": 0.1205,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_hub_in",
+   "b": "knee_block",
+   "mm3": 0.1175,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_hub_in",
+   "b": "R_knee_block",
+   "mm3": 0.1175,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_hub_out",
+   "b": "knee_block",
+   "mm3": 0.1169,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_hub_out",
+   "b": "R_knee_block",
+   "mm3": 0.1169,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_disc_in",
+   "b": "carrier_in",
+   "mm3": 0.103,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_disc_in",
+   "b": "R_carrier_in",
+   "mm3": 0.103,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_disc_out",
+   "b": "carrier_out",
+   "mm3": 0.1026,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_disc_out",
+   "b": "R_carrier_out",
+   "mm3": 0.1026,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_barrel",
+   "b": "knee_block",
+   "mm3": 0.0961,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_barrel",
+   "b": "R_knee_block",
+   "mm3": 0.0961,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_drum_in",
+   "b": "carrier_in",
+   "mm3": 0.0774,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_drum_in",
+   "b": "R_carrier_in",
+   "mm3": 0.0774,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "a_blade_low",
+   "b": "a_blade_tip",
+   "mm3": 0.0704,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_a_blade_low",
+   "b": "R_a_blade_tip",
+   "mm3": 0.0704,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "a_upper_arm",
+   "b": "a_cap_groove_pin",
+   "mm3": 0.0411,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_a_upper_arm",
+   "b": "R_a_cap_groove_pin",
+   "mm3": 0.0411,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "carrier_out",
+   "b": "knee_pin_lower",
+   "mm3": 0.0349,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_carrier_out",
+   "b": "R_knee_pin_lower",
+   "mm3": 0.0349,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "carrier_out",
+   "b": "knee_pin_upper",
+   "mm3": 0.0347,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_carrier_out",
+   "b": "R_knee_pin_upper",
+   "mm3": 0.0347,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "carrier_in",
+   "b": "knee_pin_upper",
+   "mm3": 0.0344,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_carrier_in",
+   "b": "R_knee_pin_upper",
+   "mm3": 0.0344,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "carrier_in",
+   "b": "knee_pin_lower",
+   "mm3": 0.0343,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_carrier_in",
+   "b": "R_knee_pin_lower",
+   "mm3": 0.0343,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_drum_out",
+   "b": "knee_block",
+   "mm3": 0.0323,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_drum_out",
+   "b": "R_knee_block",
+   "mm3": 0.0323,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_hub_out",
+   "b": "knee_drum_out",
+   "mm3": 0.0315,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_hub_out",
+   "b": "R_knee_drum_out",
+   "mm3": 0.0315,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "a_cap",
+   "b": "a_cap_pin_front",
+   "mm3": 0.0311,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "a_cap",
+   "b": "a_cap_pin_rear",
+   "mm3": 0.0311,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_a_cap",
+   "b": "R_a_cap_pin_front",
+   "mm3": 0.0311,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_a_cap",
+   "b": "R_a_cap_pin_rear",
+   "mm3": 0.0311,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "knee_link_bar",
+   "b": "knee_block",
+   "mm3": 0.0181,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_knee_link_bar",
+   "b": "R_knee_block",
+   "mm3": 0.0181,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "t_chest_core",
+   "b": "t_lower",
+   "mm3": 0.016,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "t_chest_core",
+   "b": "R_t_lower",
+   "mm3": 0.016,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "a_forearm",
+   "b": "a_fore_piston",
+   "mm3": 0.012,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "R_a_forearm",
+   "b": "R_a_fore_piston",
+   "mm3": 0.012,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "a_cuff",
+   "b": "a_blade_low",
+   "mm3": 0.0102,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "R_a_cuff",
+   "b": "R_a_blade_low",
+   "mm3": 0.0102,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "front_cover",
+   "b": "crotch_plate",
+   "mm3": 0.009,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "t_arch_lip",
+   "b": "R_t_lower",
+   "mm3": 0.0083,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "thigh_shell_outer",
+   "b": "thigh_slot",
+   "mm3": 0.007,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_shell_outer",
+   "b": "R_thigh_slot",
+   "mm3": 0.007,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "h_skull",
+   "b": "h_rear_vent",
+   "mm3": 0.0029,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "a_cuff",
+   "b": "a_fore_strip",
+   "mm3": 0.0027,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "R_a_cuff",
+   "b": "R_a_fore_strip",
+   "mm3": 0.0027,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "h_visor_strut_r",
+   "b": "h_helmet",
+   "mm3": 0.002,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "h_visor_strut_l",
+   "b": "h_helmet",
+   "mm3": 0.0019,
+   "state": "small",
+   "moving": false
+  },
+  {
+   "a": "thigh_shell_outer",
+   "b": "arch_side_out",
+   "mm3": 0.0015,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "thigh_shell_inner",
+   "b": "arch_side_in",
+   "mm3": 0.0015,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_shell_outer",
+   "b": "R_arch_side_out",
+   "mm3": 0.0015,
+   "state": "on record",
+   "moving": false
+  },
+  {
+   "a": "R_thigh_shell_inner",
+   "b": "R_arch_side_in",
+   "mm3": 0.0015,
+   "state": "on record",
+   "moving": false
+  }
+ ],
+ "gaps": [
+  {
+   "a": "roll_shaft",
+   "b": "bearing_roll_rear",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "roll_shaft",
+   "b": "bearing_roll_front",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "bearing_pitch_out",
+   "b": "pitch_shaft",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "bearing_pitch_in",
+   "b": "pitch_shaft",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "t_crunch_horn",
+   "b": "t_crunch_servo",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "t_shoulder_horn",
+   "b": "t_shoulder_pitch_servo",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "a_shoulder_roll_servo",
+   "b": "a_roll_horn",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_roll_shaft",
+   "b": "R_bearing_roll_rear",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_roll_shaft",
+   "b": "R_bearing_roll_front",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_bearing_pitch_out",
+   "b": "R_pitch_shaft",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_bearing_pitch_in",
+   "b": "R_pitch_shaft",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_t_shoulder_horn",
+   "b": "R_t_shoulder_pitch_servo",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "R_a_shoulder_roll_servo",
+   "b": "R_a_roll_horn",
+   "gap_mm": 0.0
+  },
+  {
+   "a": "thigh_bone",
+   "b": "flange_pin_2",
+   "gap_mm": 0.002
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_flange_pin_2",
+   "gap_mm": 0.002
+  },
+  {
+   "a": "thigh_bone",
+   "b": "flange_pin_3",
+   "gap_mm": 0.009
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_flange_pin_3",
+   "gap_mm": 0.009
+  },
+  {
+   "a": "ankle_servo_lower",
+   "b": "ankle_horn_lower",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "roll_crank_pin",
+   "b": "roll_link",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "roll_link",
+   "b": "roll_arm_pin",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "pitch_crank_pin",
+   "b": "pitch_link",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "pitch_link",
+   "b": "pitch_arm_pin",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "R_ankle_servo_lower",
+   "b": "R_ankle_horn_lower",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "R_roll_crank_pin",
+   "b": "R_roll_link",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "R_roll_link",
+   "b": "R_roll_arm_pin",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "R_pitch_crank_pin",
+   "b": "R_pitch_link",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "R_pitch_link",
+   "b": "R_pitch_arm_pin",
+   "gap_mm": 0.025
+  },
+  {
+   "a": "ankle_servo_upper",
+   "b": "ankle_horn_upper",
+   "gap_mm": 0.027
+  },
+  {
+   "a": "R_ankle_servo_upper",
+   "b": "R_ankle_horn_upper",
+   "gap_mm": 0.027
+  },
+  {
+   "a": "ankle_cross",
+   "b": "ankle_pin_roll",
+   "gap_mm": 0.028
+  },
+  {
+   "a": "ankle_ball_pin_lower",
+   "b": "ankle_cup_lower_horn",
+   "gap_mm": 0.028
+  },
+  {
+   "a": "R_ankle_cross",
+   "b": "R_ankle_pin_roll",
+   "gap_mm": 0.028
+  },
+  {
+   "a": "R_ankle_ball_pin_lower",
+   "b": "R_ankle_cup_lower_horn",
+   "gap_mm": 0.028
+  },
+  {
+   "a": "ball_stud_up",
+   "b": "ankle_cup_upper_foot",
+   "gap_mm": 0.029
+  },
+  {
+   "a": "ball_stud_lo",
+   "b": "ankle_cup_lower_foot",
+   "gap_mm": 0.029
+  },
+  {
+   "a": "R_ball_stud_up",
+   "b": "R_ankle_cup_upper_foot",
+   "gap_mm": 0.029
+  },
+  {
+   "a": "R_ball_stud_lo",
+   "b": "R_ankle_cup_lower_foot",
+   "gap_mm": 0.029
+  },
+  {
+   "a": "knee_servo",
+   "b": "servo_lock",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "shin_bone",
+   "b": "ankle_pin_pitch",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "ankle_ball_pin_upper",
+   "b": "ankle_cup_upper_horn",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "t_neck_flange",
+   "b": "t_neck_yaw_servo",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "a_elbow_servo",
+   "b": "a_elbow_flange",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "a_wrist_servo",
+   "b": "a_wrist_post",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "h_neck_pitch_servo",
+   "b": "h_pitch_flange",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "R_knee_servo",
+   "b": "R_servo_lock",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "R_shin_bone",
+   "b": "R_ankle_pin_pitch",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "R_ankle_ball_pin_upper",
+   "b": "R_ankle_cup_upper_horn",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "R_a_elbow_servo",
+   "b": "R_a_elbow_flange",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "R_a_wrist_servo",
+   "b": "R_a_wrist_post",
+   "gap_mm": 0.03
+  },
+  {
+   "a": "knee_block",
+   "b": "slide_wire",
+   "gap_mm": 0.034
+  },
+  {
+   "a": "R_knee_block",
+   "b": "R_slide_wire",
+   "gap_mm": 0.034
+  },
+  {
+   "a": "front_plate",
+   "b": "slide_wire",
+   "gap_mm": 0.036
+  },
+  {
+   "a": "R_front_plate",
+   "b": "R_slide_wire",
+   "gap_mm": 0.036
+  },
+  {
+   "a": "ankle_servo_lower",
+   "b": "servo_clamp_mid",
+   "gap_mm": 0.04
+  },
+  {
+   "a": "R_ankle_servo_lower",
+   "b": "R_servo_clamp_mid",
+   "gap_mm": 0.04
+  },
+  {
+   "a": "thigh_bone",
+   "b": "knee_pin_upper",
+   "gap_mm": 0.042
+  },
+  {
+   "a": "knee_servo",
+   "b": "knee_horn",
+   "gap_mm": 0.042
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_knee_pin_upper",
+   "gap_mm": 0.042
+  },
+  {
+   "a": "R_knee_servo",
+   "b": "R_knee_horn",
+   "gap_mm": 0.042
+  },
+  {
+   "a": "ankle_servo_upper",
+   "b": "servo_clamp_top",
+   "gap_mm": 0.043
+  },
+  {
+   "a": "R_ankle_servo_upper",
+   "b": "R_servo_clamp_top",
+   "gap_mm": 0.043
+  },
+  {
+   "a": "knee_pin_lower",
+   "b": "shin_bone",
+   "gap_mm": 0.045
+  },
+  {
+   "a": "R_knee_pin_lower",
+   "b": "R_shin_bone",
+   "gap_mm": 0.045
+  },
+  {
+   "a": "ankle_servo_upper",
+   "b": "servo_clamp_mid",
+   "gap_mm": 0.046
+  },
+  {
+   "a": "R_ankle_servo_upper",
+   "b": "R_servo_clamp_mid",
+   "gap_mm": 0.046
+  },
+  {
+   "a": "knee_link",
+   "b": "link_dowel",
+   "gap_mm": 0.047
+  },
+  {
+   "a": "knee_link",
+   "b": "link_pin",
+   "gap_mm": 0.047
+  },
+  {
+   "a": "R_knee_link",
+   "b": "R_link_dowel",
+   "gap_mm": 0.047
+  },
+  {
+   "a": "R_knee_link",
+   "b": "R_link_pin",
+   "gap_mm": 0.047
+  },
+  {
+   "a": "a_cap_lid",
+   "b": "a_cap_pin_front",
+   "gap_mm": 0.049
+  },
+  {
+   "a": "a_cap_lid",
+   "b": "a_cap_pin_rear",
+   "gap_mm": 0.049
+  },
+  {
+   "a": "R_a_cap_lid",
+   "b": "R_a_cap_pin_front",
+   "gap_mm": 0.049
+  },
+  {
+   "a": "R_a_cap_lid",
+   "b": "R_a_cap_pin_rear",
+   "gap_mm": 0.049
+  },
+  {
+   "a": "t_abdomen_core",
+   "b": "t_crunch_pin",
+   "gap_mm": 0.05
+  },
+  {
+   "a": "a_twist_clip",
+   "b": "a_arm_lower",
+   "gap_mm": 0.05
+  },
+  {
+   "a": "R_a_twist_clip",
+   "b": "R_a_arm_lower",
+   "gap_mm": 0.05
+  },
+  {
+   "a": "knee_horn",
+   "b": "knee_link",
+   "gap_mm": 0.052
+  },
+  {
+   "a": "R_knee_horn",
+   "b": "R_knee_link",
+   "gap_mm": 0.052
+  },
+  {
+   "a": "shin_bone",
+   "b": "ankle_servo_lower",
+   "gap_mm": 0.081
+  },
+  {
+   "a": "R_shin_bone",
+   "b": "R_ankle_servo_lower",
+   "gap_mm": 0.081
+  },
+  {
+   "a": "thigh_bone",
+   "b": "slide_rod_2",
+   "gap_mm": 0.084
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_slide_rod_2",
+   "gap_mm": 0.084
+  },
+  {
+   "a": "thigh_bone",
+   "b": "slide_rod_1",
+   "gap_mm": 0.087
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_slide_rod_1",
+   "gap_mm": 0.087
+  },
+  {
+   "a": "knee_horn",
+   "b": "horn_cap",
+   "gap_mm": 0.088
+  },
+  {
+   "a": "R_knee_horn",
+   "b": "R_horn_cap",
+   "gap_mm": 0.088
+  },
+  {
+   "a": "hip_lock",
+   "b": "hip_flange",
+   "gap_mm": 0.091
+  },
+  {
+   "a": "R_hip_lock",
+   "b": "R_hip_flange",
+   "gap_mm": 0.091
+  },
+  {
+   "a": "a_cap",
+   "b": "a_cap_roller",
+   "gap_mm": 0.094
+  },
+  {
+   "a": "R_a_cap",
+   "b": "R_a_cap_roller",
+   "gap_mm": 0.094
+  },
+  {
+   "a": "thigh_bone",
+   "b": "shin_bone",
+   "gap_mm": 0.097
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_shin_bone",
+   "gap_mm": 0.097
+  },
+  {
+   "a": "h_skull",
+   "b": "h_neck_cheek",
+   "gap_mm": 0.099
+  },
+  {
+   "a": "thigh_bone",
+   "b": "hip_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "t_waist_ring",
+   "b": "t_waist_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "t_crunch_flange",
+   "b": "t_abdomen_core",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "t_shoulder_flange",
+   "b": "t_chest_core",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "t_neck_flange",
+   "b": "t_chest_core",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "t_chest_core",
+   "b": "R_t_shoulder_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "a_yoke",
+   "b": "a_roll_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "a_roll_key",
+   "b": "a_upper_rear",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "a_upper_arm",
+   "b": "a_arm_lower",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "a_arm_lower",
+   "b": "a_elbow_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "a_elbow_key",
+   "b": "a_elbow_cheek",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "h_skull",
+   "b": "h_pitch_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_hip_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_a_yoke",
+   "b": "R_a_roll_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_a_roll_key",
+   "b": "R_a_upper_rear",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_a_upper_arm",
+   "b": "R_a_arm_lower",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_a_arm_lower",
+   "b": "R_a_elbow_flange",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "R_a_elbow_key",
+   "b": "R_a_elbow_cheek",
+   "gap_mm": 0.1
+  },
+  {
+   "a": "thigh_slot",
+   "b": "knee_servo",
+   "gap_mm": 0.144
+  },
+  {
+   "a": "R_thigh_slot",
+   "b": "R_knee_servo",
+   "gap_mm": 0.144
+  },
+  {
+   "a": "ankle_horn_lower",
+   "b": "servo_clamp_mid",
+   "gap_mm": 0.147
+  },
+  {
+   "a": "R_ankle_horn_lower",
+   "b": "R_servo_clamp_mid",
+   "gap_mm": 0.147
+  },
+  {
+   "a": "thigh_bone",
+   "b": "pitch_arm_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "ankle_horn_upper",
+   "b": "servo_clamp_top",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "horn_cap",
+   "b": "link_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "t_abdomen_core",
+   "b": "t_chest_core",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "a_cap",
+   "b": "a_cap_lid",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "a_cap",
+   "b": "a_cap_groove_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_pitch_arm_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "R_ankle_horn_upper",
+   "b": "R_servo_clamp_top",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "R_horn_cap",
+   "b": "R_link_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "R_a_cap",
+   "b": "R_a_cap_lid",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "R_a_cap",
+   "b": "R_a_cap_groove_pin",
+   "gap_mm": 0.15
+  },
+  {
+   "a": "knee_block",
+   "b": "knee_link",
+   "gap_mm": 0.177
+  },
+  {
+   "a": "R_knee_block",
+   "b": "R_knee_link",
+   "gap_mm": 0.177
+  },
+  {
+   "a": "hip_yoke",
+   "b": "hip_flange",
+   "gap_mm": 0.19
+  },
+  {
+   "a": "R_hip_yoke",
+   "b": "R_hip_flange",
+   "gap_mm": 0.19
+  },
+  {
+   "a": "thigh_bone",
+   "b": "knee_servo",
+   "gap_mm": 0.191
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_knee_servo",
+   "gap_mm": 0.191
+  },
+  {
+   "a": "shin_bone",
+   "b": "ankle_servo_upper",
+   "gap_mm": 0.192
+  },
+  {
+   "a": "R_shin_bone",
+   "b": "R_ankle_servo_upper",
+   "gap_mm": 0.192
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "hip_yoke",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "R_hip_yoke",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "t_waist_ring",
+   "b": "t_waist_wires",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "h_neck_pitch_servo",
+   "b": "h_neck_cheek",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "ankle_horn_upper",
+   "b": "ankle_cup_upper_horn",
+   "gap_mm": 0.202
+  },
+  {
+   "a": "R_ankle_horn_upper",
+   "b": "R_ankle_cup_upper_horn",
+   "gap_mm": 0.202
+  },
+  {
+   "a": "ankle_cross",
+   "b": "foot_riser",
+   "gap_mm": 0.225
+  },
+  {
+   "a": "R_ankle_cross",
+   "b": "R_foot_riser",
+   "gap_mm": 0.225
+  },
+  {
+   "a": "hip_disc",
+   "b": "hip_flange",
+   "gap_mm": 0.25
+  },
+  {
+   "a": "hip_disc",
+   "b": "pitch_shaft",
+   "gap_mm": 0.25
+  },
+  {
+   "a": "R_hip_disc",
+   "b": "R_hip_flange",
+   "gap_mm": 0.25
+  },
+  {
+   "a": "R_hip_disc",
+   "b": "R_pitch_shaft",
+   "gap_mm": 0.25
+  },
+  {
+   "a": "knee_link",
+   "b": "horn_cap",
+   "gap_mm": 0.276
+  },
+  {
+   "a": "R_knee_link",
+   "b": "R_horn_cap",
+   "gap_mm": 0.276
+  },
+  {
+   "a": "bearing_pitch_in",
+   "b": "hip_flange",
+   "gap_mm": 0.29
+  },
+  {
+   "a": "R_bearing_pitch_in",
+   "b": "R_hip_flange",
+   "gap_mm": 0.29
+  },
+  {
+   "a": "thigh_bone",
+   "b": "knee_block",
+   "gap_mm": 0.291
+  },
+  {
+   "a": "knee_block",
+   "b": "shin_bone",
+   "gap_mm": 0.291
+  },
+  {
+   "a": "R_thigh_bone",
+   "b": "R_knee_block",
+   "gap_mm": 0.291
+  },
+  {
+   "a": "R_knee_block",
+   "b": "R_shin_bone",
+   "gap_mm": 0.291
+  },
+  {
+   "a": "shin_bone",
+   "b": "ankle_cross",
+   "gap_mm": 0.293
+  },
+  {
+   "a": "R_shin_bone",
+   "b": "R_ankle_cross",
+   "gap_mm": 0.293
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "buttock_rim",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "pelvis_frame",
+   "b": "R_buttock_rim",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "waist_horn",
+   "b": "t_waist_ring",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "pitch_horn",
+   "b": "pitch_link",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "pitch_crank_pin",
+   "b": "hip_flange",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "pitch_link",
+   "b": "hip_flange",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "t_crunch_wires",
+   "b": "t_abdomen_core",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "t_shoulder_wires",
+   "b": "t_chest_core",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "t_chest_core",
+   "b": "R_t_shoulder_wires",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "t_spine_upper",
+   "b": "t_spine_lower",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "a_yoke",
+   "b": "a_roll_horn",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "a_yoke",
+   "b": "a_roll_wires",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "a_arm_lower",
+   "b": "a_forearm",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "a_wrist_post",
+   "b": "a_fore_piston",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_pitch_horn",
+   "b": "R_pitch_link",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_pitch_crank_pin",
+   "b": "R_hip_flange",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_pitch_link",
+   "b": "R_hip_flange",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_a_yoke",
+   "b": "R_a_roll_horn",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_a_yoke",
+   "b": "R_a_roll_wires",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_a_arm_lower",
+   "b": "R_a_forearm",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "R_a_wrist_post",
+   "b": "R_a_fore_piston",
+   "gap_mm": 0.3
+  }
+ ],
+ "touching_at_rest": [
+  "waist_servo x waist_horn",
+  "roll_servo x roll_horn",
+  "R_roll_servo x R_roll_horn",
+  "pitch_servo x pitch_horn",
+  "R_pitch_servo x R_pitch_horn",
+  "roll_shaft x bearing_roll_rear",
+  "roll_shaft x bearing_roll_front",
+  "bearing_pitch_out x pitch_shaft",
+  "bearing_pitch_in x pitch_shaft",
+  "t_crunch_horn x t_crunch_servo",
+  "t_shoulder_horn x t_shoulder_pitch_servo",
+  "a_shoulder_roll_servo x a_roll_horn",
+  "R_roll_shaft x R_bearing_roll_rear",
+  "R_roll_shaft x R_bearing_roll_front",
+  "R_bearing_pitch_out x R_pitch_shaft",
+  "R_bearing_pitch_in x R_pitch_shaft",
+  "R_t_shoulder_horn x R_t_shoulder_pitch_servo",
+  "R_a_shoulder_roll_servo x R_a_roll_horn"
+ ],
+ "motion": {
+  "poses": 3284,
+  "forbidden_poses": 1259,
+  "no_solution": [],
+  "hook_bends": [
+   {
+    "joint": "L.arm_twist",
+    "parts": [
+     "a_arm_lower",
+     "a_twist_clip"
+    ],
+    "until_deg": 45.0,
+    "strain_percent": 1.59,
+    "bend_mm": 0.25,
+    "most_mm3": 0.1284
+   },
+   {
+    "joint": "R.arm_twist",
+    "parts": [
+     "R_a_arm_lower",
+     "R_a_twist_clip"
+    ],
+    "until_deg": 45.0,
+    "strain_percent": 1.59,
+    "bend_mm": 0.25,
+    "most_mm3": 0.1284
+   }
+  ],
+  "round_seats": [
+   {
+    "a": "bearing_pitch_out",
+    "b": "pitch_shaft",
+    "mm3": 0.0535
+   },
+   {
+    "a": "bearing_pitch_in",
+    "b": "pitch_shaft",
+    "mm3": 0.0535
+   },
+   {
+    "a": "roll_shaft",
+    "b": "bearing_roll_rear",
+    "mm3": 0.0535
+   },
+   {
+    "a": "roll_shaft",
+    "b": "bearing_roll_front",
+    "mm3": 0.0535
+   },
+   {
+    "a": "R_bearing_pitch_out",
+    "b": "R_pitch_shaft",
+    "mm3": 0.0535
+   },
+   {
+    "a": "R_bearing_pitch_in",
+    "b": "R_pitch_shaft",
+    "mm3": 0.0535
+   },
+   {
+    "a": "R_roll_shaft",
+    "b": "R_bearing_roll_rear",
+    "mm3": 0.0535
+   },
+   {
+    "a": "R_roll_shaft",
+    "b": "R_bearing_roll_front",
+    "mm3": 0.0535
+   }
+  ],
+  "contacts": []
+ },
+ "words": [],
+ "escape": {
+  "searched": 0,
+  "holds": [
+   "thigh_inner_black",
+   "hip_disc",
+   "hip_strut",
+   "knee_hub_out",
+   "knee_post_insert",
+   "cup_liner_out",
+   "cup_liner_inn",
+   "toe_cap",
+   "instep_plate",
+   "heel_shell",
+   "heel_tab",
+   "foot_disc_out",
+   "foot_disc_in",
+   "foot_strap",
+   "sole_outsole",
+   "ankle_disc_out",
+   "ankle_disc_in",
+   "front_plate",
+   "shin_half_out",
+   "shin_half_inn",
+   "rear_plate",
+   "t_neck_sleeve",
+   "t_cheek",
+   "t_collar",
+   "t_back",
+   "t_waist_filler",
+   "t_waist_hose",
+   "t_belly_3",
+   "t_belly_1",
+   "t_belly_2",
+   "t_abdomen_side",
+   "t_breast",
+   "t_arch_lip",
+   "t_lower",
+   "t_sternum",
+   "t_spine_cover",
+   "t_spine_screen",
+   "t_spine_wire",
+   "a_cuff",
+   "a_shoulder_cover",
+   "a_elbow_ring_out",
+   "a_elbow_ring_in",
+   "a_elbow_back",
+   "a_elbow_drum",
+   "a_fore_inner",
+   "a_fore_outer",
+   "a_fore_front",
+   "a_fore_strip",
+   "a_hand_back",
+   "a_knuckle_plate",
+   "a_cap",
+   "a_cap_lid",
+   "a_uarm_front",
+   "a_uarm_rear",
+   "a_uarm_gold",
+   "h_ear_barrel_joint_l",
+   "h_ear_barrel_joint_r",
+   "h_neck_front",
+   "h_neck_rear",
+   "h_neck_hose_l",
+   "h_neck_hose_r",
+   "h_neck_rod_l",
+   "h_neck_rod_r",
+   "h_visor",
+   "h_helmet",
+   "h_rear_panel",
+   "h_rear_band_l",
+   "h_rear_band_r",
+   "h_side_panel_l",
+   "h_side_panel_r",
+   "h_crown_strip",
+   "hip_well",
+   "knee_post_frame",
+   "foot_core",
+   "sole_welt",
+   "shin_front_plate",
+   "calf_spear",
+   "shin_crest",
+   "ankle_ring_inn",
+   "ankle_ring_out",
+   "belt_liner",
+   "t_cheek_disc",
+   "t_hose_sleeve",
+   "t_shoulder_label",
+   "t_side_badge",
+   "t_sternum_sleeve",
+   "t_sternum_sleeve_low",
+   "a_blade_low",
+   "a_fore_vent",
+   "a_uarm_cylinder",
+   "h_ear_barrel",
+   "h_ear_disc_l",
+   "h_ear_disc_r",
+   "h_jaw",
+   "h_jaw_cap_l",
+   "h_jaw_cap_r",
+   "h_visor_plate_l",
+   "h_visor_plate_r",
+   "h_rear_vent",
+   "thigh_shell_outer",
+   "calf_strip",
+   "collar_half_out",
+   "collar_half_inn",
+   "belt_white",
+   "belt_gold",
+   "t_sternum_pin",
+   "a_blade_tip",
+   "h_ear_barrel_cap",
+   "h_jaw_lip",
+   "thigh_carbon_rear",
+   "thigh_carbon_front",
+   "thigh_slot",
+   "arch_side_out",
+   "thigh_spear",
+   "crotch_strut",
+   "h_chin_plate",
+   "thigh_shell_inner",
+   "thigh_gap",
+   "front_cover",
+   "arch_side_in",
+   "crotch_plate",
+   "knee_skirt",
+   "knee_hub_in",
+   "knee_barrel_gap",
+   "hip_drum",
+   "buttock_rim",
+   "buttock_shell",
+   "knee_skirt + knee_hub_in",
+   "knee_disc_in + knee_hub_in",
+   "hip_drum + buttock_rim",
+   "knee_cap + knee_skirt",
+   "knee_barrel + knee_barrel_gap",
+   "buttock_rim + buttock_shell",
+   "knee_cap + knee_skirt + knee_hub_in",
+   "hip_drum + buttock_rim + buttock_shell"
+  ],
+  "no_positive_catch": [
+   "thigh_gold: only the press fit in thigh_bone holds it",
+   "knee_cap: only the press fit in knee_block holds it",
+   "knee_disc_out: only the press fit in carrier_out holds it",
+   "knee_disc_in: only the press fit in carrier_in holds it",
+   "knee_drum_out: only the press fit in knee_block, knee_hub_out holds it",
+   "knee_drum_in: only the press fit in carrier_in holds it",
+   "knee_barrel: only the press fit in knee_block holds it",
+   "knee_link_bar: only the press fit in knee_block holds it",
+   "knee_barrel + knee_link_bar + knee_barrel_gap: only the press fit in knee_block holds it"
+  ],
+  "loose": [],
+  "not_proven": [],
+  "remarks": [
+   "thigh_shell_outer: stopped, but the build order records a snag of 0.217 mm3 on its way out; that is no proof of a catch"
+  ]
+ },
+ "order": {
+  "steps": 292,
+  "hook_bends": [
+   {
+    "step": 1,
+    "name": "servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 2.03
+   },
+   {
+    "step": 5,
+    "name": "horn cap over horn and link, both hooks bent out until they snap behind the rails",
+    "mm3": 4.778,
+    "between": [
+     "horn_cap",
+     "thigh_bone"
+    ],
+    "strain_percent": 1.37
+   },
+   {
+    "step": 9,
+    "name": "clip under both rods, its two hooks spread until they snap over the lower lug of the plate",
+    "mm3": 0.151,
+    "between": [
+     "slide_stop",
+     "front_plate"
+    ],
+    "strain_percent": 2.37
+   },
+   {
+    "step": 10,
+    "name": "lower ankle servo under the two hooks at its ear (hooks bent)",
+    "mm3": 1.985,
+    "between": [
+     "ankle_servo_lower",
+     "shin_bone"
+    ],
+    "strain_percent": 0.83
+   },
+   {
+    "step": 13,
+    "name": "upper rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+    "mm3": 0.036,
+    "between": [
+     "ankle_cup_upper_horn",
+     "ankle_rod_upper"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 15,
+    "name": "upper rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+    "mm3": 0.037,
+    "between": [
+     "ankle_cup_upper_foot",
+     "ankle_rod_upper"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 16,
+    "name": "upper rod snapped on its crank, the yoke hangs on the rod (bench) (hooks bent)",
+    "mm3": 0.032,
+    "between": [
+     "ankle_cup_upper_horn",
+     "ankle_ball_pin_upper"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 18,
+    "name": "lower rod: horn cup clipped on the wire from the side (bench) (hooks bent)",
+    "mm3": 0.037,
+    "between": [
+     "ankle_cup_lower_horn",
+     "ankle_rod_lower"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 19,
+    "name": "lower rod: foot cup clipped on the wire from the side (bench) (hooks bent)",
+    "mm3": 0.035,
+    "between": [
+     "ankle_cup_lower_foot",
+     "ankle_rod_lower"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 20,
+    "name": "lower rod snapped on its crank (bench) (hooks bent)",
+    "mm3": 0.033,
+    "between": [
+     "ankle_cup_lower_horn",
+     "ankle_ball_pin_lower"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 22,
+    "name": "yoke, upper crank and its rod as one group along the upper shaft; the two legs snap into the plates, the finger closes the lower crank (hooks bent)",
+    "mm3": 5.373,
+    "between": [
+     "servo_clamp_mid",
+     "shin_bone"
+    ],
+    "strain_percent": 2.58
+   },
+   {
+    "step": 23,
+    "name": "top clamp: its two tongues snap into the plates, the bridle closes the upper crank (hooks bent)",
+    "mm3": 0.715,
+    "between": [
+     "servo_clamp_top",
+     "shin_bone"
+    ],
+    "strain_percent": 2.04
+   },
+   {
+    "step": 26,
+    "name": "push plug of the outer cup (hooks bent)",
+    "mm3": 0.219,
+    "between": [
+     "cup_plug_out",
+     "shin_bone"
+    ],
+    "strain_percent": 1.78
+   },
+   {
+    "step": 27,
+    "name": "push plug of the inner cup (hooks bent)",
+    "mm3": 0.217,
+    "between": [
+     "cup_plug_in",
+     "cup_liner_inn"
+    ],
+    "strain_percent": 1.78
+   },
+   {
+    "step": 29,
+    "name": "post inlay: its stud passes the post and snaps into the bone (hooks bent)",
+    "mm3": 0.078,
+    "between": [
+     "knee_post_insert",
+     "knee_post_frame"
+    ],
+    "strain_percent": 2.71
+   },
+   {
+    "step": 46,
+    "name": "upper rod: cup over its ball (hooks bent)",
+    "mm3": 0.034,
+    "between": [
+     "ankle_cup_upper_foot",
+     "ball_stud_up"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 47,
+    "name": "upper rod pushed sideways onto its ball, against all other parts",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 3.4
+   },
+   {
+    "step": 48,
+    "name": "lower rod: cup over its ball (hooks bent)",
+    "mm3": 0.033,
+    "between": [
+     "ankle_cup_lower_foot",
+     "ball_stud_lo"
+    ],
+    "strain_percent": 3.4
+   },
+   {
+    "step": 49,
+    "name": "lower rod pushed sideways onto its ball, against all other parts",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 3.4
+   },
+   {
+    "step": 53,
+    "name": "outer half of the ankle ring along the hub axis; both tongues click (hooks bent)",
+    "mm3": 0.452,
+    "between": [
+     "ankle_ring_out",
+     "ankle_ring_inn"
+    ],
+    "strain_percent": 1.92
+   },
+   {
+    "step": 54,
+    "name": "ankle disc out: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+    "mm3": 0.169,
+    "between": [
+     "ankle_disc_out",
+     "ankle_hub_out"
+    ],
+    "strain_percent": 3.45
+   },
+   {
+    "step": 55,
+    "name": "ankle disc in: its split peg snaps into the hub and shuts the pitch pin in (hooks bent)",
+    "mm3": 0.172,
+    "between": [
+     "ankle_disc_in",
+     "ankle_hub_in"
+    ],
+    "strain_percent": 2.21
+   },
+   {
+    "step": 57,
+    "name": "foot_disc_out (bench) (hooks bent)",
+    "mm3": 0.056,
+    "between": [
+     "foot_disc_out",
+     "foot_base"
+    ],
+    "strain_percent": 3.88
+   },
+   {
+    "step": 58,
+    "name": "foot_disc_in (bench) (hooks bent)",
+    "mm3": 0.1,
+    "between": [
+     "foot_disc_in",
+     "foot_base"
+    ],
+    "strain_percent": 3.63
+   },
+   {
+    "step": 59,
+    "name": "foot_strap (bench) (hooks bent)",
+    "mm3": 0.13,
+    "between": [
+     "foot_strap",
+     "foot_base"
+    ],
+    "strain_percent": 3.17
+   },
+   {
+    "step": 60,
+    "name": "instep_plate (bench) (hooks bent)",
+    "mm3": 0.147,
+    "between": [
+     "instep_plate",
+     "foot_base"
+    ],
+    "strain_percent": 3.44
+   },
+   {
+    "step": 61,
+    "name": "heel_shell (bench) (hooks bent)",
+    "mm3": 0.073,
+    "between": [
+     "heel_shell",
+     "foot_base"
+    ],
+    "strain_percent": 3.44
+   },
+   {
+    "step": 67,
+    "name": "outsole: five split pegs through the welt into the base plate (hooks bent)",
+    "mm3": 0.77,
+    "between": [
+     "sole_outsole",
+     "foot_base"
+    ],
+    "strain_percent": 3.67
+   },
+   {
+    "step": 68,
+    "name": "whole lower leg into the thigh, slanting: 2 mm forward on the last 10 mm; upper end of the wire held 1.7 mm aside",
+    "mm3": 0.996,
+    "between": [
+     "slide_wire",
+     "front_plate"
+    ],
+    "strain_percent": 0.64
+   },
+   {
+    "step": 69,
+    "name": "upper end of the wire springs into the eye of the front plate",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 0.64
+   },
+   {
+    "step": 72,
+    "name": "black suit: its slit stud snaps into the bone (hooks bent)",
+    "mm3": 0.073,
+    "between": [
+     "thigh_inner_black",
+     "thigh_bone"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 76,
+    "name": "hip strut: its slit stud snaps into the bone (hooks bent)",
+    "mm3": 0.129,
+    "between": [
+     "hip_strut",
+     "thigh_bone"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 77,
+    "name": "arch_side_out onto the split pegs of thigh_shell_outer (bench)",
+    "mm3": 0.159,
+    "between": [
+     "arch_side_out",
+     "thigh_shell_outer"
+    ],
+    "strain_percent": 3.43
+   },
+   {
+    "step": 78,
+    "name": "arch_side_in onto the split pegs of thigh_shell_inner (bench)",
+    "mm3": 0.104,
+    "between": [
+     "arch_side_in",
+     "thigh_shell_inner"
+    ],
+    "strain_percent": 3.43
+   },
+   {
+    "step": 83,
+    "name": "spear from behind, over the joint of the two white shells; its three split pegs snap into both shells and lock them together (comes off first, pry notch behind its tip) (hooks bent)",
+    "mm3": 0.122,
+    "between": [
+     "thigh_spear",
+     "thigh_shell_inner"
+    ],
+    "strain_percent": 1.95
+   },
+   {
+    "step": 86,
+    "name": "outer disc carrier over both pins, its hook snaps into the knee block",
+    "mm3": 0.754,
+    "between": [
+     "carrier_out",
+     "knee_block"
+    ],
+    "strain_percent": 2.13
+   },
+   {
+    "step": 88,
+    "name": "inner disc carrier with rear sleeve over both pins, its hook snaps into the knee block",
+    "mm3": 0.863,
+    "between": [
+     "carrier_in",
+     "knee_block"
+    ],
+    "strain_percent": 2.17
+   },
+   {
+    "step": 94,
+    "name": "outer shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+    "mm3": 0.226,
+    "between": [
+     "shin_half_out",
+     "shin_bone"
+    ],
+    "strain_percent": 0.42
+   },
+   {
+    "step": 95,
+    "name": "inner shin half with its collar half from the side; toe 18 deg down (hooks bent)",
+    "mm3": 0.226,
+    "between": [
+     "shin_half_inn",
+     "shin_bone"
+    ],
+    "strain_percent": 0.39
+   },
+   {
+    "step": 96,
+    "name": "front plate from the front, over the front joint; toe 18 deg down (hooks bent)",
+    "mm3": 0.085,
+    "between": [
+     "shin_front_plate",
+     "shin_half_inn"
+    ],
+    "strain_percent": 2.47
+   },
+   {
+    "step": 97,
+    "name": "calf strip from behind, over the rear joint; toe 18 deg down (hooks bent)",
+    "mm3": 0.062,
+    "between": [
+     "calf_strip",
+     "collar_half_out"
+    ],
+    "strain_percent": 1.57
+   },
+   {
+    "step": 98,
+    "name": "spear from behind, over the tongue of the strip; toe 18 deg down (hooks bent)",
+    "mm3": 0.062,
+    "between": [
+     "calf_spear",
+     "shin_half_out"
+    ],
+    "strain_percent": 3.42
+   },
+   {
+    "step": 99,
+    "name": "Y crest from the front, over the upper edge of the plate; toe 18 deg down (hooks bent)",
+    "mm3": 0.062,
+    "between": [
+     "shin_crest",
+     "shin_half_out"
+    ],
+    "strain_percent": 3.29
+   },
+   {
+    "step": 100,
+    "name": "toe_cap (hooks bent)",
+    "mm3": 0.082,
+    "between": [
+     "toe_cap",
+     "foot_core"
+    ],
+    "strain_percent": 3.44
+   },
+   {
+    "step": 101,
+    "name": "heel_tab (hooks bent)",
+    "mm3": 0.128,
+    "between": [
+     "heel_tab",
+     "foot_base"
+    ],
+    "strain_percent": 3.17
+   },
+   {
+    "step": 103,
+    "name": "key over the front ear of the waist servo",
+    "mm3": 0.163,
+    "between": [
+     "waist_key",
+     "pelvis_frame"
+    ],
+    "strain_percent": 1.9
+   },
+   {
+    "step": 105,
+    "name": "cover over the roll servo, from the front; its spring arm clicks behind the outer rail (hooks bent)",
+    "mm3": 0.377,
+    "between": [
+     "roll_cover",
+     "pelvis_frame"
+    ],
+    "strain_percent": 0.5
+   },
+   {
+    "step": 118,
+    "name": "cover over the pitch servo, from the inner end",
+    "mm3": 0.466,
+    "between": [
+     "pitch_cover",
+     "hip_yoke"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 121,
+    "name": "key in front of the roll shaft, from outside",
+    "mm3": 0.207,
+    "between": [
+     "roll_key",
+     "pelvis_frame"
+    ],
+    "strain_percent": 1.9
+   },
+   {
+    "step": 126,
+    "name": "buttock carrier, yoke held 15 deg outward: from behind and slightly below, 8 mm behind its place 2.6 mm high, then down over the rail of the servo tray; the spring tongue is held back and snaps under the rail at the end",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 0.89
+   },
+   {
+    "step": 127,
+    "name": "buttock shell on its carrier, from behind (hooks bent)",
+    "mm3": 0.135,
+    "between": [
+     "buttock_shell",
+     "buttock_rim"
+    ],
+    "strain_percent": 3.09
+   },
+   {
+    "step": 128,
+    "name": "rear plate: pegs through both belt carriers into the pelvis; the spring arm at its neckline clicks over the block between the roll servos (hooks bent)",
+    "mm3": 4.538,
+    "between": [
+     "rear_plate",
+     "pelvis_frame"
+    ],
+    "strain_percent": 0.47
+   },
+   {
+    "step": 131,
+    "name": "crotch plate on the front cover (hooks bent)",
+    "mm3": 0.162,
+    "between": [
+     "crotch_plate",
+     "front_cover"
+    ],
+    "strain_percent": 3.23
+   },
+   {
+    "step": 132,
+    "name": "white belt on its carrier (hooks bent)",
+    "mm3": 0.082,
+    "between": [
+     "belt_white",
+     "belt_liner"
+    ],
+    "strain_percent": 2.93
+   },
+   {
+    "step": 133,
+    "name": "gold belt on its carrier: from outside and slightly above, last 4 mm straight in (the same way back when taking it off)",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 3.16
+   },
+   {
+    "step": 134,
+    "name": "finished hip module on the tube of the stand (tube moves here)",
+    "mm3": 2.722,
+    "between": [
+     "stand_tube",
+     "pelvis_frame"
+    ],
+    "strain_percent": 1.1
+   },
+   {
+    "step": 136,
+    "name": "lock ring from outside, a quarter turn from its final position, then turned until it clicks",
+    "mm3": 0.0,
+    "between": null,
+    "strain_percent": 0.75
+   },
+   {
+    "step": 137,
+    "name": "hip disc: two split pegs snap into the hip plate; it seats only on a closed lock (hooks bent)",
+    "mm3": 0.239,
+    "between": [
+     "hip_disc",
+     "thigh_bone"
+    ],
+    "strain_percent": 2.03
+   },
+   {
+    "step": 140,
+    "name": "neck key from below until it clicks",
+    "mm3": 0.428,
+    "between": [
+     "t_neck_key",
+     "t_chest_core"
+    ],
+    "strain_percent": 0.22
+   },
+   {
+    "step": 144,
+    "name": "shoulder key from the middle of the chest until it clicks",
+    "mm3": 0.419,
+    "between": [
+     "t_shoulder_key",
+     "t_chest_core"
+    ],
+    "strain_percent": 0.13
+   },
+   {
+    "step": 145,
+    "name": "ribbed disc over the front ring, four split pegs",
+    "mm3": 0.246,
+    "between": [
+     "t_drum",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 150,
+    "name": "crunch lock ring in, a quarter turn until it clicks",
+    "mm3": 0.976,
+    "between": [
+     "t_crunch_lock_ring",
+     "t_chest_core"
+    ],
+    "strain_percent": 0.4
+   },
+   {
+    "step": 151,
+    "name": "crunch cover disc; goes in only on a closed lock",
+    "mm3": 0.144,
+    "between": [
+     "t_crunch_cover_disc",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 153,
+    "name": "side rod onto the side plate, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_side_rod",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 154,
+    "name": "side piston onto the side plate, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_side_piston",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 157,
+    "name": "key over the pin from the rear until it clicks",
+    "mm3": 0.427,
+    "between": [
+     "t_crunch_pin_key",
+     "t_chest_core"
+    ],
+    "strain_percent": 0.97
+   },
+   {
+    "step": 158,
+    "name": "key over the crunch servo from the left until it clicks",
+    "mm3": 0.427,
+    "between": [
+     "t_crunch_key",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 0.13
+   },
+   {
+    "step": 159,
+    "name": "dark cover of the lower back onto the abdomen until it clicks, before the lower spine",
+    "mm3": 0.184,
+    "between": [
+     "t_spine_cover",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 160,
+    "name": "lower spine onto the abdomen, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_spine_lower",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 161,
+    "name": "dark screen between the rear rails until it clicks, before the upper spine",
+    "mm3": 0.184,
+    "between": [
+     "t_spine_screen",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 162,
+    "name": "upper spine onto the rear rails, four split pegs",
+    "mm3": 0.246,
+    "between": [
+     "t_spine_upper",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 165,
+    "name": "waist ring with horn and flange down onto the waist servo, two legs snap under the ledge; servo at its zero angle first",
+    "mm3": 3.854,
+    "between": [
+     "t_waist_ring",
+     "pelvis_frame"
+    ],
+    "strain_percent": 2.15
+   },
+   {
+    "step": 170,
+    "name": "neck sleeve with its struts from above until it clicks",
+    "mm3": 0.379,
+    "between": [
+     "t_neck_sleeve",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 171,
+    "name": "side panel of the abdomen from the side, three split pegs",
+    "mm3": 0.185,
+    "between": [
+     "t_abdomen_side",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 172,
+    "name": "dark panel beside the belly, three split pegs, before the armour of the chest",
+    "mm3": 0.185,
+    "between": [
+     "t_waist_filler",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 173,
+    "name": "hose beside the belly, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_waist_hose",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 174,
+    "name": "sleeve onto the hose from the front, its slit opens",
+    "mm3": 2.604,
+    "between": [
+     "t_hose_sleeve",
+     "t_waist_hose"
+    ],
+    "strain_percent": 1.57
+   },
+   {
+    "step": 175,
+    "name": "dark lip from the front, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_arch_lip",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 176,
+    "name": "lower chest halves from both sides, three split pegs each",
+    "mm3": 0.168,
+    "between": [
+     "t_lower",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 177,
+    "name": "pair of wires beside the column until it clicks",
+    "mm3": 0.123,
+    "between": [
+     "t_spine_wire",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 178,
+    "name": "back plate from behind onto three posts until it clicks",
+    "mm3": 0.184,
+    "between": [
+     "t_back",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 179,
+    "name": "breast plates from the front, 20 degrees from outside, three split pegs each",
+    "mm3": 0.184,
+    "between": [
+     "t_breast",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 180,
+    "name": "collar from above until it clicks",
+    "mm3": 0.246,
+    "between": [
+     "t_collar",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 181,
+    "name": "cheek from outside until it clicks, before the arm",
+    "mm3": 0.184,
+    "between": [
+     "t_cheek",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 182,
+    "name": "gold disc into the cheek until it clicks",
+    "mm3": 0.061,
+    "between": [
+     "t_cheek_disc",
+     "t_cheek"
+    ],
+    "strain_percent": 1.68
+   },
+   {
+    "step": 183,
+    "name": "upper belly plate from the front, three split pegs",
+    "mm3": 0.185,
+    "between": [
+     "t_belly_1",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 184,
+    "name": "label into the pocket on the shoulder, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_shoulder_label",
+     "t_breast"
+    ],
+    "strain_percent": 2.5
+   },
+   {
+    "step": 185,
+    "name": "badge into the pocket of the lower chest, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_side_badge",
+     "t_lower"
+    ],
+    "strain_percent": 3.0
+   },
+   {
+    "step": 186,
+    "name": "breastbone plate from the front, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "t_sternum",
+     "t_chest_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 189,
+    "name": "gold pin with its two sleeves into the breastbone plate, two split pegs",
+    "mm3": 0.05,
+    "between": [
+     "t_sternum_sleeve_low",
+     "t_sternum"
+    ],
+    "strain_percent": 2.44
+   },
+   {
+    "step": 191,
+    "name": "waist lock ring in, a quarter turn until it clicks",
+    "mm3": 0.976,
+    "between": [
+     "t_waist_lock_ring",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 0.4
+   },
+   {
+    "step": 192,
+    "name": "waist cover disc; goes in only on a closed lock",
+    "mm3": 0.144,
+    "between": [
+     "t_waist_cover_disc",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 193,
+    "name": "lower belly plate from the front onto the bracket of the waist ring, three split pegs",
+    "mm3": 0.186,
+    "between": [
+     "t_belly_3",
+     "t_waist_ring"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 194,
+    "name": "middle belly plate from the front over the waist lock, three split pegs",
+    "mm3": 0.185,
+    "between": [
+     "t_belly_2",
+     "t_abdomen_core"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 199,
+    "name": "roll key with the bearing stub, until it clicks",
+    "mm3": 0.423,
+    "between": [
+     "a_roll_key",
+     "a_yoke"
+    ],
+    "strain_percent": 0.13
+   },
+   {
+    "step": 202,
+    "name": "roll lock ring, a quarter turn until it clicks",
+    "mm3": 0.976,
+    "between": [
+     "a_roll_ring",
+     "a_upper_arm"
+    ],
+    "strain_percent": 0.4
+   },
+   {
+    "step": 203,
+    "name": "roll cover disc; goes in only on a closed lock",
+    "mm3": 0.142,
+    "between": [
+     "a_roll_disc",
+     "a_upper_arm"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 206,
+    "name": "elbow key with the bearing stub, until it clicks",
+    "mm3": 0.427,
+    "between": [
+     "a_elbow_key",
+     "a_arm_lower"
+    ],
+    "strain_percent": 0.22
+   },
+   {
+    "step": 208,
+    "name": "wrist servo and wrist post into the forearm",
+    "mm3": 4.07,
+    "between": [
+     "a_wrist_post",
+     "a_forearm"
+    ],
+    "strain_percent": 1.6
+   },
+   {
+    "step": 209,
+    "name": "wrist key, until it clicks",
+    "mm3": 0.449,
+    "between": [
+     "a_wrist_key",
+     "a_forearm"
+    ],
+    "strain_percent": 0.22
+   },
+   {
+    "step": 212,
+    "name": "elbow lock ring, a quarter turn until it clicks",
+    "mm3": 0.977,
+    "between": [
+     "a_elbow_ring",
+     "a_forearm"
+    ],
+    "strain_percent": 0.48
+   },
+   {
+    "step": 213,
+    "name": "elbow cover disc; goes in only on a closed lock",
+    "mm3": 0.142,
+    "between": [
+     "a_elbow_disc",
+     "a_forearm"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 214,
+    "name": "inner elbow cheek onto the stub, two split pegs into the forearm",
+    "mm3": 0.099,
+    "between": [
+     "a_elbow_cheek",
+     "a_forearm"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 216,
+    "name": "fork clip from behind into the groove of the spigot",
+    "mm3": 0.048,
+    "between": [
+     "a_twist_clip",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.59
+   },
+   {
+    "step": 217,
+    "name": "rear cheek onto the stub, two split pegs into the upper arm; closes the way of the fork",
+    "mm3": 0.157,
+    "between": [
+     "a_upper_rear",
+     "a_upper_arm"
+    ],
+    "strain_percent": 0.89
+   },
+   {
+    "step": 218,
+    "name": "hand onto the wrist post until it clicks",
+    "mm3": 2.253,
+    "between": [
+     "a_hand",
+     "a_wrist_post"
+    ],
+    "strain_percent": 1.88
+   },
+   {
+    "step": 219,
+    "name": "half drum onto the front of the elbow cradle, elbow bent back",
+    "mm3": 0.123,
+    "between": [
+     "a_elbow_drum",
+     "a_arm_lower"
+    ],
+    "strain_percent": 2.45
+   },
+   {
+    "step": 221,
+    "name": "grey cylinder with rods and hoses into the window of the forearm",
+    "mm3": 0.111,
+    "between": [
+     "a_fore_piston",
+     "a_forearm"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 222,
+    "name": "inner half of the forearm shell",
+    "mm3": 0.124,
+    "between": [
+     "a_fore_inner",
+     "a_forearm"
+    ],
+    "strain_percent": 1.82
+   },
+   {
+    "step": 223,
+    "name": "outer half of the forearm shell",
+    "mm3": 0.123,
+    "between": [
+     "a_fore_outer",
+     "a_forearm"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 224,
+    "name": "cuff onto the bar of the lower ring",
+    "mm3": 0.062,
+    "between": [
+     "a_cuff",
+     "a_forearm"
+    ],
+    "strain_percent": 1.98
+   },
+   {
+    "step": 225,
+    "name": "ringed disc onto the outer elbow cheek",
+    "mm3": 0.123,
+    "between": [
+     "a_elbow_ring_out",
+     "a_forearm"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 226,
+    "name": "front plate",
+    "mm3": 0.123,
+    "between": [
+     "a_fore_front",
+     "a_forearm"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 227,
+    "name": "strip over the front joints",
+    "mm3": 0.184,
+    "between": [
+     "a_fore_strip",
+     "a_forearm"
+    ],
+    "strain_percent": 1.82
+   },
+   {
+    "step": 228,
+    "name": "insert in the window of the strip",
+    "mm3": 0.123,
+    "between": [
+     "a_fore_vent",
+     "a_fore_strip"
+    ],
+    "strain_percent": 1.82
+   },
+   {
+    "step": 229,
+    "name": "rear cover onto the cradle of the elbow servo",
+    "mm3": 0.184,
+    "between": [
+     "a_elbow_back",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 230,
+    "name": "cylinder and hoses behind the elbow disc",
+    "mm3": 0.123,
+    "between": [
+     "a_elbow_hose",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 231,
+    "name": "tip into the lower part of the blade until it clicks (bench)",
+    "mm3": 0.456,
+    "between": [
+     "a_blade_tip",
+     "a_blade_low"
+    ],
+    "strain_percent": 1.99
+   },
+   {
+    "step": 232,
+    "name": "blade over the T head and 8.2 mm down into the cup until it clicks",
+    "mm3": 0.639,
+    "between": [
+     "a_blade_low",
+     "a_cuff"
+    ],
+    "strain_percent": 1.38
+   },
+   {
+    "step": 233,
+    "name": "dark cover onto the front edge of the yoke, two split pegs",
+    "mm3": 0.123,
+    "between": [
+     "a_shoulder_cover",
+     "a_yoke"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 234,
+    "name": "front half of the upper arm shell",
+    "mm3": 0.184,
+    "between": [
+     "a_uarm_front",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 235,
+    "name": "rear half of the upper arm shell",
+    "mm3": 0.123,
+    "between": [
+     "a_uarm_rear",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 236,
+    "name": "gold plate of the upper arm",
+    "mm3": 0.123,
+    "between": [
+     "a_uarm_gold",
+     "a_arm_lower"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 237,
+    "name": "cylinder onto the gold plate",
+    "mm3": 0.123,
+    "between": [
+     "a_uarm_cylinder",
+     "a_uarm_gold"
+    ],
+    "strain_percent": 2.23
+   },
+   {
+    "step": 238,
+    "name": "ringed disc onto the inner elbow cheek",
+    "mm3": 0.123,
+    "between": [
+     "a_elbow_ring_in",
+     "a_elbow_cheek"
+    ],
+    "strain_percent": 2.45
+   },
+   {
+    "step": 239,
+    "name": "hand back onto the hand",
+    "mm3": 0.124,
+    "between": [
+     "a_hand_back",
+     "a_hand"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 240,
+    "name": "knuckle plate onto the hand",
+    "mm3": 0.123,
+    "between": [
+     "a_knuckle_plate",
+     "a_hand"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 245,
+    "name": "arm raised to 55 degrees: dome with its lid onto the yoke, three split pegs",
+    "mm3": 0.218,
+    "between": [
+     "a_cap_lid",
+     "a_yoke"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 248,
+    "name": "shoulder lock ring from below, a quarter turn until it clicks",
+    "mm3": 0.976,
+    "between": [
+     "a_shoulder_ring",
+     "a_yoke"
+    ],
+    "strain_percent": 0.4
+   },
+   {
+    "step": 249,
+    "name": "shoulder cover disc from below; goes in only on a closed lock",
+    "mm3": 0.151,
+    "between": [
+     "a_shoulder_disc",
+     "a_yoke"
+    ],
+    "strain_percent": 1.0
+   },
+   {
+    "step": 252,
+    "name": "slide key over the servo, from the right, until it clicks",
+    "mm3": 0.427,
+    "between": [
+     "h_pitch_key",
+     "h_skull"
+    ],
+    "strain_percent": 0.22
+   },
+   {
+    "step": 256,
+    "name": "lock ring into the left cheek, a quarter turn until it clicks",
+    "mm3": 0.977,
+    "between": [
+     "h_pitch_ring",
+     "h_neck_post"
+    ],
+    "strain_percent": 0.48
+   },
+   {
+    "step": 257,
+    "name": "cover disc over the lock",
+    "mm3": 0.142,
+    "between": [
+     "h_pitch_disc",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 258,
+    "name": "right cheek: trunnion into the skull, pegs into the stub",
+    "mm3": 0.123,
+    "between": [
+     "h_neck_cheek",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 259,
+    "name": "vent into the rear panel, from inside, on the bench",
+    "mm3": 0.021,
+    "between": [
+     "h_rear_vent",
+     "h_rear_panel"
+    ],
+    "strain_percent": 2.12
+   },
+   {
+    "step": 260,
+    "name": "rear cover of the neck from behind",
+    "mm3": 0.123,
+    "between": [
+     "h_neck_rear",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 261,
+    "name": "copper hose left, from behind",
+    "mm3": 0.04,
+    "between": [
+     "h_neck_hose_l",
+     "h_neck_post"
+    ],
+    "strain_percent": 2.21
+   },
+   {
+    "step": 262,
+    "name": "copper hose right, from behind",
+    "mm3": 0.04,
+    "between": [
+     "h_neck_hose_r",
+     "h_neck_post"
+    ],
+    "strain_percent": 2.21
+   },
+   {
+    "step": 263,
+    "name": "rod left into the side of the neck",
+    "mm3": 0.044,
+    "between": [
+     "h_neck_rod_l",
+     "h_neck_post"
+    ],
+    "strain_percent": 2.07
+   },
+   {
+    "step": 264,
+    "name": "rod right into the side of the neck",
+    "mm3": 0.044,
+    "between": [
+     "h_neck_rod_r",
+     "h_neck_post"
+    ],
+    "strain_percent": 2.07
+   },
+   {
+    "step": 265,
+    "name": "visor from below, four pegs into the chin bar",
+    "mm3": 0.246,
+    "between": [
+     "h_visor",
+     "h_skull"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 266,
+    "name": "helmet in one piece, from the front and above",
+    "mm3": 0.189,
+    "between": [
+     "h_helmet",
+     "h_visor"
+    ],
+    "strain_percent": 0.9
+   },
+   {
+    "step": 267,
+    "name": "side panel left",
+    "mm3": 0.123,
+    "between": [
+     "h_side_panel_l",
+     "h_skull"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 268,
+    "name": "side panel right",
+    "mm3": 0.123,
+    "between": [
+     "h_side_panel_r",
+     "h_skull"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 269,
+    "name": "rear panel with its vent, from behind",
+    "mm3": 0.184,
+    "between": [
+     "h_rear_panel",
+     "h_skull"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 270,
+    "name": "gold band left",
+    "mm3": 0.061,
+    "between": [
+     "h_rear_band_l",
+     "h_skull"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 271,
+    "name": "gold band right",
+    "mm3": 0.061,
+    "between": [
+     "h_rear_band_r",
+     "h_skull"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 272,
+    "name": "knuckle left",
+    "mm3": 0.061,
+    "between": [
+     "h_ear_barrel_joint_l",
+     "h_skull"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 273,
+    "name": "knuckle right",
+    "mm3": 0.061,
+    "between": [
+     "h_ear_barrel_joint_r",
+     "h_skull"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 274,
+    "name": "short barrel into the left knuckle",
+    "mm3": 0.063,
+    "between": [
+     "h_ear_barrel",
+     "h_ear_barrel_joint_l"
+    ],
+    "strain_percent": 1.02
+   },
+   {
+    "step": 275,
+    "name": "cap into the short barrel",
+    "mm3": 0.081,
+    "between": [
+     "h_ear_barrel_cap",
+     "h_ear_barrel"
+    ],
+    "strain_percent": 0.73
+   },
+   {
+    "step": 276,
+    "name": "ear disc left",
+    "mm3": 0.123,
+    "between": [
+     "h_ear_disc_l",
+     "h_side_panel_l"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 277,
+    "name": "ear disc right",
+    "mm3": 0.123,
+    "between": [
+     "h_ear_disc_r",
+     "h_side_panel_r"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 278,
+    "name": "gold plate left",
+    "mm3": 0.05,
+    "between": [
+     "h_visor_plate_l",
+     "h_visor"
+    ],
+    "strain_percent": 2.37
+   },
+   {
+    "step": 279,
+    "name": "gold plate right",
+    "mm3": 0.05,
+    "between": [
+     "h_visor_plate_r",
+     "h_visor"
+    ],
+    "strain_percent": 2.37
+   },
+   {
+    "step": 280,
+    "name": "crown strip over the pegs of the helmet",
+    "mm3": 0.123,
+    "between": [
+     "h_crown_strip",
+     "h_skull"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 282,
+    "name": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
+    "mm3": 0.977,
+    "between": [
+     "h_neck_ring",
+     "h_neck_post"
+    ],
+    "strain_percent": 0.48
+   },
+   {
+    "step": 283,
+    "name": "cover disc of the neck, same way",
+    "mm3": 0.142,
+    "between": [
+     "h_neck_disc",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 284,
+    "name": "front cover of the neck, last, head nodded up",
+    "mm3": 0.123,
+    "between": [
+     "h_neck_front",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 287,
+    "name": "lip from below into the jaw, on the bench",
+    "mm3": 0.246,
+    "between": [
+     "h_jaw_lip",
+     "h_jaw"
+    ],
+    "strain_percent": 2.03
+   },
+   {
+    "step": 288,
+    "name": "chin plate from the front into the lip, on the bench",
+    "mm3": 0.102,
+    "between": [
+     "h_chin_plate",
+     "h_jaw_lip"
+    ],
+    "strain_percent": 2.99
+   },
+   {
+    "step": 289,
+    "name": "jaw group onto the visor, up and back",
+    "mm3": 0.123,
+    "between": [
+     "h_jaw",
+     "h_visor"
+    ],
+    "strain_percent": 1.28
+   },
+   {
+    "step": 290,
+    "name": "round cover left through the jaw into the visor",
+    "mm3": 0.061,
+    "between": [
+     "h_jaw_cap_l",
+     "h_visor"
+    ],
+    "strain_percent": 2.08
+   },
+   {
+    "step": 291,
+    "name": "round cover right through the jaw into the visor",
+    "mm3": 0.061,
+    "between": [
+     "h_jaw_cap_r",
+     "h_visor"
+    ],
+    "strain_percent": 2.08
+   }
+  ],
+  "snags": [
+   "step 30 'post inlay: its stud passes the post and snaps into the bone (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent",
+   "step 83 'outer white shell with hip collar, slot and its half of the black arch': snag of 0.202 mm3 between thigh_shell_outer and thigh_carbon_front, on record in the build order",
+   "step 101 'toe_cap (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent"
+  ],
+  "no_path": [
+   1,
+   21,
+   34,
+   42,
+   43,
+   44,
+   45,
+   47,
+   49,
+   50,
+   63,
+   64,
+   65,
+   69,
+   122,
+   123,
+   126,
+   133,
+   135,
+   136
+  ]
+ },
+ "load": {
+  "servos": {
+   "L.hip_pitch": {
+    "kgcm": 1.516,
+    "servo_kgcm": 0.88,
+    "rated": 1.5,
+    "factor": 1.71,
+    "q": {
+     "L.hip_pitch": 39.5,
+     "L.hip_roll": 0.0,
+     "L.knee": -1.0,
+     "L.ankle_pitch": 18.0,
+     "L.ankle_roll": 0.0,
+     "R.hip_pitch": 39.5,
+     "R.hip_roll": 0.0,
+     "R.knee": -1.0,
+     "R.ankle_pitch": 18.0,
+     "R.ankle_roll": 0.0
+    }
+   },
+   "L.hip_roll": {
+    "kgcm": 1.377,
+    "servo_kgcm": 0.69,
+    "rated": 1.5,
+    "factor": 2.18,
+    "q": {
+     "L.hip_pitch": 17.5,
+     "L.hip_roll": 17.656,
+     "L.knee": -1.0,
+     "L.ankle_pitch": -18.0,
+     "L.ankle_roll": 9.0,
+     "R.hip_pitch": 17.5,
+     "R.hip_roll": 17.656,
+     "R.knee": -1.0,
+     "R.ankle_pitch": -18.0,
+     "R.ankle_roll": 9.0
+    }
+   },
+   "L.knee": {
+    "kgcm": 0.874,
+    "servo_kgcm": 1.086,
+    "rated": 1.5,
+    "factor": 1.38,
+    "q": {
+     "L.hip_pitch": -10.0,
+     "L.hip_roll": -5.0,
+     "L.knee": 71.041,
+     "L.ankle_pitch": -18.0,
+     "L.ankle_roll": 9.0,
+     "R.hip_pitch": -10.0,
+     "R.hip_roll": -5.0,
+     "R.knee": 71.041,
+     "R.ankle_pitch": -18.0,
+     "R.ankle_roll": 9.0
+    }
+   },
+   "L.ankle_upper": {
+    "kgcm": 0.061,
+    "servo_kgcm": 0.061,
+    "rated": 0.75,
+    "factor": 12.23,
+    "q": {
+     "L.hip_pitch": 45.0,
+     "L.hip_roll": 20.0,
+     "L.knee": -1.0,
+     "L.ankle_pitch": 0.0,
+     "L.ankle_roll": 9.0,
+     "R.hip_pitch": 45.0,
+     "R.hip_roll": 20.0,
+     "R.knee": -1.0,
+     "R.ankle_pitch": 0.0,
+     "R.ankle_roll": 9.0
+    }
+   },
+   "L.ankle_lower": {
+    "kgcm": 0.075,
+    "servo_kgcm": 0.075,
+    "rated": 0.75,
+    "factor": 10.0,
+    "q": {
+     "L.hip_pitch": -10.0,
+     "L.hip_roll": 20.0,
+     "L.knee": 90.0,
+     "L.ankle_pitch": -18.0,
+     "L.ankle_roll": -9.0,
+     "R.hip_pitch": -10.0,
+     "R.hip_roll": 20.0,
+     "R.knee": 90.0,
+     "R.ankle_pitch": -18.0,
+     "R.ankle_roll": -9.0
+    }
+   },
+   "R.hip_pitch": {
+    "kgcm": 1.684,
+    "servo_kgcm": 0.835,
+    "rated": 1.5,
+    "factor": 1.8,
+    "q": {
+     "R.hip_pitch": 45
+    }
+   },
+   "R.hip_roll": {
+    "kgcm": 1.418,
+    "servo_kgcm": 0.648,
+    "rated": 1.5,
+    "factor": 2.31,
+    "q": {
+     "R.hip_roll": 20
+    }
+   },
+   "R.knee": {
+    "kgcm": 0.846,
+    "servo_kgcm": 0.99,
+    "rated": 1.5,
+    "factor": 1.52,
+    "q": {
+     "R.knee": 90
+    }
+   },
+   "R.ankle_upper": {
+    "kgcm": 0.036,
+    "servo_kgcm": 0.036,
+    "rated": 0.75,
+    "factor": 20.77,
+    "q": {
+     "R.hip_roll": 20
+    }
+   },
+   "R.ankle_lower": {
+    "kgcm": -0.049,
+    "servo_kgcm": 0.049,
+    "rated": 0.75,
+    "factor": 15.24,
+    "q": {
+     "R.hip_pitch": 45
+    }
+   },
+   "waist_yaw": {
+    "kgcm": 0.0,
+    "servo_kgcm": 0.0,
+    "rated": 1.5,
+    "factor": null,
+    "q": {}
+   },
+   "L.shoulder_pitch": {
+    "kgcm": 0.825,
+    "servo_kgcm": 0.825,
+    "rated": 1.5,
+    "factor": 1.82,
+    "q": {
+     "L.shoulder_pitch": 90.0,
+     "L.shoulder_roll": 0.0,
+     "L.arm_twist": -45.0,
+     "L.elbow": -20.0,
+     "L.wrist": 0.0,
+     "R.shoulder_pitch": 90.0,
+     "R.shoulder_roll": 0.0,
+     "R.arm_twist": -45.0,
+     "R.elbow": -20.0,
+     "R.wrist": 0.0,
+     "crunch": 10.0
+    }
+   },
+   "L.shoulder_roll": {
+    "kgcm": 0.802,
+    "servo_kgcm": 0.802,
+    "rated": 1.5,
+    "factor": 1.87,
+    "q": {
+     "L.shoulder_pitch": -13.125,
+     "L.shoulder_roll": 75.938,
+     "L.arm_twist": -45.0,
+     "L.elbow": -20.0,
+     "L.wrist": 45.0,
+     "R.shoulder_pitch": -13.125,
+     "R.shoulder_roll": 75.938,
+     "R.arm_twist": -45.0,
+     "R.elbow": -20.0,
+     "R.wrist": 45.0,
+     "crunch": 15.0
+    }
+   },
+   "L.elbow": {
+    "kgcm": 0.253,
+    "servo_kgcm": 0.253,
+    "rated": 0.75,
+    "factor": 2.97,
+    "q": {
+     "L.shoulder_pitch": 90.0,
+     "L.shoulder_roll": 0.0,
+     "L.arm_twist": 0.0,
+     "L.elbow": -5.0,
+     "L.wrist": 0.0,
+     "R.shoulder_pitch": 90.0,
+     "R.shoulder_roll": 0.0,
+     "R.arm_twist": 0.0,
+     "R.elbow": -5.0,
+     "R.wrist": 0.0,
+     "crunch": -15.0
+    }
+   },
+   "L.wrist": {
+    "kgcm": 0.009,
+    "servo_kgcm": 0.009,
+    "rated": 0.75,
+    "factor": 88.13,
+    "q": {
+     "L.shoulder_pitch": -20.0,
+     "L.shoulder_roll": 0.0,
+     "L.arm_twist": 45.0,
+     "L.elbow": -90.0,
+     "L.wrist": 0.0,
+     "R.shoulder_pitch": -20.0,
+     "R.shoulder_roll": 0.0,
+     "R.arm_twist": 45.0,
+     "R.elbow": -90.0,
+     "R.wrist": 0.0,
+     "crunch": -25.0
+    }
+   },
+   "R.shoulder_pitch": {
+    "kgcm": 0.784,
+    "servo_kgcm": 0.784,
+    "rated": 1.5,
+    "factor": 1.91,
+    "q": {
+     "R.shoulder_pitch": 90
+    }
+   },
+   "R.shoulder_roll": {
+    "kgcm": 0.776,
+    "servo_kgcm": 0.776,
+    "rated": 1.5,
+    "factor": 1.93,
+    "q": {
+     "R.shoulder_roll": 81
+    }
+   },
+   "R.elbow": {
+    "kgcm": 0.241,
+    "servo_kgcm": 0.241,
+    "rated": 0.75,
+    "factor": 3.11,
+    "q": {
+     "R.elbow": 70
+    }
+   },
+   "R.wrist": {
+    "kgcm": 0.008,
+    "servo_kgcm": 0.008,
+    "rated": 0.75,
+    "factor": 99.65,
+    "q": {
+     "R.elbow": -90
+    }
+   },
+   "crunch": {
+    "kgcm": -2.235,
+    "servo_kgcm": 2.235,
+    "rated": 1.5,
+    "factor": 0.67,
+    "q": {
+     "L.shoulder_pitch": -20.0,
+     "L.shoulder_roll": 0.0,
+     "L.arm_twist": 0.0,
+     "L.elbow": -90.0,
+     "L.wrist": 67.5,
+     "R.shoulder_pitch": -20.0,
+     "R.shoulder_roll": 0.0,
+     "R.arm_twist": 0.0,
+     "R.elbow": -90.0,
+     "R.wrist": 67.5,
+     "crunch": 15.0
+    }
+   },
+   "neck_yaw": {
+    "kgcm": -0.018,
+    "servo_kgcm": 0.018,
+    "rated": 0.75,
+    "factor": 40.56,
+    "q": {
+     "crunch": -25.0,
+     "neck_yaw": -60.0,
+     "neck_pitch": -20.0
+    }
+   },
+   "neck_pitch": {
+    "kgcm": 0.05,
+    "servo_kgcm": 0.05,
+    "rated": 0.75,
+    "factor": 15.04,
+    "q": {
+     "crunch": -25
+    }
+   }
+  }
+ },
+ "pairs": {
+  "tested": 614,
+  "remembered": 68836
+ }
+}

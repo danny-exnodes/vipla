@@ -1,0 +1,250 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_uarm_front",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; front and inner half, three split pegs into a_arm_lower",
+   "ref": "upper_arm_front",
+   "paint": {
+    "a_uarm_front": [
+     "white",
+     "upper_arm_front"
+    ],
+    "a_uarm_front_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_uarm_rear",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; rear half, two split pegs into a_arm_lower, lies on the ledge of the front half",
+   "ref": "upper_arm_front",
+   "paint": {
+    "a_uarm_rear": [
+     "white",
+     "upper_arm_front"
+    ],
+    "a_uarm_rear_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_uarm_gold",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "gold",
+   "what": "resin; gold plate, two split pegs into a_arm_lower",
+   "ref": "upper_arm_rear",
+   "paint": {
+    "a_uarm_gold": [
+     "gold",
+     "upper_arm_rear"
+    ],
+    "a_uarm_gold_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "a_uarm_cylinder",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; cylinder detail, two split pegs into a_uarm_gold",
+   "ref": "upper_arm_cylinder",
+   "paint": {
+    "a_uarm_cylinder": [
+     "gunmetal",
+     "upper_arm_cylinder"
+    ],
+    "a_uarm_cylinder_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_arm_lower",
+   "add": [
+    "lower_bosses.stl"
+   ],
+   "subtract": [
+    "lower_cuts.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "front half of the upper arm shell",
+   "parts": [
+    "a_uarm_front"
+   ],
+   "way_out_world": [
+    0.820762,
+    0.449106,
+    -0.353063
+   ],
+   "snap": [
+    {
+     "part": "a_uarm_front",
+     "hook": "split peg front_top",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_uarm_front",
+       "a_arm_lower"
+      ]
+     ]
+    },
+    {
+     "part": "a_uarm_front",
+     "hook": "split peg front_low",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_uarm_front",
+       "a_arm_lower"
+      ]
+     ]
+    },
+    {
+     "part": "a_uarm_front",
+     "hook": "split peg front_in",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_uarm_front",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "rear half of the upper arm shell",
+   "parts": [
+    "a_uarm_rear"
+   ],
+   "way_out_world": [
+    -0.082601,
+    -0.978783,
+    0.187513
+   ],
+   "snap": [
+    {
+     "part": "a_uarm_rear",
+     "hook": "split peg rear_low",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_uarm_rear",
+       "a_arm_lower"
+      ]
+     ]
+    },
+    {
+     "part": "a_uarm_rear",
+     "hook": "split peg rear_top",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_uarm_rear",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "gold plate of the upper arm",
+   "parts": [
+    "a_uarm_gold"
+   ],
+   "way_out_world": [
+    -0.890579,
+    0.38575,
+    0.240968
+   ],
+   "snap": [
+    {
+     "part": "a_uarm_gold",
+     "hook": "split peg gold_low",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_uarm_gold",
+       "a_arm_lower"
+      ]
+     ]
+    },
+    {
+     "part": "a_uarm_gold",
+     "hook": "split peg gold_top",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_uarm_gold",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "cylinder onto the gold plate",
+   "parts": [
+    "a_uarm_cylinder"
+   ],
+   "way_out_world": [
+    -0.785707,
+    0.594429,
+    0.171226
+   ],
+   "snap": [
+    {
+     "part": "a_uarm_cylinder",
+     "hook": "split peg cyl_top",
+     "bend_mm": 0.09,
+     "strain_percent": 2.23,
+     "overlap_between": [
+      [
+       "a_uarm_cylinder",
+       "a_uarm_gold"
+      ]
+     ]
+    },
+    {
+     "part": "a_uarm_cylinder",
+     "hook": "split peg cyl_low",
+     "bend_mm": 0.09,
+     "strain_percent": 2.23,
+     "overlap_between": [
+      [
+       "a_uarm_cylinder",
+       "a_uarm_gold"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

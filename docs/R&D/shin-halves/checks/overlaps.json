@@ -1,0 +1,20 @@
+{
+ "own": {},
+ "frame": {},
+ "strain": {
+  "shin_front_plate -74 out": 1.19,
+  "shin_front_plate -92 out": 2.18,
+  "shin_crest -44 out": 1.82,
+  "calf_strip -90 out": 1.27,
+  "calf_spear -27 out": 3.38,
+  "bone upper out": 0.46,
+  "shin_front_plate -74 inn": 1.19,
+  "shin_front_plate -92 inn": 2.18,
+  "shin_crest -44 inn": 1.82,
+  "calf_strip -90 inn": 1.27,
+  "calf_spear -27 inn": 3.38,
+  "bone upper inn": 0.42,
+  "inlay": 3.38
+ },
+ "lost": {}
+}

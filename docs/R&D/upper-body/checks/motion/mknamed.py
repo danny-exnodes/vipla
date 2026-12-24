@@ -1,0 +1,12 @@
+import json
+LR=lambda **k:{f"{s}.{j}":v for j,v in k.items() for s in "LR"}
+N={"rest":{}, "both arms forward 90":LR(shoulder_pitch=90),"both arms sideways 80":LR(shoulder_roll=80),"arms sideways 80, elbow 15 bent":LR(shoulder_roll=80,elbow=15),"arms sideways 60":LR(shoulder_roll=60),"arms sideways 61, forward 90":LR(shoulder_roll=61,shoulder_pitch=90),
+"arm forward 90 and sideways 80":LR(shoulder_pitch=90,shoulder_roll=80),"left arm forward 90, right sideways 80":{"L.shoulder_pitch":90,"R.shoulder_roll":80},
+"elbow -90, arms hanging":LR(elbow=-90),"elbow -90, arms forward 90":LR(elbow=-90,shoulder_pitch=90),"elbow -90, sideways 80":LR(elbow=-90,shoulder_roll=80),
+"elbow 70, arms hanging":LR(elbow=70),"elbow 70, arms forward 45":LR(elbow=70,shoulder_pitch=45),"elbow 70, arms forward 90":LR(elbow=70,shoulder_pitch=90),
+"arms hanging, left knee up 45/60":{"L.hip_pitch":45,"L.knee":60},"arms hanging, left knee up 45/90":{"L.hip_pitch":45,"L.knee":90,"L.hip_roll":0},"right knee up, arms swing against it":{"R.hip_pitch":30,"R.knee":60,"L.shoulder_pitch":25,"R.shoulder_pitch":-20,"L.elbow":20,"R.elbow":20},
+"walk: left leg forward 25, waist -12":{"L.hip_pitch":25,"L.knee":30,"R.hip_pitch":-10,"waist_yaw":-12,"R.shoulder_pitch":20,"L.shoulder_pitch":-20},"walk: left leg forward 25, waist 10":{"L.hip_pitch":25,"L.knee":30,"R.hip_pitch":-10,"waist_yaw":10,"R.shoulder_pitch":20,"L.shoulder_pitch":-20},
+"look left 60":{"neck_yaw":60},"look right 60":{"neck_yaw":-60},"look left 60, down 15":{"neck_yaw":60,"neck_pitch":-15},"look right 60, down 5":{"neck_yaw":-60,"neck_pitch":-5},"nod down 16":{"neck_pitch":-16},"nod down 20":{"neck_pitch":-20},"look up 20":{"neck_pitch":20},
+"waist 30 arms hanging":{"waist_yaw":30},"waist -30 arms hanging":{"waist_yaw":-30},"bow 25":{"crunch":-25},"bow 25, arms forward 30":{"crunch":-25,**LR(shoulder_pitch=30)},"sitting 45/90, hands on thighs":{**LR(hip_pitch=45,knee=90,hip_roll=0,shoulder_pitch=35,elbow=25)},
+"guard: forward 45, elbow 70, twist -29":LR(shoulder_pitch=45,elbow=70,arm_twist=-29),"legs spread 20, arms hanging":LR(hip_roll=20),"legs spread 20, arms out 5":LR(hip_roll=20,shoulder_roll=5),"salute: forward 60, out 60, elbow 70":{"L.shoulder_pitch":60,"L.shoulder_roll":60,"L.elbow":70},"hanging arm twist -10":LR(arm_twist=-10),"hanging arm twist 45":LR(arm_twist=45),"arms back 20":LR(shoulder_pitch=-20)}
+json.dump(N,open("named.json","w"),indent=1)

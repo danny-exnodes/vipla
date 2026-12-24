@@ -1,0 +1,149 @@
+[
+{
+"parts": [
+"cup_liner_out"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.11,
+"positions": 128,
+"stopped_by": [
+"cup_plug_out",
+"shin_bone"
+]
+},
+{
+"parts": [
+"cup_liner_out"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 0.92,
+"positions": 5001,
+"stopped_by": [
+"cup_plug_out",
+"shin_bone",
+"knee_post_frame"
+]
+},
+{
+"parts": [
+"cup_liner_out"
+],
+"without": [
+"cup_plug_out"
+],
+"turn": false,
+"out": true,
+"way": [
+0.2,
+-1.7,
+-2.5
+],
+"deg": [
+0.0,
+0.0,
+0.0
+],
+"positions": 730
+},
+{
+"parts": [
+"cup_liner_out"
+],
+"without": [
+"cup_plug_out"
+],
+"turn": true,
+"out": true,
+"way": [
+-0.1,
+-1.7,
+-2.5
+],
+"deg": [
+-0.25,
+0.0,
+-1.5
+],
+"positions": 967
+},
+{
+"parts": [
+"cup_liner_inn"
+],
+"without": [],
+"turn": false,
+"out": false,
+"all_ways_tried": true,
+"largest_mm": 0.12,
+"positions": 139,
+"stopped_by": [
+"cup_plug_in",
+"shin_bone"
+]
+},
+{
+"parts": [
+"cup_liner_inn"
+],
+"without": [],
+"turn": true,
+"out": false,
+"all_ways_tried": false,
+"largest_mm": 1.32,
+"positions": 5003,
+"stopped_by": [
+"cup_plug_in",
+"shin_bone",
+"knee_post_frame",
+"half_in"
+]
+},
+{
+"parts": [
+"cup_liner_inn"
+],
+"without": [
+"cup_plug_in"
+],
+"turn": false,
+"out": true,
+"way": [
+-0.05,
+-1.95,
+-2.35
+],
+"deg": [
+0.0,
+0.0,
+0.0
+],
+"positions": 699
+},
+{
+"parts": [
+"cup_liner_inn"
+],
+"without": [
+"cup_plug_in"
+],
+"turn": true,
+"out": true,
+"way": [
+-0.3,
+-0.4,
+-3.0
+],
+"deg": [
+0.0,
+-1.0,
+0.0
+],
+"positions": 831
+}
+]

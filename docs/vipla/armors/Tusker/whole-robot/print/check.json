@@ -1,0 +1,250 @@
+{
+ "dat": true,
+ "loi": [],
+ "loai_khoi": 305,
+ "manifest": 519,
+ "manh_in": 375,
+ "mon_mua": 144,
+ "lech_the_tich_lon_nhat": 0.0,
+ "lech_vi_tri_lon_nhat_mm": 0.0,
+ "ban_in_thu": [
+  {
+   "ban": "in-thu-1",
+   "manh": 19,
+   "chiem_mm": [
+    133.1,
+    88.4,
+    31.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "in-thu-2",
+   "manh": 54,
+   "chiem_mm": [
+    195.1,
+    92.4,
+    34.8
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  }
+ ],
+ "ban": [
+  {
+   "ban": "ban-trang-01",
+   "manh": 4,
+   "chiem_mm": [
+    157.2,
+    86.3,
+    56.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-trang-02",
+   "manh": 10,
+   "chiem_mm": [
+    192.9,
+    96.2,
+    56.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-trang-03",
+   "manh": 13,
+   "chiem_mm": [
+    196.3,
+    103.4,
+    62.5
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-trang-04",
+   "manh": 36,
+   "chiem_mm": [
+    206.3,
+    110.3,
+    81.9
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-trang-05",
+   "manh": 7,
+   "chiem_mm": [
+    71.3,
+    4.9,
+    16.3
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 0.0
+  },
+  {
+   "ban": "ban-den-01",
+   "manh": 6,
+   "chiem_mm": [
+    193.1,
+    85.6,
+    119.8
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-02",
+   "manh": 14,
+   "chiem_mm": [
+    179.7,
+    102.2,
+    76.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-03",
+   "manh": 15,
+   "chiem_mm": [
+    204.3,
+    109.0,
+    68.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-04",
+   "manh": 21,
+   "chiem_mm": [
+    207.1,
+    111.8,
+    80.6
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-05",
+   "manh": 38,
+   "chiem_mm": [
+    206.7,
+    105.9,
+    57.9
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-06",
+   "manh": 69,
+   "chiem_mm": [
+    204.8,
+    103.9,
+    44.3
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-den-07",
+   "manh": 56,
+   "chiem_mm": [
+    204.8,
+    43.8,
+    31.4
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-trang-01",
+   "manh": 12,
+   "chiem_mm": [
+    207.5,
+    105.4,
+    111.1
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-01",
+   "manh": 2,
+   "chiem_mm": [
+    176.4,
+    93.0,
+    95.8
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-02",
+   "manh": 4,
+   "chiem_mm": [
+    189.3,
+    108.8,
+    67.5
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-03",
+   "manh": 7,
+   "chiem_mm": [
+    203.7,
+    83.9,
+    94.7
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-04",
+   "manh": 8,
+   "chiem_mm": [
+    184.1,
+    94.7,
+    94.7
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-05",
+   "manh": 41,
+   "chiem_mm": [
+    204.4,
+    106.8,
+    66.2
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  },
+  {
+   "ban": "ban-cho-servo-den-06",
+   "manh": 12,
+   "chiem_mm": [
+    203.4,
+    17.6,
+    31.8
+   ],
+   "khe_nho_nhat_mm": 5.0,
+   "lech_lon_nhat_mm": 1e-05
+  }
+ ],
+ "khong_kiem": [
+  "giá đỡ và cắt lớp",
+  "độ co và dung sai của nhựa",
+  "mọi thứ trên vật thật: chưa in gì"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "nguon": [
+  "Feetech STS3032 datasheet A/0 2020-06-08; switch-science.com/products/8043",
+  "Feetech SCS0009 datasheet A/0 2020-11-23; evelta.com SCS0009",
+  "docs/vipla/armors/Tusker/vpii-modular/leg4_L/kinematics.json (thanh đẩy)",
+  "docs/R&D/leg-sliding/RESULT.md dòng 54-56 (tầm khớp, mô phỏng)"
+ ],
+ "panels": [
+  {
+   "khoi": "knee_servo",
+   "so": "SERVO 01 / 03",
+   "ten": "KNEE",
+   "mau": "FEETECH STS3032",
+   "dong": [
+    [
+     "STALL TORQUE",
+     "4.5 kg·cm @ 6 V"
+    ],
+    [
+     "NO-LOAD SPEED",
+     "0.09 s / 60°"
+    ],
+    [
+     "MASS",
+     "20.6 g"
+    ],
+    [
+     "SENSOR",
+     "12-BIT MAGNETIC"
+    ]
+   ],
+   "goc": [
+    0,
+    90
+   ],
+   "tam": "0–90°",
+   "tam_nhan": "KNEE BEND",
+   "day_chuyen": [
+    "knee_horn",
+    "knee_link",
+    "link_sleeve"
+   ]
+  },
+  {
+   "khoi": "ankle_servo_upper",
+   "so": "SERVO 02 / 03",
+   "ten": "ANKLE A",
+   "mau": "FEETECH SCS0009",
+   "dong": [
+    [
+     "STALL TORQUE",
+     "2.3 kg·cm @ 6 V"
+    ],
+    [
+     "NO-LOAD SPEED",
+     "0.10 s / 60°"
+    ],
+    [
+     "MASS",
+     "13.2 g"
+    ],
+    [
+     "PUSH ROD",
+     "85.75 mm"
+    ]
+   ],
+   "goc": [
+    -18,
+    18
+   ],
+   "tam": "±18°",
+   "tam_nhan": "PITCH: RODS TOGETHER",
+   "day_chuyen": [
+    "ankle_horn_upper",
+    "ankle_rod_upper"
+   ]
+  },
+  {
+   "khoi": "ankle_servo_lower",
+   "so": "SERVO 03 / 03",
+   "ten": "ANKLE B",
+   "mau": "FEETECH SCS0009",
+   "dong": [
+    [
+     "STALL TORQUE",
+     "2.3 kg·cm @ 6 V"
+    ],
+    [
+     "NO-LOAD SPEED",
+     "0.10 s / 60°"
+    ],
+    [
+     "MASS",
+     "13.2 g"
+    ],
+    [
+     "PUSH ROD",
+     "62.99 mm"
+    ]
+   ],
+   "goc": [
+    -9,
+    9
+   ],
+   "tam": "±9°",
+   "tam_nhan": "ROLL: RODS OPPOSED",
+   "day_chuyen": [
+    "ankle_horn_lower",
+    "ankle_rod_lower"
+   ]
+  }
+ ]
+}

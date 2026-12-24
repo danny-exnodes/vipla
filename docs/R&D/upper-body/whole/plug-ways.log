@@ -1,0 +1,6 @@
+step 191 'torso down onto the waist flange' 77 parts against 274, way [0.0, 0.0, 1.0]: free | hooks: []
+step 204 'roll cover disc; goes in only on a closed lock' 1 parts against 377, way [0.0, 1.0, 0.0]: a_roll_disc x a_upper_arm 0.15 mm3 from 0.1 to 0.9 mm | hooks: ['two arc fingers of the disc']
+step 214 'elbow cover disc; goes in only on a closed lock' 1 parts against 399, way [-0.948494, -0.104399, 0.299098]: a_elbow_disc x a_forearm 0.15 mm3 from 0.1 to 0.9 mm | hooks: ['two arc fingers of the disc']
+step 248 'arm onto the shoulder flange of the chest' 58 parts against 412, way [-1, 0, 0]: free | hooks: []
+step 258 'cover disc over the lock' 1 parts against 484, way [-1.0, 0.0, 0.0]: h_pitch_disc x h_neck_post 0.15 mm3 from 0.1 to 0.9 mm | hooks: ['two arc fingers of the disc']
+step 282 'head onto the neck flange, straight down' 34 parts against 475, way [0, 0, 1]: free | hooks: []

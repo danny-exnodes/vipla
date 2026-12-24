@@ -1,0 +1,208 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "a_elbow_ring_out",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; ringed disc over the cover disc of the elbow lock, two split pegs into the outer cheek",
+   "cover": "hides the lock of the elbow"
+  },
+  {
+   "name": "a_elbow_ring_in",
+   "body": "forearm",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; ringed disc over the bearing stub, two split pegs into posts of the inner cheek",
+   "cover": "hides the bearing stub"
+  },
+  {
+   "name": "a_elbow_back",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; rear cover of the elbow servo with a ringed disc, three split pegs into the cradle",
+   "cover": "hides servo and key",
+   "paint": {
+    "a_elbow_back": [
+     "black",
+     "a_elbow_back"
+    ],
+    "a_elbow_back_disc": [
+     "gunmetal",
+     "a_elbow_back"
+    ]
+   }
+  },
+  {
+   "name": "a_elbow_drum",
+   "body": "arm_lower",
+   "kind": "shell",
+   "colour": "black",
+   "what": "resin; half drum in front of the elbow servo, two split pegs into posts of the cradle",
+   "cover": "hides the cradle",
+   "paint": {
+    "a_elbow_drum": [
+     "black",
+     "a_elbow_drum"
+    ],
+    "a_elbow_drum_rings": [
+     "gunmetal",
+     "a_elbow_drum"
+    ],
+    "a_elbow_drum_line": [
+     "gold",
+     "arm_hose"
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "a_forearm",
+   "subtract": [
+    "outer_cut.stl"
+   ]
+  },
+  {
+   "part": "a_elbow_cheek",
+   "add": [
+    "inner_posts.stl"
+   ],
+   "subtract": [
+    "inner_holes.stl"
+   ]
+  },
+  {
+   "part": "a_arm_lower",
+   "add": [
+    "back_lugs.stl"
+   ],
+   "subtract": [
+    "back_holes.stl"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "step": "half drum onto the front of the elbow cradle, elbow bent back",
+   "parts": [
+    "a_elbow_drum"
+   ],
+   "pose_deg": {
+    "elbow": -45
+   },
+   "way_out_world": [
+    -0.1284,
+    0.9898,
+    -0.0616
+   ],
+   "snap": [
+    {
+     "part": "a_elbow_drum",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.45,
+     "overlap_between": [
+      [
+       "a_elbow_drum",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    "a-fore-shell",
+    "a-hand-rods",
+    "a-upper-arm"
+   ]
+  },
+  {
+   "step": "ringed disc onto the outer elbow cheek",
+   "parts": [
+    "a_elbow_ring_out"
+   ],
+   "way_out_world": [
+    -0.9485,
+    -0.1044,
+    0.2991
+   ],
+   "snap": [
+    {
+     "part": "a_elbow_ring_out",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "a_elbow_ring_out",
+       "a_forearm"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    "a_blade_low",
+    "a_elbow_hose"
+   ]
+  },
+  {
+   "step": "rear cover onto the cradle of the elbow servo",
+   "parts": [
+    "a_elbow_back"
+   ],
+   "way_out_world": [
+    0.1284,
+    -0.9898,
+    0.0616
+   ],
+   "snap": [
+    {
+     "part": "a_elbow_back",
+     "hook": "split pegs (3)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "a_elbow_back",
+       "a_arm_lower"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    "a-upper-arm",
+    "a_elbow_hose"
+   ]
+  },
+  {
+   "step": "ringed disc onto the inner elbow cheek",
+   "parts": [
+    "a_elbow_ring_in"
+   ],
+   "way_out_world": [
+    0.9485,
+    0.1044,
+    -0.2991
+   ],
+   "snap": [
+    {
+     "part": "a_elbow_ring_in",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.45,
+     "overlap_between": [
+      [
+       "a_elbow_ring_in",
+       "a_elbow_cheek"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    "a-upper-arm"
+   ]
+  }
+ ]
+}

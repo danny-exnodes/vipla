@@ -1,0 +1,333 @@
+{
+ "parts": [
+  {
+   "name": "a_stub_chest",
+   "file": "a_stub_chest.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; stand-in for the chest",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "t_shoulder_pitch_servo",
+   "file": "t_shoulder_pitch_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech STS3032, uncut",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_horn",
+   "file": "a_stub_horn.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "aluminium horn of the servo",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_wires",
+   "file": "a_stub_wires.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, four pins 1.6 mm",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_stub_flange",
+   "file": "a_stub_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange of the chest",
+   "colour": "black",
+   "stub": true
+  },
+  {
+   "name": "a_shoulder_pin_3",
+   "file": "a_shoulder_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_shoulder_pin_2",
+   "file": "a_shoulder_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_shoulder_ring",
+   "file": "a_shoulder_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_shoulder_disc",
+   "file": "a_shoulder_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "steel"
+  },
+  {
+   "name": "a_yoke",
+   "file": "a_yoke.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; yoke, carries the roll servo and the shoulder pad",
+   "colour": "black"
+  },
+  {
+   "name": "a_shoulder_roll_servo",
+   "file": "a_shoulder_roll_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech STS3032, uncut",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_key",
+   "file": "a_roll_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with the rear bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_horn",
+   "file": "a_roll_horn.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "aluminium horn of the servo",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_wires",
+   "file": "a_roll_wires.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, four pins 1.6 mm",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_flange",
+   "file": "a_roll_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange on the horn",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_pin_3",
+   "file": "a_roll_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_roll_pin_2",
+   "file": "a_roll_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_roll_ring",
+   "file": "a_roll_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_roll_disc",
+   "file": "a_roll_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "black"
+  },
+  {
+   "name": "a_upper_arm",
+   "file": "a_upper_arm.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; front cheek and collar of the twist ring",
+   "colour": "black"
+  },
+  {
+   "name": "a_upper_rear",
+   "file": "a_upper_rear.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; rear cheek on the bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_twist_clip",
+   "file": "a_twist_clip.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; fork that holds the twist ring and clicks",
+   "colour": "black"
+  },
+  {
+   "name": "a_arm_lower",
+   "file": "a_arm_lower.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; spigot, column and cradle of the elbow servo",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_servo",
+   "file": "a_elbow_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech SCS0009, uncut",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_key",
+   "file": "a_elbow_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with the inner bearing stub",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_flange",
+   "file": "a_elbow_flange.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; flange on the spline",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_pin_3",
+   "file": "a_elbow_pin_3.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 3 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_elbow_pin_2",
+   "file": "a_elbow_pin_2.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "steel, plain pin 2 mm",
+   "colour": "steel"
+  },
+  {
+   "name": "a_elbow_ring",
+   "file": "a_elbow_ring.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; lock ring, a quarter turn",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_disc",
+   "file": "a_elbow_disc.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; cover disc of the lock",
+   "colour": "steel"
+  },
+  {
+   "name": "a_forearm",
+   "file": "a_forearm.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; outer elbow cheek, wrist cradle, two rods and lower ring",
+   "colour": "black"
+  },
+  {
+   "name": "a_elbow_cheek",
+   "file": "a_elbow_cheek.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; inner elbow cheek on the bearing stub",
+   "colour": "steel"
+  },
+  {
+   "name": "a_wrist_servo",
+   "file": "a_wrist_servo.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "Feetech SCS0009, ears cut off flush",
+   "colour": "black"
+  },
+  {
+   "name": "a_wrist_key",
+   "file": "a_wrist_key.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; slide key with heel",
+   "colour": "black"
+  },
+  {
+   "name": "a_wrist_post",
+   "file": "a_wrist_post.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; wrist post on the spline",
+   "colour": "black"
+  },
+  {
+   "name": "a_hand",
+   "file": "a_hand.stl",
+   "copies": 2,
+   "kind": "frame",
+   "module": "arm",
+   "what": "resin; palm core and posed fingers, one piece",
+   "colour": "black"
+  }
+ ]
+}

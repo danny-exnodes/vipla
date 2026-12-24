@@ -1,0 +1,199 @@
+{
+ "finished": true,
+ "parts": [
+  {
+   "name": "h_ear_barrel_joint_l",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_skull",
+   "ref": "ear_barrel_joint",
+   "paint": {
+    "h_ear_barrel_joint_l": [
+     "gunmetal",
+     "ear_barrel_joint"
+    ],
+    "h_ear_barrel_joint_l_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_ear_barrel_joint_r",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; split peg and stub into h_skull",
+   "ref": "ear_barrel_joint",
+   "paint": {
+    "h_ear_barrel_joint_r": [
+     "gunmetal",
+     "ear_barrel_joint"
+    ],
+    "h_ear_barrel_joint_r_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_ear_barrel",
+   "body": "head",
+   "kind": "shell",
+   "colour": "white",
+   "what": "resin; six-sided split peg beside the axis into the left knuckle",
+   "ref": "ear_barrel",
+   "paint": {
+    "h_ear_barrel": [
+     "white",
+     "ear_barrel"
+    ],
+    "h_ear_barrel_inside": [
+     "black",
+     ""
+    ]
+   }
+  },
+  {
+   "name": "h_ear_barrel_cap",
+   "body": "head",
+   "kind": "shell",
+   "colour": "gunmetal",
+   "what": "resin; six-sided split peg into h_ear_barrel",
+   "ref": "ear_barrel",
+   "paint": {
+    "h_ear_barrel_cap": [
+     "gunmetal",
+     "ear_barrel"
+    ],
+    "h_ear_barrel_cap_inside": [
+     "black",
+     ""
+    ]
+   }
+  }
+ ],
+ "frame_edits": [
+  {
+   "part": "h_skull",
+   "add": [
+    "fill_skull.stl"
+   ],
+   "subtract": [
+    "cut_skull.stl"
+   ]
+  }
+ ],
+ "press_fits": [],
+ "steps": [
+  {
+   "step": "knuckle left",
+   "parts": [
+    "h_ear_barrel_joint_l"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "after": [
+    "h-helmet-side",
+    "h-helmet-rear"
+   ],
+   "snap": [
+    {
+     "part": "h_ear_barrel_joint_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "h_ear_barrel_joint_l",
+       "h_skull"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "knuckle right",
+   "parts": [
+    "h_ear_barrel_joint_r"
+   ],
+   "way_out_world": [
+    1,
+    0,
+    0
+   ],
+   "after": [
+    "h-helmet-side",
+    "h-helmet-rear"
+   ],
+   "snap": [
+    {
+     "part": "h_ear_barrel_joint_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.28,
+     "overlap_between": [
+      [
+       "h_ear_barrel_joint_r",
+       "h_skull"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "short barrel into the left knuckle",
+   "parts": [
+    "h_ear_barrel"
+   ],
+   "way_out_world": [
+    0.0,
+    -0.9808,
+    0.195
+   ],
+   "snap": [
+    {
+     "part": "h_ear_barrel",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.08,
+     "strain_percent": 1.02,
+     "overlap_between": [
+      [
+       "h_ear_barrel",
+       "h_ear_barrel_joint_l"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "cap into the short barrel",
+   "parts": [
+    "h_ear_barrel_cap"
+   ],
+   "way_out_world": [
+    0.0,
+    -0.9808,
+    0.195
+   ],
+   "snap": [
+    {
+     "part": "h_ear_barrel_cap",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.08,
+     "strain_percent": 0.73,
+     "overlap_between": [
+      [
+       "h_ear_barrel_cap",
+       "h_ear_barrel"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

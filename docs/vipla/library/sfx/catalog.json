@@ -1,0 +1,719 @@
+[
+ {
+  "file": "sfx/impact/sub-boom_01.wav",
+  "use": "Cú trầm dài: nổ, chốt cảnh, hiện logo",
+  "seconds": 4.59,
+  "anchor": 0.07,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single cinematic sub bass boom, deep trailer hit with long low rumble tail, isolated one-shot",
+  "seed": 1,
+  "clap": 0.395
+ },
+ {
+  "file": "sfx/impact/sub-boom_02.wav",
+  "use": "Cú trầm dài: nổ, chốt cảnh, hiện logo",
+  "seconds": 4.94,
+  "anchor": 0.088,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single cinematic sub bass boom, deep trailer hit with long low rumble tail, isolated one-shot",
+  "seed": 4,
+  "clap": 0.413
+ },
+ {
+  "file": "sfx/impact/braam-ai_01.wav",
+  "use": "Kèn trầm gằn: cú nhấn trailer",
+  "seconds": 4.06,
+  "anchor": 0.34,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single huge cinematic brass braam hit, dark distorted low brass in D, long decay, trailer sound design, isolated",
+  "seed": 3,
+  "clap": 0.426
+ },
+ {
+  "file": "sfx/impact/braam-ai_02.wav",
+  "use": "Kèn trầm gằn: cú nhấn trailer",
+  "seconds": 3.89,
+  "anchor": 0.391,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single huge cinematic brass braam hit, dark distorted low brass in D, long decay, trailer sound design, isolated",
+  "seed": 4,
+  "clap": 0.4
+ },
+ {
+  "file": "sfx/impact/braam_re_01.wav",
+  "use": "Kèn trầm giọng Rê, sạch, chồng được lên nhạc Rê thứ hoặc Rê trưởng",
+  "seconds": 3.4,
+  "anchor": 0.018,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/impact/braam_re_02.wav",
+  "use": "Kèn trầm giọng Rê, ngắn và sáng hơn",
+  "seconds": 2.2,
+  "anchor": 0.02,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/impact/sub-drop_re_01.wav",
+  "use": "Cú trầm rơi xuống nốt Rê, để dưới mọi cú đập lớn",
+  "seconds": 3.0,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/impact/sub-drop_re_02.wav",
+  "use": "Cú trầm rơi ngắn cho cú đập vừa",
+  "seconds": 1.4,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/impact/taiko_01.wav",
+  "use": "Trống lớn cả dàn, cú chính",
+  "seconds": 2.05,
+  "anchor": 0.002,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/impact/taiko_02.wav",
+  "use": "Trống lớn, nhịp dồn",
+  "seconds": 1.45,
+  "anchor": 0.004,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/impact/taiko_03.wav",
+  "use": "Trống nhỏ, móc kép",
+  "seconds": 0.85,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/impact/logo-lock_01.wav",
+  "use": "Cú khớp lớn trọn gói: trống, trầm, kim loại, vang. Dùng khi logo hoặc robot khoá vào nhau",
+  "seconds": 4.0,
+  "anchor": 0.002,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/mech/plate-slam_01.wav",
+  "use": "Tấm giáp đập vào khung",
+  "seconds": 0.51,
+  "anchor": 0.018,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Metal armor plate slamming onto a frame, heavy clank with short ring, one-shot",
+  "seed": 2,
+  "clap": 0.314
+ },
+ {
+  "file": "sfx/mech/plate-slam_02.wav",
+  "use": "Tấm giáp đập vào khung",
+  "seconds": 0.58,
+  "anchor": 0.018,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Metal armor plate slamming onto a frame, heavy clank with short ring, one-shot",
+  "seed": 1,
+  "clap": 0.29
+ },
+ {
+  "file": "sfx/mech/plate-slam_03.wav",
+  "use": "Tấm giáp đập vào khung",
+  "seconds": 0.61,
+  "anchor": 0.03,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Metal armor plate slamming onto a frame, heavy clank with short ring, one-shot",
+  "seed": 5,
+  "clap": 0.261
+ },
+ {
+  "file": "sfx/mech/metal-lock_01.wav",
+  "use": "Khoá thép bập, gọn",
+  "seconds": 1.19,
+  "anchor": 0.078,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single heavy metallic lock impact, large precision steel mechanism snapping shut, deep low end, short tail, cinematic, isolated one-shot",
+  "seed": 4,
+  "clap": 0.217
+ },
+ {
+  "file": "sfx/mech/metal-lock_02.wav",
+  "use": "Khoá thép bập, gọn",
+  "seconds": 1.29,
+  "anchor": 0.222,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single heavy metallic lock impact, large precision steel mechanism snapping shut, deep low end, short tail, cinematic, isolated one-shot",
+  "seed": 5,
+  "clap": 0.253
+ },
+ {
+  "file": "sfx/mech/metal-lock_03.wav",
+  "use": "Khoá thép bập, gọn",
+  "seconds": 1.35,
+  "anchor": 0.132,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Single heavy metallic lock impact, large precision steel mechanism snapping shut, deep low end, short tail, cinematic, isolated one-shot",
+  "seed": 1,
+  "clap": 0.2
+ },
+ {
+  "file": "sfx/mech/snap-click_01.wav",
+  "use": "Chốt nhựa nhỏ bấm vào lỗ, tiếng gần",
+  "seconds": 0.13,
+  "anchor": 0.056,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Small precise mechanical click, plastic and metal model kit part snapping into place, close, dry, one-shot",
+  "seed": 5,
+  "clap": 0.394
+ },
+ {
+  "file": "sfx/mech/snap-click_02.wav",
+  "use": "Chốt nhựa nhỏ bấm vào lỗ, tiếng gần",
+  "seconds": 0.14,
+  "anchor": 0.056,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Small precise mechanical click, plastic and metal model kit part snapping into place, close, dry, one-shot",
+  "seed": 6,
+  "clap": 0.342
+ },
+ {
+  "file": "sfx/mech/snap-click_03.wav",
+  "use": "Chốt nhựa nhỏ bấm vào lỗ, tiếng gần",
+  "seconds": 0.13,
+  "anchor": 0.056,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Small precise mechanical click, plastic and metal model kit part snapping into place, close, dry, one-shot",
+  "seed": 2,
+  "clap": 0.361
+ },
+ {
+  "file": "sfx/mech/servo_01.wav",
+  "use": "Động cơ khớp quay một nhịp",
+  "seconds": 1.39,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Robot servo motor short movement, precise electric gear whirr with start and stop, close, dry",
+  "seed": 6,
+  "clap": 0.325
+ },
+ {
+  "file": "sfx/mech/servo_02.wav",
+  "use": "Động cơ khớp quay một nhịp",
+  "seconds": 1.36,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Robot servo motor short movement, precise electric gear whirr with start and stop, close, dry",
+  "seed": 3,
+  "clap": 0.343
+ },
+ {
+  "file": "sfx/mech/servo_03.wav",
+  "use": "Động cơ khớp quay một nhịp",
+  "seconds": 1.27,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Robot servo motor short movement, precise electric gear whirr with start and stop, close, dry",
+  "seed": 1,
+  "clap": 0.282
+ },
+ {
+  "file": "sfx/mech/clank_01.wav",
+  "use": "Kim loại đập bằng mã: Giáp lớn",
+  "seconds": 0.9,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/mech/clank_02.wav",
+  "use": "Kim loại đập bằng mã: Viền thép, sáng và gọn",
+  "seconds": 0.45,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/mech/clank_03.wav",
+  "use": "Kim loại đập bằng mã: Khung",
+  "seconds": 0.7,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/mech/clank_04.wav",
+  "use": "Kim loại đập bằng mã: Khối nặng",
+  "seconds": 1.5,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/whoosh/fast_01.wav",
+  "use": "Vật nhỏ bay vụt qua máy",
+  "seconds": 0.73,
+  "anchor": 0.337,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Fast cinematic whoosh pass by, airy, sharp, one-shot",
+  "seed": 2,
+  "clap": 0.435
+ },
+ {
+  "file": "sfx/whoosh/fast_02.wav",
+  "use": "Vật nhỏ bay vụt qua máy",
+  "seconds": 0.69,
+  "anchor": 0.339,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Fast cinematic whoosh pass by, airy, sharp, one-shot",
+  "seed": 3,
+  "clap": 0.423
+ },
+ {
+  "file": "sfx/whoosh/fast_03.wav",
+  "use": "Vật nhỏ bay vụt qua máy",
+  "seconds": 0.68,
+  "anchor": 0.39,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Fast cinematic whoosh pass by, airy, sharp, one-shot",
+  "seed": 5,
+  "clap": 0.44
+ },
+ {
+  "file": "sfx/whoosh/heavy_01.wav",
+  "use": "Khối lớn quét qua, máy quay lùi nhanh",
+  "seconds": 1.48,
+  "anchor": 0.573,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Heavy low whoosh, large metal object flying past the camera, deep air displacement, one-shot",
+  "seed": 4,
+  "clap": 0.538
+ },
+ {
+  "file": "sfx/whoosh/heavy_02.wav",
+  "use": "Khối lớn quét qua, máy quay lùi nhanh",
+  "seconds": 1.46,
+  "anchor": 0.556,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Heavy low whoosh, large metal object flying past the camera, deep air displacement, one-shot",
+  "seed": 6,
+  "clap": 0.497
+ },
+ {
+  "file": "sfx/whoosh/heavy_03.wav",
+  "use": "Khối lớn quét qua, máy quay lùi nhanh",
+  "seconds": 1.36,
+  "anchor": 0.545,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Heavy low whoosh, large metal object flying past the camera, deep air displacement, one-shot",
+  "seed": 1,
+  "clap": 0.508
+ },
+ {
+  "file": "sfx/riser/tension-ai_01.wav",
+  "use": "Dâng căng rồi tắt",
+  "seconds": 2.24,
+  "anchor": 2.09,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Cinematic tension riser, synth and noise building up quickly to a sudden stop, no impact at the end",
+  "seed": 5,
+  "clap": 0.449
+ },
+ {
+  "file": "sfx/riser/tension-ai_02.wav",
+  "use": "Dâng căng rồi tắt",
+  "seconds": 1.83,
+  "anchor": 1.262,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Cinematic tension riser, synth and noise building up quickly to a sudden stop, no impact at the end",
+  "seed": 1,
+  "clap": 0.396
+ },
+ {
+  "file": "sfx/riser/reverse-ai_01.wav",
+  "use": "Chập chờn đảo ngược hút vào",
+  "seconds": 1.14,
+  "anchor": 1.046,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Reverse cymbal and reversed metallic swell building to an abrupt stop",
+  "seed": 3,
+  "clap": 0.431
+ },
+ {
+  "file": "sfx/riser/reverse-ai_02.wav",
+  "use": "Chập chờn đảo ngược hút vào",
+  "seconds": 1.22,
+  "anchor": 1.105,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Reverse cymbal and reversed metallic swell building to an abrupt stop",
+  "seed": 1,
+  "clap": 0.426
+ },
+ {
+  "file": "sfx/riser/synth_re_01.wav",
+  "use": "Dâng giọng Rê, tắt phụt đúng cuối, dài 3,5 phách ở 138 BPM",
+  "seconds": 1.52,
+  "anchor": 1.52,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/riser/synth_re_02.wav",
+  "use": "Dâng giọng Rê, tắt phụt đúng cuối, dài 3 giây",
+  "seconds": 3.0,
+  "anchor": 3.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/riser/synth_re_03.wav",
+  "use": "Dâng giọng Rê, tắt phụt đúng cuối, dài 6 giây",
+  "seconds": 6.0,
+  "anchor": 6.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/riser/suck-in_01.wav",
+  "use": "Hút ngược trước cú đập, hai phách ở 138 BPM",
+  "seconds": 0.87,
+  "anchor": 0.87,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/riser/suck-in_02.wav",
+  "use": "Hút ngược kim loại, nửa giây",
+  "seconds": 0.5,
+  "anchor": 0.5,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/energy/arc_01.wav",
+  "use": "Tia điện nổ lách tách",
+  "seconds": 1.02,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Electric arcs crackling and buzzing, high voltage tesla coil sparks, close",
+  "seed": 2,
+  "clap": 0.374
+ },
+ {
+  "file": "sfx/energy/arc_02.wav",
+  "use": "Tia điện nổ lách tách",
+  "seconds": 1.07,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Electric arcs crackling and buzzing, high voltage tesla coil sparks, close",
+  "seed": 5,
+  "clap": 0.388
+ },
+ {
+  "file": "sfx/energy/arc_03.wav",
+  "use": "Tia điện nổ lách tách",
+  "seconds": 1.07,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Electric arcs crackling and buzzing, high voltage tesla coil sparks, close",
+  "seed": 4,
+  "clap": 0.413
+ },
+ {
+  "file": "sfx/energy/arc_04.wav",
+  "use": "Tia điện nổ lách tách",
+  "seconds": 1.04,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Electric arcs crackling and buzzing, high voltage tesla coil sparks, close",
+  "seed": 6,
+  "clap": 0.389
+ },
+ {
+  "file": "sfx/energy/charge_01.wav",
+  "use": "Lõi năng lượng nạp dần",
+  "seconds": 2.5,
+  "anchor": 2.495,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Sci-fi energy core charging up, rising hum with electric shimmer",
+  "seed": 6,
+  "clap": 0.195
+ },
+ {
+  "file": "sfx/energy/charge_02.wav",
+  "use": "Lõi năng lượng nạp dần",
+  "seconds": 2.49,
+  "anchor": 2.494,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Sci-fi energy core charging up, rising hum with electric shimmer",
+  "seed": 4,
+  "clap": 0.138
+ },
+ {
+  "file": "sfx/energy/burst_01.wav",
+  "use": "Sóng năng lượng bung ra",
+  "seconds": 1.33,
+  "anchor": 0.004,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Energy shockwave burst, sci-fi plasma explosion with bright electric sizzle tail, one-shot",
+  "seed": 4,
+  "clap": 0.312
+ },
+ {
+  "file": "sfx/energy/burst_02.wav",
+  "use": "Sóng năng lượng bung ra",
+  "seconds": 1.27,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Energy shockwave burst, sci-fi plasma explosion with bright electric sizzle tail, one-shot",
+  "seed": 1,
+  "clap": 0.332
+ },
+ {
+  "file": "sfx/energy/burst_03.wav",
+  "use": "Sóng năng lượng bung ra",
+  "seconds": 1.42,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Energy shockwave burst, sci-fi plasma explosion with bright electric sizzle tail, one-shot",
+  "seed": 2,
+  "clap": 0.306
+ },
+ {
+  "file": "sfx/energy/sparks_01.wav",
+  "use": "Mưa tia lửa rơi",
+  "seconds": 1.07,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Shower of metal sparks falling and sizzling, grinder sparks crackle, no motor",
+  "seed": 4,
+  "clap": 0.311
+ },
+ {
+  "file": "sfx/energy/sparks_02.wav",
+  "use": "Mưa tia lửa rơi",
+  "seconds": 1.37,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Shower of metal sparks falling and sizzling, grinder sparks crackle, no motor",
+  "seed": 6,
+  "clap": 0.28
+ },
+ {
+  "file": "sfx/energy/sparks_03.wav",
+  "use": "Mưa tia lửa rơi",
+  "seconds": 1.13,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Shower of metal sparks falling and sizzling, grinder sparks crackle, no motor",
+  "seed": 5,
+  "clap": 0.257
+ },
+ {
+  "file": "sfx/ui/glitch_01.wav",
+  "use": "Nhiễu hình chớp nhoáng",
+  "seconds": 0.4,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Short digital glitch stutter, data corruption noise, one-shot",
+  "seed": 1,
+  "clap": 0.377
+ },
+ {
+  "file": "sfx/ui/glitch_02.wav",
+  "use": "Nhiễu hình chớp nhoáng",
+  "seconds": 0.39,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Short digital glitch stutter, data corruption noise, one-shot",
+  "seed": 5,
+  "clap": 0.392
+ },
+ {
+  "file": "sfx/ui/glitch_03.wav",
+  "use": "Nhiễu hình chớp nhoáng",
+  "seconds": 0.45,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Short digital glitch stutter, data corruption noise, one-shot",
+  "seed": 4,
+  "clap": 0.36
+ },
+ {
+  "file": "sfx/ui/glitch_04.wav",
+  "use": "Nhiễu hình chớp nhoáng",
+  "seconds": 0.41,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Short digital glitch stutter, data corruption noise, one-shot",
+  "seed": 3,
+  "clap": 0.353
+ },
+ {
+  "file": "sfx/ui/scan_01.wav",
+  "use": "Máy quét chạy nét",
+  "seconds": 1.16,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Futuristic scanner drawing lines, soft digital ticks and laser hum, high tech",
+  "seed": 3,
+  "clap": 0.21
+ },
+ {
+  "file": "sfx/ui/scan_02.wav",
+  "use": "Máy quét chạy nét",
+  "seconds": 1.05,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Futuristic scanner drawing lines, soft digital ticks and laser hum, high tech",
+  "seed": 4,
+  "clap": 0.175
+ },
+ {
+  "file": "sfx/ui/hologram-on_01.wav",
+  "use": "Hình chiếu bật lên",
+  "seconds": 1.8,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/ui/blueprint-ticks_01.wav",
+  "use": "Nét vẽ kỹ thuật chạy, tích tắc nhỏ",
+  "seconds": 1.5,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)"
+ },
+ {
+  "file": "sfx/shine/sweep-up_re_01.wav",
+  "use": "Vệt sáng quét qua logo, Rê thứ",
+  "seconds": 2.7,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "Dm"
+ },
+ {
+  "file": "sfx/shine/sweep-up_re_02.wav",
+  "use": "Vệt sáng quét qua logo, Rê trưởng",
+  "seconds": 2.7,
+  "anchor": 0.0,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/shine/glint_re_01.wav",
+  "use": "Một chấm loé ở góc logo",
+  "seconds": 3.0,
+  "anchor": 0.002,
+  "source": "mã",
+  "licence": "của Vipla (tổng hợp bằng mã)",
+  "key": "D"
+ },
+ {
+  "file": "sfx/ambience/hangar_01.wav",
+  "use": "Nền xưởng lớn, ù trầm, 11 giây",
+  "seconds": 10.92,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Low dark ambience of a huge futuristic hangar, deep hum, distant machinery, seamless",
+  "seed": 1,
+  "clap": 0.248
+ },
+ {
+  "file": "sfx/ambience/hangar_02.wav",
+  "use": "Nền xưởng lớn, ù trầm, 11 giây",
+  "seconds": 10.92,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Low dark ambience of a huge futuristic hangar, deep hum, distant machinery, seamless",
+  "seed": 6,
+  "clap": 0.199
+ },
+ {
+  "file": "sfx/tail/debris_01.wav",
+  "use": "Bụi vụn rơi sau cú đập",
+  "seconds": 1.18,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Dust and small debris settling after an impact, light particles falling, quiet",
+  "seed": 6,
+  "clap": 0.198
+ },
+ {
+  "file": "sfx/tail/debris_02.wav",
+  "use": "Bụi vụn rơi sau cú đập",
+  "seconds": 1.27,
+  "anchor": 0.0,
+  "source": "Stable Audio 3 small-sfx",
+  "licence": "Stability AI Community License",
+  "prompt": "Dust and small debris settling after an impact, light particles falling, quiet",
+  "seed": 5,
+  "clap": 0.255
+ }
+]

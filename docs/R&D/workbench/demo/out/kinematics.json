@@ -1,0 +1,61 @@
+{
+ "frame": "world mm; z up, y front, x right",
+ "zero": "lid closed = 0 in the saved pose",
+ "sign": "right-hand rule about 'axis' in world coordinates",
+ "joints": {
+  "lid": {
+   "parent": "box",
+   "child": "lid",
+   "point": [
+    0.0,
+    -19.0,
+    18.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    90
+   ],
+   "positive_turn_moves": "front edge of the lid up +z",
+   "catch": {
+    "parts": [
+     "lid",
+     "box"
+    ],
+    "until_deg": 4.25,
+    "bend_mm": 0.76,
+    "strain_percent": 1.37,
+    "note": "snap: as printed the hook overlaps the box between 0 and this angle; it bends out of the way"
+   }
+  }
+ },
+ "bodies": {
+  "box": {
+   "what": "fixed",
+   "parts": [
+    "box",
+    "hinge_pin",
+    "hinge_cap"
+   ]
+  },
+  "lid": {
+   "what": "turns on the hinge pin",
+   "parts": [
+    "lid"
+   ]
+  }
+ },
+ "limits_deg": {
+  "lid": {
+   "range": [
+    0,
+    90
+   ],
+   "plus": "lid opens"
+  }
+ }
+}

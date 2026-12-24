@@ -1,0 +1,96 @@
+{
+ "what": "complete leg, all pairs of parts; touch = overlap grew by more than 1e-6 mm3, gap = under 0.3 mm, or 0.01 mm under the designed gap where that is smaller",
+ "box": {
+  "pitch": [
+   -18,
+   18
+  ],
+  "roll": [
+   -9,
+   9
+  ]
+ },
+ "knee": {
+  "0": {
+   "poses": 193,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "15": {
+   "poses": 15,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "30": {
+   "poses": 15,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "45": {
+   "poses": 193,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "60": {
+   "poses": 15,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "75": {
+   "poses": 15,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  },
+  "90": {
+   "poses": 193,
+   "unsolvable": 0,
+   "touching": {},
+   "gap_lost": {}
+  }
+ },
+ "load": {
+  "note": "static weight only: no friction, cables, acceleration; factor = rated torque / load",
+  "mass_g": {
+   "resin": 152.0,
+   "covers": 91.3,
+   "total": 213.7,
+   "frame": 122.4,
+   "servo sheet": 47.0,
+   "metal": 14.7
+  },
+  "knee_worst_attitude": {
+   "at_deg": 54.0,
+   "kgcm": 1.091,
+   "factor": {
+    "6 V": 1.37,
+    "4.8 V": 1.05
+   }
+  },
+  "knee_upright": {
+   "at_deg": 78.0,
+   "kgcm": 1.012,
+   "factor": {
+    "6 V": 1.48,
+    "4.8 V": 1.14
+   }
+  },
+  "ankle_worst_attitude_in_box": {
+   "at": [
+    -15.0,
+    -9.0
+   ],
+   "kgcm": 0.081,
+   "factor": {
+    "6 V": 9.26,
+    "4.8 V": 8.02
+   }
+  },
+  "hip_direct_leg_horizontal_kgcm": 2.506
+ }
+}
