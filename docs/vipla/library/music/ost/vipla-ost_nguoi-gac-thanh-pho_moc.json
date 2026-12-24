@@ -1,0 +1,109 @@
+{
+ "bpm": 120,
+ "bar": 2.0,
+ "hop_am": [
+  "Dm",
+  "Dm",
+  "Dm",
+  "Dm",
+  "Bb",
+  "C",
+  "Dm",
+  "Dm",
+  "Bb",
+  "Bb",
+  "Gm",
+  "Gm",
+  "C",
+  "C",
+  "Dm",
+  "Bb",
+  "F",
+  "C",
+  "Dm",
+  "Bb",
+  "Gm",
+  "C",
+  "Gm",
+  "Bb",
+  "C",
+  "C",
+  "Dm",
+  "Gm",
+  "F",
+  "C",
+  "Dm",
+  "Bb",
+  "Gm",
+  "C",
+  "Dm",
+  "Dm",
+  "Bb",
+  "C",
+  "Dm",
+  "Dm",
+  "Bb",
+  "C",
+  "Gm",
+  "Bb",
+  "C",
+  "C",
+  "Bb",
+  "Gm",
+  "C",
+  "B",
+  "Dm",
+  "Gm",
+  "F",
+  "C",
+  "Gm",
+  "F",
+  "Bb",
+  "C",
+  "D",
+  "D",
+  "D"
+ ],
+ "doan": [
+  {
+   "kieu": "thanh-pho",
+   "bat_dau": 0.0,
+   "so_o": 6
+  },
+  {
+   "kieu": "trieu-hoi",
+   "bat_dau": 12.0,
+   "so_o": 8
+  },
+  {
+   "kieu": "lap-ghep",
+   "bat_dau": 28.0,
+   "so_o": 12
+  },
+  {
+   "kieu": "chu-de",
+   "bat_dau": 52.0,
+   "so_o": 8
+  },
+  {
+   "kieu": "chien-dau",
+   "bat_dau": 68.0,
+   "so_o": 12
+  },
+  {
+   "kieu": "nguy",
+   "bat_dau": 92.0,
+   "so_o": 4
+  },
+  {
+   "kieu": "chu-de-cao",
+   "bat_dau": 100.0,
+   "so_o": 8
+  },
+  {
+   "kieu": "ket",
+   "bat_dau": 116.0,
+   "so_o": 3
+  }
+ ]
+}
