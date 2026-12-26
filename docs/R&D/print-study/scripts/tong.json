@@ -5,9 +5,9 @@
   "cm3": 38.2
  },
  "R2": {
-  "loai": 197,
-  "manh": 329,
-  "cm3": 596.9
+  "loai": 190,
+  "manh": 322,
+  "cm3": 597.9
  },
  "F": {
   "loai": 0,
@@ -20,8 +20,8 @@
   "cm3": 8.8
  },
  "M2": {
-  "loai": 54,
-  "manh": 90,
+  "loai": 52,
+  "manh": 88,
   "cm3": 7.4
  },
  "S": {
@@ -30,19 +30,19 @@
   "cm3": 161.0
  },
  "nhua": {
-  "loai": 221,
-  "manh": 375,
-  "cm3": 635.1,
-  "ml_them_30": 826,
-  "ml_them_40": 889
+  "loai": 214,
+  "manh": 368,
+  "cm3": 636.1,
+  "ml_them_30": 827,
+  "ml_them_40": 891
  },
  "mau_cm3": {
-  "đen (black)": 361.1,
-  "trắng bóng (white)": 138.9,
-  "xám kim loại (gunmetal)": 45.6,
+  "đen (black)": 362.2,
+  "trắng bóng (white)": 138.5,
   "xám đen nhám (mesh)": 45.2,
-  "carbon tối (carbon)": 30.0,
-  "vàng kim (gold)": 9.5,
+  "xám kim loại (gunmetal)": 44.3,
+  "carbon tối (carbon)": 31.7,
+  "vàng kim (gold)": 9.4,
   "kim loại sáng (light)": 3.0,
   "màu thép (steel)": 1.8
  },

@@ -3,7 +3,7 @@ import json, sys, time
 sys.path.insert(0, "arm/pieces/a-wall")
 from wallkit import *
 T0 = time.time(); F = pathlib.Path(sys.argv[1]); K = json.loads((F / "kinematics.json").read_text(encoding="utf8")); J = K["joints"]
-head = add([load(F / f"stl/{n}.stl") for n in K["bodies"]["head"]["parts"] if (F / f"stl/{n}.stl").exists() and n.startswith(("h_jaw", "h_chin", "h_visor_strut"))]) ^ box((-25, 5, 395), (25, 45, 432))
+head = add([load(F / f"stl/{n}.stl") for n in K["bodies"]["head"]["parts"] if (F / f"stl/{n}.stl").exists() and n.startswith(("h_jaw", "h_chin"))]) ^ box((-25, 5, 395), (25, 45, 432))
 z = box((-60, -60, 380), (60, 60, 440)); chest = {}
 for n in K["bodies"]["chest"]["parts"]:
     f = F / f"stl/{n}.stl"

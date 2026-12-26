@@ -416,7 +416,7 @@
   "stl/a_wrist_servo.stl": "a10bd25ea1721ddcff43d4e677c71d03a437c2ff768443e6be2a137acdb2e197",
   "stl/a_wrist_key.stl": "59fb4877f1c512b89853c1054aa493cfb71a72780a9b919b286d5e42da9c5ff3",
   "manifest.json": "3e0ff6f2e74e82a1f32c56f9220ee00455ac8b9ebab373d95026a2f704ab6767",
-  "kinematics.json": "9a17b89dc20b33f2a81aac98df02b82802b0281e3d53d1320266e05c1cb99c69",
+  "kinematics.json": "7487e7ba1399dfe66f699b2c7ff46607bcdf64edd2d8ef1545ba45353521a0f3",
   "build-order.json": "b323bf274a41aba148da7b5c79c28a0ec160317860fd27e60e3fece35850a616"
  }
 }

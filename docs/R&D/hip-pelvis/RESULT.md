@@ -88,6 +88,7 @@ The real robot is the first column. The buttock shells are shaped for it, so the
 - Print, snap forces, press fits, wear. Strains are simple beam estimates.
 - Strength of the hip parts. The 1.6 mm crank pins need hardened steel (about 440 MPa at servo stall, hand estimate).
 - Stand load and tipping; inserting `stand_plug`.
+- The end wall of the stand socket in `pelvis_frame` has an opening of 8 x 8 mm for the wires since 24 Dec, as wide as the bore of the tube; a rim of 1 mm still stops the tube. `build/wire_check.py` tests it on the whole robot: a bundle goes straight through, and from there balls of at least 5 mm reach the belly wire channel and all four hip servos. The strength of the socket with the opening was not calculated.
 - Cables and the leg plug are not modelled. Room for fingers and tools was not checked.
 - Chest and arms; ankle angles together with the new armour; motion between the 5 deg steps, except the independent check of 484 poses.
 - The right side is a mirror image, not built separately.

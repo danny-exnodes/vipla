@@ -3,7 +3,7 @@
 Bản gốc tiếng Anh, đầy đủ số liệu: [`upper-body/whole/RESULT.md`](upper-body/whole/RESULT.md). Mô hình máy tính, **chưa in thử**. Đang chờ Danny xem hình dáng.
 
 ## Kết quả
-- Cả robot: **305 loại mảnh, 519 mảnh rời, khoảng 1,2 kg** kể cả servo (ước tính). Trong đó thân dưới 140 loại mảnh; 25 loại đã sửa cho dễ in.
+- Cả robot: **296 loại mảnh, 510 mảnh rời, khoảng 1,2 kg** kể cả servo (ước tính). Trong đó thân dưới 140 loại mảnh; 25 loại đã sửa cho dễ in.
 - **0 vít, 0 ren, 0 keo.** Mọi liên kết là chốt xẻ, chìa gài, vòng khoá xoay một phần tư, chân lò xo, chốt thép trơn. Ngàm biến dạng dưới 4 %.
 - Khung lắp trước, giáp ốp sau. Bốn cụm rời: ngực kèm bụng, hai tay, đầu. Mỗi cụm cắm vào cụm kế bằng mặt bích và một vòng khoá.
 - 22 servo cho cả robot. Khớp xoay bắp tay không có servo, vặn bằng tay.
@@ -18,6 +18,14 @@ Bản gốc tiếng Anh, đầy đủ số liệu: [`upper-body/whole/RESULT.md`
 | Gập bụng cúi / ngửa | 25° / 15° | đạt |
 | Đầu quay | 60° mỗi bên | đạt |
 | Đầu cúi / ngẩng | 18° / 20° khi quay đến 40°; cúi 14–15° khi quay hết 60° | cúi 20° (thiếu 10 %) |
+
+## Đầu theo phương án A (24/12, 23:30)
+Danny chọn phương án A (lời chọn do phiên builder chuyển lại). Đã dựng lại đầu trong mẫu nghiên cứu:
+- **Bỏ 10 loại mảnh:** ống bên tai trái cùng nắp và hai đế, hai thanh thép nhỏ dưới kính, hai miếng vàng trên kính, hai que ở cổ. Hai mảnh ống vẫn giữ trong `upper-body/head/pieces/h-face-ear-barrel/`, đã tắt.
+- **Thêm 1 loại mảnh:** tấm má đen bên trái (`h_neck_plate`), đối xứng với má phải, che khoá khớp gật. Muốn mở khoá thì rút tấm này ra trước.
+- Kính liền một mặt trơn, hai bên đầu giống nhau, viền dưới tấm gáy thẳng.
+- Khác ảnh chuẩn hai chỗ nhỏ: mảng vàng sau tai là hình tam giác gọn để má không chạm khi gật; chân cổ có một vòng trơn dưới các gân.
+- Góc quay và góc gật giữ nguyên.
 
 ## Cằm và ống trắng dưới cằm (24/12, 07:00)
 Danny chỉ ra: ống trắng đầu vàng dưới cằm trong concept là **vũ khí gắn trên vai**, không phải phần của đầu. Researcher đã hiểu sai và gắn nó vào cằm. Đã sửa:
@@ -35,7 +43,7 @@ Danny chỉ ra: ống trắng đầu vàng dưới cằm trong concept là **vũ
 Ba phương án, một agent chấm: "contracts" 32 điểm, "frame-first" 27, "skin-first" 24. Lý do chọn: chỉ phương án này đã thử quay các khớp; vị trí servo của nó vẫn đúng khi agent chấm đo lại. Nội dung: khoá trục, servo và chỗ nối trước, rồi ba nhóm làm song song. Chi tiết: [`upper-body/PLAN.md`](upper-body/PLAN.md).
 
 ## Kiểm tra
-- Bộ kiểm tra của kho, bản đầy đủ, trên trạng thái cuối (có nắp vai, cột sống, kiếm mới): 3.284 tư thế không va chạm, 1.259 tư thế khác bị quy tắc loại ra. **Còn một lỗi: servo gập bụng quá tải** (xem dưới). Không va chạm, không có bước lắp bị kẹt.
+- Bộ kiểm tra của kho, bản đầy đủ, trên trạng thái cuối (có nắp vai, cột sống, kiếm mới, lỗ luồn dây ở khung chậu; 21:20 ngày 24/12): 3.317 tư thế không va chạm, 1.373 tư thế khác bị quy tắc loại ra. **Còn một lỗi: servo gập bụng quá tải** (xem dưới). Không va chạm, không có bước lắp bị kẹt.
 - 150 tư thế ngẫu nhiên với đầu quay và cúi hết cỡ: đầu và cằm không chạm gì. Chỉ có kẹp xoay bắp tay cọ rãnh 0,13 mm³, đã biết từ trước.
 - Hai agent kiểm độc lập (hình khối và chuyển động) trước khi sửa cằm: tìm ra chốt thép tuột được, ngàm hỏng, sáu kiểu va chạm trong vùng được phép. Đã sửa hoặc đặt quy tắc; trả lời từng mục: [`upper-body/checks/answers.md`](upper-body/checks/answers.md).
 - Hai agent độc lập kiểm lần nữa sau khi thay nắp vai, cột sống, kiếm (13:18 đến 13:42 ngày 24/12): ba chốt thép của nắp vai giữ quá yếu, một quy tắc cấm tư thế phải rộng hơn. Đã sửa cả hai và chạy lại bộ kiểm tra bản đầy đủ. Từng mục cũng ở `answers.md`.
@@ -43,7 +51,7 @@ Ba phương án, một agent chấm: "contracts" 32 điểm, "frame-first" 27, "
 
 ## Chỗ còn yếu
 1. **Servo gập bụng quá tải:** cần tới 2,24 kg·cm, định mức 1,5, khi ngửa 15° và hai tay cùng đưa ra sau, khuỷu gập ngược 90°. Tư thế giữ lâu được: `upper-body/whole/loads.json`.
-2. **Tay và lưỡi dao có thể đâm vào chân, lưng, giá đỡ.** Có 24 quy tắc cấm tư thế, phần mềm phải giữ. Đi thẳng giữa hai tư thế được phép vẫn có thể cắt qua tư thế cấm; chưa có phần mềm tìm đường.
+2. **Tay và lưỡi dao có thể đâm vào chân, lưng, giá đỡ.** Có 26 quy tắc cấm tư thế, phần mềm phải giữ. Đi thẳng giữa hai tư thế được phép vẫn có thể cắt qua tư thế cấm; chưa có phần mềm tìm đường.
 3. **Còn một chỗ chạm trong vùng được phép:** bàn tay chạm đĩa gối ngoài 2,3 mm³ khi chân nâng 45° và dang 20°. Cách tránh: giữ khuỷu trên −14° khi nâng chân.
 4. Ba vòng khoá có thể khó với tới bằng ngón tay. Chỉ in thử mới biết.
 5. Chưa biết khổ in của máy. Máy đang nhắm tới là Saturn 4 Ultra (211 × 118 × 220 mm); mảnh dài nhất nay là 126 mm.

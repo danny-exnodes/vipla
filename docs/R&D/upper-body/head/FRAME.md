@@ -16,13 +16,12 @@ State 24 December 2026, 01:30. Checker: **0 problems** (`--full`, 52 poses, 2 fo
 | Visor | `visor_*` | (-4.2, 38.4, 430.3), out to the front | 3.8 |
 | Jaw | `jaw_*` | (-7.8, 32.2, 424), out downwards | long distance piece needed |
 | Mouth barrel | `mouth_barrel_*` | (-1.9, 35, 424), out downwards, through the jaw | long distance piece needed |
-| Ear disc left | `ear_left_low, _high` | on `h_neck_post`, 8.4 from the pitch axis, x -17.1 | 6.4, 3.5 |
-| Ear disc right | `ear_right_centre, _index` | on `h_neck_cheek`, x 20.45; index hole only 2.6 deep, plain stub 2.0 x 2.3 without catch | 3.6, 1.8 |
-| Ear barrel | `ear_barrel_left_front, _rear` | (-14.6, 3, 455), (-14.6, -5, 456.3); the same on the right is spare | 6.0, 6.9 |
+| Black cheek plate left | `ear_left_low, _high` | on `h_neck_post`, 8.4 from the pitch axis, x -17.1 | 6.4, 3.5 |
+| (free) | `ear_right_centre, _index` | on `h_neck_cheek`, x 20.45; index hole only 2.6 deep. Not used, the ear discs hang on the side panels | 3.6, 1.8 |
 | Neck sleeve or rods | `neck_*_front, _rear` | on `h_neck_post`, (-8.6, +-7.5, 413.2), out along y | free |
 
-- The ear discs sit on the **neck** and stand still while the helmet nods. They are round about the pitch axis, so nobody sees it. If they shall hang on the helmet instead, leave 0.3 mm to x -17.1 and 20.45.
-- The left ear disc must leave the lock free or be taken off first (lock ring and cover disc, radius 6.2).
+- The ear discs sit on the **side panels** and nod with the helmet; the cheeks behind them stand still. Leave 0.3 mm between them.
+- `h_neck_plate` covers the pitch lock and has to come off first (lock ring and cover disc, radius 6.2).
 - More pegs may go into: the arch (5 wide, 4.2 deep, x +-2.5), the chin bar (z 424 to 433.6, y 29 to 38), the thick ends of the cross tubes. **Not** into: cradle walls (0.6 to 1.8), side bars (d 3.6), the fin (2.6), the neck base (pins and lock inside).
 
 ## Room

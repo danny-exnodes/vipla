@@ -10,7 +10,7 @@ NEW, CHANGED = ["hip_lock"], ["thigh_bone", "thigh_inner_black", "hip_well", "hi
 GONE = [f"screw_hip_{i}" for i in (1, 2, 3, 4)]
 MID = {"pelvis_frame", "waist_servo", "waist_horn", "waist_key", "stand_tube", "front_cover", "rear_plate", "crotch_plate", "stand_plug"}
 WHAT = dict(
-    pelvis_frame="resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand",
+    pelvis_frame="resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand, its end wall open 8 x 8 mm for the wires",
     waist_servo="Feetech STS3032, uncut; ears lie in slots of pelvis_frame, held down by waist_key", waist_horn="metal horn 18 x 2 of the servo, pushed on the spline; held by the abdomen above it",
     waist_key="resin; slides over the front ear of the waist servo from the front, two side tongues click into the rails of pelvis_frame; to take it out squeeze both tongues", stand_tube="square metal tube 10 x 10 x 1 of the display stand with a 3 mm hole; plugs in, spring tongue of pelvis_frame clicks into the hole",
     roll_servo="Feetech STS3032, uncut; ears lie in slots of pelvis_frame, held down by roll_cover", roll_cover="resin; slides in from the front over the roll servo", roll_shaft="steel pin 4 mm, 31 long, light press fit in pelvis_frame, stopped by roll_key",

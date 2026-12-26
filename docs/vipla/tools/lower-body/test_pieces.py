@@ -15,8 +15,7 @@ OLD = P.TUSKER / "vpii-modular/lower-body/test-pieces"
 # (bàn, thứ tự thử, mối nối, mảnh có chốt, mảnh nhận, nửa cạnh hộp mm, câu hỏi, cần thêm, ghi lại)
 SPLIT = "Chốt bấm vào có gãy không, giữ được không, rút ra bấm lại 5 lần còn giữ không?"
 JOINTS = [
-    (1, 2, "chot-che-1,4", "h_neck_rod_l", ["h_neck_post"], 5.0, "Chốt chẻ Ø1,4 (nhỏ nhất). " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
-    (1, 2, "chot-che-1,6", "t_sternum_sleeve", ["t_sternum"], 5.0, "Chốt chẻ Ø1,6. " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
+    (1, 2, "chot-che-1,6", "t_sternum_sleeve", ["t_sternum"], 5.0, "Chốt chẻ Ø1,6 (nhỏ nhất). " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
     (1, 2, "chot-che-2,0-ngan", "t_side_badge", ["t_lower"], 5.0, "Chốt chẻ Ø2,0 loại ngắn, uốn 3,0 % (nhiều nhất ở nửa trên). " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
     (1, 2, "chot-che-2,0-dai", "t_drum", ["t_chest_core"], 5.5, "Chốt chẻ Ø2,0 loại dài, dùng nhiều nhất (khoảng 120 chốt). " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
     (1, 2, "chot-che-2,6", "a_upper_rear", ["a_upper_arm"], 6.0, "Chốt chẻ Ø2,6. " + SPLIT, "", "gãy hay không, giữ được không, sau mấy lần"),
@@ -28,7 +27,8 @@ JOINTS = [
     (2, 4, "khoa-xoay", "t_crunch_lock_ring", ["t_chest_core", "t_crunch_flange", "t_crunch_cover_disc"], 14.5, "Khoá xoay dùng ở 8 chỗ: xoay một phần tư vòng, bấm và giữ được không? Đĩa che có chỉ vào hết khi khoá đã đóng không?", "chốt thép Ø3 × 3,85 và Ø2 × 3,85", "xoay được không, giữ được không"),
     (2, 4, "luoi-giap", "a_blade_tip", ["a_blade_low"], 11.0, "Chuôi mũi lưỡi giáp có trượt vào và bấm không, có rơ không?", "", "bấm được không, rơ bao nhiêu"),
 ]
-WHOLE_PIECE = {"thigh_gold", "foot_disc_out", "ankle_cup_upper_foot", "h_neck_rod_l", "t_sternum_sleeve", "t_side_badge", "a_upper_rear", "t_crunch_lock_ring", "t_crunch_flange", "t_crunch_cover_disc"}      # nhỏ: in cả mảnh thật
+WHOLE_PIECE = {"thigh_gold", "foot_disc_out", "ankle_cup_upper_foot", "t_sternum_sleeve", "t_side_badge", "a_upper_rear", "t_crunch_lock_ring", "t_crunch_flange", "t_crunch_cover_disc"}      # nhỏ: in cả mảnh thật
+TRIM = {"rear-plate-arm--pelvis_frame": 5.88}                         # nửa bề rộng: hộp cắt cũ để lại hai vách mỏng 0,1 mm, in ra thành vụn trong khay
 HALF = {"thigh_bone": 6.0}                                           # hộp cắt riêng cho mảnh nhận to
 GAUGE = [("1,0", 1.0), ("1,2", 1.2), ("1,6", 1.6), ("2,0", 2.0), ("3,0", 3.0), ("4,0", 4.0)]
 PLUS = [0.0, 0.03, 0.06, 0.10, 0.15]
@@ -109,7 +109,29 @@ def gauge():
         holes += [m3.Manifold.cylinder(T, d / 2, d / 2, 128).translate((x, s, 1.0)), m3.Manifold.cylinder(T + 2, 3.2, 3.2, 64).translate((x, s, -1))]
         marks.append(text(f"{d:.2f}".replace(".", ","), 3.0, (x - 3.4, s + 6.2)))
     g = m3.Manifold.cube((W, s + 11, T))
-    return mesh(g - m3.Manifold.batch_boolean(holes, m3.OpType.Add) - m3.Manifold.batch_boolean(marks, m3.OpType.Add).translate((0, 0, T - 0.4)))
+    g = g - m3.Manifold.batch_boolean(holes, m3.OpType.Add) - m3.Manifold.batch_boolean(marks, m3.OpType.Add).translate((0, 0, T - 0.4))
+    return mesh(g.rotate((45, 0, 0)))                                # nghiêng 45° như phần lớn lỗ thật; để nằm thì lớp đầu 44 cm² bóc rất nặng
+
+
+def exposure(W, D):
+    """Bàn chọn thời gian phơi sáng cho phép thử Resin Calibration 8 vùng của Saturn 4 Ultra: tám miếng giống nhau, mỗi vùng một miếng.
+    In thẳng lên bàn, không giá đỡ. Nhãn A là hàng sau, B là hàng trước (phía màn hình), 1 đến 4 từ trái sang. W, D: vùng in của bản 16K;
+    bản 12K rộng hơn 7 mm, miếng vẫn nằm gọn trong vùng của nó. Mép dưới vát theo bậc để lớp đáy phơi lâu không làm sai số đo."""
+    J, circle = m3.OpType.Add, lambda d, x, y: m3.CrossSection.circle(d / 2, 96).translate((x, y))
+    box = lambda x, y, w, d: m3.CrossSection.square((w, d)).translate((x, y))
+    face = box(0, 0, 34, 28) + box(12, -7, 10, 9) - box(12, 21, 10, 9)  # lưỡi rộng 10,00 ở mép trước, rãnh rộng 10,00 ở mép sau: đo bằng thước cặp
+    for x, d in zip((3.5, 8, 13, 18.8, 26), (1.0, 1.2, 1.6, 2.0, 3.0)):
+        face -= circle(d + 0.10, x, 5)                               # chốt thép cùng cỡ phải đẩy vào được bằng tay
+    for x, w in zip((3, 6.5, 10, 13.5), (0.1, 0.2, 0.3, 0.4)):
+        face -= box(x, 10, w, 6)
+    g = [face.offset(-c, m3.JoinType.Miter).extrude(0.2).translate((0, 0, z)) for c, z in ((0.45, 0), (0.3, 0.2), (0.15, 0.4))] + [face.extrude(1.8).translate((0, 0, 0.6))]
+    g += [m3.Manifold.cube((w, 6, 3)).translate((x, 10, 2.4)) for x, w in zip((19, 23, 27, 31), (0.2, 0.3, 0.4, 0.6))]
+    g += [m3.Manifold.cylinder(3, d / 2, d / 2, 48).translate((x, 23, 2.4)) for x, d in zip((24.6, 27.6, 30.2, 32.2), (2.0, 1.6, 1.0, 0.6))]
+    one, o = m3.Manifold.batch_boolean(g, J), []
+    for r, y in (("A", 0.25), ("B", -0.25)):
+        for k in range(4):
+            o.append((one - text(f"{r}{k + 1}", 6.0, (1.5, 20.5)).translate((0, 0, 2.0))).translate((W * (k - 1.5) / 4 - 17 + W / 2, D * y - 10.5 + D / 2, 0)))
+    return mesh(m3.Manifold.batch_boolean(o, J))
 
 
 def build(up, find, spill, old_table):
@@ -135,6 +157,8 @@ def build(up, find, spill, old_table):
         for n, m in pcs.items():
             lost, q = spill(m, P.mesh(n), M), m.copy()
             q.apply_transform(M)
+            if f"{joint}--{n}" in TRIM:
+                q = mesh(solid(q) ^ m3.Manifold.cube((2 * TRIM[f"{joint}--{n}"], 200, 1000), True).translate((0, 0, 250)))
             src = "bộ thân dưới, còn khớp"
             if lost > 0.005:                                         # khối đã đổi hình: cắt lại đúng vùng cũ
                 lo, hi = q.bounds

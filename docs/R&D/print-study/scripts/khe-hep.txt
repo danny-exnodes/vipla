@@ -11,7 +11,6 @@ belt_white R2 1.0 1.0 1.0 8.7 | 0.07
 belt_liner R1 0.9 0.9 0.9 0.9 | 0.01
 shin_bone R2 0.8 0.8 0.8 53.1 | 0.3
 shin_crest R2 0.4 0.8 5.9 8.9 | 0.16
-h_helmet R2 0.8 0.8 0.8 0.8 | 0.22
 belt_gold R2 0.6 0.6 0.6 3.9 | 0.35
 front_cover R1 0.5 0.5 0.5 0.5 | None
 buttock_rim R2 0.3 0.3 0.3 0.5 | 0.4
@@ -23,7 +22,6 @@ a_elbow_key R2 0.1 0.1 0.1 0.1 | 0.6
 knee_barrel R1 0.0 0.0 0.0 0.0 | None
 knee_barrel_gap R1 0.0 0.0 0.1 0.1 | None
 ankle_cup_lower_foot R2 0.0 0.0 0.0 0.0 | None
-h_rear_band_l R2 0.0 0.0 0.0 0.0 | 0.45
 thigh_shell_outer R2 0.0 0.0 0.0 0.0 | None
 thigh_gold R1 0.0 0.0 0.0 0.0 | None
 thigh_carbon_rear R1 0.0 0.0 0.0 0.0 | None
@@ -44,3 +42,5 @@ knee_drum_in R1 0.0 0.0 0.0 0.0 | None
 knee_link_bar R1 0.0 0.0 0.0 0.0 | None
 knee_post_frame R1 0.0 0.0 0.0 0.0 | None
 knee_post_insert R2 0.0 0.0 0.0 0.0 | None
+calf_strip R2 0.0 0.0 0.0 0.0 | 0.42
+toe_cap R2 0.0 0.0 0.0 0.0 | None

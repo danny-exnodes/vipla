@@ -16,7 +16,7 @@ Tất cả nằm trong [`logo/v2/files/`](logo/v2/files/), nền trong suốt.
 | Một màu vàng: ép nhũ, mạ, đồng | `…_gold.svg` / `.png` | `…_gold.svg` / `.png` |
 | Logo 3D, nền trong suốt | [`guideline/3d/`](guideline/3d/) `vipla-logo_3d-….png`, mô hình `vipla-logo_3d.glb` | như bên trái |
 | Mockup trên hộp và vật liệu | [`guideline/mockup/`](guideline/mockup/) | |
-| Kết video | | [`logo/v2/vipla-logo-sting_v2.mp4`](logo/v2/vipla-logo-sting_v2.mp4) (11 giây, nhạc Danny chọn ngày 24/12/2026) hoặc ảnh tĩnh `vipla-logo-sting_v1_still.png`. **Đăng công khai phải ghi "nhạc do AI tạo"**; không ghi được thì dùng `vipla-logo-sting_v1.mp4` |
+| Kết video | | `vipla-logo-sting_v2.mp4` (11 giây, nhạc Danny chọn ngày 24/12/2026; từ 25/12/2026 chỉ còn trên Drive, thư mục `VIPLA`, tên `logo-cutscene_demo_c-ost.mp4`) hoặc ảnh tĩnh `vipla-logo-sting_v1_still.png`. **Đăng công khai phải ghi "nhạc do AI tạo"**; không ghi được thì dùng `vipla-logo-sting_v1.mp4`, cũng trên Drive |
 
 - Ưu tiên SVG: phóng to bao nhiêu cũng nét. PNG dành cho nơi không nhận SVG.
 - Rộng dưới 20 mm (đắp nổi, khắc: 30 mm) hoặc 64 điểm ảnh thì dùng chữ V, vì chữ VIPLA không còn đọc rõ.

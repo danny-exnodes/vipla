@@ -42,7 +42,7 @@ elif sys.argv[1] == "saga":
     for f in (f"{n}.wav", f"{n}_moc.json"):
         shutil.copy(X / f, LIB / "ost" / f)
     y = K.load(X / f"{n}.wav")
-    put(dict(file=f"music/ost/{n}.wav", use="nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố', không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py", seconds=round(y.shape[1] / K.SR, 1), bpm=120.0, key="D minor → E", drops=[52.0, 100.0, 116.0], lufs=round(K.loud(y)[0], 1), source="MiniMax Music 3 (saga120_s52, titan-choir_s13, colossus_s14, forge_s13) + dây, hợp xướng, kèn, trầm, trống và giai điệu soạn bằng mã", licence=MM))
+    put(dict(file=f"music/ost/{n}.wav", use="nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố' (bản 4, Danny duyệt 24/12/2026), không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py", seconds=round(y.shape[1] / K.SR, 1), bpm=120.0, key="D minor → E", drops=[52.0, 100.0, 116.0], lufs=round(K.loud(y)[0], 1), source="MiniMax Music 3 (saga120_s52, titan-choir_s13, colossus_s14, forge_s13) + dây, hợp xướng, kèn, trầm, trống và giai điệu soạn bằng mã", licence=MM))
 else:
     X = pathlib.Path(sys.argv[2])
     n = "vipla-ost_co-may-thuc-giac"

@@ -1,13 +1,13 @@
 {
- "what": "Kiểm độc lập cả robot VPII trên bản giao 24/12/2026, quy tắc avoid 24 hộp lúc 16:20 (305 loại, 519 khối, 292 bước). Tính trên máy, chưa in mảnh nào.",
+ "what": "Kiểm độc lập cả robot VPII trên bản giao 25/12/2026 lúc 00:45, đầu theo phương án A, quy tắc avoid 26 hộp, pelvis_frame có lỗ luồn dây (296 loại, 510 khối, 283 bước). Tính trên máy, chưa in mảnh nào.",
  "tool": "docs/vipla/tools/lower-body/check_whole.py",
  "input": "docs/vipla/armors/Tusker/vpii-modular/whole-robot",
- "input_sha256_12": "aee94e401da0",
+ "input_sha256_12": "cdcc81bb9cde",
  "complete": true,
  "passed": {
   "solids": true,
   "static": true,
-  "motion": false,
+  "motion": true,
   "assembly": true,
   "self_tests": true
  },
@@ -151,9 +151,9 @@
   }
  },
  "solids": {
-  "part_types": 305,
-  "solids": 519,
-  "stl_files": 305,
+  "part_types": 296,
+  "solids": 510,
+  "stl_files": 296,
   "not_closed": [],
   "not_positive": [],
   "more_than_one_body": {},
@@ -224,11 +224,11 @@
     "manifest": 36.1
    }
   },
-  "no_volume_in_manifest": 165,
+  "no_volume_in_manifest": 156,
   "files_without_manifest_row": [],
   "parts_not_in_exactly_one_body": [],
   "bodies_name_unknown_parts": [],
-  "mounted_in_robot": 304,
+  "mounted_in_robot": 295,
   "not_mounted": [
    "stand_plug"
   ],
@@ -320,8 +320,8 @@
  },
  "static": {
   "passed": true,
-  "solids": 519,
-  "pairs_near": 2414,
+  "solids": 510,
+  "pairs_near": 2394,
   "over_limit": 53,
   "declared_press_fits": [
    {
@@ -1002,17 +1002,6 @@
     ]
    },
    {
-    "a": "M:t_chest_core",
-    "b": "L:t_lower",
-    "mm3": 0.016,
-    "thick_mm": 0.06,
-    "at": [
-     -32.7,
-     -39.3,
-     338.5
-    ]
-   },
-   {
     "a": "M:front_cover",
     "b": "M:crotch_plate",
     "mm3": 0.009,
@@ -1021,6 +1010,17 @@
      0.1,
      30.4,
      240.0
+    ]
+   },
+   {
+    "a": "M:t_chest_core",
+    "b": "L:t_lower",
+    "mm3": 0.016,
+    "thick_mm": 0.06,
+    "at": [
+     -32.7,
+     -39.3,
+     338.5
     ]
    },
    {
@@ -1046,17 +1046,6 @@
     ]
    },
    {
-    "a": "L:a_cuff",
-    "b": "L:a_blade_low",
-    "mm3": 0.0102,
-    "thick_mm": 0.009,
-    "at": [
-     -117.9,
-     3.1,
-     231.3
-    ]
-   },
-   {
     "a": "R:knee_hub_out",
     "b": "R:knee_drum_out",
     "mm3": 0.0315,
@@ -1065,6 +1054,17 @@
      54.6,
      -6.1,
      146.2
+    ]
+   },
+   {
+    "a": "L:a_cuff",
+    "b": "L:a_blade_low",
+    "mm3": 0.0102,
+    "thick_mm": 0.009,
+    "at": [
+     -117.9,
+     3.1,
+     231.3
     ]
    },
    {
@@ -1081,7 +1081,7 @@
   ]
  },
  "motion": {
-  "passed": false,
+  "passed": true,
   "what": "mm³ là phần chồng THÊM so với tư thế thẳng; cặp có 'reason' là chỗ cọ đã khai hoặc sai số lưới đa giác",
   "single_joint": {
    "joints": 24,
@@ -1288,7 +1288,19 @@
     "R.elbow": -57.537,
     "R.wrist": 8.592
    },
-   "lean_pose_allowed_by_rules": true,
+   "lean_pose_allowed_by_rules": false,
+   "bow_pose": {
+    "waist_yaw": -1.062,
+    "crunch": -25.0,
+    "L.hip_pitch": -1.125,
+    "L.hip_roll": 0.904,
+    "L.knee": 3.99,
+    "L.shoulder_pitch": -19.997,
+    "L.arm_twist": -1.983,
+    "L.elbow": 63.458,
+    "L.wrist": 3.374
+   },
+   "bow_pose_allowed_by_rules": false,
    "contacts": {
     "lỗ hổng đã biết, tay trái": [
      [
@@ -1316,7 +1328,7 @@
       ]
      ]
     ],
-    "lỗ hổng cúi người, chân thẳng": [
+    "lỗ hổng ngả người, chân thẳng": [
      [
       38.5926,
       0.0,
@@ -1326,6 +1338,45 @@
        66.2,
        -1.9,
        189.6
+      ]
+     ]
+    ],
+    "lỗ hổng cúi người, tay ra sau": [
+     [
+      40.3612,
+      0.0,
+      "L:thigh_shell_outer",
+      "L:a_hand",
+      [
+       -57.6,
+       24.7,
+       252.2
+      ]
+     ]
+    ],
+    "lỗ hổng tay chạm nắp gối": [
+     [
+      5.6842,
+      0.0,
+      "L:knee_cap",
+      "L:a_hand",
+      [
+       -94.0,
+       99.9,
+       194.2
+      ]
+     ]
+    ],
+    "lỗ hổng người thẳng, chân nhấc": [
+     [
+      9.5919,
+      0.0,
+      "L:thigh_shell_outer",
+      "L:a_hand",
+      [
+       -67.5,
+       44.7,
+       220.2
       ]
      ]
     ]
@@ -1342,89 +1393,15 @@
    "how": "Mỗi lượt bốc 25 tư thế được phép, lấy tư thế gần nhất rồi nhích các góc 400 lần để cẳng tay, bàn tay lại gần một đích (đùi, gối, ống chân, hông, thân) mà vẫn trong quy tắc; tư thế cuối đo chồng lấn thật.",
    "rules_now": {
     "searches": 800,
-    "touching": 9,
+    "touching": 0,
     "closest_mm": [
-     0.55,
-     0.56,
-     0.73,
-     0.95,
-     1.0
+     2.68,
+     3.02,
+     3.18,
+     3.21,
+     3.21
     ],
-    "contacts": [
-     {
-      "a": "L:thigh_shell_outer",
-      "b": "L:a_hand",
-      "times": 7,
-      "worst_mm3": 40.361,
-      "at": [
-       -57.6,
-       24.7,
-       252.2
-      ],
-      "pose": {
-       "waist_yaw": -1.062,
-       "crunch": -25.0,
-       "L.hip_pitch": -1.125,
-       "L.hip_roll": 0.904,
-       "L.knee": 3.99,
-       "L.shoulder_pitch": -19.997,
-       "L.arm_twist": -1.983,
-       "L.elbow": 63.458,
-       "L.wrist": 3.374
-      },
-      "where": "dò mới 46",
-      "reason": null
-     },
-     {
-      "a": "R:thigh_shell_outer",
-      "b": "R:a_hand",
-      "times": 2,
-      "worst_mm3": 6.728,
-      "at": [
-       59.5,
-       26.8,
-       232.9
-      ],
-      "pose": {
-       "waist_yaw": -1.509,
-       "crunch": -24.974,
-       "R.hip_pitch": 0.677,
-       "R.hip_roll": -0.423,
-       "R.knee": -0.551,
-       "R.shoulder_pitch": -19.97,
-       "R.shoulder_roll": 0.217,
-       "R.arm_twist": -1.833,
-       "R.elbow": 59.544,
-       "R.wrist": -27.883
-      },
-      "where": "dò mới 671",
-      "reason": null
-     },
-     {
-      "a": "L:hip_well",
-      "b": "L:a_hand",
-      "times": 1,
-      "worst_mm3": 1.38,
-      "at": [
-       -58.0,
-       20.9,
-       250.1
-      ],
-      "pose": {
-       "waist_yaw": 0.202,
-       "crunch": -25.0,
-       "L.hip_pitch": -9.651,
-       "L.hip_roll": 0.943,
-       "L.knee": 52.307,
-       "L.shoulder_pitch": -20.0,
-       "L.arm_twist": -1.998,
-       "L.elbow": 65.147,
-       "L.wrist": 12.215
-      },
-      "where": "dò mới 288",
-      "reason": null
-     }
-    ]
+    "contacts": []
    },
    "old_rules_as_control": {
     "meaning": "Dò y như vậy với 20 hộp avoid cũ: phải tìm ra chỗ chạm, nếu không thì phép dò vô nghĩa.",
@@ -1888,17 +1865,17 @@
   "rule": "đạt = thông, hoặc chỗ chạm nằm trong độ uốn ngàm / gân ép đã khai của bước",
   "numbering": "số bước đếm từ 0",
   "upper": {
-   "steps": "138 đến 291",
-   "steps_replayed": 154,
+   "steps": "138 đến 282",
+   "steps_replayed": 145,
    "right_side_replayed_too": 21,
-   "clear": 55,
-   "explained": 120,
+   "clear": 48,
+   "explained": 118,
    "blocked": [],
    "snap_named_but_nothing_bends": [],
    "by_kind": {
-    "ngàm có tên trong bước": 107,
+    "ngàm có tên trong bước": 103,
     "ngàm có tên trong bước, kèm vết rất nhỏ sâu hơn độ uốn": 1,
-    "ngàm có tên, bước không ghi nó bám mảnh nào": 15
+    "ngàm có tên, bước không ghi nó bám mảnh nào": 16
    },
    "light_undeclared": [],
    "snap_without_partner": [
@@ -1983,7 +1960,7 @@
      "depth_mm": 0.183
     },
     {
-     "step": 266,
+     "step": 263,
      "side": "L",
      "pair": [
       "M:h_helmet",
@@ -1993,7 +1970,7 @@
      "depth_mm": 0.07
     },
     {
-     "step": 267,
+     "step": 264,
      "side": "L",
      "pair": [
       "M:h_side_panel_l",
@@ -2003,7 +1980,17 @@
      "depth_mm": 0.07
     },
     {
-     "step": 268,
+     "step": 266,
+     "side": "L",
+     "pair": [
+      "M:h_rear_vent",
+      "M:h_rear_panel"
+     ],
+     "extra_mm3": 0.076,
+     "depth_mm": 0.098
+    },
+    {
+     "step": 267,
      "side": "L",
      "pair": [
       "M:h_side_panel_r",
@@ -2013,7 +2000,7 @@
      "depth_mm": 0.07
     },
     {
-     "step": 269,
+     "step": 268,
      "side": "L",
      "pair": [
       "M:h_rear_panel",
@@ -2023,7 +2010,7 @@
      "depth_mm": 0.07
     },
     {
-     "step": 270,
+     "step": 269,
      "side": "L",
      "pair": [
       "M:h_rear_band_l",
@@ -2033,7 +2020,7 @@
      "depth_mm": 0.07
     },
     {
-     "step": 271,
+     "step": 270,
      "side": "L",
      "pair": [
       "M:h_rear_band_r",
@@ -2043,7 +2030,7 @@
      "depth_mm": 0.07
     },
     {
-     "step": 280,
+     "step": 273,
      "side": "L",
      "pair": [
       "M:h_crown_strip",
@@ -4645,7 +4632,7 @@
      "side": "L",
      "name": "two steel pins for the nod into the neck post (bench)",
      "onto": "h_neck_post",
-     "positions": 109,
+     "positions": 108,
      "moving": 2,
      "obstacles": 1,
      "result": "thông",
@@ -4746,21 +4733,57 @@
     {
      "step": 259,
      "side": "L",
-     "name": "vent into the rear panel, from inside, on the bench",
-     "onto": "h_rear_panel",
+     "name": "copper hose left into the rear cover of the neck, on the bench",
+     "onto": "h_neck_rear",
      "positions": 101,
      "moving": 1,
      "obstacles": 1,
-     "result": "thông",
-     "contacts": []
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_hose_l",
+        "M:h_neck_rear"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
     },
     {
      "step": 260,
      "side": "L",
-     "name": "rear cover of the neck from behind",
-     "onto": "h_neck_post",
+     "name": "copper hose right into the rear cover of the neck, on the bench",
+     "onto": "h_neck_rear",
      "positions": 101,
      "moving": 1,
+     "obstacles": 2,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_hose_r",
+        "M:h_neck_rear"
+       ],
+       "extra_mm3": 0.05,
+       "depth_mm": 0.07,
+       "at": "0.6 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ],
+     "mounted_but_missing_in_against": [
+      "h_neck_hose_l"
+     ]
+    },
+    {
+     "step": 261,
+     "side": "L",
+     "name": "rear cover of the neck with its hoses, from behind",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 3,
      "obstacles": 12,
      "result": "chạm, giải thích được",
      "contacts": [
@@ -4777,57 +4800,13 @@
      ]
     },
     {
-     "step": 261,
-     "side": "L",
-     "name": "copper hose left, from behind",
-     "onto": "h_neck_post",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 13,
-     "result": "thông",
-     "contacts": []
-    },
-    {
      "step": 262,
-     "side": "L",
-     "name": "copper hose right, from behind",
-     "onto": "h_neck_post",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 14,
-     "result": "thông",
-     "contacts": []
-    },
-    {
-     "step": 263,
-     "side": "L",
-     "name": "rod left into the side of the neck",
-     "onto": "h_neck_post",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 15,
-     "result": "thông",
-     "contacts": []
-    },
-    {
-     "step": 264,
-     "side": "L",
-     "name": "rod right into the side of the neck",
-     "onto": "h_neck_post",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 16,
-     "result": "thông",
-     "contacts": []
-    },
-    {
-     "step": 265,
      "side": "L",
      "name": "visor from below, four pegs into the chin bar",
      "onto": "h_skull",
-     "positions": 108,
+     "positions": 110,
      "moving": 1,
-     "obstacles": 17,
+     "obstacles": 15,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4843,13 +4822,13 @@
      ]
     },
     {
-     "step": 266,
+     "step": 263,
      "side": "L",
      "name": "helmet in one piece, from the front and above",
-     "onto": "h_visor",
+     "onto": "h_skull",
      "positions": 138,
      "moving": 1,
-     "obstacles": 18,
+     "obstacles": 16,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4861,27 +4840,17 @@
        "depth_mm": 0.07,
        "at": "0.6 mm",
        "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
-      },
-      {
-       "pair": [
-        "M:h_helmet",
-        "M:h_visor"
-       ],
-       "extra_mm3": 0.197,
-       "depth_mm": 0.125,
-       "at": "1.8 mm",
-       "kind": "ngàm có tên trong bước"
       }
      ]
     },
     {
-     "step": 267,
+     "step": 264,
      "side": "L",
      "name": "side panel left",
      "onto": "h_skull",
      "positions": 101,
      "moving": 1,
-     "obstacles": 19,
+     "obstacles": 17,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4897,13 +4866,57 @@
      ]
     },
     {
-     "step": 268,
+     "step": 265,
+     "side": "L",
+     "name": "black plate onto the left cheek of the neck, over the pitch lock",
+     "onto": "h_neck_post",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 18,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_neck_plate",
+        "M:h_neck_post"
+       ],
+       "extra_mm3": 0.123,
+       "depth_mm": 0.071,
+       "at": "2.8 mm",
+       "kind": "ngàm có tên trong bước"
+      }
+     ]
+    },
+    {
+     "step": 266,
+     "side": "L",
+     "name": "vent into the rear panel, from inside, on the bench",
+     "onto": "h_rear_panel",
+     "positions": 101,
+     "moving": 1,
+     "obstacles": 1,
+     "result": "chạm, giải thích được",
+     "contacts": [
+      {
+       "pair": [
+        "M:h_rear_vent",
+        "M:h_rear_panel"
+       ],
+       "extra_mm3": 0.076,
+       "depth_mm": 0.098,
+       "at": "0.9 mm",
+       "kind": "ngàm có tên, bước không ghi nó bám mảnh nào"
+      }
+     ]
+    },
+    {
+     "step": 267,
      "side": "L",
      "name": "side panel right",
      "onto": "h_skull",
      "positions": 101,
      "moving": 1,
-     "obstacles": 20,
+     "obstacles": 19,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4919,13 +4932,13 @@
      ]
     },
     {
-     "step": 269,
+     "step": 268,
      "side": "L",
      "name": "rear panel with its vent, from behind",
      "onto": "h_skull",
      "positions": 101,
      "moving": 2,
-     "obstacles": 21,
+     "obstacles": 20,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4941,13 +4954,13 @@
      ]
     },
     {
-     "step": 270,
+     "step": 269,
      "side": "L",
      "name": "gold band left",
      "onto": "h_skull",
      "positions": 101,
      "moving": 1,
-     "obstacles": 23,
+     "obstacles": 22,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4963,13 +4976,13 @@
      ]
     },
     {
-     "step": 271,
+     "step": 270,
      "side": "L",
      "name": "gold band right",
      "onto": "h_skull",
      "positions": 101,
      "moving": 1,
-     "obstacles": 24,
+     "obstacles": 23,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -4985,101 +4998,13 @@
      ]
     },
     {
-     "step": 272,
-     "side": "L",
-     "name": "knuckle left",
-     "onto": "h_skull",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 25,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_ear_barrel_joint_l",
-        "M:h_skull"
-       ],
-       "extra_mm3": 0.061,
-       "depth_mm": 0.07,
-       "at": "0.6 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 273,
-     "side": "L",
-     "name": "knuckle right",
-     "onto": "h_skull",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 26,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_ear_barrel_joint_r",
-        "M:h_skull"
-       ],
-       "extra_mm3": 0.061,
-       "depth_mm": 0.07,
-       "at": "0.6 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 274,
-     "side": "L",
-     "name": "short barrel into the left knuckle",
-     "onto": "h_ear_barrel_joint_l",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 27,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_ear_barrel",
-        "M:h_ear_barrel_joint_l"
-       ],
-       "extra_mm3": 0.063,
-       "depth_mm": 0.07,
-       "at": "2.7 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 275,
-     "side": "L",
-     "name": "cap into the short barrel",
-     "onto": "h_ear_barrel",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 28,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_ear_barrel_cap",
-        "M:h_ear_barrel"
-       ],
-       "extra_mm3": 0.081,
-       "depth_mm": 0.07,
-       "at": "3.5 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 276,
+     "step": 271,
      "side": "L",
      "name": "ear disc left",
      "onto": "h_side_panel_l",
      "positions": 101,
      "moving": 1,
-     "obstacles": 29,
+     "obstacles": 24,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5089,19 +5014,19 @@
        ],
        "extra_mm3": 0.123,
        "depth_mm": 0.07,
-       "at": "2.5 mm",
+       "at": "0.6 mm",
        "kind": "ngàm có tên trong bước"
       }
      ]
     },
     {
-     "step": 277,
+     "step": 272,
      "side": "L",
      "name": "ear disc right",
      "onto": "h_side_panel_r",
      "positions": 101,
      "moving": 1,
-     "obstacles": 30,
+     "obstacles": 25,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5111,63 +5036,19 @@
        ],
        "extra_mm3": 0.123,
        "depth_mm": 0.07,
-       "at": "2.6 mm",
+       "at": "0.9 mm",
        "kind": "ngàm có tên trong bước"
       }
      ]
     },
     {
-     "step": 278,
-     "side": "L",
-     "name": "gold plate left",
-     "onto": "h_visor",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 31,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_visor_plate_l",
-        "M:h_visor"
-       ],
-       "extra_mm3": 0.05,
-       "depth_mm": 0.07,
-       "at": "0.6 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 279,
-     "side": "L",
-     "name": "gold plate right",
-     "onto": "h_visor",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 32,
-     "result": "chạm, giải thích được",
-     "contacts": [
-      {
-       "pair": [
-        "M:h_visor_plate_r",
-        "M:h_visor"
-       ],
-       "extra_mm3": 0.05,
-       "depth_mm": 0.07,
-       "at": "0.6 mm",
-       "kind": "ngàm có tên trong bước"
-      }
-     ]
-    },
-    {
-     "step": 280,
+     "step": 273,
      "side": "L",
      "name": "crown strip over the pegs of the helmet",
      "onto": "h_skull",
      "positions": 101,
      "moving": 1,
-     "obstacles": 33,
+     "obstacles": 26,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5183,24 +5064,24 @@
      ]
     },
     {
-     "step": 281,
+     "step": 274,
      "side": "L",
      "name": "head onto the neck flange, straight down",
      "onto": "pelvis_frame",
      "positions": 101,
-     "moving": 34,
+     "moving": 27,
      "obstacles": 474,
      "result": "thông",
      "contacts": []
     },
     {
-     "step": 282,
+     "step": 275,
      "side": "L",
      "name": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
      "onto": "h_neck_post",
      "positions": 207,
      "moving": 1,
-     "obstacles": 508,
+     "obstacles": 501,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5216,13 +5097,13 @@
      ]
     },
     {
-     "step": 283,
+     "step": 276,
      "side": "L",
      "name": "cover disc of the neck, same way",
      "onto": "h_neck_post",
      "positions": 195,
      "moving": 1,
-     "obstacles": 509,
+     "obstacles": 502,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5238,13 +5119,13 @@
      ]
     },
     {
-     "step": 284,
+     "step": 277,
      "side": "L",
      "name": "front cover of the neck, last, head nodded up",
      "onto": "h_neck_post",
      "positions": 191,
      "moving": 1,
-     "obstacles": 510,
+     "obstacles": 503,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5254,44 +5135,19 @@
        ],
        "extra_mm3": 0.123,
        "depth_mm": 0.07,
-       "at": "mốc 21+0.80",
+       "at": "mốc 21+0.40",
        "kind": "ngàm có tên trong bước"
       }
      ]
     },
     {
-     "step": 285,
-     "side": "L",
-     "name": "steel strut from below into the jaw, on the bench: left",
-     "onto": "h_jaw",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 1,
-     "result": "thông",
-     "contacts": []
-    },
-    {
-     "step": 286,
-     "side": "L",
-     "name": "steel strut from below into the jaw, on the bench: right",
-     "onto": "h_jaw",
-     "positions": 101,
-     "moving": 1,
-     "obstacles": 2,
-     "result": "thông",
-     "contacts": [],
-     "mounted_but_missing_in_against": [
-      "h_visor_strut_l"
-     ]
-    },
-    {
-     "step": 287,
+     "step": 278,
      "side": "L",
      "name": "lip from below into the jaw, on the bench",
      "onto": "h_jaw",
      "positions": 101,
      "moving": 1,
-     "obstacles": 3,
+     "obstacles": 1,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5307,13 +5163,13 @@
      ]
     },
     {
-     "step": 288,
+     "step": 279,
      "side": "L",
      "name": "chin plate from the front into the lip, on the bench",
      "onto": "h_jaw",
      "positions": 101,
      "moving": 1,
-     "obstacles": 4,
+     "obstacles": 2,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5329,13 +5185,13 @@
      ]
     },
     {
-     "step": 289,
+     "step": 280,
      "side": "L",
      "name": "jaw group onto the visor, up and back",
      "onto": "h_visor",
      "positions": 130,
-     "moving": 5,
-     "obstacles": 511,
+     "moving": 3,
+     "obstacles": 504,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5343,21 +5199,21 @@
         "M:h_jaw",
         "M:h_visor"
        ],
-       "extra_mm3": 0.123,
-       "depth_mm": 0.117,
-       "at": "2.6 mm",
+       "extra_mm3": 0.161,
+       "depth_mm": 0.101,
+       "at": "1.6 mm",
        "kind": "ngàm có tên trong bước"
       }
      ]
     },
     {
-     "step": 290,
+     "step": 281,
      "side": "L",
      "name": "round cover left through the jaw into the visor",
      "onto": "h_visor",
      "positions": 189,
      "moving": 1,
-     "obstacles": 516,
+     "obstacles": 507,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5373,13 +5229,13 @@
      ]
     },
     {
-     "step": 291,
+     "step": 282,
      "side": "L",
      "name": "round cover right through the jaw into the visor",
      "onto": "h_visor",
      "positions": 189,
      "moving": 1,
-     "obstacles": 517,
+     "obstacles": 508,
      "result": "chạm, giải thích được",
      "contacts": [
       {
@@ -5417,6 +5273,7 @@
     "knee_pin_lower",
     "knee_pin_upper",
     "knee_skirt",
+    "pelvis_frame",
     "pitch_link",
     "roll_link",
     "sole_pin_1",
@@ -7404,7 +7261,7 @@
   }
  },
  "printing_risk": {
-  "printed_part_types": 221,
+  "printed_part_types": 214,
   "walls": {
    "how": "12000 tia mỗi mảnh, bắn từ mặt vào trong; chỗ mỏng = hai mặt gần song song cách nhau dưới 0,3 mm, vùng từ 1 mm² trở lên",
    "places_under_03": [
@@ -7648,7 +7505,7 @@
   "named_in_letter": {
    "h_skull": {
     "cell_mm": 0.169,
-    "solid_mm3": 9726.7,
+    "solid_mm3": 9617.5,
     "pockets": [
      {
       "mm3": 11.1,
@@ -7678,7 +7535,7 @@
   }
  },
  "not_checked": [
-  "Thể tích 165 loại mảnh thân trên: manifest không ghi nên không có số để so.",
+  "Thể tích 156 loại mảnh thân trên: manifest không ghi nên không có số để so.",
   "Khe hẹp dưới 0,6 mm giữ resin (ví dụ khe ở sole_outsole trong thư): cách đo dùng bi 0,6 mm nên không thấy.",
   "Khi nhiều góc cùng đổi chỉ bốc ngẫu nhiên có đẩy ra biên, không chứng minh được là hết va chạm.",
   "Chỗ cho ngón tay và dụng cụ, lực bấm, độ bền, sai số in, co ngót, độ rơ.",

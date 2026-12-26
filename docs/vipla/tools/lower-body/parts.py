@@ -1,6 +1,6 @@
 """Tên, mã số và nhóm của mọi khối VPII Tusker; dùng chung cho bản in, bản vẽ, Blender và video.
 
-Hai bộ, chọn bằng biến môi trường VIPLA_ROBOT: whole-robot (mặc định, cả robot, 305 loại) và lower-body (bộ cũ: hai chân, hông, khung chậu, 140 loại).
+Hai bộ, chọn bằng biến môi trường VIPLA_ROBOT: whole-robot (mặc định, cả robot, 296 loại) và lower-body (bộ cũ: hai chân, hông, khung chậu, 140 loại).
 Tên và lời của nửa trên nằm ở upper.py.
 
     "$VIPLA_PY" docs/vipla/tools/lower-body/parts.py      → bổ sung mã cho khối mới, in bảng nhóm và các trường hợp giáp ranh
@@ -76,6 +76,7 @@ if WHOLE:
     EDGE_CASES |= upper.EDGE_CASES
 CARE = upper.CARE if WHOLE else {}                                   # {khối: điều phải nhớ khi in, rửa, cắt lớp}
 HOLD = upper.HOLD if WHOLE else {}                                   # {khối: lý do chưa chốt bản in}
+GLASS = {n for n, p in MAN.items() if "black glass" in p["what"]}     # kính đen: manifest ghi màu "black" như nhựa mờ, nhưng mặt phải bóng
 
 
 def group(n):
@@ -119,11 +120,8 @@ RESIN = lambda n: "trắng" if MAN[n]["colour"] in ("white", "gold") else "đen"
 
 
 def resin_kind(n):
-    """Loại resin: theo manifest; manifest nửa trên chỉ ghi "resin" thì theo bảng phân loại vật liệu của bộ này."""
-    if "tough resin" in MAN[n]["what"]:
-        return "dai, kiểu ABS"
-    with open(ROOT / "docs/R&D/print-study/phan-loai-manh.csv", encoding="utf-8-sig") as f:
-        return {"R2": "dai, kiểu ABS", "R1": "kiểu ABS"}[next(r["nhom"] for r in csv.DictReader(f) if r["ten"] == n)]
+    """Danny chốt 25/12/2026: mọi mảnh in cùng một loại resin dai (giãn đứt 35 %)."""
+    return "Jamghe ABS Art Engineer"
 
 
 _MESH = {}

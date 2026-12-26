@@ -6,16 +6,18 @@ Báo cáo trả lời năm câu hỏi: mảnh nào in thường, mảnh nào in 
 
 > **Chiều 24/12 Danny trả lời:** có phòng riêng gắn quạt hút; đồng ý cục nguồn 12 V kín; **không gửi file ra tiệm in ngoài**, tự nghiên cứu và tự in; **servo phải là loại rẻ**, nên STS3032, SC09 và HL-3606-C001 dưới đây không còn là lựa chọn chính. Phương án mới: [`21-servo-gia-re.md`](21-servo-gia-re.md).
 
+> **25/12 Danny đã chốt: máy Elegoo Saturn 4 Ultra 16K và resin Jamghe ABS Art Engineer.** Mọi mảnh phải vừa 211 × 118 × 220 mm. Các chữ "nên chọn", "nên mua" về máy và resin dưới đây là đề xuất ngày 24/12, giữ lại để biết lý do.
+
 ## Tóm tắt
 
-1. **Máy in:** nên chọn máy in resin **Elegoo Saturn 4 Ultra 16K**, giá 13.500.000 đồng ở Meme 3D. Các máy Bambu Lab đã xem đều in sợi nhựa, không hợp với mảnh nào của robot.
-2. **Mảnh nhựa:** cả 221 loại (375 mảnh) nên in resin. Không mảnh nào nên in thường.
-3. **Resin:** dùng một loại resin dai cho tất cả. Thử Jamghe ABS Art Engineer trước, giá 280.000 đồng một lít.
+1. **Máy in, đã chốt 25/12:** máy in resin **Elegoo Saturn 4 Ultra 16K**, giá 13.500.000 đồng ở Meme 3D. Các máy Bambu Lab đã xem đều in sợi nhựa, không hợp với mảnh nào của robot.
+2. **Mảnh nhựa:** cả 214 loại (368 mảnh) nên in resin. Không mảnh nào nên in thường.
+3. **Resin, đã chốt 25/12:** Jamghe ABS Art Engineer cho tất cả, giá 280.000 đồng một lít.
 4. **Servo:** 12 cái STS3032 phải đặt từ nước ngoài. 10 cái SCS0009 có thể thay bằng SC09, có trên trang của một cửa hàng ở TP. HCM. Servo gập bụng vẫn quá tải.
 5. **Kim loại:** 71 loại (122 mảnh). Phần lớn là chốt trơn, cắt từ bốn gói chốt inox giá 516.510 đồng.
 6. **Chỗ khó nhất:** 8 chốt bi rất nhỏ. Chưa có xưởng nào được xác nhận là làm được.
 7. **Thứ tự:** đo servo thật, in 50 mẫu thử, in một chân, rồi mới in cả robot.
-8. **Cần trả lời trước:** sẽ đặt máy in ở phòng nào. Máy in chưa đặt mua (Danny xác nhận sáng 24/12/2026).
+8. **Chỗ đặt máy:** đã có phòng riêng gắn quạt hút.
 
 ## Mảnh nào in thường
 
@@ -43,10 +45,10 @@ In resin là chiếu ánh sáng qua màn hình để làm cứng nhựa lỏng, 
 
 | Loại | Số loại mảnh | Số mảnh | Thể tích | Mảnh nào |
 |---|---|---|---|---|
-| Resin dai | 197 | 329 | 596,9 cm3 | Toàn bộ khung chịu lực, ổ giữ servo, mọi mảnh có chốt bấm, móc hoặc vòng khoá, và các mảnh dài, mỏng |
+| Resin dai | 190 | 322 | 597,9 cm3 | Toàn bộ khung chịu lực, ổ giữ servo, mọi mảnh có chốt bấm, móc hoặc vòng khoá, và các mảnh dài, mỏng |
 | Resin giống ABS (người bán ghi là ABS-like) | 24 | 46 | 38,2 cm3 | `thigh_gold`, `thigh_carbon_rear`, `thigh_gap`, `hip_well`, `thigh_slot`, `knee_cap`, `knee_skirt`, `knee_disc_out`, `knee_disc_in`, `knee_hub_out`, `knee_hub_in`, `knee_drum_out`, `knee_drum_in`, `knee_barrel`, `knee_link_bar`, `knee_barrel_gap`, `knee_post_frame`, `cup_liner_out`, `cup_liner_inn`, `ankle_ring_out`, `front_cover`, `crotch_strut`, `stand_plug`, `t_sternum_pin` |
 
-Resin dai là loại kéo giãn được nhiều trước khi đứt. Resin giống ABS cứng vừa phải, đủ cho mảnh không bị bẻ cong. Danh sách đủ 305 loại mảnh: [`print-study/phan-loai-manh.md`](print-study/phan-loai-manh.md).
+Resin dai là loại kéo giãn được nhiều trước khi đứt. Resin giống ABS cứng vừa phải, đủ cho mảnh không bị bẻ cong. Danh sách đủ 296 loại mảnh: [`print-study/phan-loai-manh.md`](print-study/phan-loai-manh.md).
 
 **Nên dùng một loại resin dai cho cả hai nhóm.** Nhóm thứ hai chỉ chiếm 6 % lượng nhựa. Dùng hai loại thì phải rửa khay và chỉnh máy nhiều lần, tiết kiệm không đáng kể.
 
@@ -100,7 +102,7 @@ Servo là động cơ nhỏ có mạch điều khiển góc. Robot có 22 cái.
 
 | Nhóm | Số lượng | Cách có được |
 |---|---|---|
-| Chốt thép trơn, đường kính 1 đến 4 mm | 97 chốt | Loại 1,5, 2, 3, 4 mm: cắt từ bốn gói chốt inox. Loại 1, 1,2 và 1,6 mm: cắt từ dây thép cứng |
+| Chốt thép trơn, đường kính 1 đến 4 mm | 95 chốt | Loại 1,5, 2, 3, 4 mm: cắt từ bốn gói chốt inox. Loại 1, 1,2 và 1,6 mm: cắt từ dây thép cứng |
 | Đĩa của servo STS3032 | 12 | Mua cùng servo |
 | Ổ bi 684ZZ, cỡ 4 x 9 x 4 mm | 8 | Mua sẵn. Nên mua 10 |
 | Dây thép lò xo uốn hai đầu | 6 | Tự uốn bằng đồ gá. Mỗi loại 1 cái trái, 1 cái phải, đối xứng gương |
@@ -329,7 +331,7 @@ Các nơi đã xem nhưng không đưa vào bảng: Điện tử Khải Định 
 
 ## File kèm theo
 
-- [`print-study/phan-loai-manh.csv`](print-study/phan-loai-manh.csv): 305 loại mảnh, 519 mảnh, có lý do và lưu ý từng loại. File dùng dấu chấm cho số lẻ.
+- [`print-study/phan-loai-manh.csv`](print-study/phan-loai-manh.csv): 296 loại mảnh, 510 mảnh, có lý do và lưu ý từng loại. File dùng dấu chấm cho số lẻ.
 - [`print-study/phan-loai-manh.md`](print-study/phan-loai-manh.md): cùng nội dung, chia theo nhóm, dễ đọc.
 - [`print-study/mua-kim-loai-servo.csv`](print-study/mua-kim-loai-servo.csv): danh sách mua kim loại, servo và đồ điện.
 - [`print-study/scripts/`](print-study/scripts/): các đoạn mã đã tạo ra những bảng trên. Chạy lại theo thứ tự `parts.py`, `measure.py`, `fit.py`, `classify.py`, `slit.py` (lưu kết quả vào `khe-hep.txt`), `sua_phan_loai.py`, `mua_sam.py`.

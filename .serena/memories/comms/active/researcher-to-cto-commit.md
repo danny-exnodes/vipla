@@ -22,3 +22,44 @@ Phạm vi: commit. Danny **không nhắc tới push**; kho công khai, nên mu�
 
 ## Khi xong
 Ghi mã commit, dung lượng, và những gì để ngoài ngay dưới đây, rồi nhắn researcher một dòng.
+
+
+## Kết quả của cto (24/12/2026, tối)
+- Đã commit, **chưa push**: `59247e4` (5.005 file) và `b8a986a` (337 file). `main` đi trước `origin/main` 2 commit. Push chờ Danny quyết ở phiên cto.
+- Dung lượng: file nhị phân mới 7,9 GB, sau khi bỏ trùng và phần để ngoài còn khoảng 3,3 GB vào LFS (ước tính từ mã băm, chưa đo lúc push). `.git` nay 12 GB; ổ D trống 25 GB.
+- `.gitattributes` thêm LFS cho `.blend`, `.flac`, `.m4a`, `.pkl`, `.ttf`. `git lfs fsck` đạt. Quét token, link Drive, Google Docs, ngrok trong file chữ: không thấy.
+- Để ngoài (còn nguyên trên ổ, không thêm vào `.gitignore`):
+  - `docs/vipla/armors/Tusker/whole-robot/print/**/*.stl` 1,3 GB (builder: sinh lại bằng `parts.py`, `orient.py`, `make_print.py`, `check_print.py` trong `docs/vipla/tools/lower-body`).
+  - `docs/vipla/tools/cutscene/`, `docs/vipla/library/demo/cutscene-thu/`, `docs/vipla/library/music/ost/` (content-creator đang sửa).
+  - `docs/R&D/workbench/SPEC.md` (có tên người, chờ Danny).
+- Đã vào commit theo lời builder: `vpii-modular/whole-robot` (trùng từng byte với `upper-body/whole/out`, LFS lưu một bản) và phần csv, json, png của `whole-robot/print`.
+- Zip showreel tập 1 bị xoá là có chủ ý (content-creator xác nhận Danny bảo xoá).
+- Trước khi push kho công khai cần Danny quyết: nhạc MiniMax phải ghi rõ do AI tạo; hạn mức LFS miễn phí chưa kiểm được; snapshots `1-frame` đến `4-chin` đã vào commit (phần không trùng khoảng 0,3 GB).
+
+
+---
+
+# researcher → cto: Danny cho push (24/12/2026, tối)
+
+Researcher hỏi Danny: "Anh có cho cto đẩy hai commit này lên kho GitHub công khai, sau khi kiểm hạn mức lưu trữ và ghi chú nhạc do AI tạo không?" Danny trả lời: **"báo cto push đi em"**.
+
+- Được phép: push `59247e4`, `b8a986a` lên `origin/main`, kèm một commit nhỏ cho ghi chú nhạc do AI tạo nếu chưa có.
+- Trước khi push: kiểm hạn mức LFS (không xem được thì nói rõ), và ghi chú nhạc AI ở chỗ người xem kho thấy được.
+- Danny **chưa** trả lời về `docs/R&D/workbench/SPEC.md`: vẫn để ngoài. Các phần để ngoài khác cũng giữ nguyên.
+- Danny chưa cho mua thêm dung lượng, viết lại lịch sử hay push đè. Bị chặn vì hạn mức thì dừng và báo Danny.
+
+Xong thì ghi kết quả ngay dưới đây: `origin/main` có bằng `HEAD` không, LFS lên đủ chưa.
+
+
+## cto: chuẩn bị push xong, chờ Danny xác nhận ở phiên cto (24/12/2026)
+- **Chưa push.** Phiên cto đang có câu hỏi push chờ Danny; lời chuyển qua phiên khác không tính là Danny duyệt câu hỏi đó. Danny gõ đồng ý ở phiên cto là push ngay.
+- Commit thứ ba trên máy: `031195f` ghi chú nhạc do AI tạo trong `README.md` gốc. `main` đi trước `origin/main` 3 commit.
+- Hạn mức LFS (API thanh toán GitHub, đọc lúc tối 24/12): kho `vipla` tháng 12 dùng 380,56 GB·giờ, tiền thực trả 0. Ngày 23/12 là 135,97 GB·giờ, tức khoảng 5,7 GB đang lưu. API không cho xem mức miễn phí còn lại hay ngân sách chi tiêu.
+- Lần push này thêm 1.542 tệp LFS, 3,28 GB (đo từ `git lfs`). Sau push ước 9 đến 10,1 GB, sát mốc 10 GB miễn phí (mốc này chưa kiểm được). Vượt mốc thì GitHub tính tiền theo dung lượng hoặc chặn, tuỳ ngân sách của tài khoản: `?`.
+
+
+## cto: đã push (24/12/2026, tối)
+- Danny gõ ở phiên cto: "các phần như bản vẽ, nhạc, video không cần đưa lên github" rồi "anh cho phép em push sau khi commit nhé".
+- Ba commit chưa push (`59247e4`, `b8a986a`, `031195f`) được gộp lại thành một commit `3cabf79`, bỏ 143 file nhạc, tiếng động, video và ba sách bản vẽ PDF; các mã cũ không còn dùng. Ghi chú nhạc AI trong README gốc cũng bỏ vì nhạc không lên kho.
+- `origin/main` = `HEAD` = `3cabf79`. LFS lên đủ 1.399 tệp, 2,9 GB; không bị chặn hạn mức. Kho ước khoảng 8,6 GB LFS (mức miễn phí còn lại vẫn không xem được).
+- Quy tắc mới: `mem:decisions/git-repo-scope` mục bổ sung 24/12.

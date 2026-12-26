@@ -1,4 +1,4 @@
-# Phân loại 305 loại mảnh theo cách làm
+# Phân loại 296 loại mảnh theo cách làm
 
 Bảng này do mã tạo ra từ [`phan-loai-manh.csv`](phan-loai-manh.csv) (`scripts/sua_phan_loai.py`), không sửa tay. Số liệu lấy từ mô hình máy tính ngày 24/12/2026. **Chưa in mảnh nào.** Giải thích từ và lời khuyên: [báo cáo 19](../19-in-vat-lieu-nha-cung-cap.md).
 
@@ -7,12 +7,12 @@ MSLA là cách in resin bằng màn hình. FDM là cách in sợi nhựa. Kích 
 | Nhóm | Số loại | Số mảnh | Thể tích cả robot (cm3) |
 |---|---|---|---|
 | Resin ABS-like (R1) | 24 | 46 | 38,2 |
-| Resin dai (R2) | 197 | 329 | 596,9 |
+| Resin dai (R2) | 190 | 322 | 597,9 |
 | In sợi nhựa (F) | 0 | 0 | 0 |
 | Kim loại mua sẵn (M1) | 17 | 32 | 8,8 |
-| Kim loại phải gia công (M2) | 54 | 90 | 7,4 |
+| Kim loại phải gia công (M2) | 52 | 88 | 7,4 |
 | Servo (S) | 13 | 22 | 161,0 |
-| **Cộng** | **305** | **519** | |
+| **Cộng** | **296** | **510** | |
 
 File trong thư mục `stl` chỉ có một bên. Mảnh có 2 bản ở chân, hông, tay thường là một trái, một phải: bên kia phải lật gương.
 
@@ -51,7 +51,7 @@ Mảnh không uốn, không chịu lực servo. Resin ABS-like là đủ. Nếu 
 | `stand_plug` | 1 | hông | 20,0 x 17,5 x 12,2 | 0,73 | MSLA lớp 0,05 mm; khuất, không cần sơn | Không nên FDM: mảnh quá nhỏ |  |
 | `t_sternum_pin` | 2 | thân | 16,7 x 2,6 x 2,6 | 0,08 | MSLA lớp 0,05 mm; sơn vàng kim | Được: tiện đồng thau theo bản vẽ, thân Ø2,6, hai đầu Ø1,5 dài khoảng 1,5, tổng 16,7. Thanh trơn Ø2,5 không lắp được |  |
 
-## Resin dai (R2): 197 loại, 329 mảnh
+## Resin dai (R2): 190 loại, 322 mảnh
 
 Mảnh có chốt xẻ, lưỡi lò xo, móc, vòng khoá, ổ servo, hoặc mảnh dài và mỏng. Cần resin dai: kéo giãn từ 20 % mới đứt.
 
@@ -113,7 +113,7 @@ Mảnh có chốt xẻ, lưỡi lò xo, móc, vòng khoá, ổ servo, hoặc m�
 | `shin_crest` | 2 | chân | 43,8 x 28,0 x 8,4 | 0,46 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | uốn 3,29 %, sát giới hạn 4 %: in mẫu thử trước, ít tháo; đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `ankle_ring_inn` | 2 | chân | 31,8 x 20,0 x 14,6 | 1,29 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lưỡi lò xo, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `thigh_spear` | 2 | chân | 26,2 x 9,4 x 7,3 | 0,20 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `pelvis_frame` | 1 | hông | 73,8 x 60,5 x 39,7 | 21,07 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | FDM chỉ để thử hình và lắp khô: đầu 0,2 mm, PETG. Không dùng thật: lỗ chốt, ổ servo và ổ trượt cần 0,02 đến 0,1 mm | doa lỗ trục 3,98 trước khi ép |
+| `pelvis_frame` | 1 | hông | 73,8 x 60,5 x 39,7 | 20,93 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | FDM chỉ để thử hình và lắp khô: đầu 0,2 mm, PETG. Không dùng thật: lỗ chốt, ổ servo và ổ trượt cần 0,02 đến 0,1 mm | doa lỗ trục 3,98 trước khi ép |
 | `waist_key` | 1 | hông | 15,1 x 4,7 x 1,4 | 0,09 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lưỡi lò xo, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `roll_cover` | 2 | hông | 25,6 x 21,0 x 1,9 | 0,57 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: tay lò xo, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `roll_key` | 2 | hông | 7,7 x 6,5 x 1,2 | 0,05 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lưỡi lò xo, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
@@ -134,7 +134,7 @@ Mảnh có chốt xẻ, lưỡi lò xo, móc, vòng khoá, ổ servo, hoặc m�
 | `t_waist_flange` | 1 | thân | 24,0 x 24,0 x 6,5 | 1,03 | MSLA lớp 0,05 mm; sơn xám kim loại | Nếu t_crunch_flange bằng nhôm tốt hơn thì làm luôn: bốn loại mặt bích này cùng kích thước, một bản vẽ |  |
 | `t_waist_lock_ring` | 1 | thân | 13,1 x 13,1 x 2,0 | 0,13 | MSLA lớp 0,05 mm; khuất, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `t_waist_cover_disc` | 1 | thân | 13,1 x 13,1 x 2,1 | 0,16 | MSLA lớp 0,05 mm; khuất, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
-| `t_crunch_flange` | 1 | thân | 24,0 x 24,0 x 6,6 | 1,03 | MSLA lớp 0,05 mm; khuất, không cần sơn | Có thể làm nhôm phay CNC (thứ tự 4), để chống chùng; không chữa được việc servo gập bụng quá tải: tải lớn nhất 2,23 kg cm, 13 N mỗi chốt, 26 N khi servo kẹt; nhựa chịu lực lâu sẽ chùng |  |
+| `t_crunch_flange` | 1 | thân | 24,0 x 24,0 x 6,6 | 1,03 | MSLA lớp 0,05 mm; khuất, không cần sơn | Có thể làm nhôm phay CNC (thứ tự 4), để chống chùng; không chữa được việc servo gập bụng quá tải: tải lớn nhất 2,24 kg cm, 13 N mỗi chốt, 26 N khi servo kẹt; nhựa chịu lực lâu sẽ chùng |  |
 | `t_crunch_lock_ring` | 1 | thân | 13,1 x 13,1 x 2,0 | 0,13 | MSLA lớp 0,05 mm; khuất, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `t_crunch_cover_disc` | 1 | thân | 13,1 x 13,1 x 2,1 | 0,16 | MSLA lớp 0,05 mm; khuất, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `t_shoulder_flange` | 2 | thân | 24,0 x 24,0 x 6,5 | 1,03 | MSLA lớp 0,05 mm; khuất, không cần sơn | Nếu t_crunch_flange bằng nhôm tốt hơn thì làm luôn: bốn loại mặt bích này cùng kích thước, một bản vẽ |  |
@@ -217,42 +217,35 @@ Mảnh có chốt xẻ, lưỡi lò xo, móc, vòng khoá, ổ servo, hoặc m�
 | `a_uarm_rear` | 2 | tay | 35,0 x 20,7 x 8,5 | 0,67 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `a_uarm_gold` | 2 | tay | 26,0 x 20,5 x 8,9 | 0,58 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `a_uarm_cylinder` | 2 | tay | 25,8 x 6,8 x 6,2 | 0,34 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_skull` | 1 | đầu | 55,1 x 40,9 x 34,1 | 9,78 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | FDM chỉ để thử hình và lắp khô: đầu 0,2 mm, PETG. Không dùng thật: lỗ chốt, ổ servo và ổ trượt cần 0,02 đến 0,1 mm |  |
+| `h_skull` | 1 | đầu | 55,1 x 40,9 x 34,1 | 9,67 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | FDM chỉ để thử hình và lắp khô: đầu 0,2 mm, PETG. Không dùng thật: lỗ chốt, ổ servo và ổ trượt cần 0,02 đến 0,1 mm |  |
 | `h_pitch_key` | 1 | đầu | 25,6 x 16,0 x 1,2 | 0,46 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lưỡi lò xo, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `h_pitch_flange` | 1 | đầu | 23,0 x 23,0 x 6,1 | 1,14 | MSLA lớp 0,03 mm; in màu đen, không cần sơn | Dự phòng: ép moayơ của một đĩa 20 răng mua riêng vào lỗ, vì răng in chưa thử | răng then hoa là giả định: in spline-test-bar trước; tài liệu hãng ghi SCS0009 không kèm phụ kiện; ảnh gói SC09 có đĩa nhựa |
-| `h_neck_post` | 1 | đầu | 47,3 x 27,9 x 26,0 | 4,35 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lỗ và ổ cần 0,02 đến 0,1 mm |  |
-| `h_neck_cheek` | 1 | đầu | 38,3 x 21,2 x 9,9 | 1,56 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp; nhựa cọ nhựa: bôi mỡ PTFE |
+| `h_neck_post` | 1 | đầu | 48,0 x 27,9 x 26,1 | 4,32 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: lỗ và ổ cần 0,02 đến 0,1 mm |  |
+| `h_neck_cheek` | 1 | đầu | 38,3 x 21,2 x 9,9 | 1,57 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp; nhựa cọ nhựa: bôi mỡ PTFE |
 | `h_pitch_ring` | 1 | đầu | 12,1 x 12,1 x 2,1 | 0,11 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `h_pitch_disc` | 1 | đầu | 12,1 x 12,1 x 2,2 | 0,14 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `h_neck_ring` | 1 | đầu | 12,1 x 12,1 x 2,0 | 0,11 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
 | `h_neck_disc` | 1 | đầu | 12,1 x 12,1 x 2,1 | 0,14 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: ngón cài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
-| `h_ear_barrel_joint_l` | 1 | đầu | 11,6 x 10,0 x 9,4 | 0,39 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_ear_barrel_joint_r` | 1 | đầu | 10,1 x 10,0 x 9,9 | 0,43 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_ear_barrel` | 1 | đầu | 13,1 x 9,5 x 9,5 | 0,43 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_ear_barrel_cap` | 1 | đầu | 11,1 x 9,7 x 9,7 | 0,38 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_ear_disc_l` | 1 | đầu | 20,7 x 20,7 x 7,5 | 0,83 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_ear_disc_r` | 1 | đầu | 20,7 x 20,7 x 7,5 | 0,76 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_jaw` | 1 | đầu | 40,9 x 35,3 x 17,5 | 1,14 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_ear_disc_l` | 1 | đầu | 20,7 x 20,7 x 7,5 | 0,76 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_ear_disc_r` | 1 | đầu | 20,7 x 20,7 x 7,5 | 0,75 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_jaw` | 1 | đầu | 40,9 x 34,7 x 17,5 | 1,07 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_jaw_lip` | 1 | đầu | 37,0 x 28,9 x 7,0 | 0,55 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_chin_plate` | 1 | đầu | 17,4 x 7,6 x 4,1 | 0,22 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_jaw_cap_l` | 1 | đầu | 6,4 x 5,5 x 4,8 | 0,03 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_jaw_cap_r` | 1 | đầu | 6,4 x 5,5 x 4,8 | 0,03 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_front` | 1 | đầu | 21,7 x 14,7 x 8,9 | 0,44 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_rear` | 1 | đầu | 19,4 x 14,7 x 8,7 | 0,33 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_hose_l` | 1 | đầu | 14,7 x 5,2 x 2,1 | 0,04 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_hose_r` | 1 | đầu | 15,0 x 4,9 x 2,1 | 0,04 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_rod_l` | 1 | đầu | 10,7 x 4,2 x 1,6 | 0,02 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_neck_rod_r` | 1 | đầu | 10,6 x 4,2 x 1,6 | 0,02 | MSLA lớp 0,05 mm; sơn xám kim loại | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_visor` | 1 | đầu | 35,3 x 26,0 x 18,1 | 1,57 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_visor_plate_l` | 1 | đầu | 5,9 x 4,0 x 2,6 | 0,02 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_visor_plate_r` | 1 | đầu | 5,9 x 3,9 x 2,6 | 0,02 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_helmet` | 1 | đầu | 66,7 x 41,0 x 30,7 | 5,33 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_neck_front` | 1 | đầu | 29,7 x 14,6 x 12,9 | 0,76 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_neck_rear` | 1 | đầu | 31,2 x 25,2 x 18,4 | 1,96 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_neck_hose_l` | 1 | đầu | 18,4 x 4,9 x 1,9 | 0,06 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_neck_hose_r` | 1 | đầu | 18,4 x 4,9 x 1,9 | 0,06 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_neck_plate` | 1 | đầu | 24,8 x 21,1 x 7,3 | 0,74 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_visor` | 1 | đầu | 38,3 x 26,5 x 18,1 | 1,83 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_helmet` | 1 | đầu | 66,7 x 41,0 x 30,6 | 5,47 | MSLA lớp 0,05 mm; sơn trắng bóng | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_rear_vent` | 1 | đầu | 20,6 x 18,4 x 4,4 | 0,13 | MSLA lớp 0,05 mm; in màu đen, không cần sơn | Không FDM: chân gài, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp |  |
-| `h_rear_panel` | 1 | đầu | 34,3 x 29,9 x 10,9 | 1,32 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_rear_band_l` | 1 | đầu | 12,4 x 10,9 x 5,6 | 0,10 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_rear_band_r` | 1 | đầu | 11,5 x 5,8 x 5,5 | 0,04 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_side_panel_l` | 1 | đầu | 41,3 x 33,7 x 11,1 | 1,13 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
-| `h_side_panel_r` | 1 | đầu | 41,6 x 33,1 x 11,1 | 0,96 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_rear_panel` | 1 | đầu | 34,1 x 29,9 x 11,0 | 1,53 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_rear_band_l` | 1 | đầu | 10,3 x 5,8 x 4,8 | 0,04 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_rear_band_r` | 1 | đầu | 10,5 x 5,8 x 4,8 | 0,04 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_side_panel_l` | 1 | đầu | 39,9 x 29,5 x 10,7 | 0,97 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
+| `h_side_panel_r` | 1 | đầu | 39,9 x 29,5 x 10,7 | 0,97 | MSLA lớp 0,05 mm; sơn carbon tối | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 | `h_crown_strip` | 1 | đầu | 41,7 x 20,1 x 10,6 | 0,97 | MSLA lớp 0,05 mm; sơn vàng kim | Không FDM: chốt xẻ, độ ngàm chỉ khoảng 0,1 đến 0,3 mm, và gãy theo lớp | đặt chốt xẻ nằm hoặc nghiêng, không dựng đứng theo lớp |
 
 ## In sợi nhựa (F): 0 loại, 0 mảnh
@@ -283,7 +276,7 @@ Mua về dùng ngay, hoặc chỉ mài lại đầu.
 | `t_shoulder_horn` | 2 | thân | 18,0 x 18,0 x 4,5 | nhôm hoặc thép (theo servo) | mua sẵn: đĩa kim loại Ø18 x 2 của STS3032 | bốn chốt Ø1,6 xuyên bốn lỗ có sẵn trên vòng Ø12 (lỗ ren M2, lõi khoảng 1,57 đến 1,68: thử chốt 1,6 trên đĩa thật); bản vẽ của hãng: đĩa Ø18 x 2, moayơ Ø7, cao 4,5, tám lỗ M2 trên vòng Ø12, then 25 răng Ø4,95; một loại đĩa cho cả 12 chỗ; hỏi người bán bằng văn bản có kèm đĩa kim loại không |
 | `a_roll_horn` | 2 | tay | 18,0 x 18,0 x 4,5 | nhôm hoặc thép (theo servo) | mua sẵn: đĩa kim loại Ø18 x 2 của STS3032 | bốn chốt Ø1,6 xuyên bốn lỗ có sẵn trên vòng Ø12 (lỗ ren M2, lõi khoảng 1,57 đến 1,68: thử chốt 1,6 trên đĩa thật); bản vẽ của hãng: đĩa Ø18 x 2, moayơ Ø7, cao 4,5, tám lỗ M2 trên vòng Ø12, then 25 răng Ø4,95; một loại đĩa cho cả 12 chỗ; hỏi người bán bằng văn bản có kèm đĩa kim loại không |
 
-## Kim loại phải gia công (M2): 54 loại, 90 mảnh
+## Kim loại phải gia công (M2): 52 loại, 88 mảnh
 
 Phải cắt, uốn, khoan hoặc tiện theo kích thước.
 
@@ -341,8 +334,6 @@ Phải cắt, uốn, khoan hoặc tiện theo kích thước.
 | `h_pitch_pin_2` | 1 | đầu | Ø2 x 4,5 | thép không gỉ hoặc thép chốt | cắt từ thanh trơn, vê mép (không ren) | dung sai Ø h8 (0 / -0,014 đến -0,018) hoặc m6, dài +0 / -0,1; cách dễ: mua chốt Ø2 x 5 rồi mài ngắn |
 | `h_neck_pin_3` | 1 | đầu | Ø3 x 4,5 | thép không gỉ hoặc thép chốt | cắt từ thanh trơn, vê mép (không ren) | dung sai Ø h8 (0 / -0,014 đến -0,018) hoặc m6, dài +0 / -0,1; cách dễ: mua chốt Ø3 x 5 rồi mài ngắn |
 | `h_neck_pin_2` | 1 | đầu | Ø2 x 4,5 | thép không gỉ hoặc thép chốt | cắt từ thanh trơn, vê mép (không ren) | dung sai Ø h8 (0 / -0,014 đến -0,018) hoặc m6, dài +0 / -0,1; cách dễ: mua chốt Ø2 x 5 rồi mài ngắn |
-| `h_visor_strut_l` | 1 | đầu | Ø1,2 x 13,4 | thép không gỉ hoặc thép chốt | cắt từ thanh hoặc dây trơn, vê mép | dung sai Ø ± 0,03, dài +0 / -0,1; Ø1,6 và Ø1,2 không có trong dãy chốt định vị thường (1; 1,5; 2; 2,5; 3; 4): cắt từ dây |
-| `h_visor_strut_r` | 1 | đầu | Ø1,2 x 13,4 | thép không gỉ hoặc thép chốt | cắt từ thanh hoặc dây trơn, vê mép | dung sai Ø ± 0,03, dài +0 / -0,1; Ø1,6 và Ø1,2 không có trong dãy chốt định vị thường (1; 1,5; 2; 2,5; 3; 4): cắt từ dây |
 
 ## Servo (S): 13 loại, 22 mảnh
 

@@ -25,7 +25,7 @@ flowchart LR
 | Nắn lên khung | `tools/armor-shell/fit_concept.py` | Khối concept trên khung, chia theo khâu | Ảnh chồng khung |
 | Vỏ | `tools/armor-shell/make_shell.py` | STL từng mảnh, chốt rời | `verify_shell.py` |
 | Bàn in | `tools/resin/resin_plates.py` + PrusaSlicer 2.9.8 (chế độ SLA) | `plate_NN.sl1`, sơ đồ bàn, lượng resin, thời gian | Lỗi cắt lớp = 0 |
-| Chuyển định dạng máy | UVtools 7.2.1 (`UVtoolsCmd`) | File cho máy cụ thể | ? (chưa chọn máy) |
+| Chuyển định dạng máy | Chitubox hoặc phần mềm của Elegoo, đọc bàn STL đã có giá đỡ | `.goo` cho Elegoo Saturn 4 Ultra 16K. File cắt cho bản 12K không dùng được | Lớp đầu chạm bàn, tắt giá đỡ tự động |
 
 Mọi công cụ nằm trong `env/` của dự án: PrusaSlicer và UVtools bản portable ở `env/tools/`, dữ liệu cấu hình của PrusaSlicer ở `env/tools/prusaslicer-data` (`--datadir`), mô hình tách nền ở `env/models/`.
 
@@ -46,9 +46,10 @@ Mọi công cụ nằm trong `env/` của dự án: PrusaSlicer và UVtools bả
 ## 3. Hướng in và giá đỡ
 
 - **Mặt ngoài (mặt bóng) quay lên, mặt trong (phía khung) quay xuống**, rồi nghiêng 30°. Giá đỡ mọc ở mặt trong nên vết chân đỡ không nằm trên mặt nhìn thấy; nghiêng giảm diện tích bóc lớp.
-- Vỏ là mảnh hở (không kín), nên không có bẫy resin; nhưng mặt lõm úp xuống có thể hút chân không khi bóc lớp. Cần kiểm bằng UVtools (Suction cups) khi đã chọn máy: `?`.
+- Vỏ là mảnh hở (không kín), nên không có bẫy resin; nhưng mặt lõm úp xuống có thể hút chân không khi bóc lớp. Bộ cả robot kiểm bằng `tools/lower-body/check_supports.py` (UVtools dò đảo, chỗ hút, chỗ đọng resin).
 - Giá đỡ dạng cây, đầu chạm 0,4 mm, nâng vật 5 mm khỏi đế, có đế (pad).
-- Lớp 0,05 mm; thời gian phơi sáng và lớp đáy theo resin: `?` (giá trị trong `printers/*.ini` chỉ để tính thử).
+- Bộ cả robot Tusker không dùng giá đỡ tự động mà dùng `tools/lower-body/supports.py`: chân đỡ tránh mặt ghép lấy từ mẫu lắp ráp, chỗ không tránh được thì ghi vào `supports.csv` để người in gọt.
+- Lớp 0,05 mm. Thời gian phơi sáng cho cặp Saturn 4 Ultra và Jamghe ABS Art Engineer: `?`, phải tìm bằng phép thử Resin Calibration có sẵn trong máy. Số để bắt đầu thử trên bản 16K, do Meme 3D công bố: đen 2,6 giây, trắng 2,1 giây, 5 lớp đáy 50 giây; cách tìm số đúng bằng bàn `in-thu-0-phoi-sang` nằm trong sách `VPII-Tusker-print-guide.pdf`. Giá trị trong `printers/*.ini` chỉ để tính thử.
 
 ## 4. Hậu kỳ
 
@@ -65,8 +66,8 @@ Resin lỏng gây kích ứng da và hô hấp: găng nitrile, kính, phòng th�
 
 | Mục | Trạng thái |
 |---|---|
-| Máy in resin của farm (khổ bàn, độ phân giải, định dạng file) | ? — đang tính theo máy 16K khổ 211,68 × 118,37 × 220 mm |
-| Loại resin cho vỏ và cho chốt | ? |
+| Máy in resin | Đã chốt 25/12/2026: Elegoo Saturn 4 Ultra 16K, vùng in 211,68 × 118,37 × 220 mm |
+| Loại resin cho vỏ và cho chốt | Đã chốt 25/12/2026: Jamghe ABS Art Engineer (giãn đứt 35 % theo nhà bán). Khác loại "Jamghe ABS-Like" chỉ giãn 5,9 %, giòn |
 | Thông số phơi sáng | ? (cần in thử bảng phơi sáng) |
 | Dung sai chốt trong lỗ lục giác | ? (cần in mẫu thử `snap-fit.md` mục 5 bằng resin) |
 | In màu sẵn hay sơn | ? |

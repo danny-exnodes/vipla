@@ -1,7 +1,7 @@
-D:\Projects\Danny\en-gunpla\docs\R&D\upper-body\whole\out: 305 parts, 519 solids, level full
-motion: 3284 poses, 1259 forbidden ones left out
-pairs: 614 calculated, 68836 remembered; seconds: load 152.48, static 0.08, gaps 0.06, motion 109.81, words 0.07, escape 16.72, order 2.39, total 293.91
-overlaps at rest: 92
+D:\Projects\Danny\en-gunpla\docs\R&D\upper-body\whole\out: 296 parts, 510 solids, level full
+motion: 3317 poses, 1373 forbidden ones left out
+pairs: 845 calculated, 68356 remembered; seconds: load 27.8, static 1.44, gaps 1.14, motion 80.4, words 0.05, escape 40.42, order 7.88, total 167.17
+overlaps at rest: 90
    stand_tube x stand_plug 392.2179 mm3, not mounted
    waist_horn x t_waist_wires 16.0735 mm3, on record
    waist_servo x waist_horn 4.0601 mm3, on record
@@ -88,8 +88,6 @@ overlaps at rest: 92
    h_skull x h_rear_vent 0.0029 mm3, small
    a_cuff x a_fore_strip 0.0027 mm3, small
    R_a_cuff x R_a_fore_strip 0.0027 mm3, small
-   h_visor_strut_r x h_helmet 0.002 mm3, small
-   h_visor_strut_l x h_helmet 0.0019 mm3, small
    thigh_shell_outer x arch_side_out 0.0015 mm3, on record
    thigh_shell_inner x arch_side_in 0.0015 mm3, on record
    R_thigh_shell_outer x R_arch_side_out 0.0015 mm3, on record
@@ -294,7 +292,7 @@ snags on the way in, on record in the build order: 3
    step 30 'post inlay: its stud passes the post and snaps into the bone (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent
    step 83 'outer white shell with hip collar, slot and its half of the black arch': snag of 0.202 mm3 between thigh_shell_outer and thigh_carbon_front, on record in the build order
    step 101 'toe_cap (hooks bent)': hook bends; the file records a snag of 0.078 mm3 with the hook bent
-hooks that bend during assembly: 164
+hooks that bend during assembly: 157
    step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in' 0.0 mm3, strain 2.03 % as declared
    step 6 'horn cap over horn and link, both hooks bent out until they snap behind the rails' 4.778 mm3, strain 1.37 % as declared
    step 10 'clip under both rods, its two hooks spread until they snap over the lower lug of the plate' 0.151 mm3, strain 2.37 % as declared
@@ -429,36 +427,29 @@ hooks that bend during assembly: 164
    step 257 'lock ring into the left cheek, a quarter turn until it clicks' 0.977 mm3, strain 0.48 % as declared
    step 258 'cover disc over the lock' 0.142 mm3, strain 1.25 % as declared
    step 259 'right cheek: trunnion into the skull, pegs into the stub' 0.123 mm3, strain 1.25 % as declared
-   step 260 'vent into the rear panel, from inside, on the bench' 0.021 mm3, strain 2.12 % as declared
-   step 261 'rear cover of the neck from behind' 0.123 mm3, strain 1.25 % as declared
-   step 262 'copper hose left, from behind' 0.04 mm3, strain 2.21 % as declared
-   step 263 'copper hose right, from behind' 0.04 mm3, strain 2.21 % as declared
-   step 264 'rod left into the side of the neck' 0.044 mm3, strain 2.07 % as declared
-   step 265 'rod right into the side of the neck' 0.044 mm3, strain 2.07 % as declared
-   step 266 'visor from below, four pegs into the chin bar' 0.246 mm3, strain 1.28 % as declared
-   step 267 'helmet in one piece, from the front and above' 0.189 mm3, strain 0.9 % as declared
-   step 268 'side panel left' 0.123 mm3, strain 1.25 % as declared
-   step 269 'side panel right' 0.123 mm3, strain 1.25 % as declared
-   step 270 'rear panel with its vent, from behind' 0.184 mm3, strain 1.25 % as declared
-   step 271 'gold band left' 0.061 mm3, strain 1.25 % as declared
-   step 272 'gold band right' 0.061 mm3, strain 1.25 % as declared
-   step 273 'knuckle left' 0.061 mm3, strain 1.28 % as declared
-   step 274 'knuckle right' 0.061 mm3, strain 1.28 % as declared
-   step 275 'short barrel into the left knuckle' 0.063 mm3, strain 1.02 % as declared
-   step 276 'cap into the short barrel' 0.081 mm3, strain 0.73 % as declared
-   step 277 'ear disc left' 0.123 mm3, strain 1.25 % as declared
-   step 278 'ear disc right' 0.123 mm3, strain 1.25 % as declared
-   step 279 'gold plate left' 0.05 mm3, strain 2.37 % as declared
-   step 280 'gold plate right' 0.05 mm3, strain 2.37 % as declared
-   step 281 'crown strip over the pegs of the helmet' 0.123 mm3, strain 1.28 % as declared
-   step 283 'lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up' 0.977 mm3, strain 0.48 % as declared
-   step 284 'cover disc of the neck, same way' 0.142 mm3, strain 1.25 % as declared
-   step 285 'front cover of the neck, last, head nodded up' 0.123 mm3, strain 1.25 % as declared
-   step 288 'lip from below into the jaw, on the bench' 0.246 mm3, strain 2.03 % as declared
-   step 289 'chin plate from the front into the lip, on the bench' 0.102 mm3, strain 2.99 % as declared
-   step 290 'jaw group onto the visor, up and back' 0.123 mm3, strain 1.28 % as declared
-   step 291 'round cover left through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
-   step 292 'round cover right through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
+   step 260 'copper hose left into the rear cover of the neck, on the bench' 0.05 mm3, strain 2.06 % as declared
+   step 261 'copper hose right into the rear cover of the neck, on the bench' 0.05 mm3, strain 2.06 % as declared
+   step 262 'rear cover of the neck with its hoses, from behind' 0.123 mm3, strain 1.25 % as declared
+   step 263 'visor from below, four pegs into the chin bar' 0.246 mm3, strain 1.28 % as declared
+   step 264 'helmet in one piece, from the front and above' 0.157 mm3, strain 0.9 % as declared
+   step 265 'side panel left' 0.123 mm3, strain 1.25 % as declared
+   step 266 'black plate onto the left cheek of the neck, over the pitch lock' 0.123 mm3, strain 1.25 % as declared
+   step 267 'vent into the rear panel, from inside, on the bench' 0.072 mm3, strain 2.12 % as declared
+   step 268 'side panel right' 0.123 mm3, strain 1.25 % as declared
+   step 269 'rear panel with its vent, from behind' 0.184 mm3, strain 1.25 % as declared
+   step 270 'gold band left' 0.061 mm3, strain 1.25 % as declared
+   step 271 'gold band right' 0.061 mm3, strain 1.25 % as declared
+   step 272 'ear disc left' 0.123 mm3, strain 1.25 % as declared
+   step 273 'ear disc right' 0.123 mm3, strain 1.25 % as declared
+   step 274 'crown strip over the pegs of the helmet' 0.123 mm3, strain 1.28 % as declared
+   step 276 'lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up' 0.977 mm3, strain 0.48 % as declared
+   step 277 'cover disc of the neck, same way' 0.142 mm3, strain 1.25 % as declared
+   step 278 'front cover of the neck, last, head nodded up' 0.123 mm3, strain 1.25 % as declared
+   step 279 'lip from below into the jaw, on the bench' 0.246 mm3, strain 2.03 % as declared
+   step 280 'chin plate from the front into the lip, on the bench' 0.102 mm3, strain 2.99 % as declared
+   step 281 'jaw group onto the visor, up and back' 0.161 mm3, strain 1.28 % as declared
+   step 282 'round cover left through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
+   step 283 'round cover right through the jaw into the visor' 0.061 mm3, strain 2.08 % as declared
 servo load, largest of the poses tried: 22
    L.hip_pitch: 0.88 kg cm of 1.5 at {'L.hip_pitch': 39.5, 'L.hip_roll': 0.0, 'L.knee': -1.0, 'L.ankle_pitch': 18.0, 'L.ankle_roll': 0.0, 'R.hip_pitch': 39.5, 'R.hip_roll': 0.0, 'R.knee': -1.0, 'R.ankle_pitch': 18.0, 'R.ankle_roll': 0.0}
    L.hip_roll: 0.69 kg cm of 1.5 at {'L.hip_pitch': 17.5, 'L.hip_roll': 17.656, 'L.knee': -1.0, 'L.ankle_pitch': -18.0, 'L.ankle_roll': 9.0, 'R.hip_pitch': 17.5, 'R.hip_roll': 17.656, 'R.knee': -1.0, 'R.ankle_pitch': -18.0, 'R.ankle_roll': 9.0}
@@ -479,10 +470,10 @@ servo load, largest of the poses tried: 22
    R.shoulder_roll: 0.776 kg cm of 1.5 at {'R.shoulder_roll': 81}
    R.elbow: 0.241 kg cm of 0.75 at {'R.elbow': 70}
    R.wrist: 0.008 kg cm of 0.75 at {'R.elbow': -90}
-   crunch: 2.235 kg cm of 1.5 at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}
+   crunch: 2.237 kg cm of 1.5 at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 90.0, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 90.0, 'crunch': 15.0}
    neck_yaw: 0.018 kg cm of 0.75 at {'crunch': -25.0, 'neck_yaw': -60.0, 'neck_pitch': -20.0}
    neck_pitch: 0.05 kg cm of 0.75 at {'crunch': -25}
-holds (stopped by shape): 135
+holds (stopped by shape): 128
    thigh_inner_black
    hip_disc
    hip_strut
@@ -538,14 +529,9 @@ holds (stopped by shape): 135
    a_uarm_front
    a_uarm_rear
    a_uarm_gold
-   h_ear_barrel_joint_l
-   h_ear_barrel_joint_r
    h_neck_front
    h_neck_rear
-   h_neck_hose_l
-   h_neck_hose_r
-   h_neck_rod_l
-   h_neck_rod_r
+   h_neck_plate
    h_visor
    h_helmet
    h_rear_panel
@@ -573,14 +559,13 @@ holds (stopped by shape): 135
    a_blade_low
    a_fore_vent
    a_uarm_cylinder
-   h_ear_barrel
    h_ear_disc_l
    h_ear_disc_r
    h_jaw
    h_jaw_cap_l
    h_jaw_cap_r
-   h_visor_plate_l
-   h_visor_plate_r
+   h_neck_hose_l
+   h_neck_hose_r
    h_rear_vent
    thigh_shell_outer
    calf_strip
@@ -590,7 +575,6 @@ holds (stopped by shape): 135
    belt_gold
    t_sternum_pin
    a_blade_tip
-   h_ear_barrel_cap
    h_jaw_lip
    thigh_carbon_rear
    thigh_carbon_front
@@ -630,7 +614,7 @@ NO POSITIVE CATCH (does not hold by shape, only by friction): 9
    knee_barrel: only the press fit in knee_block holds it
    knee_link_bar: only the press fit in knee_block holds it
    knee_barrel + knee_link_bar + knee_barrel_gap: only the press fit in knee_block holds it
-NOT TESTED: 56
+NOT TESTED: 58
    walls: how thick they are is not measured (0.6 mm is wanted)
    motion: shoulder_roll is raised to the table least_angle wherever shoulder_pitch asks for it; less than that was not tried
    motion: shoulder_roll is raised to the table least_angle wherever hip_roll asks for it; less than that was not tried
@@ -642,13 +626,13 @@ NOT TESTED: 56
    motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 58 to 81, elbow -60 to 12; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 40 to 65, arm_twist 15 to 45, elbow -30 to 15; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 30, elbow -26 to 70, arm_twist -45 to -2; only the poses 1 degree beside that box were tried
-   motion: not tried because 'avoid' forbids it: shoulder_pitch 15 to 90, shoulder_roll 0 to 66, elbow 5 to 70, arm_twist 15 to 45; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch 15 to 90, shoulder_roll 0 to 74, elbow 5 to 70, arm_twist 15 to 45; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 72, arm_twist -45 to -1; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw -30 to -11; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, crunch -25 to -11; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw 11 to 30; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 45, crunch -25 to -3, arm_twist -45 to -2; only the poses 1 degree beside that box were tried
-   motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 62, crunch -25 to -5; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 65, crunch -25 to -5; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_roll 1 to 20, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: knee 30 to 90, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried
@@ -662,8 +646,10 @@ NOT TESTED: 56
    motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw -30 to -4, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw 4 to 30, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried
    motion: not tried because 'avoid' forbids it: hip_pitch -10 to -1, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to -12, shoulder_roll 0 to 5, elbow 35 to 70; only the poses 1 degree beside that box were tried
+   motion: not tried because 'avoid' forbids it: crunch 5 to 15, shoulder_pitch -20 to 20, shoulder_roll 0 to 8, elbow -90 to -30; only the poses 1 degree beside that box were tried
    motion: poses with both knees bent and less outward hip roll than the table both_knees_alike asks for are left out, the legs may meet there; for legs that bend unequally the table says nothing, the larger value of the two is taken
-   escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 169 frame parts were not searched
+   escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 167 frame parts were not searched
    order: step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in': path not in the file
    order: step 22 'lower crank with its rod along the shaft, crank turned by -20 deg, then turned back': path not in the file
    order: step 35 'wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)': path not in the file
@@ -688,5 +674,5 @@ NOT TESTED: 56
    order: what stands there in step 15, 41, 42, 47, 49 is not in the file, it was taken from the list of the old lower body (order_against.json)
    load: weight of this module only, pelvis fixed, legs hanging; standing and moving are not calculated
 PROBLEMS: 1
-   load: servo crunch must hold 2.235 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}, rated 1.5
+   load: servo crunch must hold 2.237 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 90.0, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 90.0, 'crunch': 15.0}, rated 1.5
 NOT OK (computer estimate, chưa in thử)

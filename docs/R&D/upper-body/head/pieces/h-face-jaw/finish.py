@@ -9,6 +9,7 @@ for n, ops in OPS.items():
     for op in ops:
         p, c = apply(m, n, op, skin, DONE / "stl", BODY); m = m + p if p is not None else m - c
     if n == "h_jaw":
-        o = load(DONE / "stl/h_neck_cheek.stl"); poses = [turn(KIN["joints"]["neck_pitch"], -a) for a in np.arange(LIM[0], LIM[1] + .01, 1.25)]; g = gap(m, o, poses); m = m - clear(m, o, poses); print("  gap to h_neck_cheek", round(g, 3), "->", round(gap(m, o, poses), 3))
+        poses = [turn(KIN["joints"]["neck_pitch"], -a) for a in np.arange(LIM[0], LIM[1] + .01, 1.25)]
+        for o in (load(DONE / "stl/h_neck_cheek.stl"), mirror(load(DONE / "stl/h_neck_cheek.stl"))): g = gap(m, o, poses); m = m - clear(m, o, poses); print("  gap to the cheek of the neck, right and left", round(g, 3), "->", round(gap(m, o, poses), 3))
         m = m - add([Man.cylinder(1.52, 1.12, 1.12, 48).translate((k * 8.2, 30.2, 405.4)) for k in (-1, 1)])
     m = largest(m, n); print(n, "more", round((m - old).volume(), 2), "less", round((old - m).volume(), 2)); save(m, HERE / f"{n}.stl")

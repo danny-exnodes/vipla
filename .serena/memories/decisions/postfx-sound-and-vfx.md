@@ -10,7 +10,8 @@ Danny giao content-creator tự nghiên cứu và làm riêng phần này. Thư 
 | Stable Audio 3 small-sfx | 3,5 GB | Stability Community (miễn phí khi doanh thu < 1 triệu USD/năm) | **đang dùng cho tiếng động**; 120 mẫu trong khoảng 1–2 phút |
 | CLAP larger_clap_general | 0,8 GB | Apache-2.0 | chấm độ khớp lời mô tả |
 | MiniMax Music 3 (int8) | 11,9 GB | MiniMax-Music3 Community License: thương mại được (xin phép riêng khi doanh thu > 20 triệu USD/năm); **video công khai phải ghi rõ nhạc do AI tạo** | **đang dùng cho nhạc phim** từ 24/12: giữ đúng giọng Rê thứ 17/17 bản, không tự hát, nhịp đều; yếu ở dải trầm nên phải phối thêm bè trầm |
-| Stable Audio 3 medium; ACE-Step XL; MOSS-SoundEffect | 9–17 GB | Stability; MIT; Apache-2.0 | chưa thử: thiếu ổ đĩa |
+| ACE-Step 1.5 XL SFT | 12,8 GB | MIT | đã cài 25/12/2026, xem mục riêng bên dưới |
+| Stable Audio 3 medium; MOSS-SoundEffect | 9–17 GB | Stability; Apache-2.0 | chưa thử: thiếu ổ đĩa |
 | YuE2, MMAudio | | CC BY-NC | **không dùng**: cấm thương mại |
 
 Tải bằng `get_models.py` (kiểm sha256, tự dừng nếu ổ D còn dưới 6 GB). Chạy thẳng bằng thư viện của ComfyUI, không cần mở máy chủ: `source docs/vipla/tools/postfx/env.sh` rồi `"$PFX_PY" …`.
@@ -48,13 +49,36 @@ Danny nghe OST đầu: "tạm ổn, nhưng những đoạn chuyển chưa mượ
 - Đo bằng `ost_flow.py`: chỗ hụt tiếng lớn nhất 4 dB (bài cũ 9 dB); CLAP "hùng tráng" 0,28 (cũ 0,19), "hợp xướng" 0,24 (cũ 0,10), "điện tử" 0,22 (cũ 0,13, tức bè tổng hợp vẫn hơi lộ chất máy: tăng lớp `nhac` thì giảm).
 - Tham khảo kỹ thuật (không chép giai điệu): "Portals" của Silvestri là một mạch xây dần (https://motionpictures.org/?p=35921); Avengers Sol thứ sang Mi thứ (https://www.hooktheory.com/theorytab/view/alan-silvestri/the-avengers); Iron Man lấy nhịp máy làm chủ đề (https://en.wikipedia.org/wiki/Iron_Man_(soundtrack)); Final Fantasy ghép hợp xướng với dàn nhạc (https://finalfantasy.fandom.com/wiki/Liberi_Fatali); trận đánh ồn thì chừa chỗ, không chồng thêm tiếng (https://designingsound.org/2007/07/10/interview-with-chris-boyes/).
 
-### Bản 2 và bản 3 của bài hai: bass và trống (24/12, tối)
-- Danny nghe bản 1: "nhạc mới đỉnh, đúng ý anh", xin thêm bass và nhấn mạnh "thùng thùng". Bản 2: "cú thùng thùng làm lại khá hay" nhưng trống "hơi chát", nghe như "1 trống đơn", bass dày mà "không được sâu"; muốn như phim viking: "dồn dập, chắc, trầm, nặng và vang". **Bản 3 chờ Danny nghe**; bản 2 giữ ở `library/music/ost/vipla-ost_nguoi-gac-thanh-pho_ban2.flac` tới khi Danny chọn.
-- **Dàn trống:** `mixkit.dan_trong()` cộng nhiều người đánh lệch nhau 6–11 ms, âm bồi theo mặt trống da thật (1; 1,59; 2,14…), dùi nỉ, **không bẻ méo** (bẻ méo chính là chỗ gây chát). `ost_saga.py`: ba tốp `lon`/`vua`/`khung` (12, 11, 13 người), vang tối 3,8 s.
-- **Dồn dày thì cú nhấn chìm:** bản đầu của dàn trống chỉ còn nổi 1 dB so với ngay trước nó (bản 2: 5 dB). Chữa bằng ba thứ: tách lớp nhấn `NH` khỏi lớp dồn `D`; `nhuong()` cho các bè và lớp dồn lùi trước cú nhấn; `bit()` bịt tiếng ngân cũ 0,1 s trước cú nhấn kế.
-- **Đo bản 3 so với bản 2:** dải 20–45 Hz +5,7 dB; riêng lớp trống 500 Hz–2 kHz −6 dB; cú nhấn nổi 4,7 dB loa lớn (cũ 5,0), 2,8 dB điện thoại (cũ 3,4); chỗ hụt lớn nhất 2 dB. Công cụ: `ost_drums.py`, `ost_flow.py`.
+### ĐÃ CHỐT: nhạc phim "Người gác thành phố" là bản 4 (Danny duyệt tối 24/12/2026: "duyệt bản ost 4 này nha")
+Tệp chính thức: `docs/vipla/library/music/ost/vipla-ost_nguoi-gac-thanh-pho.wav` (127 s, 120 BPM) cùng `_moc.json`. Dựng lại: `ost_saga.py` không thêm cờ. Muốn đổi bài này phải hỏi Danny. Công thức trống của bản 4 là chuẩn cho nhạc cao trào về sau. Đăng công khai thì ghi nhạc có phần do AI tạo.
+
+### Bản 2, 3, 4 của bài hai: trống cao trào (24/12, tối)
+- Bản 1: "nhạc mới đỉnh, đúng ý anh", xin thêm bass và "thùng thùng". Bản 2: "làm lại khá hay" nhưng trống hơi chát, như một trống đơn. **Bản 3 bị chê**: "tệ hơn hẳn bản 2, tiếng trống bị đứt quãng, âm lượng nhỏ không nghe ra được. bản 2 đúng ý rồi, chỉ cần chỉnh cho âm trống đoạn cao trào vang và dày hơn", gợi ý thêm lớp âm và nhạc cụ. Bản 4 chồng thêm lên bản 2 và được duyệt ngay lần nghe đầu.
+- **Vì sao bản 3 hỏng:** bịt tiếng ngân (`bit()`) và cho các bè lùi 7–8 dB trước mỗi cú làm trống nghe ngắt; năng lượng dồn xuống 20–90 Hz nên loa nhỏ không phát ra. Số đo lúc đó (cú nhấn nổi, dải trầm) vẫn đẹp mà tai thì chê: **đừng tin một con số "độ nổi", phải đo cả trống so với nhạc ở loa nhỏ và độ hở giữa hai cú** (`ost_dan.py`).
+- **Luật rút ra:** không bao giờ bịt tiếng ngân của trống; thân trống phải có 90–500 Hz; sửa thì chồng thêm lên bản Danny đã ưng, không viết lại.
+- **Bản 4 = bản 2 nguyên vẹn + bè `hoa`** (`lop_hoa` trong `ost_saga.py`; chạy `--ban2` thì ra đúng bản 2, đã kiểm trùng khít): bốn trống lệch nhau 8–22 ms hai bên, tốp trống da, timpani theo hợp âm, tuba – trombone – kèn cor thấp, cello – contrebasse, giọng nam hô, trống nhỏ chạy nối; nén song song; vang phòng 0,9 s cộng sảnh 4,4 s.
+- Đo ở đoạn chiến đấu, bản 2 → 3 → 4: trống so với các bè khác 1,2 → 2,9 → **4,7** LU; ở loa điện thoại −3,1 → −4,9 → **0,2** LU; hở giữa hai cú −13,1 → −6,8 → −10,3 dB; cú nhấn nổi ở loa lớn 5,0 → 4,7 → 4,3 dB, ở điện thoại 3,4 → 2,8 → 3,4 dB.
+- Nguồn tham khảo phối khí: chồng nhiều cỡ trống, không cho hai trống gõ trùng khít (https://www.musicradar.com/how-to/how-to-program-a-pounding-cinematic-drum-part); chia trống to, vừa, nhỏ theo dải tần (https://www.ujam.com/tutorials/epic-drums-for-video-game-and-film-soundtracks/); nén song song (https://blog.landr.com/mixing-drums); gấp đôi nhịp bằng timpani và dây trầm như "Mars" của Holst (https://www.soundonsound.com/techniques/sampled-orchestra-part7).
 - MiniMax sinh riêng tiếng trống không dùng được (4 bản: sai nhịp, 90–150 BPM thay vì 120, năng lượng dồn vào 500 Hz–2 kHz): trống tự tổng hợp.
-- Nhạc cảnh logo: Danny chọn bản C, builder đã đặt thành `brand/logo/v2/vipla-logo-sting_v2.mp4`.
+- Nhạc cảnh logo: Danny chọn bản C (`vipla-logo-sting_v2.mp4`). **Từ 25/12/2026 video logo không còn trong máy** (Danny cho xoá): cả v1 và bản C (tên `logo-cutscene_demo_c-ost.mp4`) lưu ở thư mục `VIPLA` trên Drive.
+
+## Suno (Danny muốn thử, 25/12/2026; chưa tạo bài nào)
+- "Người gác thành phố" bản 4 vẫn là nhạc chính thức cho tới khi Danny nghe và chọn bài khác.
+- Đọc trên suno.com ngày 25/12/2026: gói miễn phí chỉ có v6-mini, không tải về, không dùng thương mại. Pro 10 USD/tháng có v6.1, 2.500 credit, 20 lượt tải/tháng, được dùng thương mại; gói tự gia hạn. Chỉ bài **tải về qua kênh của Suno theo lượt tải của gói** mới được dùng thương mại; quyền đó giữ nguyên sau khi huỷ gói. Remix do người khác làm từ bài của mình thì không ai được dùng thương mại: tắt quyền remix.
+- Điều khoản cấm robot, scraping, ghi âm lại bài đang phát: **không điều khiển trang suno.com bằng script**. Kênh chính thức cho agent là máy chủ MCP của Suno (https://help.suno.com/en/articles/14551425), Danny tự đăng nhập. Chưa rõ kênh này có tải tệp được không.
+- Tệp tải lên cho Suno quyền dùng rất rộng: không tải OST lên khi Danny chưa đồng ý.
+- Khách "enterprise" phải liên hệ bộ phận bán hàng; điều khoản không định nghĩa rõ.
+- Lời mô tả: `tools/postfx/requests/suno-ost.json`, ba hướng A (sát OST 4), B (hybrid có câu nhạc dễ nhớ), C (trống hội, cồng chiêng, đàn bầu).
+
+## ACE-Step 1.5 XL (Danny giao tìm hiểu, cài và học, 25/12/2026)
+- **Kết quả 25/12/2026:** Danny chốt "ost ko đổi nhé" cho tập 3: giữ OST bản 4, không dùng bản nào trong ba bản thử. Danny không nói lý do, đừng suy ra ACE-Step kém.
+- **Đã cài:** bản XL SFT bf16 + bộ lập dàn ý 0.6B + mã hoá lời 0.6B + VAE = 12,83 GB trong `env/models/audio` (`get_models.py ace-xl`, đã khớp sha256). Mã MIT, thẻ mô hình ghi được dùng nhạc cho thương mại; README của hãng đề nghị ghi rõ có AI. Chạy: máy `"engine": "ace-xl"` trong `audio_gen.py`, qua `gpu_run.py`; dùng khoảng 15,5/16,3 GB VRAM nên không chạy chung việc GPU khác. Bài 127 giây mất khoảng 38 giây (25 bước).
+- **Kết luận: không hơn MiniMax về mọi mặt.** ACE hơn ở nhịp (29/30 bản dài giữ 120 BPM, MiniMax 0/12), độ dài đúng, tốc độ (MiniMax khoảng 197 giây mỗi bài kể cả khâu viết) và **chơi lại được nhạc của mình**. MiniMax hơn ở giọng Rê thứ (bậc ba thứ trội 10/12, ACE 5/30), hợp xướng, độ lên xuống (LRA 16,8 so với 2,9). So sánh chưa cân: MiniMax chạy bản int8 với một lời mô tả có ghi chuỗi hợp âm, 8/12 bản bị ép dài; ACE chạy bf16 và được thử nhiều cấu hình.
+- **Cách dùng đúng:** tự soạn giai điệu, hợp âm, trống; đưa bè không trống làm `ref`, `denoise` 0,5 (sát) tới 0,75 (đổi nhiều nhất mà còn giữ hoà âm, từ 0,82 là vỡ), `chat_am` false, 30 bước; rồi chồng trống đã duyệt. Viết mới từ lời thì phẳng, không theo mốc đoạn, chỉ khoảng 1/4 đúng Rê thứ.
+- Đừng dùng: temperature 0,6; chữ tả tâm trạng để ép giọng thứ; tăng bước quá 25 (số đo gần như không đổi).
+- **Điểm yếu cần tai người:** bộ dò giọng của dự án không gọi bản chơi lại nào (0/19) là Rê thứ dù các nốt vẫn đúng thang; bộ dò này lại kém ở đoạn ngắn. `gen_score.py` đo thêm bộ nốt và bậc ba.
+- Ba bản đã gửi Danny: `env/cache/ace-xl/ung-vien/` (1 = ACE chơi lại dàn nhạc tự soạn, trống của mình, nguồn không có âm thanh MiniMax; 2 = ACE cover cả bài OST; 3 = ACE tự viết). **OST bản 4 vẫn là nhạc chính thức.**
+- Chưa thử: XL turbo, XL base, bộ lập dàn ý 1.7B (3,7 GB, hãng khuyên cho card 16 GB) và 4B (8,4 GB). Bộ lớn hơn chữa được lỗi giọng hay không chỉ là phỏng đoán.
 
 ## Bài học về mô hình
 - ACE-Step không giữ đúng giọng và BPM yêu cầu (hay lệch 1–2 %, giọng lệch hẳn): luôn đo lại rồi co giãn.
@@ -71,4 +95,4 @@ Danny nghe OST đầu: "tạm ổn, nhưng những đoạn chuyển chưa mượ
 ## Giới hạn
 - `logo_vfx.py` gắn riêng với cảnh logo; cảnh khác dùng lại `fx.py` và các đoạn phim trong thư viện.
 - EXR (2,1 GB) và bản nhạc thô nằm ở thư mục tạm trên ổ C, có thể mất; dựng lại từ `requests/*.json` và `logo_passes.py`.
-- Demo ở `library/demo/logo-cutscene/` **không thay** tệp logo chính thức của builder khi Danny chưa duyệt.
+- Các video demo cảnh logo (A, B, B2, C) đã xoá khỏi máy 25/12/2026; ở `library/demo/logo-cutscene/` chỉ còn phần tiếng động.

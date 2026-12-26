@@ -2,7 +2,7 @@
 
 Danny: "tạm thời làm theo hướng pin trong đế. em cho lên bản thiết kế đế luôn đi". Lý do chọn đế: [`../20-cho-dat-pin.md`](../20-cho-dat-pin.md).
 
-**Trạng thái:** Danny đã duyệt hình đế ngày 24/12. Còn phải làm: lỗ dây ở `pelvis_frame`, đầu nối dây, khay mạch, đưa ba khoảng cấm tay vào quy tắc. Chưa in.
+**Trạng thái:** Danny đã duyệt hình đế ngày 24/12. Lỗ dây ở `pelvis_frame` đã khoét tối 24/12. Còn phải làm: đầu nối dây, khay mạch, đưa ba khoảng cấm tay vào quy tắc. Chưa in.
 
 **Bản 2 (chiều 24/12):** Danny: "phần đế em nên thiết kế kiểu chạc 3, thêm 1 thanh nâng chéo chứ không góc vuông sẽ dễ gãy". Khuỷu vuông `post_elbow` được thay bằng `post_fork`: một khối in liền gồm ống ôm trụ, ống ôm tay đỡ và thanh chéo 45 độ nối hai ống. Các góc trong đều bo tròn. Hai ống thép giữ nguyên chiều dài và vị trí lỗ.
 
@@ -25,6 +25,7 @@ Mọi con số dưới đây là tính trên mô hình. Chưa in, chưa cân, ch
 | [`stand-open.png`](pictures/stand-open.png) | mở nắp, thấy chỗ đặt pin và mạch |
 | [`stand-exploded.png`](pictures/stand-exploded.png) | tách rời từng mảnh |
 | [`stand-closed.png`](pictures/stand-closed.png) | đế đóng nắp |
+| [`wire-opening.png`](pictures/wire-opening.png) | lỗ luồn dây ở khung chậu, trước và sau khi khoét |
 
 ## Các mảnh
 
@@ -88,10 +89,15 @@ Thời gian chạy, ước tính thô: khoảng 4 giờ khi 12 servo lớn quay 
 1. Eo xoay từ 15 đến 30 độ (hai phía), bắp tay xoay ra ngoài 0 đến 45, khuỷu gập ra sau từ 15 đến 90.
 2. Vai đưa tới trước 10 đến 50, tay dang 0 đến 25, khuỷu gập ra sau từ 55 đến 90.
 
+## Lỗ luồn dây ở khung chậu (tối 24/12)
+
+Vách cuối ổ cắm ống trong `pelvis_frame` nay có lỗ vuông 8 x 8 mm, vát mép phía trước để không cứa dây. Lỗ rộng đúng bằng lòng ống nên không phụ thuộc loại servo: chỗ hẹp nhất là lòng ống, không phải lỗ. Còn gờ 1 mm quanh lỗ để chặn đầu ống như cũ. Đã kiểm trên cả robot khi đứng yên (`../hip-pelvis/build/wire_check.py`): từ ống có đường rộng ít nhất 5 mm tới rãnh dây ở bụng và tới bốn servo hông; trước khi khoét thì không có đường nào. Chưa vẽ dây, chưa thử khi eo và chân cử động.
+
+![Lỗ luồn dây](pictures/wire-opening.png)
+
 ## Chưa xong
 
-- **`pelvis_frame` phải khoét lỗ** cho dây đi từ ống vào thân: đang có vách mỏng ở y từ -2 đến 0. Chưa sửa.
-- Lỗ ở khung chậu, đầu nối dây và khay mạch phụ thuộc loại servo: xem [`../21-servo-gia-re.md`](../21-servo-gia-re.md). Chờ chốt servo rồi mới vẽ.
+- Đầu nối dây và khay mạch phụ thuộc loại servo: xem [`../21-servo-gia-re.md`](../21-servo-gia-re.md). Chờ chốt servo rồi mới vẽ.
 - Chưa có đầu nối dây ở chậu để tháo robot khỏi đế, chưa vẽ đường dây tới 22 servo.
 - Khay mạch vẽ theo số đo trên trang bán hàng. Chỉ in sau khi đo mạch thật.
 - Đáy đế đang có lỗ 5 mm cho chân cao su loại cắm; sẽ đổi sang rãnh cho vòng cao su.

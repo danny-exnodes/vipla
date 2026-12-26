@@ -17,3 +17,12 @@ Kho: `github.com/danny-exnodes/vipla`, nhánh `main`, remote SSH. Kho **PUBLIC**
 5. `.git` giữ bản sao mọi file LFS (8,2 GB ngày 24/12). **Đừng chạy `git lfs prune` khi còn việc chưa commit:** 3,1 GB nó đòi xoá ngày 24/12 (1.322 file) KHÔNG có trên GitHub, `--verify-remote` không báo vì chưa commit nào nhắc tới chúng. Phải thêm `--verify-unreachable --when-unverified=continue` mới thấy. Trong đó 1,6 GB trùng file đang có trong thư mục làm việc, 1,5 GB là bản cũ chỉ còn ở đó. Researcher đã giữ nguyên.
 6. Ảnh trong `README.md` gốc là file LFS: hiển thị được trên GitHub, mỗi lượt xem tính băng thông LFS.
 7. `user.name` chỉ đặt cục bộ trong kho (`danny-exnodes`); email commit lấy từ cấu hình global và hiện công khai.
+
+
+## Bổ sung 24/12/2026: không đưa nhạc, video, bản vẽ lên GitHub
+- Danny (phiên cto): "các phần như bản vẽ, nhạc, video không cần đưa lên github".
+- `.gitignore` chặn `*.mp4 *.mov *.wav *.flac *.m4a *.mp3 *.ogg` và `docs/vipla/armors/**/drawings/*.pdf`. File loại này đã push trước đó vẫn được theo dõi, chưa gỡ (gỡ hay không: chờ Danny).
+- "Bản vẽ" hiểu là sách bản vẽ PDF; ảnh PNG, mã vẽ, `catalog.json` và README của thư viện vẫn commit.
+- STL trong `whole-robot/print` để ngoài theo builder (sinh lại được), chưa có trong `.gitignore`.
+- Hạn mức LFS: API `users/<tên>/settings/billing/usage?year=&month=` (token keyring có scope `user`) cho số GB·giờ theo ngày; chia 24 ra số GB đang lưu. Không xem được mức miễn phí còn lại.
+- Push kho công khai: cần Danny đồng ý ở chính phiên làm; lời chuyển qua phiên khác không đủ.

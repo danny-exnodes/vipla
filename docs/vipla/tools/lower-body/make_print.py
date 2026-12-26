@@ -3,7 +3,7 @@
     "$VIPLA_PY" docs/vipla/tools/lower-body/make_print.py [--printer <ini>]     → docs/vipla/armors/Tusker/<bộ>/print/
     "$VIPLA_PY" docs/vipla/tools/lower-body/check_print.py                      → print/check.json (chạy ngay sau)
 
-Hướng in lấy từ orient.py; xếp bàn dùng lại tools/resin/resin_plates.py. Mảnh có khoang servo (parts.HOLD) nằm riêng trên các bàn "cho-servo": CHƯA in các bàn đó. Bàn là STL đã xếp, CHƯA có giá đỡ, chưa cắt lớp: máy thật chưa chốt."""
+Hướng in lấy từ orient.py; xếp bàn dùng lại tools/resin/resin_plates.py. Mảnh có khoang servo (parts.HOLD) nằm riêng trên các bàn "cho-servo": CHƯA in các bàn đó. Bàn là STL đã xếp, chưa có giá đỡ: chạy tiếp supports.py và check_supports.py."""
 import argparse
 import csv
 import json
@@ -139,7 +139,11 @@ def table(path, rows):
 
 def test_plates(R, out):
     """Hai bàn in thử: bàn 1 nhỏ, in đầu tiên; bàn 2 các mối còn lại. Mỗi mảnh nằm đúng hướng mà khối thật sẽ in."""
-    pieces = test_pieces.build(lay, find, spill, TEST)
+    def up(n, q):
+        t = lay(n, q)
+        t.metadata["lap"] = move(t.vertices, q.vertices)[0].tolist()  # từ hướng in về vị trí lắp ráp: supports.py cần để biết mặt ghép nằm đâu
+        return t
+    pieces, where = test_pieces.build(up, find, spill, TEST), {}
     (out / "stl").mkdir(exist_ok=True)
     rows, info = [], []
     for k in (1, 2):
@@ -149,12 +153,15 @@ def test_plates(R, out):
             t.apply_translation(-t.bounds[0])
             c = f"T{len(rows) + 1}"
             t.export(out / f"stl/{c}_{file}.stl")
+            where[c] = m.metadata.get("lap")
             items.append((c, t))
             rows.append(dict(ma=c, ban=f"in-thu-{k}", thu_tu=order, mau_noi=joint, tep=file, khoi=n or "", ten=P.VN[n] if n else {"thuoc-lo": "Thước lỗ", "spline-test-bar": "Thanh thử răng"}[joint], cau_hoi=ask, can_them=need, ghi_lai=note, nguon=src))
         info += [{**i, "nhua": "loại sẽ in robot", "trang_thai": "IN ĐẦU TIÊN" if k == 1 else "in sau khi bàn 1 đạt"} for i in R.plates(items, out, f"in-thu-{k}", width=150.0 if k == 1 else 200.0)]
     if [i["ban"] for i in info] != ["in-thu-1", "in-thu-2"]:
         raise SystemExit("DỪNG: mảnh in thử không vừa hai bàn")
     table(out / "test-pieces.csv", rows)
+    test_pieces.exposure(R.W, R.D).export(out / "in-thu-0-phoi-sang.stl")
+    (P.CACHE / "test-poses.json").write_text(json.dumps(where), encoding="utf-8")
     return info, rows
 
 
@@ -192,7 +199,7 @@ def main():
             note = [P.EDGE_CASES.get(n, ""), "DOA LỖ sau khi in, trước khi ép chốt: " + ", ".join(f"Ø{buy_list.vn(d)} cho {' và '.join(C[b].get(side) or '/'.join(C[b].values()) for b in L)}" for d, L in sorted(bore[n].items(), reverse=True)) + " (số ước, chưa thử)" if n in bore else "", "in với trục lỗ răng thẳng đứng" if n in orient.UPRIGHT else "", P.CARE.get(n, ""),
                     f"nằm sát {', '.join(P.VN[k] for k in u['cham_servo'])} (dưới 0,35 mm): đo servo thật rồi in thì chắc hơn" if u["cham_servo"] and n not in P.HOLD else ""]
             rows.append(dict(ma=code, ten=P.VN[n], khoi=n, ben=P.side(n, side), nhom=P.GROUP[P.group(n)], nhua=resin, loai_resin=P.resin_kind(n),
-                             hoan_thien=P.PAINT[p["colour"]], vung_mau_khac=", ".join(COLOUR[c] for c in COLOUR if c != p["colour"] and c in {v[0] for v in p["paint"].values()}),
+                             hoan_thien="Nhựa đen: đánh bóng như kính, không phủ mờ" if n in P.GLASS else P.PAINT[p["colour"]], vung_mau_khac=", ".join(COLOUR[c] for c in COLOUR if c != p["colour"] and c in {v[0] for v in p["paint"].values()}),
                              rong_mm=round(q.extents[0], 1), sau_mm=round(q.extents[1], 1), cao_mm=round(q.extents[2], 1), the_tich_cm3=round(q.volume / 1000, 2), chot_nghieng_do="" if u["chot_nghieng"] is None else int(u["chot_nghieng"]), mat_ngoai_can_do=f"{u['mat_ngoai_can_do'] * 100:.0f} %", mat_ghep_can_do_mm2=u["mat_ghep_can_do_mm2"], trang_thai="CHƯA IN: " + P.HOLD[n] if n in P.HOLD else WAIT, ghi_chu="; ".join(x for x in note if x)))
     info = []
     for g, L in items.items():
@@ -201,7 +208,7 @@ def main():
     table(out / "print-list.csv", [{"ma": r["ma"], "ban_in": where[r["ma"]], **{k: v for k, v in r.items() if k != "ma"}} for r in rows])
     test, trows = test_plates(R, out / "test-pieces")
     buy = buy_list.write(out / "buy-list.csv")
-    (out / "plates.json").write_text(json.dumps(dict(may=[R.W, R.D, R.H], may_in=a.printer.replace("\\", "/").split("/")[-1], ghi_chu="giờ in là ước lượng: số lớp × (phơi + 3 s); resin chưa tính giá đỡ; máy thật chưa chốt",
+    (out / "plates.json").write_text(json.dumps(dict(may=[R.W, R.D, R.H], may_in=a.printer.replace("\\", "/").split("/")[-1], may_that="Elegoo Saturn 4 Ultra 16K (Danny chốt 25/12/2026)", resin="Jamghe ABS Art Engineer", ghi_chu="giờ in là ước lượng: số lớp × (phơi + 3 s); resin chưa tính giá đỡ (xem supports.csv)",
                                                      in_truoc=test, ban=info), ensure_ascii=False, indent=1), encoding="utf-8")
     for i in test + info:
         print(i["ban"], len(i["manh"]), "mảnh", i["cao_mm"], "mm", i["resin_cm3"], "cm³", i["gio_uoc"], "h ·", i["trang_thai"])

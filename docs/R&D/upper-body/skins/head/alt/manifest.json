@@ -132,46 +132,6 @@
    "cover": ""
   },
   {
-   "file": "stl/h_visor_strut_l.stl",
-   "name": "h_visor_strut_l",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "head",
-   "ref": "",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_visor_strut_r.stl",
-   "name": "h_visor_strut_r",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "head",
-   "ref": "",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_visor_plate_l.stl",
-   "name": "h_visor_plate_l",
-   "colour": "gold",
-   "zone": "head",
-   "link": "head",
-   "ref": "visor",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_visor_plate_r.stl",
-   "name": "h_visor_plate_r",
-   "colour": "gold",
-   "zone": "head",
-   "link": "head",
-   "ref": "visor",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
    "file": "stl/h_visor.stl",
    "name": "h_visor",
    "colour": "black",
@@ -192,52 +152,12 @@
    "cover": ""
   },
   {
-   "file": "stl/h_ear_barrel_joint_l.stl",
-   "name": "h_ear_barrel_joint_l",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "head",
-   "ref": "ear_barrel_joint",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
    "file": "stl/h_ear_disc_r.stl",
    "name": "h_ear_disc_r",
    "colour": "gunmetal",
    "zone": "head",
    "link": "head",
    "ref": "ear_disc",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_ear_barrel_joint_r.stl",
-   "name": "h_ear_barrel_joint_r",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "head",
-   "ref": "ear_barrel_joint",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_ear_barrel.stl",
-   "name": "h_ear_barrel",
-   "colour": "white",
-   "zone": "head",
-   "link": "head",
-   "ref": "ear_barrel",
-   "bodies": 1,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_ear_barrel_cap.stl",
-   "name": "h_ear_barrel_cap",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "head",
-   "ref": "ear_barrel",
    "bodies": 1,
    "cover": ""
   },
@@ -282,23 +202,23 @@
    "cover": ""
   },
   {
-   "file": "stl/h_neck_rods.stl",
-   "name": "h_neck_rods",
-   "colour": "gunmetal",
-   "zone": "head",
-   "link": "neck",
-   "ref": "neck",
-   "bodies": 2,
-   "cover": ""
-  },
-  {
-   "file": "stl/h_neck_hoses.stl",
-   "name": "h_neck_hoses",
+   "file": "stl/h_neck_hose_l.stl",
+   "name": "h_neck_hose_l",
    "colour": "gold",
    "zone": "head",
    "link": "neck",
    "ref": "neck_hose",
-   "bodies": 2,
+   "bodies": 1,
+   "cover": ""
+  },
+  {
+   "file": "stl/h_neck_hose_r.stl",
+   "name": "h_neck_hose_r",
+   "colour": "gold",
+   "zone": "head",
+   "link": "neck",
+   "ref": "neck_hose",
+   "bodies": 1,
    "cover": ""
   }
  ]

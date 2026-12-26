@@ -16,7 +16,7 @@ Mẫu thử nghiệm hiện tại: **VPI Tusker** (khung đời I, giáp Tusker)
 | [frames/VPII/](frames/VPII/README.md) | **Khung đời II đang thiết kế**: sinh từ concept, Claude chịu trách nhiệm | Bước 1/7 xong |
 | [frames/VPI/](frames/VPI/) | Khung xương đời I: STL, khớp, điểm bắt giáp, tư thế, tải servo, công cụ kiểm tra va chạm | Dữ liệu đã có; BOM, điện tử, thông số in còn thiếu |
 | [armors/Tusker/](armors/Tusker/) | Bộ giáp Tusker | Concept đã chọn; vỏ giáp sinh bằng mã đạt mọi tiêu chí lắp ráp, thẩm mỹ chưa đạt ([báo cáo](armors/Tusker/shell/REPORT.md)) |
-| [armors/Tusker/whole-robot/](armors/Tusker/whole-robot/README.md) | Cả robot VPII Tusker: tệp in, bàn in thử, sơ đồ lắp ghép có màu, bản vẽ mảnh | Kiểm trên máy (24/12/2026): lắp ráp đạt, quy tắc giới hạn góc còn hai khe hở; chưa in gì; 86 mảnh chờ thử servo SG90 |
+| [armors/Tusker/whole-robot/](armors/Tusker/whole-robot/README.md) | Cả robot VPII Tusker: tệp in, bàn in thử, sơ đồ lắp ghép có màu, bản vẽ mảnh | Đầu theo phương án A. Kiểm trên máy (25/12/2026): lắp ráp và chuyển động đạt; chưa in gì; 86 mảnh chờ thử servo SG90 |
 | [armors/Tusker/lower-body/](armors/Tusker/lower-body/README.md) | Bộ nửa dưới cũ | Đã được `whole-robot` thay thế, chỉ để đối chiếu |
 | [tools/resin/](tools/resin/README.md) | Xếp bàn in resin, cắt lớp có giá đỡ (PrusaSlicer) | Đã chạy cho Tusker resin |
 | [tools/armor-shell/](tools/armor-shell/README.md) | Sinh vỏ giáp từ dữ liệu khung, kiểm va chạm, chốt, khối lượng | Đã chạy cho VPI Tusker |

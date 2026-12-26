@@ -2,11 +2,11 @@
  "root": "D:\\Projects\\Danny\\en-gunpla\\docs\\R&D\\upper-body\\whole\\out",
  "level": "full",
  "note": "chưa in thử",
- "parts": 305,
- "solids": 519,
+ "parts": 296,
+ "solids": 510,
  "ok": false,
  "problems": [
-  "load: servo crunch must hold 2.235 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 67.5, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 67.5, 'crunch': 15.0}, rated 1.5"
+  "load: servo crunch must hold 2.237 kg cm at {'L.shoulder_pitch': -20.0, 'L.shoulder_roll': 0.0, 'L.arm_twist': 0.0, 'L.elbow': -90.0, 'L.wrist': 90.0, 'R.shoulder_pitch': -20.0, 'R.shoulder_roll': 0.0, 'R.arm_twist': 0.0, 'R.elbow': -90.0, 'R.wrist': 90.0, 'crunch': 15.0}, rated 1.5"
  ],
  "not_tested": [
   "walls: how thick they are is not measured (0.6 mm is wanted)",
@@ -20,13 +20,13 @@
   "motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 58 to 81, elbow -60 to 12; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: shoulder_pitch 50 to 90, shoulder_roll 40 to 65, arm_twist 15 to 45, elbow -30 to 15; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 30, elbow -26 to 70, arm_twist -45 to -2; only the poses 1 degree beside that box were tried",
-  "motion: not tried because 'avoid' forbids it: shoulder_pitch 15 to 90, shoulder_roll 0 to 66, elbow 5 to 70, arm_twist 15 to 45; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch 15 to 90, shoulder_roll 0 to 74, elbow 5 to 70, arm_twist 15 to 45; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 72, arm_twist -45 to -1; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw -30 to -11; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 21 to 45, shoulder_pitch -20 to 50, crunch -25 to -11; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, shoulder_pitch -20 to 50, waist_yaw 11 to 30; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to 45, crunch -25 to -3, arm_twist -45 to -2; only the poses 1 degree beside that box were tried",
-  "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 62, crunch -25 to -5; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 65, crunch -25 to -5; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_roll 1 to 20, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 1 to 45, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: knee 30 to 90, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
@@ -40,8 +40,10 @@
   "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw -30 to -4, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch 10 to 45, waist_yaw 4 to 30, shoulder_pitch -20 to 50, shoulder_roll 0 to 12; only the poses 1 degree beside that box were tried",
   "motion: not tried because 'avoid' forbids it: hip_pitch -10 to -1, shoulder_pitch -20 to 60, elbow -90 to -18; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: shoulder_pitch -20 to -12, shoulder_roll 0 to 5, elbow 35 to 70; only the poses 1 degree beside that box were tried",
+  "motion: not tried because 'avoid' forbids it: crunch 5 to 15, shoulder_pitch -20 to 20, shoulder_roll 0 to 8, elbow -90 to -30; only the poses 1 degree beside that box were tried",
   "motion: poses with both knees bent and less outward hip roll than the table both_knees_alike asks for are left out, the legs may meet there; for legs that bend unequally the table says nothing, the larger value of the two is taken",
-  "escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 169 frame parts were not searched",
+  "escape: only shifts, in the straight pose; no turning, no bending; right parts are taken as mirror images of the left ones; 167 frame parts were not searched",
   "order: step 2 'servo lock over the case onto the ears, then 2.4 mm up under the four lips; finger pressed in': path not in the file",
   "order: step 22 'lower crank with its rod along the shaft, crank turned by -20 deg, then turned back': path not in the file",
   "order: step 35 'wire of the front plate fed into the lever: its tail through the bore, then a quarter turn (bench)': path not in the file",
@@ -67,14 +69,14 @@
   "load: weight of this module only, pelvis fixed, legs hanging; standing and moving are not calculated"
  ],
  "times": {
-  "load": 152.48,
-  "static": 0.08,
-  "gaps": 0.06,
-  "motion": 109.81,
-  "words": 0.07,
-  "escape": 16.72,
-  "order": 2.39,
-  "total": 293.91
+  "load": 27.8,
+  "static": 1.44,
+  "gaps": 1.14,
+  "motion": 80.4,
+  "words": 0.05,
+  "escape": 40.42,
+  "order": 7.88,
+  "total": 167.17
  },
  "static": [
   {
@@ -676,20 +678,6 @@
    "a": "R_a_cuff",
    "b": "R_a_fore_strip",
    "mm3": 0.0027,
-   "state": "small",
-   "moving": false
-  },
-  {
-   "a": "h_visor_strut_r",
-   "b": "h_helmet",
-   "mm3": 0.002,
-   "state": "small",
-   "moving": false
-  },
-  {
-   "a": "h_visor_strut_l",
-   "b": "h_helmet",
-   "mm3": 0.0019,
    "state": "small",
    "moving": false
   },
@@ -1630,8 +1618,8 @@
   "R_a_shoulder_roll_servo x R_a_roll_horn"
  ],
  "motion": {
-  "poses": 3284,
-  "forbidden_poses": 1259,
+  "poses": 3317,
+  "forbidden_poses": 1373,
   "no_solution": [],
   "hook_bends": [
    {
@@ -1703,7 +1691,7 @@
  },
  "words": [],
  "escape": {
-  "searched": 0,
+  "searched": 7,
   "holds": [
    "thigh_inner_black",
    "hip_disc",
@@ -1760,14 +1748,9 @@
    "a_uarm_front",
    "a_uarm_rear",
    "a_uarm_gold",
-   "h_ear_barrel_joint_l",
-   "h_ear_barrel_joint_r",
    "h_neck_front",
    "h_neck_rear",
-   "h_neck_hose_l",
-   "h_neck_hose_r",
-   "h_neck_rod_l",
-   "h_neck_rod_r",
+   "h_neck_plate",
    "h_visor",
    "h_helmet",
    "h_rear_panel",
@@ -1795,14 +1778,13 @@
    "a_blade_low",
    "a_fore_vent",
    "a_uarm_cylinder",
-   "h_ear_barrel",
    "h_ear_disc_l",
    "h_ear_disc_r",
    "h_jaw",
    "h_jaw_cap_l",
    "h_jaw_cap_r",
-   "h_visor_plate_l",
-   "h_visor_plate_r",
+   "h_neck_hose_l",
+   "h_neck_hose_r",
    "h_rear_vent",
    "thigh_shell_outer",
    "calf_strip",
@@ -1812,7 +1794,6 @@
    "belt_gold",
    "t_sternum_pin",
    "a_blade_tip",
-   "h_ear_barrel_cap",
    "h_jaw_lip",
    "thigh_carbon_rear",
    "thigh_carbon_front",
@@ -1859,7 +1840,7 @@
   ]
  },
  "order": {
-  "steps": 292,
+  "steps": 283,
   "hook_bends": [
    {
     "step": 1,
@@ -3182,17 +3163,27 @@
    },
    {
     "step": 259,
-    "name": "vent into the rear panel, from inside, on the bench",
-    "mm3": 0.021,
+    "name": "copper hose left into the rear cover of the neck, on the bench",
+    "mm3": 0.05,
     "between": [
-     "h_rear_vent",
-     "h_rear_panel"
+     "h_neck_hose_l",
+     "h_neck_rear"
     ],
-    "strain_percent": 2.12
+    "strain_percent": 2.06
    },
    {
     "step": 260,
-    "name": "rear cover of the neck from behind",
+    "name": "copper hose right into the rear cover of the neck, on the bench",
+    "mm3": 0.05,
+    "between": [
+     "h_neck_hose_r",
+     "h_neck_rear"
+    ],
+    "strain_percent": 2.06
+   },
+   {
+    "step": 261,
+    "name": "rear cover of the neck with its hoses, from behind",
     "mm3": 0.123,
     "between": [
      "h_neck_rear",
@@ -3201,47 +3192,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 261,
-    "name": "copper hose left, from behind",
-    "mm3": 0.04,
-    "between": [
-     "h_neck_hose_l",
-     "h_neck_post"
-    ],
-    "strain_percent": 2.21
-   },
-   {
     "step": 262,
-    "name": "copper hose right, from behind",
-    "mm3": 0.04,
-    "between": [
-     "h_neck_hose_r",
-     "h_neck_post"
-    ],
-    "strain_percent": 2.21
-   },
-   {
-    "step": 263,
-    "name": "rod left into the side of the neck",
-    "mm3": 0.044,
-    "between": [
-     "h_neck_rod_l",
-     "h_neck_post"
-    ],
-    "strain_percent": 2.07
-   },
-   {
-    "step": 264,
-    "name": "rod right into the side of the neck",
-    "mm3": 0.044,
-    "between": [
-     "h_neck_rod_r",
-     "h_neck_post"
-    ],
-    "strain_percent": 2.07
-   },
-   {
-    "step": 265,
     "name": "visor from below, four pegs into the chin bar",
     "mm3": 0.246,
     "between": [
@@ -3251,17 +3202,17 @@
     "strain_percent": 1.28
    },
    {
-    "step": 266,
+    "step": 263,
     "name": "helmet in one piece, from the front and above",
-    "mm3": 0.189,
+    "mm3": 0.157,
     "between": [
      "h_helmet",
-     "h_visor"
+     "h_skull"
     ],
     "strain_percent": 0.9
    },
    {
-    "step": 267,
+    "step": 264,
     "name": "side panel left",
     "mm3": 0.123,
     "between": [
@@ -3271,7 +3222,27 @@
     "strain_percent": 1.25
    },
    {
-    "step": 268,
+    "step": 265,
+    "name": "black plate onto the left cheek of the neck, over the pitch lock",
+    "mm3": 0.123,
+    "between": [
+     "h_neck_plate",
+     "h_neck_post"
+    ],
+    "strain_percent": 1.25
+   },
+   {
+    "step": 266,
+    "name": "vent into the rear panel, from inside, on the bench",
+    "mm3": 0.072,
+    "between": [
+     "h_rear_vent",
+     "h_rear_panel"
+    ],
+    "strain_percent": 2.12
+   },
+   {
+    "step": 267,
     "name": "side panel right",
     "mm3": 0.123,
     "between": [
@@ -3281,7 +3252,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 269,
+    "step": 268,
     "name": "rear panel with its vent, from behind",
     "mm3": 0.184,
     "between": [
@@ -3291,7 +3262,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 270,
+    "step": 269,
     "name": "gold band left",
     "mm3": 0.061,
     "between": [
@@ -3301,7 +3272,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 271,
+    "step": 270,
     "name": "gold band right",
     "mm3": 0.061,
     "between": [
@@ -3311,47 +3282,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 272,
-    "name": "knuckle left",
-    "mm3": 0.061,
-    "between": [
-     "h_ear_barrel_joint_l",
-     "h_skull"
-    ],
-    "strain_percent": 1.28
-   },
-   {
-    "step": 273,
-    "name": "knuckle right",
-    "mm3": 0.061,
-    "between": [
-     "h_ear_barrel_joint_r",
-     "h_skull"
-    ],
-    "strain_percent": 1.28
-   },
-   {
-    "step": 274,
-    "name": "short barrel into the left knuckle",
-    "mm3": 0.063,
-    "between": [
-     "h_ear_barrel",
-     "h_ear_barrel_joint_l"
-    ],
-    "strain_percent": 1.02
-   },
-   {
-    "step": 275,
-    "name": "cap into the short barrel",
-    "mm3": 0.081,
-    "between": [
-     "h_ear_barrel_cap",
-     "h_ear_barrel"
-    ],
-    "strain_percent": 0.73
-   },
-   {
-    "step": 276,
+    "step": 271,
     "name": "ear disc left",
     "mm3": 0.123,
     "between": [
@@ -3361,7 +3292,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 277,
+    "step": 272,
     "name": "ear disc right",
     "mm3": 0.123,
     "between": [
@@ -3371,27 +3302,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 278,
-    "name": "gold plate left",
-    "mm3": 0.05,
-    "between": [
-     "h_visor_plate_l",
-     "h_visor"
-    ],
-    "strain_percent": 2.37
-   },
-   {
-    "step": 279,
-    "name": "gold plate right",
-    "mm3": 0.05,
-    "between": [
-     "h_visor_plate_r",
-     "h_visor"
-    ],
-    "strain_percent": 2.37
-   },
-   {
-    "step": 280,
+    "step": 273,
     "name": "crown strip over the pegs of the helmet",
     "mm3": 0.123,
     "between": [
@@ -3401,7 +3312,7 @@
     "strain_percent": 1.28
    },
    {
-    "step": 282,
+    "step": 275,
     "name": "lock ring of the neck through the front window, down, a quarter turn until it clicks; head nodded up",
     "mm3": 0.977,
     "between": [
@@ -3411,7 +3322,7 @@
     "strain_percent": 0.48
    },
    {
-    "step": 283,
+    "step": 276,
     "name": "cover disc of the neck, same way",
     "mm3": 0.142,
     "between": [
@@ -3421,7 +3332,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 284,
+    "step": 277,
     "name": "front cover of the neck, last, head nodded up",
     "mm3": 0.123,
     "between": [
@@ -3431,7 +3342,7 @@
     "strain_percent": 1.25
    },
    {
-    "step": 287,
+    "step": 278,
     "name": "lip from below into the jaw, on the bench",
     "mm3": 0.246,
     "between": [
@@ -3441,7 +3352,7 @@
     "strain_percent": 2.03
    },
    {
-    "step": 288,
+    "step": 279,
     "name": "chin plate from the front into the lip, on the bench",
     "mm3": 0.102,
     "between": [
@@ -3451,9 +3362,9 @@
     "strain_percent": 2.99
    },
    {
-    "step": 289,
+    "step": 280,
     "name": "jaw group onto the visor, up and back",
-    "mm3": 0.123,
+    "mm3": 0.161,
     "between": [
      "h_jaw",
      "h_visor"
@@ -3461,7 +3372,7 @@
     "strain_percent": 1.28
    },
    {
-    "step": 290,
+    "step": 281,
     "name": "round cover left through the jaw into the visor",
     "mm3": 0.061,
     "between": [
@@ -3471,7 +3382,7 @@
     "strain_percent": 2.08
    },
    {
-    "step": 291,
+    "step": 282,
     "name": "round cover right through the jaw into the visor",
     "mm3": 0.061,
     "between": [
@@ -3766,8 +3677,8 @@
     }
    },
    "crunch": {
-    "kgcm": -2.235,
-    "servo_kgcm": 2.235,
+    "kgcm": -2.237,
+    "servo_kgcm": 2.237,
     "rated": 1.5,
     "factor": 0.67,
     "q": {
@@ -3775,12 +3686,12 @@
      "L.shoulder_roll": 0.0,
      "L.arm_twist": 0.0,
      "L.elbow": -90.0,
-     "L.wrist": 67.5,
+     "L.wrist": 90.0,
      "R.shoulder_pitch": -20.0,
      "R.shoulder_roll": 0.0,
      "R.arm_twist": 0.0,
      "R.elbow": -90.0,
-     "R.wrist": 67.5,
+     "R.wrist": 90.0,
      "crunch": 15.0
     }
    },
@@ -3788,7 +3699,7 @@
     "kgcm": -0.018,
     "servo_kgcm": 0.018,
     "rated": 0.75,
-    "factor": 40.56,
+    "factor": 41.72,
     "q": {
      "crunch": -25.0,
      "neck_yaw": -60.0,
@@ -3799,7 +3710,7 @@
     "kgcm": 0.05,
     "servo_kgcm": 0.05,
     "rated": 0.75,
-    "factor": 15.04,
+    "factor": 14.95,
     "q": {
      "crunch": -25
     }
@@ -3807,7 +3718,7 @@
   }
  },
  "pairs": {
-  "tested": 614,
-  "remembered": 68836
+  "tested": 845,
+  "remembered": 68356
  }
 }

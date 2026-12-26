@@ -37,6 +37,19 @@ def pose(q):
     return X
 
 
+ROLLER = next(({i, i + 1, i + 2, i + 3} for i, s in enumerate(ORDER, 1) if s["parts"] == ["a_cap_roller"]), set())      # bốn bước lắp chụp vai trên bàn
+
+
+def place(q, steps=()):
+    """{khối: 4x4} ở tư thế q. Khi chụp vai còn trên bàn thì con lăn và chốt của nó nằm ở cửa sổ của chụp (chỗ của nó lúc tay nâng 55°), không nằm ở chỗ lúc tay thẳng."""
+    X = pose(q)
+    o = {n: X[b] for n, b in BODY.items()}
+    if ROLLER & set(steps):
+        Y = pose(next(s["pose_deg"] for s in ORDER if s["parts"] == ["a_cap_roller"]))
+        o |= {n: X["cap"] @ np.linalg.inv(Y["cap"]) @ Y[BODY[n]] for n in ("a_cap_roller", "a_cap_groove_pin")}
+    return o
+
+
 def exit_dir(i):
     """Hướng rút ra của bước i trong hệ thế giới; None nếu bước không ghi. Đường gãy: đoạn đầu tiên rời chỗ, bỏ phần chỉ xoay."""
     s = ORDER[i - 1]

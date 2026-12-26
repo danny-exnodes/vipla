@@ -4,7 +4,7 @@
  "bosses": [
   {
    "name": "ear_left_low",
-   "for_part": "ear disc left",
+   "for_part": "black cheek plate left",
    "body": "neck",
    "part": "h_neck_post",
    "point": [
@@ -35,7 +35,7 @@
   },
   {
    "name": "ear_left_high",
-   "for_part": "ear disc left",
+   "for_part": "black cheek plate left",
    "body": "neck",
    "part": "h_neck_post",
    "point": [
@@ -252,37 +252,6 @@
    "room_to_skin_mm": 20.2
   },
   {
-   "name": "helmet_left_rear",
-   "for_part": "helmet left half",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    -15.0,
-    -7.0,
-    450.0
-   ],
-   "out": [
-    -1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    1.0,
-    -0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.6,
-    "length": 5.0,
-    "hole_depth": 5.3,
-    "through": false,
-    "free_length_mm": 3.9,
-    "strain_percent": 0.89
-   },
-   "room_to_skin_mm": 6.3
-  },
-  {
    "name": "helmet_left_front",
    "for_part": "helmet left half",
    "body": "head",
@@ -343,68 +312,6 @@
     "strain_percent": 0.89
    },
    "room_to_skin_mm": 4.0
-  },
-  {
-   "name": "ear_barrel_left_front",
-   "for_part": "ear barrel (left); spare on the right",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    -14.6,
-    3.0,
-    455.0
-   ],
-   "out": [
-    -1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    1.0,
-    -0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.0,
-    "length": 4.0,
-    "hole_depth": 4.3,
-    "through": false,
-    "free_length_mm": 2.9,
-    "strain_percent": 1.25
-   },
-   "room_to_skin_mm": 6.0
-  },
-  {
-   "name": "ear_barrel_left_rear",
-   "for_part": "ear barrel (left); spare on the right",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    -14.6,
-    -5.0,
-    456.3
-   ],
-   "out": [
-    -1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    1.0,
-    -0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.0,
-    "length": 4.0,
-    "hole_depth": 4.3,
-    "through": false,
-    "free_length_mm": 2.9,
-    "strain_percent": 1.25
-   },
-   "room_to_skin_mm": 6.9
   },
   {
    "name": "visor_left",
@@ -531,37 +438,6 @@
    "room_to_skin_mm": 2.8
   },
   {
-   "name": "helmet_right_rear",
-   "for_part": "helmet right half",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    15.0,
-    -7.0,
-    450.0
-   ],
-   "out": [
-    1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    -1.0,
-    0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.6,
-    "length": 5.0,
-    "hole_depth": 5.3,
-    "through": false,
-    "free_length_mm": 3.9,
-    "strain_percent": 0.89
-   },
-   "room_to_skin_mm": 7.1
-  },
-  {
    "name": "helmet_right_front",
    "for_part": "helmet right half",
    "body": "head",
@@ -622,68 +498,6 @@
     "strain_percent": 0.89
    },
    "room_to_skin_mm": 4.8
-  },
-  {
-   "name": "ear_barrel_right_front",
-   "for_part": "ear barrel (left); spare on the right",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    14.6,
-    3.0,
-    455.0
-   ],
-   "out": [
-    1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    -1.0,
-    0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.0,
-    "length": 4.0,
-    "hole_depth": 4.3,
-    "through": false,
-    "free_length_mm": 2.9,
-    "strain_percent": 1.25
-   },
-   "room_to_skin_mm": 6.7
-  },
-  {
-   "name": "ear_barrel_right_rear",
-   "for_part": "ear barrel (left); spare on the right",
-   "body": "head",
-   "part": "h_skull",
-   "point": [
-    14.6,
-    -5.0,
-    456.3
-   ],
-   "out": [
-    1.0,
-    0.0,
-    0.0
-   ],
-   "halves_bend_along": [
-    0.0,
-    -1.0,
-    0.0
-   ],
-   "peg": {
-    "kind": "split_peg",
-    "d": 2.0,
-    "length": 4.0,
-    "hole_depth": 4.3,
-    "through": false,
-    "free_length_mm": 2.9,
-    "strain_percent": 1.25
-   },
-   "room_to_skin_mm": 7.6
   },
   {
    "name": "visor_right",

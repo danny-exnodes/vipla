@@ -66,7 +66,7 @@ def neck():
     post, cheek = post - ribs, cheek - (ribs - J.box((0, -30, 400), (9, 30, 420)))
     post = post - J.move(FN.cut["module"], MN) - J.move(FP.cut["module"], MP)
     a = MP[:3, 1]
-    for s, n in ((1, "low"), (-1, "high")): post -= hole(f"ear_left_{n}", "ear disc left", "neck", "h_neck_post", (-XLE, AY + s * 8.4 * a[1], AZ + s * 8.4 * a[2]), (-1, 0, 0), through=True)
+    for s, n in ((1, "low"), (-1, "high")): post -= hole(f"ear_left_{n}", "black cheek plate left", "neck", "h_neck_post", (-XLE, AY + s * 8.4 * a[1], AZ + s * 8.4 * a[2]), (-1, 0, 0), through=True)
     cheek -= hole("ear_right_centre", "ear disc right", "neck", "h_neck_cheek", (XE, AY, AZ), (1, 0, 0), through=True)
     cheek -= hole("ear_right_index", "ear disc right", "neck", "h_neck_cheek", (XE, AY, AZ + 6.6), (1, 0, 0), through=True)
     BOSS[-1]["note"] = "only 2.6 deep: plain locating stub d 2.0 x 2.3, no catch"
@@ -85,12 +85,11 @@ def skull():
     circ = lambda y, z, r: mf.CrossSection.circle(r + R, 48).translate((y, z))
     fin = (fin ^ keep) - path - circ(28.5, 437, 8.6) - circ(3, 453, 3.9) - circ(17.8, 455.6, 2.4) - circ(-9.6, 444.2, 1.6)
     mid = soft(add(side(arch ^ keep, -1.7, 1.7), side(fin, -.5, .5)))
-    XT = 15.
+    XT, XR = 15., 13.8                                                             # half length of the front and of the rear cross tube: the closed helmet passes 1.2 mm nearer behind
     TR, TF = (-7., 450.), (26., 450.)
-    tubes = add(*[add(capped((0, *t), (1, 0, 0), 2.3, -XT + 1, XT - 1), capped((XT, *t), (-1, 0, 0), 2.9, 0, 6.5), capped((-XT, *t), (1, 0, 0), 2.9, 0, 6.5)) for t in (TR, TF)])
-    B1, B2 = (3., 455.), (-5., 456.3)                                              # ear barrel
+    tubes = add(*[add(capped((0, *t), (1, 0, 0), 2.3, -x + 1, x - 1), capped((x, *t), (-1, 0, 0), 2.9, 0, 6.5), capped((-x, *t), (1, 0, 0), 2.9, 0, 6.5)) for t, x in ((TR, XR), (TF, XT))])
+    B1, B2 = (3., 455.), (-5., 456.3)                                              # corners of the side bars
     cage = bar([(13, *TR), (12.3, *B2), (12.3, *B1), (12.8, 14, 454.2), (13, *TF), (12.4, 30.6, 441), (9, 31.6, 432)], 1.8)
-    eb = add(*[capped((14.6, *b), (-1, 0, 0), 2.3, 0, 5.6) for b in (B1, B2)])
     S = [(-10.2, 29.2, 34.9), (-6.1, 29.2, 37.9), (-4.6, 30.8, 38.4), (4.6, 30.8, 38.4), (6.1, 29.2, 37.9), (10.2, 29.2, 34.9)]; sec = lambda x, y0, y1: [ball((x, y, z), 1.3) for y in (y0 + 1.3, y1 - 1.3) for z in (425.3, 432.3)]
     chin = add(*[mf.Manifold.batch_hull([*sec(*a), *sec(*b)]) for a, b in zip(S, S[1:])])
     cz = [skin_at(P.offset(-3.2), y) for y in (2., 21.)]
@@ -100,15 +99,14 @@ def skull():
     hull = mf.Manifold.batch_hull([ball((x, y, z), r) for r, y in ((R, lo[0] + R), (.4, lo[1] - .4)) for x in (-28.45 + r, -5.) for z in (hi[0] + r, hi[1] - r)])
     hull = add(hull, J.cyl(13.2, -8.4, 9), J.box((-8.4, 0, 0), (9, 7.05, 12.9))) - J.box((-6.9, 7.05, -20), (9, 20, 20)) - J.box((-6.9, 4.8, -20), (9, 20, -8))      # flat lips at the mouth of the front ring
     body = J.move(CR.add["body"] ^ hull, MP)
-    s = add(body, mid, tubes, cage, mir(cage), eb, mir(eb), chin, cb, rb) - J.move(CR.cut["body"], MP)
+    s = add(body, mid, tubes, cage, mir(cage), chin, cb, rb) - J.move(CR.cut["body"], MP)
     t = -28.45; plate = add(J.box((t - .1 - BRIDGE, lo[0], hi[0]), (t - .1, -1.5, 5.6)), J.box((t - .1 - BRIDGE, lo[0], hi[0]), (t - .1, 3., -2.)), J.cyl(5.6, t - .1 - BRIDGE, t - .1), J.box((t - .5, lo[0], hi[0]), (t + .3, lo[0] + 1.2, 5.6)), J.box((t - .5, lo[0], hi[0]), (t + .3, 3., hi[0] + 1.75)))
     plate ^= mf.Manifold.batch_hull([ball((x, y, z), R) for x in (t - .1 - BRIDGE + R, t + 5) for y in (lo[0] + R, 5.) for z in (hi[0] + R, 5.)] + [J.cyl(5.6, t - .1 - BRIDGE + .4, t)])
     s += J.move(plate - J.cyl(4.1, t - 9, t - .1), MP)
     H = []
     for sx, n in ((-1, "left"), (1, "right")):
-        H += [hole(f"helmet_{n}_rear", f"helmet {n} half", "head", "h_skull", (sx * XT, *TR), (sx, 0, 0), STD), hole(f"helmet_{n}_front", f"helmet {n} half", "head", "h_skull", (sx * XT, *TF), (sx, 0, 0), STD),
+        H += [hole(f"helmet_{n}_front", f"helmet {n} half", "head", "h_skull", (sx * XT, *TF), (sx, 0, 0), STD),
               hole(f"helmet_{n}_chin", f"helmet {n} half, or jaw side", "head", "h_skull", (sx * 11.5, 31.8, 430.7), (sx, 0, 0), STD),
-              hole(f"ear_barrel_{n}_front", "ear barrel (left); spare on the right", "head", "h_skull", (sx * 14.6, *B1), (sx, 0, 0)), hole(f"ear_barrel_{n}_rear", "ear barrel (left); spare on the right", "head", "h_skull", (sx * 14.6, *B2), (sx, 0, 0)),
               hole(f"visor_{n}", "visor", "head", "h_skull", (sx * 4.2, 38.4, 430.3), (0, 1, 0)), hole(f"jaw_{n}", "jaw", "head", "h_skull", (sx * 7.8, 32.2, 424.), (0, 0, -1)),
               hole(f"mouth_barrel_{n}", "mouth barrel, through the jaw", "head", "h_skull", (sx * 1.9, 35., 424.), (0, 0, -1)), hole(f"rear_panel_{n}", "rear carbon panel", "head", "h_skull", (sx * 7, -12.6, 450.), (0, -1, 0))]
     H.append(hole("rear_panel_low", "rear carbon panel", "head", "h_skull", (0, -15.1, 440.6), (0, -1, 0)))
@@ -163,8 +161,8 @@ def order(sn):
 
 
 def keepout(parts):
-    """What the neck fork needs inside the helmet: neck parts over the whole nod, in the frame of the head, 0.3 mm larger. Subtract it from every armour part of the head."""
-    fork = (add(*[parts[n][1] for n in ("h_neck_post", "h_neck_cheek", "h_pitch_flange")]) + J.move(J.cyl(6., 1., 4.4), MP)).simplify(.03)
+    """What the neck fork needs inside the helmet: neck parts over the whole nod, in the frame of the head, 0.3 mm larger. The left cheek wears a black plate that is the mirror image of the right one, so both sides need the same room. Subtract it from every armour part of the head."""
+    fork = add(*[parts[n][1] for n in ("h_neck_post", "h_neck_cheek", "h_pitch_flange")]) + J.move(J.cyl(6., 1., 4.4), MP) + capped((14, 0, 436), (1, 0, 0), 2.2, 0, 6.42); fork = (fork + mir(fork ^ J.box((10, -30, 420.5), (30, 30, 450)))).simplify(.03)
     sw = add(*[nod(fork, -a) for a in np.arange(-NOD, NOD + .1, 2.)]).simplify(.04).minkowski_sum(mf.Manifold.sphere(.34, 8)).simplify(.02); L.save(sw, UP / "head/build/keepout-neck.stl"); return sw
 
 

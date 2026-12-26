@@ -1,20 +1,20 @@
 {
  "dat": true,
  "loi": [],
- "loai_khoi": 305,
- "manifest": 519,
- "manh_in": 375,
- "mon_mua": 144,
+ "loai_khoi": 296,
+ "manifest": 510,
+ "manh_in": 368,
+ "mon_mua": 142,
  "lech_the_tich_lon_nhat": 0.0,
  "lech_vi_tri_lon_nhat_mm": 0.0,
  "ban_in_thu": [
   {
    "ban": "in-thu-1",
-   "manh": 19,
+   "manh": 17,
    "chiem_mm": [
-    133.1,
-    88.4,
-    31.4
+    131.8,
+    71.7,
+    47.8
    ],
    "khe_nho_nhat_mm": 5.0,
    "lech_lon_nhat_mm": 1e-05
@@ -23,9 +23,9 @@
    "ban": "in-thu-2",
    "manh": 54,
    "chiem_mm": [
-    195.1,
-    92.4,
-    34.8
+    194.3,
+    91.8,
+    33.5
    ],
    "khe_nho_nhat_mm": 5.0,
    "lech_lon_nhat_mm": 1e-05
@@ -36,8 +36,8 @@
    "ban": "ban-trang-01",
    "manh": 4,
    "chiem_mm": [
-    157.2,
-    86.3,
+    157.4,
+    86.5,
     56.4
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -69,8 +69,8 @@
    "ban": "ban-trang-04",
    "manh": 36,
    "chiem_mm": [
-    206.3,
-    110.3,
+    205.1,
+    109.7,
     81.9
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -78,11 +78,11 @@
   },
   {
    "ban": "ban-trang-05",
-   "manh": 7,
+   "manh": 4,
    "chiem_mm": [
-    71.3,
-    4.9,
-    16.3
+    64.8,
+    2.6,
+    17.8
    ],
    "khe_nho_nhat_mm": 5.0,
    "lech_lon_nhat_mm": 0.0
@@ -102,7 +102,7 @@
    "ban": "ban-den-02",
    "manh": 14,
    "chiem_mm": [
-    179.7,
+    203.0,
     102.2,
     76.4
    ],
@@ -113,8 +113,8 @@
    "ban": "ban-den-03",
    "manh": 15,
    "chiem_mm": [
-    204.3,
-    109.0,
+    204.6,
+    111.6,
     68.4
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -124,8 +124,8 @@
    "ban": "ban-den-04",
    "manh": 21,
    "chiem_mm": [
-    207.1,
-    111.8,
+    198.0,
+    112.3,
     80.6
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -133,10 +133,10 @@
   },
   {
    "ban": "ban-den-05",
-   "manh": 38,
+   "manh": 37,
    "chiem_mm": [
-    206.7,
-    105.9,
+    199.4,
+    106.7,
     57.9
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -144,10 +144,10 @@
   },
   {
    "ban": "ban-den-06",
-   "manh": 69,
+   "manh": 67,
    "chiem_mm": [
-    204.8,
-    103.9,
+    207.3,
+    103.7,
     44.3
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -155,10 +155,10 @@
   },
   {
    "ban": "ban-den-07",
-   "manh": 56,
+   "manh": 55,
    "chiem_mm": [
-    204.8,
-    43.8,
+    204.5,
+    43.3,
     31.4
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -168,8 +168,8 @@
    "ban": "ban-cho-servo-trang-01",
    "manh": 12,
    "chiem_mm": [
-    207.5,
-    105.4,
+    206.7,
+    107.3,
     111.1
    ],
    "khe_nho_nhat_mm": 5.0,
@@ -181,7 +181,7 @@
    "chiem_mm": [
     176.4,
     93.0,
-    95.8
+    92.4
    ],
    "khe_nho_nhat_mm": 5.0,
    "lech_lon_nhat_mm": 1e-05
@@ -221,9 +221,9 @@
   },
   {
    "ban": "ban-cho-servo-den-05",
-   "manh": 41,
+   "manh": 39,
    "chiem_mm": [
-    204.4,
+    202.7,
     106.8,
     66.2
    ],
@@ -232,10 +232,10 @@
   },
   {
    "ban": "ban-cho-servo-den-06",
-   "manh": 12,
+   "manh": 14,
    "chiem_mm": [
-    203.4,
-    17.6,
+    201.4,
+    19.2,
     31.8
    ],
    "khe_nho_nhat_mm": 5.0,

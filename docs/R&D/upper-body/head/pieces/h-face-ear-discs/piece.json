@@ -6,7 +6,7 @@
    "body": "head",
    "kind": "shell",
    "colour": "gunmetal",
-   "what": "resin; two split pegs into h_side_panel_l; off before the pitch lock is opened",
+   "what": "resin; two split pegs into h_side_panel_l; off before h_neck_plate and the pitch lock",
    "ref": "ear_disc",
    "paint": {
     "h_ear_disc_l": [
@@ -24,7 +24,7 @@
    "body": "head",
    "kind": "shell",
    "colour": "gunmetal",
-   "what": "resin; two split pegs into h_side_panel_r; off before the pitch lock is opened",
+   "what": "resin; two split pegs into h_side_panel_r; off before h_neck_plate and the pitch lock",
    "ref": "ear_disc",
    "paint": {
     "h_ear_disc_r": [

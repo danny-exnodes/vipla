@@ -3125,16 +3125,16 @@
 "seen_mm2_best_view": 274.2
 },
 "pelvis_frame": {
-"triangles": 6060,
-"solid_share": 99.4,
-"wall_under_0.42": 0.2,
-"wall_under_0.6": 0.9,
-"wall_under_0.8": 0.9,
-"wall_under_1.2": 6.4,
+"triangles": 6092,
+"solid_share": 99.3,
+"wall_under_0.42": 0.0,
+"wall_under_0.6": 0.5,
+"wall_under_0.8": 0.5,
+"wall_under_1.2": 5.7,
 "wall_p2": 1.2,
 "wall_median": 2.8,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 0.7,
+"gap_under_0.8": 0.5,
 "gap_min": 0.5,
 "bodies": 1,
 "obb": [
@@ -3146,14 +3146,14 @@
 {
 "length": 73.88,
 "across": [
-64.48,
+64.49,
 39.42
 ],
-"volume": 21067.83
+"volume": 20933.78
 }
 ],
-"volume": 21067.8,
-"seen_mm2_best_view": 399.5
+"volume": 20933.8,
+"seen_mm2_best_view": 363.5
 },
 "waist_servo": {
 "triangles": 428,
@@ -8280,17 +8280,17 @@
 "seen_mm2_best_view": 199.4
 },
 "h_skull": {
-"triangles": 68154,
-"solid_share": 89.6,
+"triangles": 60610,
+"solid_share": 89.4,
 "wall_under_0.42": 0.0,
-"wall_under_0.6": 1.2,
-"wall_under_0.8": 2.0,
+"wall_under_0.6": 0.8,
+"wall_under_0.8": 1.8,
 "wall_under_1.2": 12.9,
-"wall_p2": 0.75,
-"wall_median": 2.63,
-"gap_under_0.4": 0.1,
-"gap_under_0.8": 0.3,
-"gap_min": 0.52,
+"wall_p2": 0.8,
+"wall_median": 3.09,
+"gap_under_0.4": 0.2,
+"gap_under_0.8": 0.4,
+"gap_min": 0.26,
 "bodies": 1,
 "obb": [
 55.1,
@@ -8299,16 +8299,16 @@
 ],
 "pins": [
 {
-"length": 56.55,
+"length": 56.22,
 "across": [
-36.75,
-44.51
+37.58,
+44.23
 ],
-"volume": 9779.96
+"volume": 9668.31
 }
 ],
-"volume": 9780.0,
-"seen_mm2_best_view": 213.6
+"volume": 9668.3,
+"seen_mm2_best_view": 129.1
 },
 "h_neck_pitch_servo": {
 "triangles": 1026,
@@ -8339,7 +8339,7 @@
 }
 ],
 "volume": 6732.0,
-"seen_mm2_best_view": 16.0
+"seen_mm2_best_view": 5.9
 },
 "h_pitch_key": {
 "triangles": 84,
@@ -8404,47 +8404,47 @@
 "seen_mm2_best_view": 7.5
 },
 "h_neck_post": {
-"triangles": 23230,
-"solid_share": 87.9,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 0.0,
-"wall_under_0.8": 4.6,
-"wall_under_1.2": 11.2,
+"triangles": 17264,
+"solid_share": 88.6,
+"wall_under_0.42": 0.1,
+"wall_under_0.6": 0.1,
+"wall_under_0.8": 5.0,
+"wall_under_1.2": 11.7,
 "wall_p2": 0.75,
 "wall_median": 4.35,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 1.6,
+"gap_under_0.8": 1.7,
 "gap_min": 0.8,
 "bodies": 1,
 "obb": [
-47.3,
+48.0,
 27.9,
-26.0
+26.1
 ],
 "pins": [
 {
-"length": 50.42,
+"length": 50.44,
 "across": [
-27.23,
-26.09
+27.54,
+26.13
 ],
-"volume": 4350.57
+"volume": 4321.35
 }
 ],
-"volume": 4350.6,
-"seen_mm2_best_view": 309.4
+"volume": 4321.3,
+"seen_mm2_best_view": 84.5
 },
 "h_neck_cheek": {
-"triangles": 5854,
-"solid_share": 86.0,
+"triangles": 5678,
+"solid_share": 85.5,
 "wall_under_0.42": 0.1,
 "wall_under_0.6": 1.1,
-"wall_under_0.8": 2.6,
-"wall_under_1.2": 3.5,
-"wall_p2": 0.63,
+"wall_under_0.8": 2.4,
+"wall_under_1.2": 3.6,
+"wall_p2": 0.64,
 "wall_median": 2.6,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 2.4,
+"gap_under_0.8": 2.6,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [
@@ -8457,13 +8457,13 @@
 "length": 38.64,
 "across": [
 21.15,
-10.7
+10.65
 ],
-"volume": 1561.13
+"volume": 1566.4
 }
 ],
-"volume": 1561.1,
-"seen_mm2_best_view": 292.6
+"volume": 1566.4,
+"seen_mm2_best_view": 235.7
 },
 "h_pitch_ring": {
 "triangles": 1992,
@@ -8494,7 +8494,7 @@
 }
 ],
 "volume": 114.0,
-"seen_mm2_best_view": 0.6
+"seen_mm2_best_view": 0.0
 },
 "h_pitch_disc": {
 "triangles": 1308,
@@ -8525,7 +8525,7 @@
 }
 ],
 "volume": 136.1,
-"seen_mm2_best_view": 9.8
+"seen_mm2_best_view": 0.0
 },
 "h_pitch_pin_3": {
 "triangles": 572,
@@ -8713,141 +8713,17 @@
 "volume": 14.0,
 "seen_mm2_best_view": 0.8
 },
-"h_ear_barrel_joint_l": {
-"triangles": 17608,
-"solid_share": 80.2,
-"wall_under_0.42": 0.2,
-"wall_under_0.6": 1.5,
-"wall_under_0.8": 4.0,
-"wall_under_1.2": 9.2,
-"wall_p2": 0.6,
-"wall_median": 3.52,
-"gap_under_0.4": 0.4,
-"gap_under_0.8": 5.9,
-"gap_min": 0.45,
-"bodies": 1,
-"obb": [
-11.6,
-10.0,
-9.4
-],
-"pins": [
-{
-"length": 13.63,
-"across": [
-11.89,
-9.96
-],
-"volume": 390.22
-}
-],
-"volume": 390.2,
-"seen_mm2_best_view": 82.9
-},
-"h_ear_barrel_joint_r": {
-"triangles": 19918,
-"solid_share": 81.7,
-"wall_under_0.42": 0.3,
-"wall_under_0.6": 2.0,
-"wall_under_0.8": 4.7,
-"wall_under_1.2": 14.5,
-"wall_p2": 0.58,
-"wall_median": 5.0,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 5.8,
-"gap_min": 0.68,
-"bodies": 1,
-"obb": [
-10.1,
-10.0,
-9.9
-],
-"pins": [
-{
-"length": 12.35,
-"across": [
-10.8,
-10.98
-],
-"volume": 434.13
-}
-],
-"volume": 434.1,
-"seen_mm2_best_view": 103.4
-},
-"h_ear_barrel": {
-"triangles": 18444,
-"solid_share": 96.1,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 0.1,
-"wall_under_0.8": 2.2,
-"wall_under_1.2": 49.1,
-"wall_p2": 0.77,
-"wall_median": 1.2,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 1.5,
-"gap_min": 1.1,
-"bodies": 1,
-"obb": [
-13.1,
-9.5,
-9.5
-],
-"pins": [
-{
-"length": 9.68,
-"across": [
-9.48,
-13.2
-],
-"volume": 431.3
-}
-],
-"volume": 431.3,
-"seen_mm2_best_view": 85.6
-},
-"h_ear_barrel_cap": {
-"triangles": 17172,
-"solid_share": 83.9,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 0.0,
-"wall_under_0.8": 0.0,
-"wall_under_1.2": 19.8,
-"wall_p2": 0.84,
-"wall_median": 5.55,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 0.0,
-"gap_min": 0.91,
-"bodies": 1,
-"obb": [
-11.1,
-9.7,
-9.7
-],
-"pins": [
-{
-"length": 9.67,
-"across": [
-9.67,
-11.1
-],
-"volume": 383.79
-}
-],
-"volume": 383.8,
-"seen_mm2_best_view": 88.0
-},
 "h_ear_disc_l": {
-"triangles": 41546,
-"solid_share": 85.5,
-"wall_under_0.42": 0.4,
-"wall_under_0.6": 1.9,
-"wall_under_0.8": 3.6,
-"wall_under_1.2": 7.1,
-"wall_p2": 0.58,
-"wall_median": 2.42,
+"triangles": 42268,
+"solid_share": 84.1,
+"wall_under_0.42": 0.1,
+"wall_under_0.6": 1.3,
+"wall_under_0.8": 3.0,
+"wall_under_1.2": 7.9,
+"wall_p2": 0.62,
+"wall_median": 2.11,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 7.2,
+"gap_under_0.8": 6.8,
 "gap_min": 0.6,
 "bodies": 1,
 "obb": [
@@ -8857,28 +8733,28 @@
 ],
 "pins": [
 {
-"length": 20.75,
+"length": 20.73,
 "across": [
-20.72,
-7.67
+20.9,
+7.71
 ],
-"volume": 828.27
+"volume": 755.03
 }
 ],
-"volume": 828.3,
+"volume": 755.0,
 "seen_mm2_best_view": 337.4
 },
 "h_ear_disc_r": {
-"triangles": 42586,
-"solid_share": 84.9,
+"triangles": 43292,
+"solid_share": 83.9,
 "wall_under_0.42": 0.2,
-"wall_under_0.6": 1.1,
-"wall_under_0.8": 3.1,
-"wall_under_1.2": 9.1,
-"wall_p2": 0.64,
-"wall_median": 2.13,
+"wall_under_0.6": 1.5,
+"wall_under_0.8": 3.5,
+"wall_under_1.2": 7.5,
+"wall_p2": 0.61,
+"wall_median": 2.17,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 6.6,
+"gap_under_0.8": 7.0,
 "gap_min": 0.6,
 "bodies": 1,
 "obb": [
@@ -8888,60 +8764,60 @@
 ],
 "pins": [
 {
-"length": 20.72,
+"length": 20.74,
 "across": [
-20.89,
-7.73
+21.03,
+7.7
 ],
-"volume": 755.65
+"volume": 754.9
 }
 ],
-"volume": 755.6,
+"volume": 754.9,
 "seen_mm2_best_view": 337.4
 },
 "h_jaw": {
-"triangles": 135918,
-"solid_share": 77.5,
-"wall_under_0.42": 0.4,
-"wall_under_0.6": 2.6,
-"wall_under_0.8": 12.2,
-"wall_under_1.2": 53.9,
-"wall_p2": 0.58,
+"triangles": 140536,
+"solid_share": 79.6,
+"wall_under_0.42": 0.6,
+"wall_under_0.6": 3.7,
+"wall_under_0.8": 13.4,
+"wall_under_1.2": 55.4,
+"wall_p2": 0.56,
 "wall_median": 1.11,
-"gap_under_0.4": 0.6,
+"gap_under_0.4": 0.7,
 "gap_under_0.8": 3.4,
-"gap_min": 0.23,
+"gap_min": 0.07,
 "bodies": 1,
 "obb": [
 40.9,
-35.3,
+34.7,
 17.5
 ],
 "pins": [
 {
 "length": 40.88,
 "across": [
-36.79,
-17.14
+35.94,
+17.16
 ],
-"volume": 1139.29
+"volume": 1074.85
 }
 ],
-"volume": 1139.3,
-"seen_mm2_best_view": 305.1
+"volume": 1074.9,
+"seen_mm2_best_view": 285.8
 },
 "h_jaw_lip": {
-"triangles": 45456,
-"solid_share": 71.9,
-"wall_under_0.42": 0.9,
-"wall_under_0.6": 4.6,
-"wall_under_0.8": 10.1,
-"wall_under_1.2": 27.3,
-"wall_p2": 0.46,
-"wall_median": 2.0,
+"triangles": 45418,
+"solid_share": 73.2,
+"wall_under_0.42": 1.6,
+"wall_under_0.6": 5.4,
+"wall_under_0.8": 10.7,
+"wall_under_1.2": 26.6,
+"wall_p2": 0.4,
+"wall_median": 2.01,
 "gap_under_0.4": 0.3,
-"gap_under_0.8": 6.3,
-"gap_min": 0.5,
+"gap_under_0.8": 5.3,
+"gap_min": 0.56,
 "bodies": 1,
 "obb": [
 37.0,
@@ -8952,26 +8828,26 @@
 {
 "length": 36.97,
 "across": [
-29.39,
+29.4,
 7.22
 ],
 "volume": 545.22
 }
 ],
 "volume": 545.2,
-"seen_mm2_best_view": 100.5
+"seen_mm2_best_view": 100.8
 },
 "h_chin_plate": {
 "triangles": 14200,
-"solid_share": 63.4,
+"solid_share": 62.8,
 "wall_under_0.42": 0.0,
-"wall_under_0.6": 2.7,
-"wall_under_0.8": 9.3,
-"wall_under_1.2": 13.8,
-"wall_p2": 0.52,
-"wall_median": 3.7,
-"gap_under_0.4": 5.9,
-"gap_under_0.8": 6.2,
+"wall_under_0.6": 2.1,
+"wall_under_0.8": 8.2,
+"wall_under_1.2": 12.9,
+"wall_p2": 0.56,
+"wall_median": 3.71,
+"gap_under_0.4": 5.6,
+"gap_under_0.8": 5.9,
 "gap_min": 0.3,
 "bodies": 1,
 "obb": [
@@ -8995,14 +8871,14 @@
 "h_jaw_cap_l": {
 "triangles": 6476,
 "solid_share": 72.6,
-"wall_under_0.42": 1.0,
-"wall_under_0.6": 8.0,
-"wall_under_0.8": 20.9,
-"wall_under_1.2": 66.1,
-"wall_p2": 0.45,
-"wall_median": 1.01,
+"wall_under_0.42": 0.6,
+"wall_under_0.6": 7.7,
+"wall_under_0.8": 19.5,
+"wall_under_1.2": 66.8,
+"wall_p2": 0.47,
+"wall_median": 1.02,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 12.0,
+"gap_under_0.8": 11.7,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [
@@ -9025,15 +8901,15 @@
 },
 "h_jaw_cap_r": {
 "triangles": 6554,
-"solid_share": 70.9,
-"wall_under_0.42": 0.7,
-"wall_under_0.6": 7.6,
-"wall_under_0.8": 20.3,
-"wall_under_1.2": 63.9,
-"wall_p2": 0.46,
-"wall_median": 1.02,
+"solid_share": 71.1,
+"wall_under_0.42": 0.8,
+"wall_under_0.6": 6.6,
+"wall_under_0.8": 20.0,
+"wall_under_1.2": 65.3,
+"wall_p2": 0.47,
+"wall_median": 1.01,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 11.9,
+"gap_under_0.8": 11.3,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [
@@ -9054,386 +8930,231 @@
 "volume": 34.6,
 "seen_mm2_best_view": 28.3
 },
-"h_visor_strut_l": {
-"triangles": 188,
-"solid_share": 100.0,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 0.0,
-"wall_under_0.8": 0.0,
-"wall_under_1.2": 95.2,
-"wall_p2": 1.2,
-"wall_median": 1.2,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 0.0,
-"gap_min": null,
-"bodies": 1,
-"obb": [
-13.4,
-1.2,
-1.2
-],
-"pins": [
-{
-"length": 13.4,
-"across": [
-1.2,
-1.2
-],
-"volume": 15.11
-}
-],
-"volume": 15.1,
-"seen_mm2_best_view": 11.4
-},
-"h_visor_strut_r": {
-"triangles": 188,
-"solid_share": 99.9,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 0.0,
-"wall_under_0.8": 0.0,
-"wall_under_1.2": 95.7,
-"wall_p2": 1.2,
-"wall_median": 1.2,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 0.0,
-"gap_min": null,
-"bodies": 1,
-"obb": [
-13.4,
-1.2,
-1.2
-],
-"pins": [
-{
-"length": 13.4,
-"across": [
-1.2,
-1.2
-],
-"volume": 15.11
-}
-],
-"volume": 15.1,
-"seen_mm2_best_view": 11.4
-},
 "h_neck_front": {
-"triangles": 25378,
-"solid_share": 68.4,
+"triangles": 54768,
+"solid_share": 60.1,
 "wall_under_0.42": 0.2,
-"wall_under_0.6": 2.3,
-"wall_under_0.8": 4.8,
-"wall_under_1.2": 12.1,
-"wall_p2": 0.56,
-"wall_median": 1.5,
+"wall_under_0.6": 1.9,
+"wall_under_0.8": 5.6,
+"wall_under_1.2": 11.7,
+"wall_p2": 0.57,
+"wall_median": 1.84,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 3.2,
+"gap_under_0.8": 1.9,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [
-21.7,
-14.7,
-8.9
+29.7,
+14.6,
+12.9
 ],
 "pins": [
 {
-"length": 21.71,
+"length": 29.68,
 "across": [
-14.74,
-8.94
+16.62,
+15.22
 ],
-"volume": 436.56
+"volume": 760.07
 }
 ],
-"volume": 436.6,
-"seen_mm2_best_view": 41.3
+"volume": 760.1,
+"seen_mm2_best_view": 116.2
 },
 "h_neck_rear": {
-"triangles": 9816,
-"solid_share": 87.7,
-"wall_under_0.42": 0.4,
-"wall_under_0.6": 2.8,
-"wall_under_0.8": 15.3,
-"wall_under_1.2": 34.4,
-"wall_p2": 0.56,
+"triangles": 18684,
+"solid_share": 87.0,
+"wall_under_0.42": 0.0,
+"wall_under_0.6": 0.7,
+"wall_under_0.8": 1.6,
+"wall_under_1.2": 3.7,
+"wall_p2": 0.9,
+"wall_median": 1.6,
+"gap_under_0.4": 0.2,
+"gap_under_0.8": 1.7,
+"gap_min": 0.44,
+"bodies": 1,
+"obb": [
+31.2,
+25.2,
+18.4
+],
+"pins": [
+{
+"length": 31.49,
+"across": [
+31.31,
+24.14
+],
+"volume": 1962.77
+}
+],
+"volume": 1962.8,
+"seen_mm2_best_view": 336.3
+},
+"h_neck_hose_l": {
+"triangles": 2300,
+"solid_share": 87.8,
+"wall_under_0.42": 0.1,
+"wall_under_0.6": 2.9,
+"wall_under_0.8": 9.4,
+"wall_under_1.2": 11.5,
+"wall_p2": 0.54,
+"wall_median": 1.88,
+"gap_under_0.4": 7.3,
+"gap_under_0.8": 7.3,
+"gap_min": 0.3,
+"bodies": 1,
+"obb": [
+18.4,
+4.9,
+1.9
+],
+"pins": [
+{
+"length": 18.36,
+"across": [
+5.14,
+1.9
+],
+"volume": 55.77
+}
+],
+"volume": 55.8,
+"seen_mm2_best_view": 16.0
+},
+"h_neck_hose_r": {
+"triangles": 2306,
+"solid_share": 88.5,
+"wall_under_0.42": 0.2,
+"wall_under_0.6": 1.9,
+"wall_under_0.8": 8.3,
+"wall_under_1.2": 11.8,
+"wall_p2": 0.6,
+"wall_median": 1.88,
+"gap_under_0.4": 6.0,
+"gap_under_0.8": 6.0,
+"gap_min": 0.3,
+"bodies": 1,
+"obb": [
+18.4,
+4.9,
+1.9
+],
+"pins": [
+{
+"length": 18.36,
+"across": [
+5.14,
+1.9
+],
+"volume": 55.77
+}
+],
+"volume": 55.8,
+"seen_mm2_best_view": 16.0
+},
+"h_neck_plate": {
+"triangles": 8288,
+"solid_share": 87.3,
+"wall_under_0.42": 0.2,
+"wall_under_0.6": 1.5,
+"wall_under_0.8": 3.8,
+"wall_under_1.2": 7.2,
+"wall_p2": 0.62,
 "wall_median": 1.3,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 3.1,
+"gap_under_0.8": 2.2,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [
-19.4,
-14.7,
-8.7
+24.8,
+21.1,
+7.3
 ],
 "pins": [
 {
-"length": 19.44,
+"length": 25.9,
 "across": [
-15.36,
-9.54
+21.2,
+9.0
 ],
-"volume": 334.3
+"volume": 740.46
 }
 ],
-"volume": 334.3,
-"seen_mm2_best_view": 171.5
-},
-"h_neck_hose_l": {
-"triangles": 1436,
-"solid_share": 75.4,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 3.1,
-"wall_under_0.8": 10.9,
-"wall_under_1.2": 16.4,
-"wall_p2": 0.55,
-"wall_median": 1.42,
-"gap_under_0.4": 7.6,
-"gap_under_0.8": 7.6,
-"gap_min": 0.3,
-"bodies": 1,
-"obb": [
-14.7,
-5.2,
-2.1
-],
-"pins": [
-{
-"length": 14.8,
-"across": [
-5.03,
-2.28
-],
-"volume": 39.28
-}
-],
-"volume": 39.3,
-"seen_mm2_best_view": 27.0
-},
-"h_neck_hose_r": {
-"triangles": 1436,
-"solid_share": 74.6,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 3.1,
-"wall_under_0.8": 11.0,
-"wall_under_1.2": 17.1,
-"wall_p2": 0.55,
-"wall_median": 1.42,
-"gap_under_0.4": 7.8,
-"gap_under_0.8": 7.8,
-"gap_min": 0.3,
-"bodies": 1,
-"obb": [
-15.0,
-4.9,
-2.1
-],
-"pins": [
-{
-"length": 14.8,
-"across": [
-5.03,
-2.28
-],
-"volume": 39.28
-}
-],
-"volume": 39.3,
-"seen_mm2_best_view": 26.9
-},
-"h_neck_rod_l": {
-"triangles": 1710,
-"solid_share": 85.0,
-"wall_under_0.42": 1.5,
-"wall_under_0.6": 13.9,
-"wall_under_0.8": 15.6,
-"wall_under_1.2": 28.8,
-"wall_p2": 0.43,
-"wall_median": 1.24,
-"gap_under_0.4": 11.6,
-"gap_under_0.8": 11.6,
-"gap_min": 0.3,
-"bodies": 1,
-"obb": [
-10.7,
-4.2,
-1.6
-],
-"pins": [
-{
-"length": 10.71,
-"across": [
-4.43,
-1.64
-],
-"volume": 18.38
-}
-],
-"volume": 18.4,
-"seen_mm2_best_view": 11.7
-},
-"h_neck_rod_r": {
-"triangles": 1710,
-"solid_share": 86.1,
-"wall_under_0.42": 1.6,
-"wall_under_0.6": 14.3,
-"wall_under_0.8": 16.2,
-"wall_under_1.2": 29.0,
-"wall_p2": 0.43,
-"wall_median": 1.24,
-"gap_under_0.4": 10.7,
-"gap_under_0.8": 10.7,
-"gap_min": 0.3,
-"bodies": 1,
-"obb": [
-10.6,
-4.2,
-1.6
-],
-"pins": [
-{
-"length": 10.71,
-"across": [
-4.43,
-1.64
-],
-"volume": 18.38
-}
-],
-"volume": 18.4,
-"seen_mm2_best_view": 11.7
+"volume": 740.5,
+"seen_mm2_best_view": 210.4
 },
 "h_visor": {
-"triangles": 120778,
-"solid_share": 72.6,
-"wall_under_0.42": 0.1,
-"wall_under_0.6": 1.3,
-"wall_under_0.8": 6.9,
-"wall_under_1.2": 21.6,
-"wall_p2": 0.61,
-"wall_median": 1.6,
-"gap_under_0.4": 1.1,
-"gap_under_0.8": 4.7,
-"gap_min": 0.28,
+"triangles": 138210,
+"solid_share": 76.5,
+"wall_under_0.42": 0.4,
+"wall_under_0.6": 2.0,
+"wall_under_0.8": 5.5,
+"wall_under_1.2": 19.2,
+"wall_p2": 0.56,
+"wall_median": 1.75,
+"gap_under_0.4": 1.0,
+"gap_under_0.8": 4.5,
+"gap_min": 0.21,
 "bodies": 1,
 "obb": [
-35.3,
-26.0,
+38.3,
+26.5,
 18.1
 ],
 "pins": [
 {
-"length": 35.28,
+"length": 38.35,
 "across": [
-25.93,
-18.36
+26.53,
+20.17
 ],
-"volume": 1566.63
+"volume": 1827.18
 }
 ],
-"volume": 1566.6,
-"seen_mm2_best_view": 174.7
-},
-"h_visor_plate_l": {
-"triangles": 4946,
-"solid_share": 53.5,
-"wall_under_0.42": 0.5,
-"wall_under_0.6": 7.4,
-"wall_under_0.8": 22.2,
-"wall_under_1.2": 26.6,
-"wall_p2": 0.44,
-"wall_median": 1.21,
-"gap_under_0.4": 20.5,
-"gap_under_0.8": 20.5,
-"gap_min": 0.17,
-"bodies": 1,
-"obb": [
-5.9,
-4.0,
-2.6
-],
-"pins": [
-{
-"length": 6.4,
-"across": [
-4.24,
-3.55
-],
-"volume": 19.45
-}
-],
-"volume": 19.5,
-"seen_mm2_best_view": 12.8
-},
-"h_visor_plate_r": {
-"triangles": 3928,
-"solid_share": 53.7,
-"wall_under_0.42": 1.9,
-"wall_under_0.6": 8.6,
-"wall_under_0.8": 23.1,
-"wall_under_1.2": 26.0,
-"wall_p2": 0.37,
-"wall_median": 1.35,
-"gap_under_0.4": 22.2,
-"gap_under_0.8": 22.2,
-"gap_min": 0.17,
-"bodies": 1,
-"obb": [
-5.9,
-3.9,
-2.6
-],
-"pins": [
-{
-"length": 6.39,
-"across": [
-4.45,
-3.48
-],
-"volume": 19.73
-}
-],
-"volume": 19.7,
-"seen_mm2_best_view": 12.8
+"volume": 1827.2,
+"seen_mm2_best_view": 254.4
 },
 "h_helmet": {
-"triangles": 548948,
-"solid_share": 87.9,
-"wall_under_0.42": 0.1,
-"wall_under_0.6": 0.6,
-"wall_under_0.8": 1.4,
-"wall_under_1.2": 71.7,
-"wall_p2": 0.82,
+"triangles": 567394,
+"solid_share": 86.5,
+"wall_under_0.42": 0.2,
+"wall_under_0.6": 0.4,
+"wall_under_0.8": 1.5,
+"wall_under_1.2": 70.8,
+"wall_p2": 0.84,
 "wall_median": 1.1,
 "gap_under_0.4": 0.2,
-"gap_under_0.8": 0.8,
-"gap_min": 0.33,
+"gap_under_0.8": 0.9,
+"gap_min": 0.19,
 "bodies": 1,
 "obb": [
 66.7,
 41.0,
-30.7
+30.6
 ],
 "pins": [
 {
-"length": 66.65,
+"length": 66.69,
 "across": [
-40.97,
-31.44
+40.96,
+31.36
 ],
-"volume": 5333.23
+"volume": 5472.18
 }
 ],
-"volume": 5333.2,
+"volume": 5472.2,
 "seen_mm2_best_view": 1652.2
 },
 "h_rear_vent": {
 "triangles": 22476,
-"solid_share": 83.8,
+"solid_share": 81.8,
 "wall_under_0.42": 0.0,
-"wall_under_0.6": 0.0,
-"wall_under_0.8": 76.1,
-"wall_under_1.2": 78.1,
-"wall_p2": 0.68,
+"wall_under_0.6": 0.1,
+"wall_under_0.8": 74.8,
+"wall_under_1.2": 77.0,
+"wall_p2": 0.67,
 "wall_median": 0.7,
 "gap_under_0.4": 0.0,
 "gap_under_0.8": 0.0,
@@ -9458,171 +9179,171 @@
 "seen_mm2_best_view": 70.7
 },
 "h_rear_panel": {
-"triangles": 114054,
-"solid_share": 77.8,
-"wall_under_0.42": 0.2,
-"wall_under_0.6": 1.5,
-"wall_under_0.8": 4.0,
-"wall_under_1.2": 33.1,
-"wall_p2": 0.6,
-"wall_median": 1.36,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 2.8,
-"gap_min": 0.49,
-"bodies": 1,
-"obb": [
-34.3,
-29.9,
-10.9
-],
-"pins": [
-{
-"length": 34.32,
-"across": [
-30.66,
-11.14
-],
-"volume": 1319.52
-}
-],
-"volume": 1319.5,
-"seen_mm2_best_view": 709.8
-},
-"h_rear_band_l": {
-"triangles": 14520,
-"solid_share": 81.2,
-"wall_under_0.42": 0.5,
-"wall_under_0.6": 3.1,
-"wall_under_0.8": 9.0,
-"wall_under_1.2": 68.4,
-"wall_p2": 0.55,
-"wall_median": 0.95,
-"gap_under_0.4": 0.3,
-"gap_under_0.8": 6.0,
-"gap_min": 0.45,
-"bodies": 1,
-"obb": [
-12.4,
-10.9,
-5.6
-],
-"pins": [
-{
-"length": 13.0,
-"across": [
-11.24,
-5.76
-],
-"volume": 98.95
-}
-],
-"volume": 98.9,
-"seen_mm2_best_view": 85.6
-},
-"h_rear_band_r": {
-"triangles": 5410,
-"solid_share": 71.0,
-"wall_under_0.42": 1.2,
-"wall_under_0.6": 8.6,
-"wall_under_0.8": 20.7,
-"wall_under_1.2": 44.2,
-"wall_p2": 0.43,
-"wall_median": 0.97,
-"gap_under_0.4": 0.0,
-"gap_under_0.8": 12.0,
-"gap_min": 0.55,
-"bodies": 1,
-"obb": [
-11.5,
-5.8,
-5.5
-],
-"pins": [
-{
-"length": 11.5,
-"across": [
-7.82,
-4.79
-],
-"volume": 39.59
-}
-],
-"volume": 39.6,
-"seen_mm2_best_view": 28.0
-},
-"h_side_panel_l": {
-"triangles": 101330,
-"solid_share": 79.8,
+"triangles": 131180,
+"solid_share": 79.9,
 "wall_under_0.42": 0.2,
 "wall_under_0.6": 1.6,
-"wall_under_0.8": 8.6,
-"wall_under_1.2": 42.9,
-"wall_p2": 0.6,
-"wall_median": 1.18,
-"gap_under_0.4": 0.2,
-"gap_under_0.8": 1.8,
-"gap_min": 0.36,
+"wall_under_0.8": 4.6,
+"wall_under_1.2": 33.7,
+"wall_p2": 0.59,
+"wall_median": 1.39,
+"gap_under_0.4": 0.0,
+"gap_under_0.8": 2.7,
+"gap_min": 0.47,
 "bodies": 1,
 "obb": [
-41.3,
-33.7,
-11.1
+34.1,
+29.9,
+11.0
 ],
 "pins": [
 {
-"length": 42.24,
+"length": 34.48,
 "across": [
-38.63,
-11.5
+30.3,
+11.41
 ],
-"volume": 1130.13
+"volume": 1526.57
 }
 ],
-"volume": 1130.1,
-"seen_mm2_best_view": 523.2
+"volume": 1526.6,
+"seen_mm2_best_view": 830.4
 },
-"h_side_panel_r": {
-"triangles": 87712,
-"solid_share": 79.4,
-"wall_under_0.42": 0.2,
-"wall_under_0.6": 2.8,
-"wall_under_0.8": 11.3,
-"wall_under_1.2": 43.0,
+"h_rear_band_l": {
+"triangles": 5924,
+"solid_share": 73.0,
+"wall_under_0.42": 1.6,
+"wall_under_0.6": 10.7,
+"wall_under_0.8": 23.5,
+"wall_under_1.2": 42.8,
+"wall_p2": 0.41,
+"wall_median": 1.0,
+"gap_under_0.4": 0.3,
+"gap_under_0.8": 13.8,
+"gap_min": 0.5,
+"bodies": 1,
+"obb": [
+10.3,
+5.8,
+4.8
+],
+"pins": [
+{
+"length": 10.59,
+"across": [
+7.09,
+4.77
+],
+"volume": 36.14
+}
+],
+"volume": 36.1,
+"seen_mm2_best_view": 22.4
+},
+"h_rear_band_r": {
+"triangles": 6240,
+"solid_share": 72.2,
+"wall_under_0.42": 1.5,
+"wall_under_0.6": 9.7,
+"wall_under_0.8": 22.2,
+"wall_under_1.2": 42.0,
+"wall_p2": 0.41,
+"wall_median": 1.0,
+"gap_under_0.4": 0.0,
+"gap_under_0.8": 13.2,
+"gap_min": 0.52,
+"bodies": 1,
+"obb": [
+10.5,
+5.8,
+4.8
+],
+"pins": [
+{
+"length": 10.53,
+"across": [
+7.07,
+4.94
+],
+"volume": 36.1
+}
+],
+"volume": 36.1,
+"seen_mm2_best_view": 22.4
+},
+"h_side_panel_l": {
+"triangles": 83320,
+"solid_share": 79.2,
+"wall_under_0.42": 0.6,
+"wall_under_0.6": 2.7,
+"wall_under_0.8": 10.3,
+"wall_under_1.2": 42.8,
 "wall_p2": 0.58,
 "wall_median": 1.17,
-"gap_under_0.4": 0.1,
-"gap_under_0.8": 2.2,
-"gap_min": 0.4,
+"gap_under_0.4": 0.2,
+"gap_under_0.8": 2.0,
+"gap_min": 0.29,
 "bodies": 1,
 "obb": [
-41.6,
-33.1,
-11.1
+39.9,
+29.5,
+10.7
 ],
 "pins": [
 {
-"length": 41.2,
+"length": 41.16,
 "across": [
-33.81,
-11.44
+32.98,
+11.71
 ],
-"volume": 959.4
+"volume": 966.27
 }
 ],
-"volume": 959.4,
-"seen_mm2_best_view": 468.2
+"volume": 966.3,
+"seen_mm2_best_view": 466.1
+},
+"h_side_panel_r": {
+"triangles": 83168,
+"solid_share": 79.8,
+"wall_under_0.42": 0.3,
+"wall_under_0.6": 2.2,
+"wall_under_0.8": 11.0,
+"wall_under_1.2": 44.6,
+"wall_p2": 0.58,
+"wall_median": 1.16,
+"gap_under_0.4": 0.2,
+"gap_under_0.8": 2.0,
+"gap_min": 0.29,
+"bodies": 1,
+"obb": [
+39.9,
+29.5,
+10.7
+],
+"pins": [
+{
+"length": 41.18,
+"across": [
+32.97,
+11.7
+],
+"volume": 966.26
+}
+],
+"volume": 966.3,
+"seen_mm2_best_view": 466.2
 },
 "h_crown_strip": {
 "triangles": 102544,
-"solid_share": 91.2,
-"wall_under_0.42": 0.0,
-"wall_under_0.6": 1.1,
-"wall_under_0.8": 3.2,
-"wall_under_1.2": 48.0,
-"wall_p2": 0.64,
-"wall_median": 1.18,
+"solid_share": 91.6,
+"wall_under_0.42": 0.1,
+"wall_under_0.6": 1.3,
+"wall_under_0.8": 2.9,
+"wall_under_1.2": 47.0,
+"wall_p2": 0.63,
+"wall_median": 1.19,
 "gap_under_0.4": 0.0,
-"gap_under_0.8": 1.8,
+"gap_under_0.8": 1.1,
 "gap_min": 0.7,
 "bodies": 1,
 "obb": [

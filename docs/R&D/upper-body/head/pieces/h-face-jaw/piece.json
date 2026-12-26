@@ -54,7 +54,7 @@
    "body": "head",
    "kind": "shell",
    "colour": "gold",
-   "what": "resin; two split pegs into h_jaw_lip; closes the holes of the struts",
+   "what": "resin; two split pegs into h_jaw_lip",
    "ref": "chin_plate",
    "paint": {
     "h_chin_plate": [
@@ -102,83 +102,11 @@
      ""
     ]
    }
-  },
-  {
-   "name": "h_visor_strut_l",
-   "body": "head",
-   "kind": "frame",
-   "colour": "gunmetal",
-   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
-   "ref": "",
-   "paint": {
-    "h_visor_strut_l": [
-     "gunmetal",
-     ""
-    ],
-    "h_visor_strut_l_inside": [
-     "black",
-     ""
-    ]
-   }
-  },
-  {
-   "name": "h_visor_strut_r",
-   "body": "head",
-   "kind": "frame",
-   "colour": "gunmetal",
-   "what": "steel, plain pin 1.2 mm; stands in h_jaw, held by h_chin_plate and the edge of the helmet",
-   "ref": "",
-   "paint": {
-    "h_visor_strut_r": [
-     "gunmetal",
-     ""
-    ],
-    "h_visor_strut_r_inside": [
-     "black",
-     ""
-    ]
-   }
   }
  ],
  "frame_edits": [],
  "press_fits": [],
  "steps": [
-  {
-   "step": "steel strut from below into the jaw, on the bench: left",
-   "parts": [
-    "h_visor_strut_l"
-   ],
-   "way_out_world": [
-    -0.0156,
-    -0.2425,
-    -0.97
-   ],
-   "against": [
-    "h_jaw"
-   ],
-   "after": [
-    "h_neck_disc",
-    "h_neck_front"
-   ]
-  },
-  {
-   "step": "steel strut from below into the jaw, on the bench: right",
-   "parts": [
-    "h_visor_strut_r"
-   ],
-   "way_out_world": [
-    0.0156,
-    -0.2425,
-    -0.97
-   ],
-   "against": [
-    "h_jaw"
-   ],
-   "after": [
-    "h_neck_disc",
-    "h_neck_front"
-   ]
-  },
   {
    "step": "lip from below into the jaw, on the bench",
    "parts": [
@@ -190,9 +118,7 @@
     -1
    ],
    "against": [
-    "h_jaw",
-    "h_visor_strut_l",
-    "h_visor_strut_r"
+    "h_jaw"
    ],
    "snap": [
     {
@@ -225,9 +151,7 @@
    ],
    "against": [
     "h_jaw",
-    "h_jaw_lip",
-    "h_visor_strut_l",
-    "h_visor_strut_r"
+    "h_jaw_lip"
    ],
    "snap": [
     {
@@ -252,8 +176,6 @@
    "step": "jaw group onto the visor, up and back",
    "parts": [
     "h_jaw",
-    "h_visor_strut_l",
-    "h_visor_strut_r",
     "h_jaw_lip",
     "h_chin_plate"
    ],

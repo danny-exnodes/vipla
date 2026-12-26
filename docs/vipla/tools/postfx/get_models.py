@@ -1,6 +1,6 @@
 """Tải mô hình âm thanh vào env/models/audio và kiểm mã băm sha256 với Hugging Face.
 
-    "$VIPLA_PY" docs/vipla/tools/postfx/get_models.py [nhóm ...]        nhóm: minimax (nhạc, 11,9 GB) · ace (nhạc, MIT) · sfx (tiếng động) · music-small · clap (chấm điểm)
+    "$VIPLA_PY" docs/vipla/tools/postfx/get_models.py [nhóm ...]        nhóm: minimax (nhạc, 11,9 GB) · ace (nhạc, MIT) · ace-xl (nhạc, MIT, 12,8 GB) · sfx (tiếng động) · music-small · clap (chấm điểm)
 
 Không tải lại tệp đã đúng. Dừng nếu ổ đĩa sẽ còn dưới 6 GB trống."""
 import concurrent.futures as cf
@@ -17,6 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[4]
 OUT = ROOT / "env/models/audio"
 ACE, SA3 = "Comfy-Org/ace_step_1.5_ComfyUI_files", "Comfy-Org/stable-audio-3"
 MM3 = "Comfy-Org/MiniMax-Music-3"
+LM06 = "ACE-Step/acestep-5Hz-lm-0.6B"                                    # kho chính thức; Hugging Face đang chuyển tiếp tên ACE-Step sang ACE-Music (kiểm ngày 25/12/2026)
 T5 = (SA3, "text_encoders/t5gemma_b_b_ul2.safetensors", "text_encoders")
 GROUP = {
     "minimax": [(MM3, "text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors", "text_encoders"),
@@ -25,6 +26,10 @@ GROUP = {
     "ace": [(ACE, "split_files/diffusion_models/acestep_v1.5_turbo.safetensors", "diffusion_models"),
             (ACE, "split_files/text_encoders/qwen_0.6b_ace15.safetensors", "text_encoders"),
             (ACE, "split_files/vae/ace_1.5_vae.safetensors", "vae")],
+    "ace-xl": [(ACE, "split_files/diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors", "diffusion_models"),
+               (ACE, "split_files/text_encoders/qwen_0.6b_ace15.safetensors", "text_encoders"),
+               (LM06, "model.safetensors", "text_encoders/acestep-5Hz-lm-0.6B"),     # LM lập dàn ý cỡ nhỏ nhất; hãng khuyên bản 1.7B (3,7 GB) cho card 16 GB, chưa thử
+               (ACE, "split_files/vae/ace_1.5_vae.safetensors", "vae")],
     "sfx": [(SA3, "checkpoints/stable_audio_3_small_sfx.safetensors", "checkpoints"), T5],
     "music-small": [(SA3, "checkpoints/stable_audio_3_small_music.safetensors", "checkpoints"), T5],
     "clap": [("laion/larger_clap_general", "pytorch_model.bin", "clap")],    # tai nghe bằng số cho listen.py, Apache-2.0; các tệp .json, .txt nhỏ tải tay cùng thư mục
@@ -49,7 +54,12 @@ def one(job):
     dst.parent.mkdir(parents=True, exist_ok=True)
     if not (dst.exists() and dst.stat().st_size == size):
         tmp = dst.with_suffix(".part")
-        subprocess.run(["curl", "-sSfL", "--retry", "5", "-C", "-", "-o", str(tmp), f"https://huggingface.co/{repo}/resolve/main/{path}"], check=True)
+        luot = 0
+        while not (tmp.exists() and tmp.stat().st_size == size):         # mạng ngắt giữa chừng (curl lỗi 56) thì --retry không chạy lại: gọi curl lần nữa để tải tiếp từ chỗ dở
+            luot += 1
+            if luot > 40:
+                raise SystemExit(f"tải không xong sau 40 lượt: {path}")
+            subprocess.run(["curl", "-sSfL", "--retry", "5", "-C", "-", "-o", str(tmp), f"https://huggingface.co/{repo}/resolve/main/{path}"])
         if sha(tmp) != oid:
             raise SystemExit(f"SAI MÃ BĂM: {tmp}")
         tmp.replace(dst)

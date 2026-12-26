@@ -59,18 +59,6 @@
        3.87
       ]
      ]
-    },
-    {
-     "part": "h_helmet",
-     "hook": "sides of the helmet slide over the visor",
-     "bend_mm": 0.2,
-     "strain_percent": 0.1,
-     "overlap_between": [
-      [
-       "h_helmet",
-       "h_visor"
-      ]
-     ]
     }
    ],
    "after": [

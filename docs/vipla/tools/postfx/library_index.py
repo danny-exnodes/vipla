@@ -32,7 +32,7 @@ Phải đổi sang `gbrp` trước khi chồng: chồng thẳng ở YUV thì mà
 
 ## Nhạc phim
 
-`music/ost/`: bài hoàn chỉnh, tệp mốc thời gian từng đoạn, bốn bè rời (`thanh-phan/`: nhạc nền, kèn, trầm, trống, cùng hạ một mức nên tỉ lệ giữ nguyên) và bản sinh gốc (`nguon/`). Muốn phối lại: sửa `tools/postfx/requests/phoi-ost.json` rồi chạy `ost_build.py` với `library/music/ost/nguon`. Bài một mạch `vipla-ost_nguoi-gac-thanh-pho` không cất bè rời: `ost_saga.py` dựng lại cả bài và sáu bè trong khoảng 45 giây.
+`music/ost/`: bài hoàn chỉnh, tệp mốc thời gian từng đoạn, bốn bè rời (`thanh-phan/`: nhạc nền, kèn, trầm, trống, cùng hạ một mức nên tỉ lệ giữ nguyên) và bản sinh gốc (`nguon/`). Muốn phối lại: sửa `tools/postfx/requests/phoi-ost.json` rồi chạy `ost_build.py` với `library/music/ost/nguon`. Bài một mạch `vipla-ost_nguoi-gac-thanh-pho` không cất bè rời: `ost_saga.py` dựng lại cả bài và tám bè trong khoảng 45 giây.
 
 ## Giấy phép
 
@@ -47,9 +47,7 @@ Nền tảng đăng video có thể yêu cầu ghi nhận nội dung do AI tạo
 
 ## Bản demo
 
-`demo/logo-cutscene/`: cảnh logo 11 giây với hiệu ứng, tiếng và nhạc mới; bản A (dồn dập), bản B (hùng tráng), bản B2 (bản B thêm trầm, bớt chói), bản C (cắt từ nhạc phim), và riêng phần tiếng động. **Bản C là bản chính thức** (Danny chọn 24/12/2026), builder đã đặt ở `docs/vipla/brand/logo/v2/vipla-logo-sting_v2.mp4`, bản v1 giữ lại; A, B, B2 là bản nháp. Đăng công khai phải ghi nhạc do AI tạo.
-
-`demo/cutscene-thu/`: ba ảnh dựng thử cho phim ngắn "Bảo vệ thành phố", xem `tools/cutscene/README.md`.
+`demo/logo-cutscene/logo-cutscene_sfx-only.wav`: riêng phần tiếng động của cảnh logo 11 giây. Các video demo đã xoá ngày 25/12/2026; bản chính thức (bản C, Danny chọn 24/12/2026) lưu ở thư mục `VIPLA` trên Drive, tên `logo-cutscene_demo_c-ost.mp4`. Đăng công khai phải ghi nhạc do AI tạo.
 """
 o = [HEAD, f"\n## Nhạc ({len(C['music'])})\n\n| Tệp | Dùng cho | Dài | BPM | Giọng | Giây rơi |\n|---|---|---|---|---|---|"]
 o += [f"| `{c['file']}` | {c['use']} | {c['seconds']} s | {c['bpm']} | {c['key']} | {', '.join(map(str, c['drops']))} |" for c in C["music"]]

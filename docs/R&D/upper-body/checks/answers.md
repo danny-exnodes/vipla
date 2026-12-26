@@ -70,6 +70,8 @@ Two agents who had not built the parts checked `snapshots/5-cap-spine-blade` as 
 | `t_drum` showed as a light disc in front of the shoulder (found by the integrator) | **Repainted** black |
 
 | **Builder's check of the copy, 24 Dec afternoon:** hand in thigh and knee, 102 mm3; tip of the blade in the thigh, 4.7 mm3 | **Rules**, 24 boxes instead of 20: box 4 wider (twist from 15, roll to 66), box 11 from hip_roll 1, four new ones. In words and with the test in `whole/RESULT.md` |
+| **Builder's second check, 24 Dec 17:05:** hand in the thigh, 42 mm3 with the chest bowed and the arm back, 39 mm3 with the chest leaning back and the elbow backward | **Rules**, 26 boxes instead of 24: two new ones (the arm spread by more than 5 or 8), box 4 up to roll 72 for a third contact found on the way (blade tip and belt, 0.26 mm3). `motion/hunt.py` now starts in the whole range of every joint; `motion/gaps.py` keeps the three poses as a test |
+| **Builder's third check, 24 Dec 21:00:** hand in the knee cap, 5.7 mm3, leg and chest at their ends and the arm 62 forward; box 24 forbids harmless running poses; at the border of box 4 only 0.1 mm to the belt | **Rules**, still 26 boxes: box 10 up to shoulder_pitch 65, box 4 up to roll 74. Box 24 stays as it was: a narrower one was tried and let a contact of 9.6 mm3 through. Both poses are in `motion/gaps.json`, F and G |
 
 Confirmed by them: 305 kinds, 519 pieces, 292 steps; 192 split pegs measured, worst strain 3.37 % (`arch_side_out`); no closed hollow; no way of assembly blocked; 4,926 poses of the blade and 437 random poses without contact.
 Not checked by anybody: friction and torque of the groove, printing tolerance, bending, cables.

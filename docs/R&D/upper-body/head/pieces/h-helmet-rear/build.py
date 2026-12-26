@@ -2,7 +2,7 @@
 import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "h-helmet-cap"))
 from hh import *
-KEEP = load(UB / "head/build/keepout-neck.stl"); BOX = [-20, -24, 420], [20, 2, 460]
+KEEP = keep(); BOX = [-20, -24, 420], [20, 2, 460]
 r0 = hypot(Y, Z - 436.0); AX = S.AX
 UPPER, LOW = [np.array([k * 7.0, -12.6, 450.0]) for k in (-1, 1)], np.array([0, -15.1, 440.6])      # holes that are in the skull
 CLICK = np.array([0, -15.1, 443.6])                                 # post with two beads, holds the vent in the panel
@@ -16,15 +16,16 @@ def panel():
     edge = clip((S.REARSIDE + 3.6) / 0.6, 0, 1); hollow = clip((-S.FRAME - 1.2) / 0.5, 0, 1) * clip((RIM - 1.0) / 0.5, 0, 1); rim = clip((1.7 - SLOTS) / 0.4, 0, 1)
     depth = 1.95 - 0.2 * edge * clip((Z - 446) / 1, 0, 1) - 1.0 * hollow * (1 - rim) * clip((12.5 - AX) / 0.5, 0, 1) + 0.38 * rim
     cut = field(G + depth, *BOX)
-    side = field(vmax(vmin(S.BAND, vmax(446.5 - Z, Z - 449.6, 15.3 - AX)), 11 - AX, -9.4 - Y), *BOX)                                                   # under the band: only a ledge 1 mm wide stays
+    side = field(vmax(vmin(S.BAND, vmax(446.5 - Z, Z - 449.6, 15.3 - AX, G + 1.75)), 11 - AX, -9.4 - Y), *BOX)                                                   # under the band: only a ledge 1 mm wide stays
     pocket = field(vmax(11 - AX, AX - 15.5, -10.95 - Y, 442.4 - Z, Z - 449), *BOX)                              # room for the boss of the band
     flush = field(vmax(S.BAND + 0.0, 16.45 - AX, -10.3 - Y), *BOX)                                             # the thick rear end of the band
-    neck = field(vmax(r0 - 11.3, 12.0 - AX), *BOX) + J.box((-13.2, -13.3, 429), (-11.8, -9, 436.6)) + J.box((-20, -9.2, 420), (20, 2, 431.5))              # neck fork left, bearing right, corner of the cradle
+    neck = field(vmax(r0 - 11.3, 12.0 - AX), *BOX) + add(*(J.box((-12.8, y, z), (-11.8, -9, z1)) for y, z, z1 in ((-11.3, 426, 429), (-12.3, 429, 431), (-12.9, 431, 433), (-13.3, 433, 436.6)))) + J.box((-20, -9.2, 420), (20, 2, 431.5))              # neck fork left, bearing right, corner of the cradle
     stub = add(*(rod([k * 17, *BAND_STUB], (1, 0, 0), .95, -3, 3) for k in (-1, 1)))
     out = (0, -1, 0); inside = field(G + 0.9, *BOX); pegs = Pegs("h_rear_panel")
     for p in (*UPPER, LOW): pegs.split(p, (0, 1, 0), (1, 0, 0))
     posts = add(*(rod(p, out, 1.3, 0, 9) for p in (*UPPER, LOW)))
-    lo = CLICK - [0, 0.1, 0]; click = rod(lo, out, 1.3, 0, 9) + (rod(lo, out, 1.46, 0.45, 0.8) ^ J.box((-9, -30, CLICK[2] - .75), (9, 0, CLICK[2] + .75)))
+    # beads 0.55 mm thick: h-print shaves off everything under 0.4
+    lo = CLICK - [0, 0.1, 0]; click = rod(lo, out, 1.3, 0, 9) + (rod(lo, out, 1.46, 0.45, 1.0) ^ J.box((-9, -30, CLICK[2] - .75), (9, 0, CLICK[2] + .75)))
     g = add(ref - cut, (posts + click) ^ inside, *pegs.plug) - side - pocket - flush - neck - stub - KEEP
     return ref, g, pegs
 
@@ -41,7 +42,7 @@ def vent():
 def bands():
     o = {}
     for k in (-1, 1):
-        n = "h_rear_band_" + "lr"[k > 0]; ref = skin(n); box = ([-26, -24, 430], [-6, 10, 452]) if k < 0 else ([6, -24, 430], [26, 10, 452]); wall = 17.4 if k < 0 else 20.8
+        n = "h_rear_band_" + "lr"[k > 0]; ref = skin(n); box = ([-26, -24, 430], [-6, 10, 452]) if k < 0 else ([6, -24, 430], [26, 10, 452]); wall = 20.8
         cut = field(G + 0.2 + 0.95, *box); thin = field(vmax(r0 - 11.0, -(K.at(G + 0.2, (k * wall, Y, Z)) + 0.62), 6 - AX), *box)
         tail = field(vmax(S.BAND + 0.15, Y + 9.15, -10.15 - Y, 16.65 - AX, G + 0.4), *box, 0.2, 0.3)        # its rear end would be a knife edge: thicker inwards
         pegs = Pegs(n); at = lambda q, x=FACE: np.array([k * x, *q]); pegs.split(at(BAND_PEG), (-k, 0, 0), (0, 1, 0)); pegs.plain(at(BAND_STUB, FACE2), (-k, 0, 0), 1.3, 1.8)

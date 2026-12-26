@@ -21,7 +21,7 @@ Phải đổi sang `gbrp` trước khi chồng: chồng thẳng ở YUV thì mà
 
 ## Nhạc phim
 
-`music/ost/`: bài hoàn chỉnh, tệp mốc thời gian từng đoạn, bốn bè rời (`thanh-phan/`: nhạc nền, kèn, trầm, trống, cùng hạ một mức nên tỉ lệ giữ nguyên) và bản sinh gốc (`nguon/`). Muốn phối lại: sửa `tools/postfx/requests/phoi-ost.json` rồi chạy `ost_build.py` với `library/music/ost/nguon`. Bài một mạch `vipla-ost_nguoi-gac-thanh-pho` không cất bè rời: `ost_saga.py` dựng lại cả bài và sáu bè trong khoảng 45 giây.
+`music/ost/`: bài hoàn chỉnh, tệp mốc thời gian từng đoạn, bốn bè rời (`thanh-phan/`: nhạc nền, kèn, trầm, trống, cùng hạ một mức nên tỉ lệ giữ nguyên) và bản sinh gốc (`nguon/`). Muốn phối lại: sửa `tools/postfx/requests/phoi-ost.json` rồi chạy `ost_build.py` với `library/music/ost/nguon`. Bài một mạch `vipla-ost_nguoi-gac-thanh-pho` không cất bè rời: `ost_saga.py` dựng lại cả bài và tám bè trong khoảng 45 giây.
 
 ## Giấy phép
 
@@ -36,9 +36,7 @@ Nền tảng đăng video có thể yêu cầu ghi nhận nội dung do AI tạo
 
 ## Bản demo
 
-`demo/logo-cutscene/`: cảnh logo 11 giây với hiệu ứng, tiếng và nhạc mới; bản A (dồn dập), bản B (hùng tráng), bản B2 (bản B thêm trầm, bớt chói), bản C (cắt từ nhạc phim), và riêng phần tiếng động. **Bản C là bản chính thức** (Danny chọn 24/12/2026), builder đã đặt ở `docs/vipla/brand/logo/v2/vipla-logo-sting_v2.mp4`, bản v1 giữ lại; A, B, B2 là bản nháp. Đăng công khai phải ghi nhạc do AI tạo.
-
-`demo/cutscene-thu/`: ba ảnh dựng thử cho phim ngắn "Bảo vệ thành phố", xem `tools/cutscene/README.md`.
+`demo/logo-cutscene/logo-cutscene_sfx-only.wav`: riêng phần tiếng động của cảnh logo 11 giây. Các video demo đã xoá ngày 25/12/2026; bản chính thức (bản C, Danny chọn 24/12/2026) lưu ở thư mục `VIPLA` trên Drive, tên `logo-cutscene_demo_c-ost.mp4`. Đăng công khai phải ghi nhạc do AI tạo.
 
 
 ## Nhạc (24)
@@ -50,7 +48,7 @@ Nền tảng đăng video có thể yêu cầu ghi nhận nội dung do AI tạo
 | `music/logo-cutscene/logo-music_b2-tram.wav` | nhạc nền cảnh logo 11 s, bản B thêm bè trầm: nổ ở 5,43 s, chốt ở 8,90 s | 11.0 s | 138.46 | D minor | 5.43 |
 | `music/logo-cutscene/logo-music_c-ost.wav` | nhạc nền cảnh logo 11 s, cắt từ OST: nổ ở 5,43 s, năm nốt Rê – Mi – Fa – Sol – La theo năm chữ, chốt ở 8,90 s | 11.0 s | 138.46 | D minor | 5.43 |
 | `music/ost/vipla-ost_co-may-thuc-giac.wav` | nhạc phim chủ đề Vipla hoàn chỉnh: mở, dồn, chủ đề, cao trào, nghỉ, cao trào cuối, kết; các bè rời ở ost/thanh-phan | 84.7 s | 138.46 | D minor | 17.38, 65.92 |
-| `music/ost/vipla-ost_nguoi-gac-thanh-pho.wav` | nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố', không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py | 127.0 s | 120.0 | D minor → E | 52.0, 100.0, 116.0 |
+| `music/ost/vipla-ost_nguoi-gac-thanh-pho.wav` | nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố' (bản 4, Danny duyệt 24/12/2026), không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py | 127.0 s | 120.0 | D minor → E | 52.0, 100.0, 116.0 |
 | `music/ost/nguon/colossus_s14.flac` | bản sinh gốc, chưa phối: hợp xướng ngân dài trên nền Rê, rất đều | 51.1 s | 144.2 | D minor |  |
 | `music/ost/nguon/forge_s13.flac` | bản sinh gốc, chưa phối: nhịp công nghiệp + dàn dây, kèn; thân bài của OST và bản logo C | 67.5 s | 138.9 | D minor |  |
 | `music/ost/nguon/heavy_s23.flac` | bản sinh gốc, chưa phối: trống đập đều từng phách, trầm dày, hợp cảnh máy chạy | 32.2 s | 132.3 | D major |  |
@@ -72,7 +70,7 @@ Nền tảng đăng video có thể yêu cầu ghi nhận nội dung do AI tạo
 
 BPM và giọng do máy đo, có thể lệch (giọng trưởng và thứ song song dễ lẫn).
 
-## Tiếng động (70)
+## Tiếng động (72)
 
 | Tệp | Dùng cho | Dài | Điểm neo | Nguồn |
 |---|---|---|---|---|
@@ -146,6 +144,8 @@ BPM và giọng do máy đo, có thể lệch (giọng trưởng và thứ song 
 | `sfx/ambience/hangar_02.wav` | Nền xưởng lớn, ù trầm, 11 giây | 10.92 s | 0.0 s | SA3 |
 | `sfx/tail/debris_01.wav` | Bụi vụn rơi sau cú đập | 1.18 s | 0.0 s | SA3 |
 | `sfx/tail/debris_02.wav` | Bụi vụn rơi sau cú đập | 1.27 s | 0.0 s | SA3 |
+| `sfx/creature/roar_01.wav` | Tiếng gầm của quái thường | 5.49 s | 0.0 s | mã |
+| `sfx/creature/roar_02.wav` | Tiếng gầm của chúa quái, trầm và dài hơn | 7.43 s | 0.0 s | mã |
 
 ## Hiệu ứng hình (23)
 

@@ -22,12 +22,12 @@ def panel_top():
 def ledges():
     """Border of full depth and ledge under side panels (follows their lower face) and rear panel."""
     top = panel_top(); dh = S.HELMET; low = -(G - top) - 1.9; high = 1.05 + (G - top)         # both negative inside: depth 1.05 .. 1.9 below the panel face
-    area = vmax(S.PANEL + 0.4, -vmax(26.9 - Y, Z - 431.5), S.S_AX, -(S.KNUCKLE_ROOM - 0.35), -(hypot(Y + 6, Z - 453.8) - 5.3))
+    area = vmax(S.PANEL + 0.4, 2.0 - S.GLASS, S.S_AX)                                      # beside the glass the visor has its own ledge
     near = dh - 0.45 * vmin(S.JAW, -S.PANEL)                                                 # half of a narrow strip only
     side = vmin(vmax(dh + 0.1, -dh - 1.9, G + 0.8, low), vmax(dh - 2.5, -dh - 1.0, near, high, low))
     side = vmax(side, area, -vmax(S.disc(S.HOLE, 0.95), -(G + 1.1)), -(S.REARSIDE - 0.35))
     dr = S.REAR; rear = vmin(vmax(-dr + 0.45, dr - 2.2, G + 0.8, -(G + 2.7)), vmax(-dr - 2.5, dr - 1.2, G + 1.85, -(G + 2.7)))
-    rear = vmax(rear, S.HELMET - 3.5, Y + 2.6, -(hypot(Y + 6, Z - 453.8) - 5.3), S.AX - 10.9, -vmax(S.AX - 1.0, dr + 0.6))                # last: notch 2 mm wide to pry the cap off
+    rear = vmax(rear, S.HELMET - 3.5, Y + 2.6, S.AX - 10.9, -vmax(S.AX - 1.0, dr + 0.6))                # last: notch 2 mm wide to pry the cap off
     pad = vmax(S.disc(S.HOLE, 1.9), G + 1.1, -(G + 2.0), 8 - S.AX)                          # floor of the small round hole in the lobe
     return vmin(side, rear, pad)
 
@@ -58,7 +58,7 @@ if __name__ == "__main__":
     sk = frame("h_skull"); new = (sk + boss) - hole; b = new.decompose(); print("   skull:", round(sk.volume()), "->", round(new.volume()), "mm3, bodies", [round(q.volume(), 2) for q in b])
     for p in (P1, P2, *SIDE): r = rod(p, IN, .05, 0, .6); print("   face at", np.round(p, 1), "inside skull:", round((r ^ sk).volume() / r.volume(), 2))
     bent = g - add(*[rod(q["p"], IN, 1.6, .02, 6) for q in pegs.q]) + add(*pegs.bent)
-    O = {n: frame(n) for n in ("h_neck_pitch_servo", "h_pitch_key", "h_neck_post", "h_neck_cheek", "h_pitch_flange")} | {n: skin(n) for n in ("h_visor", "h_jaw", "h_visor_strut_l", "h_side_panel_l", "h_side_panel_r", "h_rear_panel")} | {"skull": new}
+    O = {n: frame(n) for n in ("h_neck_pitch_servo", "h_pitch_key", "h_neck_post", "h_neck_cheek", "h_pitch_flange")} | {n: skin(n) for n in ("h_jaw", "h_side_panel_l", "h_side_panel_r", "h_rear_panel")} | {"h_visor": load(PIECES / "h-face-visor/h_visor.stl"), "skull": new}
     way_test("bent", bent, {n: o for n, o in O.items() if "panel" not in n}, D)
     snap = pegs.snap(HERE)
     piece(HERE, True, [dict(name="h_helmet", body="head", kind="shell", colour="white", what="resin; two split pegs into the arch of h_skull, two stubs into its cross tube", ref="helmet")],

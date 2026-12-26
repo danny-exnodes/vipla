@@ -18,6 +18,9 @@ def solid(m): return mf.Manifold(mf.Mesh(np.asarray(m.v, np.float32), np.asarray
 def load(f): return solid(K.Mesh(*K.read_stl(f)))
 def skin(n): return load(SKIN / f"{n}.stl")
 def frame(n): return load(FRAME / f"{n}.stl")
+def keep():
+    """Room the neck needs seen from the head: cheeks (head/build/frame.py) and covers (h-face-neck/build.py) over the whole nod, 0.3 mm larger."""
+    return load(UB / "head/build/keepout-neck.stl") + load(UB / "head/build/keepout-cover.stl")
 def field(e, lo, hi, pitch=0.25, sigma=0.4, least=0.3):
     """Mesh of an expression (negative = inside). Halved: the mesher skips blocks if the slope is above 1.6."""
     return solid(K.build([K.Part("q", "white", "head", e * 0.5, lo, hi, ref="", sigma=sigma, min_mm3=least)], pitch, quiet=True)["q"])

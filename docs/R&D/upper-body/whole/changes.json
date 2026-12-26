@@ -93,5 +93,81 @@
  "changed_colour_only": [
   "t_drum",
   "a_roll_disc"
+ ],
+ "later": [
+  {
+   "when": "24 Dec 2026, 19:12",
+   "changed_shape": [
+    "pelvis_frame"
+   ],
+   "why": "opening of 8 x 8 mm in the end wall of the stand socket, for the wires; 134 mm3 less, nothing added, all other places the same",
+   "kinematics": "avoid: 26 boxes instead of 24"
+  },
+  {
+   "when": "24 Dec 2026, 21:16",
+   "changed_shape": [],
+   "why": "pose rules only: box 10 shoulder_pitch up to 65, box 4 shoulder_roll up to 74. Do not use the file of 21:05 to 21:16, its box 24 was too narrow",
+   "kinematics": "avoid: still 26 boxes"
+  },
+  {
+   "when": "24 Dec 2026, 23:30",
+   "new": [
+    "h_neck_plate"
+   ],
+   "gone": [
+    "h_ear_barrel",
+    "h_ear_barrel_cap",
+    "h_ear_barrel_joint_l",
+    "h_ear_barrel_joint_r",
+    "h_neck_rod_l",
+    "h_neck_rod_r",
+    "h_visor_plate_l",
+    "h_visor_plate_r",
+    "h_visor_strut_l",
+    "h_visor_strut_r"
+   ],
+   "changed_shape": [
+    "h_chin_plate",
+    "h_ear_disc_l",
+    "h_ear_disc_r",
+    "h_helmet",
+    "h_jaw",
+    "h_jaw_lip",
+    "h_neck_cheek",
+    "h_neck_front",
+    "h_neck_hose_l",
+    "h_neck_hose_r",
+    "h_neck_post",
+    "h_neck_rear",
+    "h_rear_band_l",
+    "h_rear_band_r",
+    "h_rear_panel",
+    "h_side_panel_l",
+    "h_side_panel_r",
+    "h_skull",
+    "h_visor"
+   ],
+   "changed_colour_only": [
+    "h_crown_strip",
+    "h_jaw_cap_l",
+    "h_jaw_cap_r"
+   ],
+   "why": "head after option A, chosen by the owner: no ear barrel, struts, gold visor plates or neck rods; smooth visor; both sides alike; see ../head/RESULT.md",
+   "kinematics": "avoid and least_angle unchanged; parts of head and neck changed",
+   "build_order": "helmet no longer spreads over the visor; h_neck_plate after the left side panel, before the ear discs"
+  },
+  {
+   "when": "25 Dec 2026, 00:45",
+   "new": [],
+   "gone": [],
+   "changed_shape": [
+    "h_jaw",
+    "h_rear_panel"
+   ],
+   "changed_colour_only": [],
+   "why": "found by the builder's check: the click beads of h_rear_panel for h_rear_vent were shaved off by the print repair (0.35 mm thick, films under 0.4 go), now 0.55 mm thick on both sides of the post; two ledges of h_jaw behind its rear edge stood free since the carbon cheeks are shorter, cut off below the cheek",
+   "kinematics": "unchanged",
+   "build_order": "unchanged"
+  }
  ]
 }

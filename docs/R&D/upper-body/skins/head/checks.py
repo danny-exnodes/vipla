@@ -24,7 +24,7 @@ R["pitch_servo_to_outer_skin"] = dict(mm=round(float(-g[i]), 2), at=P[i].round(1
 w = lib.pieces(*[lib.load(UB / f"contract/territory-{n}.stl", 0.05) for n in ("torso", "arm", "head")], J, C["roll_split_z"]); chest = w["chest"].trim_by_plane((0, 0, 1), 370.0); pad = lib.add([w["shoulder"], lib.mirror(w["shoulder"])])
 low = lambda y: -20 if abs(y) <= 30 else -15 if abs(y) <= 45 else -10; poses = [(y, p) for y, p in itertools.product(range(-60, 61, 15), (-20, -15, -10, -5, 0, 10, 20)) if p >= low(y)]
 low_nod = {}
-groups = {"mouth_barrel": ("h_mouth_barrel", "h_mouth_barrel_tip"), "ear_barrel": ("h_ear_barrel", "h_ear_barrel_cap")}; groups["rest_of_head"] = [n for n in HEAD if not any(n in g for g in groups.values())]
+groups = {"mouth_barrel": ("h_mouth_barrel", "h_mouth_barrel_tip")}; groups["rest_of_head"] = [n for n in HEAD if not any(n in g for g in groups.values())]
 R["moving"] = {}
 for k, names in groups.items():
     m = lib.add([S[n] for n in names]); r = []

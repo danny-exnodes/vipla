@@ -1,5 +1,5 @@
 """Tên, cách giữ và công đoạn lắp của nửa thân trên VPII Tusker (bụng, ngực, hai tay, đầu): phần nối thêm cho parts.py và texts.py khi làm cả robot.
-Viết từ manifest.json và build-order.json của vpii-modular/whole-robot (bước 139 đến 292). Trong lời lắp, {tên_khối} được thay bằng mã; không gõ mã bằng tay."""
+Viết từ manifest.json và build-order.json của vpii-modular/whole-robot (bước 139 đến 283). Trong lời lắp, {tên_khối} được thay bằng mã; không gõ mã bằng tay."""
 
 VN = dict(
     # eo và bụng
@@ -32,11 +32,11 @@ VN = dict(
     # khung đầu và cổ
     h_skull="Khung đầu", h_neck_pitch_servo="Servo gật đầu SCS0009", h_pitch_key="Then khoá servo gật đầu", h_pitch_flange="Mặt bích gật đầu", h_neck_post="Trụ cổ", h_neck_cheek="Má phải trụ cổ", h_pitch_ring="Vòng khoá gật đầu", h_pitch_disc="Đĩa che khoá gật đầu",
     h_pitch_pin_3="Chốt gật đầu 3 mm", h_pitch_pin_2="Chốt gật đầu 2 mm", h_neck_ring="Vòng khoá cổ", h_neck_disc="Đĩa che khoá cổ", h_neck_pin_3="Chốt cổ 3 mm", h_neck_pin_2="Chốt cổ 2 mm",
-    h_neck_front="Nắp trước cổ", h_neck_rear="Nắp sau cổ", h_neck_hose_l="Ống đồng cổ trái", h_neck_hose_r="Ống đồng cổ phải", h_neck_rod_l="Thanh cổ trái", h_neck_rod_r="Thanh cổ phải",
+    h_neck_front="Nắp trước cổ", h_neck_rear="Nắp sau cổ", h_neck_hose_l="Ống đồng cổ trái", h_neck_hose_r="Ống đồng cổ phải", h_neck_plate="Tấm đen má cổ trái",
     # giáp đầu
-    h_ear_barrel_joint_l="Khớp nòng tai trái", h_ear_barrel_joint_r="Khớp nòng tai phải", h_ear_barrel="Nòng ngắn tai trái", h_ear_barrel_cap="Nắp nòng ngắn", h_ear_disc_l="Đĩa tai trái", h_ear_disc_r="Đĩa tai phải",
-    h_jaw="Hàm", h_jaw_lip="Môi hàm", h_chin_plate="Tấm cằm", h_jaw_cap_l="Nút tròn hàm trái", h_jaw_cap_r="Nút tròn hàm phải", h_visor_strut_l="Thanh thép hàm trái", h_visor_strut_r="Thanh thép hàm phải",
-    h_visor="Kính mắt", h_visor_plate_l="Tấm vàng kính mắt trái", h_visor_plate_r="Tấm vàng kính mắt phải", h_helmet="Mũ", h_rear_vent="Khe thoáng sau đầu", h_rear_panel="Tấm sau đầu", h_rear_band_l="Đai vàng sau đầu trái", h_rear_band_r="Đai vàng sau đầu phải",
+    h_ear_disc_l="Đĩa tai trái", h_ear_disc_r="Đĩa tai phải",
+    h_jaw="Hàm", h_jaw_lip="Môi hàm", h_chin_plate="Tấm cằm", h_jaw_cap_l="Nút tròn hàm trái", h_jaw_cap_r="Nút tròn hàm phải",
+    h_visor="Kính đen", h_helmet="Mũ", h_rear_vent="Khe thoáng sau đầu", h_rear_panel="Tấm sau đầu", h_rear_band_l="Đai vàng sau đầu trái", h_rear_band_r="Đai vàng sau đầu phải",
     h_side_panel_l="Tấm bên đầu trái", h_side_panel_r="Tấm bên đầu phải", h_crown_strip="Dải đỉnh đầu")
 
 _RING, _DISC, _WIRES = "xoay một phần tư vòng đến khi bấm; đĩa che giữ không cho xoay ngược", "2 ngàm vòng cung bấm vào ổ khoá; chỉ vào hết khi vòng khoá đã đóng", "xuyên bốn lỗ của tay quay và mặt bích; servo và mảnh kề bên chặn hai đầu"
@@ -73,12 +73,11 @@ HELD = dict(
     a_hand_back="2 chốt chẻ và 1 chốt trơn vào bàn tay", a_knuckle_plate="2 chốt chẻ và 1 chốt trơn vào bàn tay", a_uarm_front="3 chốt chẻ bấm vào khung khuỷu", a_uarm_rear="2 chốt chẻ bấm vào khung khuỷu; tựa lên gờ nửa trước", a_uarm_gold="2 chốt chẻ bấm vào khung khuỷu", a_uarm_cylinder="2 chốt chẻ bấm vào tấm vàng",
     h_skull="khối gốc của đầu; khoá vào trụ cổ ở khớp gật", h_neck_pitch_servo="tai để nguyên, nằm trong khay của khung đầu; then khoá đè lên", h_pitch_key=_KEY, h_pitch_flange=_FL.format("trục răng servo gật đầu"), h_neck_post="má trái lồng lên mặt bích gật đầu, vòng khoá giữ; đế khoá vào mặt bích cổ",
     h_neck_cheek="ngõng quay trong khung đầu; chốt cắm vào cuống bên phải trụ cổ", h_pitch_ring=_RING, h_pitch_disc=_DISC, h_pitch_pin_3=_PIN, h_pitch_pin_2=_PIN, h_neck_ring=_RING, h_neck_disc=_DISC, h_neck_pin_3=_PIN, h_neck_pin_2=_PIN,
-    h_neck_front="2 chốt chẻ bấm vào trụ cổ; tháo ra để tới khoá cổ", h_neck_rear="2 chốt chẻ bấm vào trụ cổ", h_neck_hose_l="1 chốt chẻ Ø1,6 xuyên nắp sau cổ vào trụ cổ, 1 mấu vào nắp sau", h_neck_hose_r="1 chốt chẻ Ø1,6 xuyên nắp sau cổ vào trụ cổ, 1 mấu vào nắp sau",
-    h_neck_rod_l="1 chốt chẻ Ø1,4 và 1 mấu vào trụ cổ", h_neck_rod_r="1 chốt chẻ Ø1,4 và 1 mấu vào trụ cổ",
-    h_ear_barrel_joint_l="1 chốt chẻ và 1 mấu vào khung đầu", h_ear_barrel_joint_r="1 chốt chẻ và 1 mấu vào khung đầu", h_ear_barrel="1 chốt chẻ sáu cạnh vào khớp nòng trái", h_ear_barrel_cap="1 chốt chẻ sáu cạnh vào nòng ngắn",
-    h_ear_disc_l="2 chốt chẻ bấm vào tấm bên đầu; gỡ trước khi mở khoá gật đầu", h_ear_disc_r="2 chốt chẻ bấm vào tấm bên đầu", h_jaw="2 chốt chẻ bấm vào kính mắt; hai nút tròn giữ hai cánh", h_jaw_lip="4 chốt chẻ bấm lên hàm", h_chin_plate="2 chốt chẻ bấm vào môi hàm; bịt lỗ hai thanh thép",
-    h_jaw_cap_l="1 chốt chẻ xuyên hàm vào kính mắt", h_jaw_cap_r="1 chốt chẻ xuyên hàm vào kính mắt", h_visor_strut_l="đứng trong hàm; tấm cằm và mép mũ chặn hai đầu", h_visor_strut_r="đứng trong hàm; tấm cằm và mép mũ chặn hai đầu",
-    h_visor="4 chốt chẻ bấm lên thanh cằm của khung đầu", h_visor_plate_l="1 chốt chẻ vào kính mắt; ổ lõm chống xoay", h_visor_plate_r="1 chốt chẻ vào kính mắt; ổ lõm chống xoay", h_helmet="2 chốt chẻ vào vòm khung đầu, 2 mấu vào ống ngang", h_rear_vent="bấm qua một trụ của tấm sau đầu, hai trụ khác xuyên qua",
+    h_neck_front="2 chốt chẻ bấm vào trụ cổ; tháo ra để tới khoá cổ", h_neck_rear="2 chốt chẻ bấm vào trụ cổ", h_neck_hose_l="1 chốt chẻ Ø1,6 và 1 mấu vào nắp sau cổ", h_neck_hose_r="1 chốt chẻ Ø1,6 và 1 mấu vào nắp sau cổ",
+    h_neck_plate="2 chốt chẻ bấm vào má trái trụ cổ; che khoá gật đầu, gỡ ra trước khi mở khoá",
+    h_ear_disc_l="2 chốt chẻ bấm vào tấm bên đầu; gỡ trước tấm đen má cổ trái và khoá gật đầu", h_ear_disc_r="2 chốt chẻ bấm vào tấm bên đầu", h_jaw="2 chốt chẻ bấm vào kính đen; hai nút tròn giữ hai cánh", h_jaw_lip="4 chốt chẻ bấm lên hàm", h_chin_plate="2 chốt chẻ bấm vào môi hàm",
+    h_jaw_cap_l="1 chốt chẻ xuyên hàm vào kính đen", h_jaw_cap_r="1 chốt chẻ xuyên hàm vào kính đen",
+    h_visor="4 chốt chẻ bấm lên thanh cằm của khung đầu", h_helmet="2 chốt chẻ vào vòm khung đầu, 2 mấu vào ống ngang", h_rear_vent="bấm qua một trụ của tấm sau đầu, hai trụ khác xuyên qua",
     h_rear_panel="3 chốt chẻ bấm vào khung đầu", h_rear_band_l="1 chốt chẻ và 1 mấu vào khung đầu", h_rear_band_r="1 chốt chẻ và 1 mấu vào khung đầu", h_side_panel_l="2 chốt chẻ và 1 mấu vào khung đầu", h_side_panel_r="2 chốt chẻ và 1 mấu vào khung đầu", h_crown_strip="2 chốt chẻ xuyên mũ vào vòm khung đầu")
 
 EDGE_CASES = {n: "mua dây hoặc thanh trơn Ø1,6, cắt bốn đoạn" for n in ("t_waist_wires", "t_crunch_wires", "t_shoulder_wires", "a_roll_wires")}
@@ -86,7 +85,7 @@ EDGE_CASES = {n: "mua dây hoặc thanh trơn Ø1,6, cắt bốn đoạn" for n 
 # Chưa chốt bản in: khoang servo, răng trục và ổ tay quay vẽ theo tài liệu hãng, chưa đo servo thật (thư của researcher 24/12, mem:comms/active/researcher-to-builder-whole-robot)
 # Chiều 24/12 Danny chọn thử SG90 cho cả 22 khớp (mem:decisions/cheap-servos). _NEAR: mảnh chạm thân servo rẻ đã xét (SG90, MG92B; docs/R&D/servo-re/out/vua.json) hoặc cách servo đang vẽ dưới 0,35 mm
 _POCKET, _KEEP, _DRIVE, _NEAR = (f"chờ thử và đo servo SG90: {t}" for t in ("có khoang servo", "then hoặc kẹp giữ servo", "răng trục hoặc ổ tay quay", "nằm sát servo, đổi servo thì phải đổi hình"))
-HOLD = {**dict.fromkeys(("thigh_bone", "shin_bone", "hip_yoke", "t_abdomen_core", "t_chest_core", "a_yoke", "a_arm_lower", "a_forearm", "h_skull"), _POCKET), "pelvis_frame": _POCKET + "; sẽ thêm lỗ luồn dây cho giá đỡ",
+HOLD = {**dict.fromkeys(("thigh_bone", "shin_bone", "hip_yoke", "t_abdomen_core", "t_chest_core", "a_yoke", "a_arm_lower", "a_forearm", "h_skull", "pelvis_frame"), _POCKET),
         **dict.fromkeys(("servo_lock", "servo_clamp_top", "servo_clamp_mid", "roll_cover", "pitch_cover", "waist_key", "t_crunch_key", "t_shoulder_key", "t_neck_key", "a_roll_key", "a_elbow_key", "a_wrist_key", "h_pitch_key"), _KEEP),
         **dict.fromkeys(("ankle_horn_upper", "ankle_horn_lower", "horn_cap", "t_waist_ring", "t_waist_flange", "t_crunch_flange", "t_shoulder_flange", "t_neck_flange", "a_roll_flange", "a_elbow_flange", "a_wrist_post", "h_pitch_flange"), _DRIVE),
         **dict.fromkeys(("thigh_shell_outer", "thigh_slot", "shin_half_out", "shin_half_inn", "calf_strip", "calf_spear", "crotch_strut", "belt_liner", "belt_gold", "a_upper_rear", "a_elbow_cheek", "a_fore_inner", "a_fore_front", "h_neck_cheek", "h_side_panel_r", "h_ear_disc_r"), _NEAR)}
@@ -154,7 +153,7 @@ STEPS = [
     ("Nắp tối vai và vỏ bắp tay", [234, 235, 236], None, ["{a_shoulder_cover} bấm vào mép trước càng vai.", "{a_uarm_front} bấm vào khung khuỷu từ phía trong và trước.", "{a_uarm_rear} bấm vào từ phía sau, tựa lên gờ của nửa trước."]),
     ("Tấm vàng, xi lanh, đĩa khuỷu trong", [237, 238, 239], None, ["{a_uarm_gold} bấm vào từ phía ngoài.", "{a_uarm_cylinder} bấm lên tấm vàng.", "{a_elbow_ring_in} bấm vào má trong khuỷu."]),
     ("Giáp bàn tay", [240, 241], None, ["{a_hand_back} bấm vào mu bàn tay.", "{a_knuckle_plate} bấm vào khớp ngón tay."]),
-    ("Chụp vai (làm trên bàn)", [242, 243, 244, 245], None, ["Con lăn trước nắp sau: đặt {a_cap_roller} từ phía sau vào rãnh của {a_cap}, giữ bằng đầu {a_cap_groove_pin} luồn qua cửa sổ phía trước.", "{a_cap_lid} đặt vào trong chụp vai.", "Từ trong lòng chụp, ép {a_cap_pin_front} ra tai trước và {a_cap_pin_rear} ra tai sau. Để ló 0,95 mm cho kìm kẹp."]),
+    ("Chụp vai (làm trên bàn)", [242, 243, 244, 245], None, ["Con lăn trước nắp sau: đặt {a_cap_roller} từ phía sau vào rãnh của {a_cap}, giữ bằng đầu {a_cap_groove_pin} luồn qua cửa sổ phía trước.", "{a_cap_lid} đặt vào trong chụp vai.", "Từ trong lòng chụp, ép {a_cap_pin_front} vào tai trước (đẩy ra phía sau), {a_cap_pin_rear} vào tai sau (đẩy ra phía trước). Để ló 0,95 mm cho kìm kẹp."]),
     ("Chụp vai lên càng vai", [246, 247], UP55, ["Nâng tay ra ngoài 55° rồi mới ấn cả cụm chụp vai xuống càng vai, 3 chốt chẻ.", "Vẫn giữ 55°: đẩy {a_cap_groove_pin} từ phía trước qua cửa sổ và con lăn, vào má trước bắp tay, đến khi chạm gân cao (đầu chốt thấp hơn đáy rãnh 0,15 mm).", "Tháo: tay ở 55°, dùng que Ø0,8 đẩy chốt sâu thêm 1 mm, nhấc chụp vai ra, rồi mới gắp chốt."]),
     ("NỐI TAY VÀO NGỰC", None, None, None),
     ("Tay vào vai", [248, 249, 250], None, ["Đẩy cả tay ngang vào {t_shoulder_flange}, hai chốt thép của càng vai vào hai lỗ.", "{a_shoulder_ring} đưa từ phía sau và dưới, đặt lệch một phần tư vòng, xoay đến khi bấm.", "{a_shoulder_disc} đi cùng đường, bấm vào. Đĩa chỉ vào hết khi vòng khoá đã đóng."]),
@@ -164,17 +163,17 @@ STEPS = [
     ("Trụ cổ lên mặt bích gật đầu", [256], None, ["Lồng {h_neck_post} từ bên trái lên mặt bích gật đầu."]),
     ("Khoá trụ cổ", [257, 258, 259], None, ["{h_pitch_ring} đặt vào má trái, lệch một phần tư vòng, xoay đến khi bấm.", "{h_pitch_disc} bấm vào. Đĩa chỉ vào hết khi vòng khoá đã đóng.", "{h_neck_cheek} đẩy từ bên phải: ngõng vào khung đầu, chốt vào cuống trụ cổ."]),
     ("GIÁP ĐẦU", None, None, None),
-    ("Khe thoáng vào tấm sau đầu (làm trên bàn)", [260], None, ["{h_rear_vent} bấm vào {h_rear_panel} từ phía trong. Để riêng, đến công đoạn tấm sau đầu mới dùng."]),
-    ("Nắp sau cổ, ống đồng, thanh cổ", [261, 262, 263, 264, 265], None, ["{h_neck_rear} bấm vào trụ cổ từ phía sau.", "{h_neck_hose_l} và {h_neck_hose_r} xuyên nắp sau vào trụ cổ.", "{h_neck_rod_l} và {h_neck_rod_r} bấm vào hai bên. Chốt chỉ Ø1,4: ấn thẳng, đừng bẻ ngang."]),
-    ("Kính mắt và mũ", [266, 267], None, ["{h_visor} bấm từ dưới lên thanh cằm, 4 chốt chẻ.", "{h_helmet} hạ từ phía trước và trên. Hai bên mũ xoè 0,2 mm và cọ vào kính mắt khoảng 1,6 mm: bình thường."]),
-    ("Tấm bên và tấm sau đầu", [268, 269, 270], None, ["{h_side_panel_l} và {h_side_panel_r} bấm vào từ hai bên.", "{h_rear_panel} cùng khe thoáng bấm vào từ phía sau."]),
-    ("Đai vàng, khớp tai và nòng ngắn", [271, 272, 273, 274, 275, 276], None, ["{h_rear_band_l} và {h_rear_band_r} bấm vào hai bên phía sau.", "{h_ear_barrel_joint_l} và {h_ear_barrel_joint_r} bấm vào khung đầu.", "{h_ear_barrel} bấm vào khớp bên trái, rồi {h_ear_barrel_cap} bấm vào đầu nòng."]),
-    ("Đĩa tai, tấm vàng, dải đỉnh đầu", [277, 278, 279, 280, 281], None, ["{h_ear_disc_l} và {h_ear_disc_r} bấm vào hai tấm bên.", "{h_visor_plate_l} và {h_visor_plate_r} bấm vào hai bên kính mắt.", "{h_crown_strip} bấm qua mũ vào vòm khung đầu."]),
+    ("Nắp sau cổ và ống đồng", [260, 261, 262], None, ["Làm trên bàn: {h_neck_hose_l} và {h_neck_hose_r} bấm vào {h_neck_rear} từ phía sau.", "Cả cụm bấm vào trụ cổ từ phía sau."]),
+    ("Kính đen và mũ", [263, 264], None, ["{h_visor} bấm từ dưới lên thanh cằm, 4 chốt chẻ.", "{h_helmet} hạ từ phía trước và trên."]),
+    ("Tấm bên trái và tấm đen má cổ", [265, 266], None, ["{h_side_panel_l} bấm vào từ bên trái.", "{h_neck_plate} bấm lên má trái trụ cổ, che khoá gật đầu. Muốn mở khoá này thì gỡ tấm ra trước."]),
+    ("Khe thoáng vào tấm sau đầu (làm trên bàn)", [267], None, ["{h_rear_vent} bấm vào {h_rear_panel} từ phía trong."]),
+    ("Tấm bên phải và tấm sau đầu", [268, 269], None, ["{h_side_panel_r} bấm vào từ bên phải.", "{h_rear_panel} cùng khe thoáng bấm vào từ phía sau."]),
+    ("Đai vàng, đĩa tai, dải đỉnh đầu", [270, 271, 272, 273, 274], None, ["{h_rear_band_l} và {h_rear_band_r} bấm vào hai bên phía sau.", "{h_ear_disc_l} và {h_ear_disc_r} bấm vào hai tấm bên.", "{h_crown_strip} bấm qua mũ vào vòm khung đầu."]),
     ("ĐẦU VÀO CỔ", None, None, None),
-    ("Đặt đầu lên mặt bích cổ", [282], None, ["Hạ đầu thẳng xuống {t_neck_flange}, hai chốt thép dưới đế trụ cổ vào hai lỗ."]),
-    ("Khoá cổ", [283, 284, 285], NOD20, ["Ngửa đầu lên 20°. Đưa {h_neck_ring} qua cửa sổ phía trước, hạ xuống, xoay một phần tư vòng đến khi bấm.", "{h_neck_disc} đi cùng đường, bấm vào. Đĩa chỉ vào hết khi vòng khoá đã đóng.", "{h_neck_front} bấm vào sau cùng. Muốn mở khoá cổ thì gỡ nắp này trước."]),
-    ("Cụm hàm (làm trên bàn)", [286, 287, 288, 289], None, ["Luồn {h_visor_strut_l} và {h_visor_strut_r} từ dưới lên vào {h_jaw}.", "{h_jaw_lip} bấm vào hàm từ dưới, 4 chốt chẻ.", "{h_chin_plate} bấm vào môi hàm từ phía trước, bịt lỗ hai thanh thép."]),
-    ("Hàm vào kính mắt", [290, 291, 292], None, ["Đưa cụm {h_jaw} lên và ra sau, bấm vào {h_visor}.", "{h_jaw_cap_l} và {h_jaw_cap_r} xuyên hàm vào kính mắt, khoá hai cánh hàm."]),
+    ("Đặt đầu lên mặt bích cổ", [275], None, ["Hạ đầu thẳng xuống {t_neck_flange}, hai chốt thép dưới đế trụ cổ vào hai lỗ."]),
+    ("Khoá cổ", [276, 277, 278], NOD20, ["Ngửa đầu lên 20°. Đưa {h_neck_ring} qua cửa sổ phía trước, hạ xuống, xoay một phần tư vòng đến khi bấm.", "{h_neck_disc} đi cùng đường, bấm vào. Đĩa chỉ vào hết khi vòng khoá đã đóng.", "{h_neck_front} bấm vào sau cùng. Muốn mở khoá cổ thì gỡ nắp này trước."]),
+    ("Cụm hàm (làm trên bàn)", [279, 280], None, ["{h_jaw_lip} bấm vào {h_jaw} từ dưới, 4 chốt chẻ.", "{h_chin_plate} bấm vào môi hàm từ phía trước."]),
+    ("Hàm vào kính đen", [281, 282, 283], None, ["Đưa cụm {h_jaw} lên và ra sau, bấm vào {h_visor}.", "{h_jaw_cap_l} và {h_jaw_cap_r} xuyên hàm vào kính đen, khoá hai cánh hàm."]),
 ]
 
 # mảnh gốc của cụm nhận, theo số bước (đếm từ 1)
@@ -182,15 +181,15 @@ BASE = {139: "t_neck_yaw_servo", 142: "t_shoulder_flange", 143: "t_shoulder_pitc
         **dict.fromkeys(range(167, 171), "t_neck_sleeve"), 188: "t_sternum_sleeve", 189: "t_sternum_sleeve", **dict.fromkeys(range(191, 196), "pelvis_frame"),
         196: "a_yoke", 197: "a_roll_flange", 198: "a_shoulder_roll_servo", 199: "a_yoke", 200: "a_yoke", 201: "a_upper_arm", 202: "a_yoke", 203: "a_yoke", 204: "a_yoke", 205: "a_elbow_servo", 206: "a_arm_lower", 207: "a_arm_lower", 208: "a_wrist_servo", 209: "a_forearm", 210: "a_forearm", 211: "a_forearm",
         **dict.fromkeys(range(212, 216), "a_arm_lower"), **dict.fromkeys(range(216, 248), "a_yoke"), 221: "a_fore_piston", 232: "a_blade_low", **dict.fromkeys(range(242, 246), "a_cap"), **dict.fromkeys(range(248, 251), "pelvis_frame"),
-        251: "h_neck_pitch_servo", 252: "h_skull", 253: "h_skull", 254: "h_neck_post", 255: "h_neck_post", **dict.fromkeys(range(256, 282), "h_skull"), 260: "h_rear_panel", **dict.fromkeys(range(282, 293), "pelvis_frame"), **dict.fromkeys(range(286, 290), "h_jaw")}
-BASE = {i: BASE.get(i, "t_chest_core") for i in range(139, 293)}
+        251: "h_neck_pitch_servo", 252: "h_skull", 253: "h_skull", 254: "h_neck_post", 255: "h_neck_post", **dict.fromkeys(range(256, 275), "h_skull"), 260: "h_neck_rear", 261: "h_neck_rear", 267: "h_rear_panel", **dict.fromkeys(range(275, 284), "pelvis_frame"), 279: "h_jaw", 280: "h_jaw"}
+BASE = {i: BASE.get(i, "t_chest_core") for i in range(139, 284)}
 # công đoạn có nguyên con robot: chỉ vẽ các khâu này cho hình đủ to
 _TORSO = ("pelvis", "abdomen", "chest", "shoulder", "neck")
 # vòng khoá đi đường gãy: đoạn cuối chỉ dài vài mm, nên vẽ theo cả đường (eo và cổ: từ phía trước; vai: từ phía sau và dưới)
-WAY = {**dict.fromkeys((192, 193, 283, 284), (0, 1, 0)), **dict.fromkeys((249, 250), (0, -0.87, -0.5))}
+WAY = {**dict.fromkeys((192, 193, 276, 277), (0, 1, 0)), **dict.fromkeys((249, 250), (0, -0.87, -0.5))}
 SHOW = {"Vòng eo lên servo eo của khung chậu": ("pelvis", "abdomen"), "Thân lên mặt bích eo": ("pelvis", "abdomen", "chest", "shoulder", "neck"), "Khoá eo": ("pelvis", "abdomen"), "Tấm bụng dưới và tấm bụng giữa": _TORSO,
         "Tay vào vai": ("abdomen", "chest", "shoulder", "neck", "upper_arm", "arm_lower", "forearm", "hand", "cap"),
-        **dict.fromkeys(("Đặt đầu lên mặt bích cổ", "Khoá cổ", "Hàm vào kính mắt"), ("chest", "shoulder", "neck", "head"))}
+        **dict.fromkeys(("Đặt đầu lên mặt bích cổ", "Khoá cổ", "Hàm vào kính đen"), ("chest", "shoulder", "neck", "head"))}
 
 # các cụm lớn của bản đồ lắp ráp: (tên, các khâu, [ra ngoài, lên] mm)
 UNITS = [
@@ -210,5 +209,5 @@ OPEN = [
     ("Chụp vai", ["Nâng tay ra ngoài 55° và giữ. Dùng que Ø0,8 đẩy {a_cap_groove_pin} sâu thêm 1 mm qua cửa sổ phía trước.", "Kéo cả cụm {a_cap} ra ngoài và lên trên. Sau đó mới dùng nhíp gắp chốt ở hốc quanh nó."]),
     ("Cả tay khỏi ngực", ["Nhìn từ phía sau và dưới: cạy {a_shoulder_disc}, xoay ngược {a_shoulder_ring} một phần tư vòng, lấy ra.", "Kéo tay thẳng ra ngoài."]),
     ("Thân khỏi hông", ["Cạy {t_belly_2} ra trước, rồi {t_belly_3}.", "Lấy {t_waist_cover_disc}, xoay ngược {t_waist_lock_ring} một phần tư vòng, lấy ra. Nhấc thân thẳng lên."]),
-    ("Khoá gật đầu", ["Gỡ {h_ear_disc_l} trước, rồi tới {h_pitch_disc} và {h_pitch_ring} ở má trái."]),
-    ("Khi cầm nửa trên", ["Đừng cầm ở {a_blade_tip}, {h_ear_barrel}, {t_waist_hose} và {t_sternum_pin}: các mảnh này chỉ giữ bằng một hoặc hai chốt nhỏ.", "Chốt chẻ của nửa trên uốn tới 3,0 % mỗi lần bấm, trong khi giới hạn dùng để tính là 4 %. Chỉ tháo khi cần."])]
+    ("Khoá gật đầu", ["Gỡ {h_ear_disc_l}, rồi {h_neck_plate}, rồi tới {h_pitch_disc} và {h_pitch_ring} ở má trái."]),
+    ("Khi cầm nửa trên", ["Đừng cầm ở {a_blade_tip}, {t_waist_hose} và {t_sternum_pin}: các mảnh này chỉ giữ bằng một hoặc hai chốt nhỏ.", "Chốt chẻ của nửa trên uốn tới 3,0 % mỗi lần bấm, trong khi giới hạn dùng để tính là 4 %. Chỉ tháo khi cần."])]

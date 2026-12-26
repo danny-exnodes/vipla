@@ -39,11 +39,11 @@
   ]
  },
  "R2": {
-  "kinds": 188,
-  "pieces": 311,
-  "cm3": 561.6,
-  "ml_30": 730,
-  "ml_40": 786
+  "kinds": 181,
+  "pieces": 304,
+  "cm3": 562.6,
+  "ml_30": 731,
+  "ml_40": 788
  },
  "F": {
   "kinds": 3,
@@ -61,8 +61,8 @@
   "cm3": 8.8
  },
  "M2": {
-  "kinds": 54,
-  "pieces": 90,
+  "kinds": 52,
+  "pieces": 88,
   "cm3": 7.4
  },
  "S": {
@@ -70,14 +70,14 @@
   "pieces": 22,
   "cm3": 161.0
  },
- "bodies": 537,
+ "bodies": 528,
  "resin_by_colour_cm3": {
-  "white": 138.9,
-  "carbon": 30.0,
-  "gold": 9.5,
+  "white": 138.5,
+  "carbon": 31.7,
+  "gold": 9.4,
   "steel": 1.8,
-  "gunmetal": 45.6,
-  "black": 354.7,
+  "gunmetal": 44.3,
+  "black": 355.8,
   "light": 3.0,
   "mesh": 36.2
  },
@@ -114,17 +114,6 @@
    "parts": [
     "a_cap_pin_front",
     "a_cap_pin_rear"
-   ],
-   "next_stock": null
-  },
-  {
-   "d": 1.2,
-   "length": 13.4,
-   "count": 2,
-   "hard": "",
-   "parts": [
-    "h_visor_strut_l",
-    "h_visor_strut_r"
    ],
    "next_stock": null
   },
@@ -372,7 +361,7 @@
  ],
  "bar_mm": {
   "1.0": 13,
-  "1.2": 152,
+  "1.2": 119,
   "1.5": 116,
   "1.6": 355,
   "2.0": 159,
@@ -488,19 +477,19 @@
   "t_side_badge"
  ],
  "with_catch": [
-  156,
-  255
+  149,
+  248
  ],
  "R2_by_kind": {
   "shell": [
-   103,
-   167,
-   227.9
+   96,
+   160,
+   229.2
   ],
   "frame": [
    85,
    144,
-   333.7
+   333.4
   ]
  },
  "fdm_thinkable": [

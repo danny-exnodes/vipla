@@ -715,5 +715,27 @@
   "prompt": "Dust and small debris settling after an impact, light particles falling, quiet",
   "seed": 5,
   "clap": 0.255
+ },
+ {
+  "file": "sfx/creature/roar_01.wav",
+  "use": "Tiếng gầm của quái thường",
+  "seconds": 5.49,
+  "anchor": 0.0,
+  "source": "Tiếng của clip MiniMax H3 `quai_can` (mã và clip đã bỏ 25/12/2026)",
+  "licence": "MiniMax H3 (chưa chốt điều khoản đăng công khai)",
+  "prompt": "",
+  "seed": null,
+  "clap": null
+ },
+ {
+  "file": "sfx/creature/roar_02.wav",
+  "use": "Tiếng gầm của chúa quái, trầm và dài hơn",
+  "seconds": 7.43,
+  "anchor": 0.0,
+  "source": "Tiếng của clip MiniMax H3 `chua` (mã và clip đã bỏ 25/12/2026)",
+  "licence": "MiniMax H3 (chưa chốt điều khoản đăng công khai)",
+  "prompt": "",
+  "seed": null,
+  "clap": null
  }
 ]

@@ -1,10 +1,4 @@
 {
-"h_visor_plate_l": [
-"h_visor_plate_l"
-],
-"h_visor_plate_r": [
-"h_visor_plate_r"
-],
 "h_jaw": [
 "h_jaw"
 ],
@@ -15,16 +9,19 @@
 "h_helmet_l",
 "h_helmet_r"
 ],
-"h_neck_rear": [
-"h_neck_rear"
-],
 "h_rear_band_l": [
 "h_rear_band_l"
 ],
 "h_side_panel_r": [
 "h_side_panel_r"
 ],
-"h_ear_barrel_joint_l": [
-"h_ear_barrel_joint_l"
+"h_neck_front": [
+"h_neck_front"
+],
+"h_side_panel_l": [
+"h_side_panel_l"
+],
+"h_rear_band_r": [
+"h_rear_band_r"
 ]
 }

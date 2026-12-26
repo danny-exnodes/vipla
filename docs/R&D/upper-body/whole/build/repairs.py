@@ -41,11 +41,6 @@ save(largest(pad, "a_pad_swing"), pad_file)
 # elbow cradle against the outer half of the forearm shell: 0.27 mm at 18 to 26 degrees -> 0.30
 f = UB / "arm/pieces/a-check/subtract_a_arm_lower.stl"; A, S = load(UB / "arm/out/stl/a_arm_lower.stl"), load(UB / "arm/out/stl/a_fore_outer.stl"); near_ = [turn(KA["elbow"], float(d)) for d in range(10, 32, 2)]; c = clear(A, S, near_); c = c + load(f) if f.exists() else c; print("  elbow gap", round(gap(A, S, near_), 3), "->", round(gap(A - c, S, near_), 3))
 piece("arm", "a-check", dict(a_arm_lower=dict(subtract=c), a_elbow_flange=dict(add=elbow), a_wrist_post=dict(subtract=drain), **{h: dict(subtract=r) for h, r in room.items()}))
-# thin corner of the left side panel of the helmet
-f = UB / "head/pieces/h-helmet-side/h_side_panel_l.stl"; s = load(f); n, _ = apply(s, "h_side_panel_l", ["fill", [-17.9, -1.0, 437.8], 1.], load(UB / "skins/head/stl/h_side_panel_l.stl"), UB / "head/out/stl", {}); print("  side panel", round((n - s).volume(), 2)); save(largest(s + n, "h_side_panel_l"), f)
-# the helmet rubs on both sides of the visor over 1.6 mm of its way: 0.2 mm spread, named in the step
-j = UB / "head/pieces/h-helmet-cap/piece.json"; d = json.loads(j.read_text(encoding="utf-8")); H = "sides of the helmet slide over the visor"
-if H not in [k["hook"] for k in d["steps"][0]["snap"]]: d["steps"][0]["snap"].append(dict(part="h_helmet", hook=H, bend_mm=.2, strain_percent=.1, overlap_between=[["h_helmet", "h_visor"]])); j.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
 
 # split peg of the belly side that the smoothing had cut into slats
 f = UB / "torso/pieces/t-belly-side/t_abdomen_side.stl"; s = load(f); p = (-33., 12.9, 304.8); g, cut, e = B.peg(p, (1, 0, 0), (0, 0, 1)); n = (s - rod(p, (1, 0, 0), 1.35, .02, 6)) + g

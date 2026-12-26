@@ -304,5 +304,6 @@
  "h_side_panel_l": {"M": "H148"},
  "h_side_panel_r": {"M": "H149"},
  "h_crown_strip": {"M": "G84"},
+ "h_neck_plate": {"M": "H150"},
  "_retired": {"G29": "stand_plug"}
 }

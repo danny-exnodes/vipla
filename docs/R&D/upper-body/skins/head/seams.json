@@ -1,6 +1,6 @@
 {
  "units": "mm, world frame, straight pose; x to the right of the robot, y front, z up",
- "note": "outer skins of step 7; material is a proposal, the documents name no print material; pegs and inner faces come from the armour step; pull-off directions of the head parts were tested without the frame (checks.json, way_on_overlap_mm3), the neck parts were not tested",
+ "note": "outer skins of step 7; material is a proposal, the documents name no print material; pegs and inner faces come from the armour step; pull-off directions of the head parts were tested without the frame (checks.json, way_on_overlap_mm3), the neck parts were not tested; 24 Dec 23:30: parts that option A dropped are taken out of this list, its other texts and checks.json are older than option A, the valid check is whole/check.log",
  "order": [
   [
    [
@@ -14,29 +14,7 @@
   ],
   [
    [
-    "h_visor_plate_l"
-   ],
-   [
-    -1,
-    0,
-    0
-   ]
-  ],
-  [
-   [
-    "h_visor_plate_r"
-   ],
-   [
-    1,
-    0,
-    0
-   ]
-  ],
-  [
-   [
-    "h_jaw",
-    "h_visor_strut_l",
-    "h_visor_strut_r"
+    "h_jaw"
    ],
    [
     0,
@@ -113,46 +91,6 @@
     1,
     0,
     0
-   ]
-  ],
-  [
-   [
-    "h_ear_barrel_joint_l"
-   ],
-   [
-    -1,
-    0,
-    0
-   ]
-  ],
-  [
-   [
-    "h_ear_barrel_joint_r"
-   ],
-   [
-    1,
-    0,
-    0
-   ]
-  ],
-  [
-   [
-    "h_ear_barrel"
-   ],
-   [
-    0,
-    -0.985,
-    0.17
-   ]
-  ],
-  [
-   [
-    "h_ear_barrel_cap"
-   ],
-   [
-    0,
-    -0.985,
-    0.17
    ]
   ],
   [
@@ -477,34 +415,6 @@
    "seam": "round cover in the jaw, hides a peg",
    "cover": true
   },
-  "h_visor_strut_l": {
-   "colour": "gunmetal",
-   "material": "plain steel pin",
-   "body": "head",
-   "step": 4,
-   "goes_on": "from the front, along -y",
-   "pull_off_direction": [
-    0,
-    1,
-    0
-   ],
-   "seam": "straight round pin 1.2 mm; its lower end sits in the jaw",
-   "cover": false
-  },
-  "h_visor_strut_r": {
-   "colour": "gunmetal",
-   "material": "plain steel pin",
-   "body": "head",
-   "step": 4,
-   "goes_on": "from the front, along -y",
-   "pull_off_direction": [
-    0,
-    1,
-    0
-   ],
-   "seam": "straight round pin 1.2 mm; its lower end sits in the jaw",
-   "cover": false
-  },
   "h_visor": {
    "colour": "black",
    "material": "printed resin, painted",
@@ -533,20 +443,6 @@
    "seam": "cover: closes the hole of the side panel, hides the peg",
    "cover": true
   },
-  "h_ear_barrel_joint_l": {
-   "colour": "gunmetal",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 12,
-   "goes_on": "from the left, along +x",
-   "pull_off_direction": [
-    -1,
-    0,
-    0
-   ],
-   "seam": "knuckle, hides the corner where helmet, side panel, band and rear panel meet",
-   "cover": false
-  },
   "h_ear_disc_r": {
    "colour": "gunmetal",
    "material": "printed resin, painted",
@@ -560,48 +456,6 @@
    ],
    "seam": "cover: closes the hole of the side panel, hides the peg",
    "cover": true
-  },
-  "h_ear_barrel_joint_r": {
-   "colour": "gunmetal",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 13,
-   "goes_on": "from the right, along -x",
-   "pull_off_direction": [
-    1,
-    0,
-    0
-   ],
-   "seam": "knuckle, hides the corner where helmet, side panel, band and rear panel meet",
-   "cover": false
-  },
-  "h_ear_barrel": {
-   "colour": "white",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 14,
-   "goes_on": "against the pull-off direction",
-   "pull_off_direction": [
-    0,
-    -0.985,
-    0.17
-   ],
-   "seam": "turned part, left side only, plugs into the knuckle along its axis",
-   "cover": false
-  },
-  "h_ear_barrel_cap": {
-   "colour": "gunmetal",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 15,
-   "goes_on": "against the pull-off direction",
-   "pull_off_direction": [
-    0,
-    -0.985,
-    0.17
-   ],
-   "seam": "turned part, left side only, plugs into the barrel",
-   "cover": false
   },
   "h_mouth_barrel": {
    "colour": "white",
@@ -659,20 +513,6 @@
    "seam": "rear half of the neck sleeve; both seams lie under h_neck_rods",
    "cover": false
   },
-  "h_neck_rods": {
-   "colour": "gunmetal",
-   "material": "printed resin, painted",
-   "body": "neck",
-   "step": 29,
-   "goes_on": "from left and right, along x",
-   "pull_off_direction": [
-    -1,
-    0,
-    0
-   ],
-   "seam": "two covers, left and right: hide the seams of the neck sleeve",
-   "cover": true
-  },
   "h_neck_hoses": {
    "colour": "gold",
    "material": "printed resin, painted",
@@ -685,34 +525,6 @@
     0
    ],
    "seam": "two hoses in grooves of the rear neck half",
-   "cover": false
-  },
-  "h_visor_plate_l": {
-   "colour": "gold",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 2,
-   "goes_on": "from the left, along +x, into its pocket in the visor",
-   "pull_off_direction": [
-    -1,
-    0,
-    0
-   ],
-   "seam": "small inlay beside the mouth grille, as in full and side2",
-   "cover": false
-  },
-  "h_visor_plate_r": {
-   "colour": "gold",
-   "material": "printed resin, painted",
-   "body": "head",
-   "step": 3,
-   "goes_on": "from the right, along -x, into its pocket in the visor",
-   "pull_off_direction": [
-    1,
-    0,
-    0
-   ],
-   "seam": "small inlay beside the mouth grille, as in full and side2",
    "cover": false
   },
   "h_rear_vent": {

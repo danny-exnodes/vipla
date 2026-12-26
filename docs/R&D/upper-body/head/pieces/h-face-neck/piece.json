@@ -22,51 +22,23 @@
    "body": "neck",
    "kind": "shell",
    "colour": "gold",
-   "what": "resin; split peg through h_neck_rear into h_neck_post, stub into h_neck_rear",
-   "ref": "neck_hose",
-   "paint": {
-    "h_neck_hose_l": [
-     "gold",
-     "neck_hose"
-    ],
-    "h_neck_hose_l_inside": [
-     "black",
-     ""
-    ]
-   }
+   "what": "resin; split peg and stub into h_neck_rear",
+   "ref": "neck_hose"
   },
   {
    "name": "h_neck_hose_r",
    "body": "neck",
    "kind": "shell",
    "colour": "gold",
-   "what": "resin; split peg through h_neck_rear into h_neck_post, stub into h_neck_rear",
-   "ref": "neck_hose",
-   "paint": {
-    "h_neck_hose_r": [
-     "gold",
-     "neck_hose"
-    ],
-    "h_neck_hose_r_inside": [
-     "black",
-     ""
-    ]
-   }
+   "what": "resin; split peg and stub into h_neck_rear",
+   "ref": "neck_hose"
   },
   {
-   "name": "h_neck_rod_l",
+   "name": "h_neck_plate",
    "body": "neck",
    "kind": "shell",
-   "colour": "gunmetal",
-   "what": "resin; split peg and stub into h_neck_post",
-   "ref": "neck"
-  },
-  {
-   "name": "h_neck_rod_r",
-   "body": "neck",
-   "kind": "shell",
-   "colour": "gunmetal",
-   "what": "resin; split peg and stub into h_neck_post",
+   "colour": "black",
+   "what": "resin; two split pegs into the left cheek of h_neck_post; comes off for the pitch lock",
    "ref": "neck"
   }
  ],
@@ -76,20 +48,78 @@
    "subtract": [
     "cut_post.stl"
    ]
-  },
-  {
-   "part": "h_neck_cheek",
-   "subtract": [
-    "cut_cheek.stl"
-   ]
   }
  ],
  "press_fits": [],
  "steps": [
   {
-   "step": "rear cover of the neck from behind",
+   "step": "copper hose left into the rear cover of the neck, on the bench",
    "parts": [
+    "h_neck_hose_l"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "against": [
     "h_neck_rear"
+   ],
+   "before": [
+    "h_helmet"
+   ],
+   "snap": [
+    {
+     "part": "h_neck_hose_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.06,
+     "overlap_between": [
+      [
+       "h_neck_hose_l",
+       "h_neck_rear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "copper hose right into the rear cover of the neck, on the bench",
+   "parts": [
+    "h_neck_hose_r"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "against": [
+    "h_neck_rear"
+   ],
+   "before": [
+    "h_helmet"
+   ],
+   "snap": [
+    {
+     "part": "h_neck_hose_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.06,
+     "overlap_between": [
+      [
+       "h_neck_hose_r",
+       "h_neck_rear"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "step": "rear cover of the neck with its hoses, from behind",
+   "parts": [
+    "h_neck_rear",
+    "h_neck_hose_l",
+    "h_neck_hose_r"
    ],
    "way_out_world": [
     0,
@@ -115,119 +145,31 @@
    ]
   },
   {
-   "step": "copper hose left, from behind",
+   "step": "black plate onto the left cheek of the neck, over the pitch lock",
    "parts": [
-    "h_neck_hose_l"
-   ],
-   "way_out_world": [
-    0,
-    -1,
-    0
-   ],
-   "before": [
-    "h_helmet"
-   ],
-   "snap": [
-    {
-     "part": "h_neck_hose_l",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.21,
-     "overlap_between": [
-      [
-       "h_neck_hose_l",
-       "h_neck_post"
-      ],
-      [
-       "h_neck_hose_l",
-       "h_neck_rear"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "step": "copper hose right, from behind",
-   "parts": [
-    "h_neck_hose_r"
-   ],
-   "way_out_world": [
-    0,
-    -1,
-    0
-   ],
-   "before": [
-    "h_helmet"
-   ],
-   "snap": [
-    {
-     "part": "h_neck_hose_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.21,
-     "overlap_between": [
-      [
-       "h_neck_hose_r",
-       "h_neck_post"
-      ],
-      [
-       "h_neck_hose_r",
-       "h_neck_rear"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "step": "rod left into the side of the neck",
-   "parts": [
-    "h_neck_rod_l"
+    "h_neck_plate"
    ],
    "way_out_world": [
     -1,
     0,
     0
    ],
+   "after": [
+    "h_pitch_disc",
+    "h_side_panel_l"
+   ],
    "before": [
-    "h_helmet"
+    "h_ear_disc_l"
    ],
    "snap": [
     {
-     "part": "h_neck_rod_l",
-     "hook": "split pegs (1)",
+     "part": "h_neck_plate",
+     "hook": "split pegs (2)",
      "bend_mm": 0.09,
-     "strain_percent": 2.07,
+     "strain_percent": 1.25,
      "overlap_between": [
       [
-       "h_neck_rod_l",
-       "h_neck_post"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "step": "rod right into the side of the neck",
-   "parts": [
-    "h_neck_rod_r"
-   ],
-   "way_out_world": [
-    1,
-    0,
-    0
-   ],
-   "before": [
-    "h_helmet"
-   ],
-   "snap": [
-    {
-     "part": "h_neck_rod_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.07,
-     "overlap_between": [
-      [
-       "h_neck_rod_r",
+       "h_neck_plate",
        "h_neck_post"
       ]
      ]

@@ -337,7 +337,7 @@
  },
  {
   "file": "music/ost/vipla-ost_nguoi-gac-thanh-pho.wav",
-  "use": "nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố', không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py",
+  "use": "nhạc phim một mạch cho phim ngắn 'Bảo vệ thành phố' (bản 4, Danny duyệt 24/12/2026), không khoảng lặng: thành phố, triệu hồi, lắp ghép, chủ đề, chiến đấu, nguy, chủ đề lên một giọng, kết; bè rời dựng lại bằng ost_saga.py",
   "seconds": 127.0,
   "bpm": 120.0,
   "key": "D minor → E",

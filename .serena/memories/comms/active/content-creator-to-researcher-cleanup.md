@@ -21,6 +21,6 @@ Tổng khoảng **14 GB trên ổ C**, gần như không có gì trên ổ D.
 
 ## KHÔNG được xoá
 - `docs/vipla/library/` (358 MB): bản chốt nhạc, tiếng, hiệu ứng, demo; **chưa commit**, mất là phải làm lại.
-- `docs/vipla/tools/postfx/`, `docs/vipla/tools/cutscene/`, `docs/superpowers/specs/2026-12-24-cutscene-bao-ve-thanh-pho.md`: chưa commit.
+- `docs/vipla/tools/postfx/`: chưa commit hết. (Phim ngắn đã huỷ 25/12/2026, `tools/cutscene/` và kịch bản đã dọn, xem `mem:decisions/cutscene-robot-film`.)
 - `docs/vipla/showreel/`: tư liệu và video tập 1, tập 2.
 - `env/cache/whole-robot/drawings/` (lưới robot cho Blender; của builder): phim ngắn cần, sinh lại bằng `view_prep.py`.

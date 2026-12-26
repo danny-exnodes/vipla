@@ -1,10 +1,11 @@
-"""Sinh nhạc (MiniMax Music 3, ACE-Step 1.5) và tiếng động (Stable Audio 3 Small SFX) bằng GPU tại chỗ, không cần mở máy chủ ComfyUI.
+"""Sinh nhạc (MiniMax Music 3, ACE-Step 1.5, ACE-Step 1.5 XL) và tiếng động (Stable Audio 3 Small SFX) bằng GPU tại chỗ, không cần mở máy chủ ComfyUI.
 
     source docs/vipla/tools/postfx/env.sh
     "$PFX_PY" docs/vipla/tools/postfx/audio_gen.py <yêu cầu.json> <thư mục ra>
 
-yêu cầu.json: danh sách {"id", "engine": "minimax"|"ace"|"sfx"|"music-small", "prompt", "seconds", "seeds": [..],
+yêu cầu.json: danh sách {"id", "engine": "minimax"|"ace"|"ace-xl"|"sfx"|"music-small", "prompt", "seconds", "seeds": [..],
                          ace thêm: "bpm", "key" ("D minor"), "structure" (thẻ [Intro]…, mỗi dòng một đoạn)}
+                         ace-xl: như ace; các khoá tuỳ chọn (bước, độ bám lời, LM lập dàn ý, tệp nhạc tham chiếu) ghi ở lớp AceXL
                          minimax: "prompt" theo mẫu ba phần Global Metadata / Vocal Details / Arrangement, "structure" như trên; "seconds" là độ dài tối đa, "it_nhat" (tuỳ chọn) là số giây tối thiểu
 Ra: <id>_s<seed>.wav (48 hoặc 44,1 kHz, 32 bit số thực vì mô hình hay vượt đỉnh 1,0, stereo) và ledger.jsonl ghi lời mô tả, hạt giống, mô hình, thời gian chạy. Tệp đã có thì bỏ qua.
 
@@ -21,6 +22,7 @@ COMFY = pathlib.Path(os.environ["PFX_COMFY"])
 args = sys.argv[1:]
 sys.argv = sys.argv[:1]
 sys.path.insert(0, str(COMFY))
+import comfy.audio  # noqa: E402
 import comfy.sd  # noqa: E402
 import comfy.text_encoders.ace15 as ace15  # noqa: E402
 import comfy.utils  # noqa: E402
@@ -45,6 +47,7 @@ class Ace:
         ace15.te = te
         sd = lambda: comfy.utils.load_torch_file(str(M / "text_encoders/qwen_0.6b_ace15.safetensors"), safe_load=True)
         s.clip = comfy.sd.load_text_encoder_state_dicts([sd(), sd()], clip_type=comfy.sd.CLIPType.ACE)
+        ace15.te = orig                                                  # trả lại hàm gốc, nếu không ace-xl chạy sau trong cùng tệp yêu cầu sẽ mất LM lập dàn ý
         s.vae = comfy.sd.VAE(sd=comfy.utils.load_torch_file(str(M / "vae/ace_1.5_vae.safetensors")))
         from comfy_extras.nodes_model_advanced import ModelSamplingAuraFlow
         m = comfy.sd.load_diffusion_model(str(M / "diffusion_models/acestep_v1.5_turbo.safetensors"))
@@ -56,6 +59,97 @@ class Ace:
         neg = [[torch.zeros_like(pos[0][0]), {**pos[0][1], "conditioning_lyrics": torch.zeros_like(pos[0][1]["conditioning_lyrics"])}]]
         lat = {"samples": torch.zeros([1, 64, round(j["seconds"] * 25)]), "type": "audio"}
         return s.vae, common_ksampler(s.model, seed, 8, 1.0, "euler", "simple", pos, neg, lat)[0]
+
+
+def apg(momentum=-0.75, nguong=2.5):
+    """Dẫn hướng APG đúng công thức của ACE-Step (acestep/models/common/apg_guidance.py): tính trên vận tốc, chuẩn hoá theo trục thời gian.
+    Nút APG của ComfyUI tính trên ảnh khử nhiễu và gộp cả trục kênh nên không cho cùng kết quả. Mỗi bài phải tạo hàm mới vì có nhớ các bước trước."""
+    nho = 0
+
+    def f(a):
+        nonlocal nho
+        t = a["sigma"].view(-1, 1, 1)
+        c, u = a["cond"] / t, a["uncond"] / t
+        nho = c - u + momentum * nho
+        d = nho * (nguong / nho.norm(dim=-1, keepdim=True)).clamp(max=1)
+        n = torch.nn.functional.normalize(c, dim=-1)
+        return (c + (a["cond_scale"] - 1) * (d - (d * n).sum(-1, keepdim=True) * n)) * t
+    return f
+
+
+class AceXL:
+    """Bản XL SFT 4 tỉ tham số, có LM 0.6B lập dàn ý (viết 5 mã âm thanh mỗi giây theo lời mô tả, nhịp, giọng) rồi DiT dựng âm thanh, ra 48 kHz.
+    Nhịp và giọng để ở "bpm", "key", không viết vào "prompt"; "prompt" dưới 512 ký tự, nhạc cụ dẫn đứng đầu. Khoá tuỳ chọn trong yêu cầu:
+        steps 50, cfg 7        số bước, độ bám lời mô tả
+        apg true               cách dẫn hướng của hãng; false là CFG thường như mẫu của ComfyUI
+        planner true           LM lập dàn ý; kèm cfg_lm 2, temperature 0.85, top_p 0.9
+        language "unknown"
+        ref "tệp.wav"          nhạc tham chiếu: vừa lấy cấu trúc vừa lấy chất âm, khi đó LM tự tắt (đường dẫn tính từ gốc kho hoặc tuyệt đối)
+        denoise 1              dưới 1: bắt đầu từ chính "ref", càng nhỏ càng giữ nguyên bản gốc; "ref" phải dài ít nhất bằng "seconds"
+        chat_am true           false: chỉ lấy cấu trúc (giai điệu, hoà âm, nhịp) của "ref", chất âm theo lời mô tả; đây là chế độ cover của hãng
+        giu 1                  phần đầu của các bước còn bám "ref" (audio_cover_strength của hãng); 0.5 là nửa sau chỉ theo lời mô tả
+    """
+
+    def __init__(s):
+        orig = ace15.te
+
+        def te(**k):
+            class T(orig(**k)):
+                def load_sd(self, sd):                                   # ComfyUI chỉ biết LM 1.7B, 4B và phân biệt theo cỡ lớp; LM 0.6B cùng cỡ với bộ mã hoá lời nên phải phân biệt theo bảng từ (LM có thêm mã âm thanh)
+                    return (self.qwen3_2b if sd["model.embed_tokens.weight"].shape[0] > 200000 else self.qwen3_06b).load_sd(sd)
+            return T
+        ace15.te = te
+        sd = [comfy.utils.load_torch_file(str(M / "text_encoders" / f), safe_load=True) for f in ("qwen_0.6b_ace15.safetensors", "acestep-5Hz-lm-0.6B/model.safetensors")]
+        s.clip = comfy.sd.load_text_encoder_state_dicts(sd, clip_type=comfy.sd.CLIPType.ACE, model_options={"_model_config": {"hidden_size": 1024, "intermediate_size": 3072}})
+        ace15.te = orig
+        s.vae = comfy.sd.VAE(sd=comfy.utils.load_torch_file(str(M / "vae/ace_1.5_vae.safetensors")))
+        from comfy_extras.nodes_model_advanced import ModelSamplingAuraFlow
+        s.model = ModelSamplingAuraFlow().patch_aura(comfy.sd.load_diffusion_model(str(M / "diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors")), 3.0)[0]
+        s.kho, s.chat_am = {}, True
+        D = s.model.model.diffusion_model
+        goc = D.prepare_condition
+
+        def dieu_kien(*a, **k):                                          # ComfyUI luôn đưa "ref" vào cả hai đường; muốn chỉ lấy cấu trúc thì tính mã cấu trúc trước rồi thay phần chất âm bằng khoảng lặng
+            if not s.chat_am and a[8] is True and k.get("audio_codes") is None:
+                r = a[4]
+                k["precomputed_lm_hints_25Hz"] = D.detokenizer(D.tokenizer.tokenize(r)[0])
+                a = (*a[:4], get_silence_latent(750, r.device).movedim(-1, -2).to(r).expand(r.shape[0], -1, -1), *a[5:])
+            return goc(*a, **k)
+        from comfy.ldm.ace.ace_step15 import get_silence_latent
+        D.prepare_condition = dieu_kien
+
+    def ma_hoa(s, f):
+        if f not in s.kho:
+            y, r = sf.read(str(ROOT / f), always_2d=True, dtype="float32")
+            y = torch.from_numpy(y[:, [0, -1]].T).unsqueeze(0)
+            y = comfy.audio.resample(y, r, 48000).movedim(1, -1)
+            s.kho[f] = s.vae.encode_tiled(y, tile_x=750 * 1920, tile_y=1, overlap=75 * 1920)      # ô 30 s gối 3 s, đúng bội của khung 1920 mẫu để không lệch nhịp
+        return s.kho[f]
+
+    def run(s, j, seed):
+        from comfy_extras.nodes_ace import ReferenceAudio
+        from nodes import ConditioningSetTimestepRange, ConditioningZeroOut
+        steps, cfg, n, bat = j.get("steps", 50), j.get("cfg", 7.0), round(j["seconds"] * 25), j.get("denoise", 1.0)
+        ref, lm = j.get("ref"), j.get("planner", True) and not j.get("ref")
+        t = s.clip.tokenize(j["prompt"], lyrics=j.get("structure", "[Instrumental]"), bpm=j["bpm"], duration=float(j["seconds"]), timesignature=4, language=j.get("language", "unknown"), keyscale=j["key"], seed=seed,
+                            generate_audio_codes=lm, cfg_scale=j.get("cfg_lm", 2.0), temperature=j.get("temperature", 0.85), top_p=j.get("top_p", 0.9))
+        pos, x = s.clip.encode_from_tokens_scheduled(t), torch.zeros([1, 64, n])
+        if ref:
+            z = s.ma_hoa(ref)
+            loi, pos, giu, s.chat_am = pos, ReferenceAudio.execute(pos, {"samples": z}).args[0], j.get("giu", 1.0), j.get("chat_am", True)
+            if giu < 1:
+                doan = ConditioningSetTimestepRange().set_range
+                pos = doan(pos, 0.0, giu)[0] + doan(loi, giu, 1.0)[0]
+        if bat < 1:
+            if not ref or z.shape[2] < n:
+                raise SystemExit(f"{j['id']}: denoise dưới 1 cần \"ref\" dài ít nhất {j['seconds']} s")
+            x = z[:, :, :n]
+        m = s.model.clone()
+        dan = cfg > 1 and j.get("apg", True)
+        if dan:
+            m.set_model_sampler_cfg_function(apg())
+        s.note = f"acestep_v1.5_xl_sft bf16 (MIT), {steps} bước, {'APG' if dan else 'CFG'} {cfg}, " + ("LM lập dàn ý acestep-5Hz-lm-0.6B (MIT)" if lm else "không LM lập dàn ý")
+        return s.vae, common_ksampler(m, seed, steps, cfg, "euler", "simple", pos, ConditioningZeroOut().zero_out(pos)[0], {"samples": x, "type": "audio"}, denoise=bat)[0]
 
 
 @torch.no_grad()
@@ -172,7 +266,7 @@ class Sa3:
         return s.vae, common_ksampler(s.model, seed, j.get("steps", 8), j.get("cfg", 1.0), "lcm", "simple", enc(j["prompt"]), enc(j.get("negative", "")), lat)[0]
 
 
-MAKE = {"minimax": MiniMax, "ace": Ace, "sfx": lambda: Sa3("stable_audio_3_small_sfx"), "music-small": lambda: Sa3("stable_audio_3_small_music")}
+MAKE = {"minimax": MiniMax, "ace": Ace, "ace-xl": AceXL, "sfx": lambda: Sa3("stable_audio_3_small_sfx"), "music-small": lambda: Sa3("stable_audio_3_small_music")}
 jobs, out = json.loads(pathlib.Path(args[0]).read_text(encoding="utf-8")), pathlib.Path(args[1])
 out.mkdir(parents=True, exist_ok=True)
 have, n = {}, 0
@@ -188,8 +282,9 @@ with torch.inference_mode():
             e, t = have[j["engine"]], time.time()
             vae, lat = e.run(j, seed)
             z = lat["samples"]
-            dai = j["engine"] == "minimax" and z.shape[-1] * vae.upscale_ratio / 44100 > 80      # bài dài: giải mã cả bài một lần ngốn hết VRAM lẫn 38 GB RAM, phải chia đoạn 30 s gối nhau
-            a = vae_decode_audio(vae, lat, *((round(30 * 44100 / vae.upscale_ratio), round(3 * 44100 / vae.upscale_ratio)) if dai else ()))
+            hz = vae.audio_sample_rate / vae.upscale_ratio if j["engine"] in ("minimax", "ace-xl") else 0      # số khung mỗi giây
+            dai = hz and z.shape[-1] / hz > 80                           # bài dài: giải mã cả bài một lần ngốn hết VRAM lẫn 38 GB RAM, phải chia đoạn 30 s gối nhau
+            a = vae_decode_audio(vae, lat, *((round(30 * hz), round(3 * hz)) if dai else ()))
             w = a["waveform"][0].float().cpu().numpy().T
             sf.write(str(dst), w, a["sample_rate"], subtype="FLOAT")
             rec = dict(file=dst.name, engine=j["engine"], model=e.note, seed=seed, gpu_s=round(time.time() - t, 2), sr=a["sample_rate"], **{k: v for k, v in j.items() if k not in ("seeds", "engine")})

@@ -12,9 +12,9 @@ Chờ: Danny mua SG90 mẫu và đo xong (`mem:decisions/cheap-servos`). Sửa m
 
 Xong thì gửi builder kèm `changes.json`, vì builder sinh lại cả gói in từ đó.
 
-## Hai khe trong quy tắc `avoid` còn lại (builder đo 24/12, 17:05; chưa sửa)
-Số liệu đầy đủ: cuối `mem:comms/active/researcher-to-builder-whole-robot`. Phải xong trước khi robot chạy nhiều khớp cùng lúc.
-- **Khe C:** ngả người (crunch tới −25), tay đưa hết ra sau, khuỷu gập ra trước: `a_hand` chạm `thigh_shell_outer` 40 mm³. Builder đã thử hộp shoulder_pitch −20…−12, shoulder_roll 0…5, elbow 35…70: hết chạm.
-- **Khe D:** cúi người, chân gần thẳng, khuỷu gập ra sau: chạm 39 mm³. Chưa thử hộp nào.
-- Vì sao em bỏ sót (đọc lại mã 24/12, 18:15): `hunt.py` gieo điểm đầu trong khoảng `BOX` hẹp hơn `limits_deg`; sau đó mới đi dần, được phép ra tới giới hạn khớp nhưng ít khi tới. Bốn khớp hẹp: crunch từ −12 (giới hạn −25), shoulder_roll tới 25 (81), arm_twist −5…30 (−45…45), elbow từ −60, thỉnh thoảng −80 (−90). Sửa `BOX` theo `limits_deg` cho cả bốn, không chỉ crunch, rồi dò lại toàn bộ; vẫn giữ phần gieo dày quanh dáng đứng.
-- `hunt.py` chỉ dò tay trái với chân trái, bên phải để dang ra. Khe D builder tìm thấy ở bên phải: khi dò lại phải thử cả hai bên, vì waist_yaw làm hai bên không như nhau.
+## Quy tắc `avoid`: đã vá tối 24/12, 26 hộp
+Khe C, D của builder và một khe thứ ba (mũi dao chạm đai hông 0,26 mm³) đã kín. Sửa hình xong thì phải chạy lại, theo thứ tự:
+1. `ROBOT=whole/out python docs/R&D/upper-body/checks/motion/gaps.py`: vài giây, năm tư thế cũ phải còn bị cấm. Nới hay thu hẹp hộp nào thì dò vùng mới hở với mọi khớp chạy hết tầm, kể cả chân nhấc.
+2. `hunt.py <số gieo> 45` với khoảng 10 số gieo chạy cùng lúc, và `hunt.py <số gieo> 45 --gaps`. Nay dò hết giới hạn khớp, số chẵn là bên trái, số lẻ bên phải. Muốn đối chứng thì đưa tệp quy tắc cũ làm tham số thứ ba: phải ra va chạm.
+- Tìm thấy va chạm mới thì thêm tư thế đó vào `gaps.json` trước khi sửa quy tắc.
+- Sửa quy tắc ở `arm/frame/kinematics.json`, rồi `assemble.py arm`, rồi `merge.py`. Đừng sửa tay `arm/out` hay `whole/out`.

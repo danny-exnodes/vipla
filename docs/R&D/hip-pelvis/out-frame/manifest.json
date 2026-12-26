@@ -9,7 +9,7 @@
    "what": "resin",
    "module": "hip",
    "colour": "gunmetal",
-   "volume_mm3": 21067.8,
+   "volume_mm3": 20933.8,
    "bodies": 1,
    "watertight": true,
    "box": [

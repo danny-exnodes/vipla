@@ -33,7 +33,7 @@ import upper  # noqa: E402
 T, CACHE = P.texts(), P.CACHE
 WHAT = "cả robot" if P.WHOLE else "thân dưới: hai chân, hông, khung chậu"
 BOOK = {"assembly": ("sơ đồ lắp ghép", P.OUT / f"drawings/VPII-Tusker-{'' if P.WHOLE else 'lower-body-'}assembly-guide.pdf"), "parts": ("bản vẽ mảnh", P.OUT / f"drawings/VPII-Tusker-{'' if P.WHOLE else 'lower-body-'}part-drawings.pdf")}
-DATE, STATUS = "2026-12-24", "mô hình máy tính, chưa in"
+DATE, STATUS = "2026-12-25", "mô hình máy tính, chưa in"
 PT = json.loads((CACHE / "parts.json").read_text(encoding="utf-8"))
 SCENES = json.loads((CACHE / "steps.json").read_text(encoding="utf-8"))
 ORDER, N_ORDER = pose.ORDER, pose.N
@@ -703,7 +703,7 @@ def sheet_map(first):
 def sheet_print():
     pg = Page("in ấn: đọc trước khi cắt lớp")
     pg.text(10, 290, "In ấn: đọc trước khi cắt lớp", 12, True)
-    pg.text(76, 289, "Chưa in và chưa mua gì. Máy tính cho vùng in 211 × 118 × 220 mm. Số liệu lấy từ print/plates.json, print-list.csv, test-pieces.csv.", 7.5, col=GREY)
+    pg.text(76, 289, "Chưa in gì. Máy Elegoo Saturn 4 Ultra 16K, resin Jamghe ABS Art Engineer. Bàn vừa vùng in 211 × 118 × 220 mm. Số liệu: plates.json, print-list.csv, test-pieces.csv, supports.csv.", 7.5, col=GREY)
     info = json.loads((P.OUT / "print/plates.json").read_text(encoding="utf-8"))
     rows = list(csv.DictReader(open(P.OUT / "print/test-pieces/test-pieces.csv", encoding="utf-8-sig", newline="")))
     lst = list(csv.DictReader(open(P.OUT / "print/print-list.csv", encoding="utf-8-sig", newline="")))
@@ -740,16 +740,20 @@ def sheet_print():
         raise SystemExit(f"DỪNG: cột 1 tờ in ấn dài quá ({y:.0f})")
     Y1 = y
     x, y = 212, 283
-    y = head(x, y, "3. Đặt giá đỡ và cắt lớp")
+    y = head(x, y, "3. Cắt lớp")
     lean = [r for r in lst if r["chot_nghieng_do"]]
-    up = json.loads((CACHE / "orient.json").read_text(encoding="utf-8"))["parts"]
-    worst = sorted((m for m, v in up.items() if v["mat_ghep_can_do_mm2"] > max(20, 0.3 * v["mat_ghep_mm2"])), key=lambda m: -up[m]["mat_ghep_can_do_mm2"])
-    for t in (f"Mảnh trên các bàn đã nằm đúng hướng. {len(lean)} mảnh có chốt hoặc lưỡi bấm đều nằm nghiêng ít nhất {min(int(r['chot_nghieng_do']) for r in lean)}° so với phương dựng: **đừng dựng đứng**, chốt sẽ gãy giữa hai lớp in.",
-              "**Không đặt giá đỡ** lên chốt, lỗ, ngàm, gân ép và mặt tựa. Mặt ngoài giáp cũng tránh; đặt giá đỡ ở mặt trong.",
-              f"Mảnh có hơn 30 % mặt ghép quay xuống dù đã chọn hướng tốt nhất, phải tự tay chọn chỗ đỡ: {', '.join(code(m) for m in worst)}.",
-              f"Lỗ có răng phải đứng thẳng, đừng xoay: {', '.join(code(m) for m in __import__('orient').UPRIGHT)}."):
+    sup = [r for r in csv.DictReader(open(P.OUT / "print/plates-supported/supports.csv", encoding="utf-8-sig", newline="")) if not r["ma"].startswith("T")]
+    touch = {}
+    for r in sup:
+        touch[r["khoi"]] = max(touch.get(r["khoi"], 0), int(r["chan_tren_mat_ghep"]))
+    most = sorted((m for m in touch if touch[m] > 5), key=lambda m: -touch[m])
+    for t in ("Dùng tệp có đuôi **-co-gia-do** trong plates-supported: giá đỡ và đế đã dựng sẵn. Trong phần mềm cắt lớp chọn đúng máy **Saturn 4 Ultra 16K**, **tắt giá đỡ tự động**, để đáy chạm bàn, lớp 0,05 mm.",
+              "Phơi sáng chưa có số chính hãng cho cặp máy và resin này. Số để bắt đầu thử: đen 2,6 giây, trắng 2,1 giây, 5 lớp đáy 50 giây. Chọn số đúng bằng bàn **in-thu-0-phoi-sang**, cách làm trong sách hướng dẫn in 3D.",
+              f"Đừng xoay lại mảnh: {len(lean)} mảnh có chốt hoặc lưỡi bấm đã nằm nghiêng ít nhất {min(int(r['chot_nghieng_do']) for r in lean)}°. **Dựng đứng thì chốt gãy** giữa hai lớp in. Lỗ có răng phải đứng thẳng: {', '.join(code(m) for m in __import__('orient').UPRIGHT)}.",
+              f"{sum(v > 0 for v in touch.values())} loại mảnh có chân đỡ buộc phải chạm mặt ghép: **cắt sát và chà phẳng trước khi lắp**. Nhiều nhất: {', '.join(code(m) for m in most)}. Số chân của từng mảnh ở supports.csv."):
         y = dot(x + 1, y, t)
     y = head(x, y - 2, "4. Rửa và sửa lưới")
+    y = dot(x + 1, y, "Tệp **-co-gia-do** đã sạch lưới. Việc sửa lưới dưới đây chỉ cho tệp chưa có giá đỡ.")
     by = {}
     for m, t in P.CARE.items():
         by.setdefault(t, []).append(m)
@@ -761,7 +765,6 @@ def sheet_print():
         by.setdefault(t.split("; ")[0].split(": ")[1], []).append(m)
     for t, L in by.items():
         y = dot(x + 1, y, f"{t[0].upper() + t[1:]}: {', '.join(code(m) for m in L)}.")
-    y = dot(x + 1, y, f"{code('pelvis_frame')} khung chậu sẽ thêm lỗ luồn dây cho giá đỡ.")
     near = [m for m in P.PRINT if any(r["khoi"] == m and "nằm sát" in r["ghi_chu"] for r in lst)]
     if near:
         y = dot(x + 1, y, f"Nằm sát servo dưới 0,35 mm, in sau khi đo thì chắc hơn: {', '.join(code(m) for m in near)}.")
@@ -777,7 +780,7 @@ def sheet_print():
     for x, k in ((10, 1), (212, 2)):                                  # sơ đồ hai bàn in thử, để nhận mặt từng mảnh
         im = Image.open(P.OUT / f"print/test-pieces/in-thu-{k}.png").convert("RGBA")
         im = im.crop((0, 30, im.width, im.height))
-        h = 198 * im.height / im.width * 0.86
+        h = 198 * im.height / im.width * 0.82
         if min(y, Y1) - h - 8 < 16:
             raise SystemExit("DỪNG: không đủ chỗ cho sơ đồ bàn in thử")
         pg.text(x, 17 + h + 6, f"Bàn in-thu-{k}: vị trí từng mảnh, nhìn từ trên", 8, True)

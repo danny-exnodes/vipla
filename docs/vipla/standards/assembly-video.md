@@ -111,6 +111,16 @@ Dùng máy: ưu tiên GPU, tối đa hai tiến trình CPU, Blender `-t 4`, đ�
 - Kích thước và góc ghi trên bản vẽ; tên chương `TITLE` trong `cine_post.py`.
 - Đường dẫn `legs4` trong các script; khoảng khung của các cảnh lẻ trong `cine.sh`.
 
+**Tập 3 (hông, thân, tay, đầu) có bộ riêng ở `docs/vipla/tools/body/`**, chạy theo thứ tự:
+
+| Tệp | Việc |
+|---|---|
+| `plan.py`, `ghost.py` | Mọi mốc, tư thế, máy quay, đèn, nét bản vẽ; tính bằng numpy, chưa cần Blender. `EP3_MOC` đổi mốc sang bài nhạc khác |
+| `check_pose.py`, `check_frame.py` | Va chạm theo tư thế; robot có đủ trong khung và có lấn cột chữ không |
+| `build_blend.py`, `render.sh` | Dựng cảnh, rồi dựng khung theo khúc, mỗi khúc xếp hàng GPU riêng |
+| `sound.py` | Nhạc, lời, tiếng động bám `events.json`; nhạc né lời theo hai dải tần |
+| `make_ep3.py` | Màu phim, chữ, bộ đếm, logo 3D rồi 2D, xuất MP4 |
+
 Chưa tách phần dùng chung thành thư viện: mới có một cụm nên chưa biết chắc phần nào chung. Làm việc này khi bắt đầu cụm thứ hai.
 
 Mẫu mới theo hướng giáp chia hai nửa (`17-split-armour-and-cover-pieces.md` trong `docs/R&D`): cảnh ráp giáp nên là hai nửa ốp vào hai bên khung, rồi mảnh che đè lên đường ghép. Cảnh này **chưa dựng và chưa được duyệt**, nên phải qua bước 7.
@@ -192,3 +202,6 @@ Script tự dừng khi: tệp mốc và clip lệch độ dài quá 0,2 giây; t
 | Ghép clip cũ với mốc mới | Chốt chặn độ dài trong script; chờ dòng "đã vào clips/" |
 | In tiếng Việt ra màn hình bị lỗi mã cp1252 | Chạy Python với `PYTHONUTF8=1` |
 | Tệp gửi Danny bị từ chối vì quá 30 MB; connector Google Drive chỉ nhận khoảng 7 MB một tệp | Nén bản xem riêng; tư liệu lớn gom một tệp zip để Danny tự tải lên (tập 1) |
+| Tập 3: tia lửa, vòng sáng hoá vệt đen ở một hai khung cuối trước khi tắt | Vật liệu phát sáng phải cộng với Transparent (`emissive()` trong `build_blend.py`): độ sáng 0 thì trong suốt |
+| Tập 3: mảnh bay và nét bản vẽ đi qua sau dòng "3D SIMULATION" ở giữa hàng trên | Đặt dòng này ở cột trái, dưới tên mẫu; đo độ sáng vùng chữ trên mọi khung |
+| Tập 3: vệt sáng có cạnh cứng ở góc dưới bên trái | Đèn mặt cao, chân đèn cắt mặt sàn: cho sàn không nhận đèn đó (light linking) |

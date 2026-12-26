@@ -9,9 +9,9 @@ Danny: "tạm thời làm theo hướng pin trong đế. em cho lên bản thi�
 - Mũi chân xuống thấp nhất z = -23. Đứng yên thì chân ở z = 0, nên mặt đế phải thấp hơn khoảng 27 mm khi cho cử động; khi trưng bày cần bục kê dưới chân.
 - Chân co ra sau tới y = -176 và lấn qua giữa hai chân, nên trụ đỡ phải đứng sau y = -183. Tay đưa ra sau có thể chạm thanh ngang: cần thêm luật cấm tư thế.
 - Ống vuông 10 x 10 x 1 cắm sau chậu (x = 0, z = 250) giữ nguyên. Trong ống còn 8 x 8 mm cho dây.
-- `pelvis_frame` có vách mỏng ở y khoảng -2 đến 0 chặn đầu ống: phải khoét lỗ thì dây mới vào được thân. CHƯA sửa.
+- `pelvis_frame` có vách mỏng ở y khoảng -2 đến 0 chặn đầu ống: phải khoét lỗ thì dây mới vào được thân. **ĐÃ khoét tối 24/12** (19:12): lỗ 8 x 8 mm, rộng bằng lòng ống nên không phụ thuộc loại servo, còn gờ 1 mm chặn ống. Mã: `hip-pelvis/build/frame_pelvis.py`; bài kiểm: `hip-pelvis/build/wire_check.py`; hình: `stand/pictures/wire-opening.png` (đều trong `docs/R&D`).
 
-**Danny duyệt hình đế (24/12/2026, khoảng 17:50):** "anh duyệt tất cả 4 ý em nhá", trả lời câu "Anh có duyệt hình đế trưng bày không?". Bản hiện hành là bản nháp 2 (chạc ba `post_fork`); builder gửi kèm hình bản 2 trong tin báo ngay sau đó, nếu Danny nói khác thì theo Danny. Việc còn lại của researcher: lỗ luồn dây ở `pelvis_frame`, đầu nối dây, khay mạch, đưa ba khoảng cấm tư thế tay vào quy tắc, kiểm lại với robot mới nhất, rồi bàn giao mẫu cho builder làm bản vẽ in. Chưa có lời cho in.
+**Danny duyệt hình đế (24/12/2026, khoảng 17:50):** "anh duyệt tất cả 4 ý em nhá", trả lời câu "Anh có duyệt hình đế trưng bày không?". Bản hiện hành là bản nháp 2 (chạc ba `post_fork`); builder gửi kèm hình bản 2 trong tin báo ngay sau đó, nếu Danny nói khác thì theo Danny. Việc còn lại của researcher (lỗ luồn dây đã xong): đầu nối dây, khay mạch, đưa ba khoảng cấm tư thế tay vào quy tắc, kiểm lại với robot mới nhất, rồi bàn giao mẫu cho builder làm bản vẽ in. Chưa có lời cho in.
 
 **Điện:** pin 3 cell khoảng 11 V hoặc cục nguồn kín 12 V, mỗi lúc chỉ cắm một nguồn; mạch hạ áp ra 6,0 V; cầu chì; công tắc. Pin tháo ra ngoài để sạc.
 

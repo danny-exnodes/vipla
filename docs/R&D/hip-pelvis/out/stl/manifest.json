@@ -26,9 +26,9 @@
    "ref": "",
    "bodies": 1,
    "kind": "frame",
-   "what": "resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand",
-   "volume_mm3": 21067.8,
-   "triangles": 6060,
+   "what": "resin, one piece; trays for waist servo and both roll servos, fixed holes for the roll shafts, six blind 3.1 mm peg holes for the armour, socket for the stand, its end wall open 8 x 8 mm for the wires",
+   "volume_mm3": 20933.8,
+   "triangles": 6092,
    "paint": {
     "pelvis_frame": [
      "black",

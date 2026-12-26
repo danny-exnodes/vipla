@@ -28,7 +28,6 @@ chốt thép,Chốt khuỷu 2 mm; Chốt gật đầu 2 mm; Chốt cổ 2 mm,"Ø
 chốt thép,Thanh thép cẳng tay 1; Thanh thép cẳng tay 2,"Ø1,6 × 21,9 mm, trơn, không ren",thép,4,?,"cắt đúng dài, mài hết ba via",,CK95 CK96 CK97 CK98,a_fore_rod_1 a_fore_rod_2
 chốt thép,"Chốt bản lề chụp vai, trước; Chốt bản lề chụp vai, sau","Ø1,2 × 4,85 mm, trơn, không ren",thép,4,?,"cắt đúng dài, mài hết ba via",,CK99 CK100 CK101 CK102,a_cap_pin_front a_cap_pin_rear
 chốt thép,Chốt con lăn chụp vai,"Ø1 × 4,3 mm, trơn, không ren",thép,2,?,"cắt đúng dài, mài hết ba via",,CK103 CK104,a_cap_groove_pin
-chốt thép,Thanh thép hàm trái; Thanh thép hàm phải,"Ø1,2 × 13,4 mm, trơn, không ren",thép,2,?,"cắt đúng dài, mài hết ba via",,CK121 CK122,h_visor_strut_l h_visor_strut_r
 chốt bi,"Chốt bi trụ bàn chân, trên","bi Ø3 liền thân trơn Ø1,6, dài tổng 5,91 mm",thép,2,?,"tiện liền một khối, thân không ren",chưa tìm nguồn; đo trên STL,CK19 CK20,ball_stud_up
 chốt bi,"Chốt bi trụ bàn chân, dưới","bi Ø3 liền thân trơn Ø1,6, dài tổng 5,81 mm",thép,2,?,"tiện liền một khối, thân không ren",chưa tìm nguồn; đo trên STL,CK21 CK22,ball_stud_lo
 chốt bi,Chốt bi tay quay cổ chân trên; Chốt bi tay quay cổ chân dưới,"bi Ø3 liền thân trơn Ø1,6, dài tổng 5,71 mm",thép,4,?,"tiện liền một khối, thân không ren",chưa tìm nguồn; đo trên STL,CK31 CK32 CK33 CK34,ankle_ball_pin_upper ankle_ball_pin_lower

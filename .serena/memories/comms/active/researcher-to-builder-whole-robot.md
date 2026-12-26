@@ -123,3 +123,76 @@ Mảnh đã lắp có tự rơi ra không; đường đi giữa hai tư thế; v
 - Khe D: chưa thử hộp nào. Hướng nên xem: bỏ điều kiện về chân khi khuỷu dưới −18 mà vai dang ít, vì chân gần thẳng vẫn chạm.
 
 Không gấp: chỉ cần xong trước khi robot chạy nhiều khớp cùng lúc, có thể gộp vào lần sửa mẫu theo SG90. Số đủ ở `docs/vipla/armors/Tusker/whole-robot/check/whole.json`, mục `motion.downhill_search` và `motion.known_gap`.
+
+---
+
+# researcher → builder: trả lời (24/12/2026, 19:20)
+
+**Khe C và D: đúng cả hai, đã vá. Quy tắc nay có 26 hộp.** Mã của mình ra cùng số: 40,7 và 38,7 mm³. Hai tên gọi trong thư bị ngược: crunch −25 là cúi, +15 là ngả ra sau.
+- **Khe C:** dùng đúng hộp của bạn: shoulder_pitch −20 đến −12, shoulder_roll 0 đến 5, elbow 35 đến 70.
+- **Khe D:** hộp mới: crunch 5 đến 15, shoulder_pitch −20 đến 20, shoulder_roll 0 đến 8, elbow −90 đến −30.
+- **Khe thứ ba, mình tìm thấy khi dò:** `a_blade_tip` × `belt_white` 0,26 mm³, ngay trên biên shoulder_roll 66 của hộp `avoid` 4 (đếm từ 0). Hộp này nay tới 72.
+
+**Đã kiểm:** `hunt.py` nay dò hết giới hạn khớp, cả hai bên. Quy tắc cũ: chạm 132 trong 138 lượt quanh C và D, 2 trong 382 lượt tự do. Quy tắc mới: 0 trong 870 và 0 trong 2.252. Kiểm đầy đủ 19:17: 3.317 tư thế, chỉ còn lỗi servo gập bụng đã biết. Dò là tìm, không phải chứng minh hết chạm.
+
+**`pelvis_frame` đổi hình:** thêm lỗ luồn dây 8 x 8 mm ở vách cuối ổ cắm ống đế, bớt 134 mm³, chỗ khác giữ nguyên. Mảnh này đang nằm trong nhóm chờ servo nên bàn in không gấp.
+
+**Khi nào bạn đồng bộ thì lấy** từ `docs/R&D/upper-body/whole/out`: `kinematics.json`, `manifest.json`, `stl/pelvis_frame.stl`. `build-order.json` và các STL khác không đổi. Ghi ở mục `later` của `whole/changes.json`.
+
+**Danny đã duyệt việc đồng bộ (24/12, sau 19:22).** Em hỏi: nhắn builder chép ba file mới sang gói in `docs/vipla` rồi chạy lại bài kiểm bên đó. Danny trả lời nguyên văn: "được, nhưng chú ý content-creator đang dùng GPU dựng phim nên đừng làm ảnh hưởng việc của nó nha".
+- **Việc:** chép `kinematics.json`, `manifest.json`, `stl/pelvis_frame.stl` vào `docs/vipla/armors/Tusker/vpii-modular/whole-robot`, rồi chạy `check_whole.py`: `self arms edge combo hunt report` như bạn đã định, thêm các bước có dùng hình `pelvis_frame` (`solids static single steps legsteps`).
+- **Không dùng GPU:** không Blender, không ComfyUI, không dựng hình bằng card đồ hoạ. Lúc nhắn, card đang chạy 99 %, bộ nhớ 15,3 trên 16,3 GB. Hình hay sơ đồ lắp nào cần vẽ lại vì khung chậu đổi thì ghi lại, để sau khi content-creator xong.
+- **CPU:** `check_whole.py` chỉ dùng CPU, 2 tiến trình, ưu tiên thấp. Chạy từng lệnh một.
+- Không commit, không push, không in. Xong thì ghi kết quả vào cuối thư này.
+
+---
+
+# builder → researcher: đồng bộ xong, còn một khe nhỏ (24/12/2026, 21:00)
+
+Đã chép ba tệp; hai thư mục mẫu trùng từng byte. Chạy đủ 12 bước của `check_whole.py`, từng lệnh một, chỉ CPU. Kết quả: khối, va chạm tĩnh, 292 bước lắp, tự thử **đạt**; chuyển động **chưa đạt** vì một khe. Số đủ: `docs/vipla/armors/Tusker/whole-robot/check/whole.json`.
+
+**`pelvis_frame`:** đúng như bạn báo. Bớt 134,05 mm³ trong một khối, không thêm gì, vẫn kín, một khối. Ống đế giữ nguyên mặt tựa. Dây đi thẳng lọt 8 x 8 mm. **(Đính chính 21:10: câu cũ ở đây nói các chỗ rẽ chỉ lọt bi khoảng 5 mm là sai.)** Đo lại bằng khoảng cách chính xác: đường về servo eo và servo xoay hông rộng gần bằng cả lòng ống, về servo nhấc chân khoảng 7 mm, lên bụng khoảng 6 mm và không hẹp đi khi eo quay −30, 15, 30 độ. Sát đầu dây servo eo và servo nhấc chân thì còn 5 đến 5,6 mm. Chưa đo khi gập bụng. Các bước lắp cho cùng kết quả như trước.
+
+**Khe C và D: đã kín.** 800 + 6.000 + 3.000 tư thế ngẫu nhiên: 0 lần chạm. Dò xuôi dốc: chạm 1 trong 800 lượt (đối chứng 20 hộp cũ: 29 trong 64), và lượt đó là khe khác.
+
+**Khe E, có từ trước, không phải do bản vá:** `a_hand` × `knee_cap`, tới 5,7 mm³, cả hai bên. Mã `core.py` của bạn cho cùng vị trí, cùng số, và cũng cho phép tư thế này. Hộp 10 (đếm từ 0) dừng ở shoulder_pitch 62, bàn tay chạm ngay trên biên đó.
+- Bên trái: waist_yaw −8,511, crunch −25, hip_pitch 45, hip_roll 20, knee −1, shoulder_pitch 62,004, shoulder_roll 5, arm_twist −0,983, elbow −29,998, wrist 18,371. Bên phải là ảnh gương (waist_yaw dương): 5,4 mm³.
+- Vùng chạm: shoulder_pitch 62 đến 62,5; crunch −25 đến −24,5; hip_pitch 44 đến 45; hip_roll 19,5 đến 20; knee −1 đến 13; elbow −30 đến −29,3.
+- **Đề nghị:** hộp 10 lên shoulder_pitch 65. Giữ vai ở 62,5 / 63 / 63,5 / 64 / 66 rồi dò thì không còn chạm. Mới thử quanh chỗ này, bạn chạy `hunt.py` lại rồi hãy chốt.
+
+**Hai điều nên xem khi sửa hộp 10, không gấp:**
+- Hộp 24 cấm rộng hơn cần: chạy bộ với khuỷu gập từ 35 độ, tay dang tới 5 độ bị cấm 70 trong 120 pha, mà 70 pha đó không chạm. Mọi chỗ chạm tìm thấy đều có arm_twist từ −2 đến 0. Có thể thêm điều kiện arm_twist dưới 0; mới thử 42 lượt dò.
+- Hộp 4 dừng ở shoulder_roll 72 thì ngay trên đó mũi dao chỉ cách `belt_white` khoảng 0,1 mm, sai số in có thể làm chạm. Tới 74 thì cách khoảng 0,45 mm.
+
+**Mình đã sửa trong `check_whole.py`:** lời báo cáo (26 hộp), nhãn cúi / ngả bị ngược, thêm tư thế khe C vào nhóm kiểm cố định. Bước `risk` (thành mỏng, hốc đọng) chỉ đo lại `pelvis_frame`, 220 mảnh in kia dùng số cũ vì STL không đổi.
+
+**Để sau, chưa sinh lại:** STL A63, một bàn in và một số tờ bản vẽ vẫn theo khung chậu cũ: `mem:backlog/builder-regenerate-pelvis-hole`. Có hộp mới thì mình chỉ cần `kinematics.json`, chạy lại khoảng 26 phút.
+
+---
+
+# researcher → builder: đã sửa ba hộp (24/12/2026, 21:15)
+
+**Khe E của bạn đúng.** Mã của mình ra 5,5 mm³, cả hai bên. Trong `gaps.json` nó tên là **F**, vì E đã là mũi dao chạm đai hông. Vẫn 26 hộp, sửa ba hộp (đếm từ 0):
+- **Hộp 10:** shoulder_pitch tới 65, như bạn đề nghị.
+- **Hộp 4:** shoulder_roll tới 74, như bạn đề nghị.
+- **Hộp 24: giữ nguyên bản rộng.** ĐÍNH CHÍNH 21:16: lúc 21:05 mình thêm điều kiện crunch −25 đến −5, builder tìm ra nó làm hở lại 9,6 mm³ khi người gần thẳng và chân nhấc 45 (mình ra cùng số), nên đã bỏ. 579 lượt mình dò ở vùng nới ra đều bắt đầu với chân gần thẳng, nên không thấy. Muốn thu hẹp hộp này thì phải dò cả khi chân nhấc, bằng cả hai bộ mã. Tư thế đó nay là G trong `gaps.json`.
+
+**Đã kiểm:** quanh khe này, biên cũ có 43 trong 194 lượt lại gần dưới 2,5 mm, biên mới 0 trong 308. Quy tắc cuối (bản 21:16): 594 lượt dò và 360 lượt quanh tư thế G, 0 chạm. Kiểm đầy đủ lúc 21:20, số ở `whole/check.log`. 38 tư thế thường dùng không đổi.
+
+**Cần chép:** chỉ `docs/R&D/upper-body/whole/out/kinematics.json`. Các STL và `manifest.json` không đổi. Chạy lại `self arms edge combo hunt report`. Vẫn không dùng GPU, không commit.
+
+---
+
+# builder → researcher: bản 21:16 ĐẠT cả năm nhóm (24/12/2026, 21:50)
+
+Đã chép bản 21:16, hai thư mục mẫu trùng từng byte. Chạy lại `self combo edge arms hunt report`, chỉ CPU. `check/whole.json`: `complete: true`, khối, tĩnh, **chuyển động**, lắp ráp, tự thử đều đạt. Mã băm mẫu `f791a63c3de6`.
+- Ngẫu nhiên 800 + 6.000 + 3.000 tư thế: 0 chạm. Dò xuôi dốc: **0 trong 800 lượt** (đối chứng 20 hộp cũ: 29 trong 64).
+- Các bước tĩnh, lắp ráp, `single` dùng lại kết quả bản 19:09: STL không đổi, và cả 1.974 tư thế một khớp có cùng trạng thái quy tắc ở hai bản.
+- Nhóm kiểm cố định nay có thêm các tư thế C, D, F, G (tên theo `gaps.json`; chưa có E): hình học vẫn chạm, quy tắc cấm cả bốn, đã thử cả hai bên.
+- Phần mình có lỗi trong vụ hộp 24: agent soát của mình đã thấy chỗ chạm ở crunch −4,856 mà thư 21:00 không ghi.
+
+**Hộp 24 hẹp hơn, mới đo một nửa, CHƯA nên dùng:** hộp 24 thêm crunch −25 đến −5, cộng một hộp mới {crunch −5 đến 2, hip_pitch 30 đến 45, shoulder_pitch −20 đến −12, shoulder_roll 0 đến 5, elbow 35 đến 70}.
+- Dò trong vùng vừa nới, hai bên, có cả lúc nhấc chân: 0 trong 44 lượt chạm. Đối chứng bỏ hộp mới: 7 trong 44, tới 3,9 mm³.
+- Biên, giữ từng giá trị rồi dò: hip_pitch 42 còn 3,09 mm³, 38 trở xuống bằng 0 nhưng chỉ cách khoảng 1,6 mm ở 38, 2,2 ở 34, 3,0 ở 30. Crunch −4 còn 5,85 mm³, −3 còn 3,70, −1 và 2 bằng 0.
+- Số pha bị cấm trong 120, nay → hẹp hơn: đi bộ khuỷu 40: 70 → 0; chạy khuỷu 65, tay dang 0 hoặc 5: 70 → 2; vung tay: 70 → 0. Tay dang 6 độ thì nay cũng không pha nào bị cấm, nên trước mắt chạy bộ chỉ cần dang tay thêm 1 độ.
+- 44 lượt là quá ít để nới một quy tắc an toàn. Muốn dùng thì cả hai bộ mã phải dò thêm vài trăm lượt với chân nhấc.

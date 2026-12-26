@@ -19,7 +19,7 @@ def gaps():
         back = sweep("crunch", -25, 15, 1.25, -1)
         return {"t_abdomen_side": [(both("t_chest_core"), sweep("crunch", 0, 15, 1.25))], "t_lower": [(both("t_abdomen_core"), back), (both("t_side_piston"), back)], "t_arch_lip": [(at("t_belly_1"), back)]}
     if M == "arm": z = bounds(load(UB / "arm/pieces/a-fore-shell/elbow_corner.stl")); z = box(z[0] - .6, z[1] + .6); return {"a_arm_lower": [(at("a_fore_outer"), sweep("elbow", -10, 20, 10), z)], "a_fore_outer": [(at("a_arm_lower"), sweep("elbow", 30, 70, 5, -1), None)]}      # first: films and teeth that elbow_corner.stl of a-fore-shell left on the cradle, they reached into the shell
-    nod = sweep("neck_pitch", *KIN["limits_deg"]["neck_pitch"]["range"], 1.25, -1); return {n: [(at("h_neck_cheek"), nod)] for n in ("h_side_panel_r", "h_jaw")}
+    nod = sweep("neck_pitch", *KIN["limits_deg"]["neck_pitch"]["range"], 1.25, -1); cheek = at("h_neck_cheek"); return {"h_side_panel_r": [(cheek, nod)], "h_side_panel_l": [(mirror(cheek), nod)], "h_jaw": [(cheek, nod), (mirror(cheek), nod)]}      # the black plate on the left is the mirror image of the cheek
 
 
 def main():

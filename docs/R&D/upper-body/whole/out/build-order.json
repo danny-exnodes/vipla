@@ -24554,32 +24554,69 @@
    "group": "head: frame"
   },
   {
-   "step": "vent into the rear panel, from inside, on the bench",
+   "step": "copper hose left into the rear cover of the neck, on the bench",
    "parts": [
-    "h_rear_vent"
+    "h_neck_hose_l"
    ],
    "way_out_world": [
     0,
-    1,
+    -1,
     0
    ],
    "against": [
-    "h_rear_panel"
+    "h_neck_rear"
    ],
    "snap": [
     {
-     "part": "h_rear_vent",
-     "hook": "two legs of the vent over the beads of a post",
-     "bend_mm": 0.1,
-     "strain_percent": 2.12
+     "part": "h_neck_hose_l",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.06,
+     "overlap_between": [
+      [
+       "h_neck_hose_l",
+       "h_neck_rear"
+      ]
+     ]
     }
    ],
-   "group": "head: armour h-helmet-rear"
+   "group": "head: armour h-face-neck"
   },
   {
-   "step": "rear cover of the neck from behind",
+   "step": "copper hose right into the rear cover of the neck, on the bench",
    "parts": [
+    "h_neck_hose_r"
+   ],
+   "way_out_world": [
+    0,
+    -1,
+    0
+   ],
+   "against": [
     "h_neck_rear"
+   ],
+   "snap": [
+    {
+     "part": "h_neck_hose_r",
+     "hook": "split pegs (1)",
+     "bend_mm": 0.09,
+     "strain_percent": 2.06,
+     "overlap_between": [
+      [
+       "h_neck_hose_r",
+       "h_neck_rear"
+      ]
+     ]
+    }
+   ],
+   "group": "head: armour h-face-neck"
+  },
+  {
+   "step": "rear cover of the neck with its hoses, from behind",
+   "parts": [
+    "h_neck_rear",
+    "h_neck_hose_l",
+    "h_neck_hose_r"
    ],
    "way_out_world": [
     0,
@@ -24595,118 +24632,6 @@
      "overlap_between": [
       [
        "h_neck_rear",
-       "h_neck_post"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-neck"
-  },
-  {
-   "step": "copper hose left, from behind",
-   "parts": [
-    "h_neck_hose_l"
-   ],
-   "way_out_world": [
-    0,
-    -1,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_neck_hose_l",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.21,
-     "overlap_between": [
-      [
-       "h_neck_hose_l",
-       "h_neck_post"
-      ],
-      [
-       "h_neck_hose_l",
-       "h_neck_rear"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-neck"
-  },
-  {
-   "step": "copper hose right, from behind",
-   "parts": [
-    "h_neck_hose_r"
-   ],
-   "way_out_world": [
-    0,
-    -1,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_neck_hose_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.21,
-     "overlap_between": [
-      [
-       "h_neck_hose_r",
-       "h_neck_post"
-      ],
-      [
-       "h_neck_hose_r",
-       "h_neck_rear"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-neck"
-  },
-  {
-   "step": "rod left into the side of the neck",
-   "parts": [
-    "h_neck_rod_l"
-   ],
-   "way_out_world": [
-    -1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_neck_rod_l",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.07,
-     "overlap_between": [
-      [
-       "h_neck_rod_l",
-       "h_neck_post"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-neck"
-  },
-  {
-   "step": "rod right into the side of the neck",
-   "parts": [
-    "h_neck_rod_r"
-   ],
-   "way_out_world": [
-    1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_neck_rod_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.07,
-     "overlap_between": [
-      [
-       "h_neck_rod_r",
        "h_neck_post"
       ]
      ]
@@ -24766,18 +24691,6 @@
        3.87
       ]
      ]
-    },
-    {
-     "part": "h_helmet",
-     "hook": "sides of the helmet slide over the visor",
-     "bend_mm": 0.2,
-     "strain_percent": 0.1,
-     "overlap_between": [
-      [
-       "h_helmet",
-       "h_visor"
-      ]
-     ]
     }
    ],
    "group": "head: armour h-helmet-cap"
@@ -24811,6 +24724,55 @@
     }
    ],
    "group": "head: armour h-helmet-side"
+  },
+  {
+   "step": "black plate onto the left cheek of the neck, over the pitch lock",
+   "parts": [
+    "h_neck_plate"
+   ],
+   "way_out_world": [
+    -1,
+    0,
+    0
+   ],
+   "snap": [
+    {
+     "part": "h_neck_plate",
+     "hook": "split pegs (2)",
+     "bend_mm": 0.09,
+     "strain_percent": 1.25,
+     "overlap_between": [
+      [
+       "h_neck_plate",
+       "h_neck_post"
+      ]
+     ]
+    }
+   ],
+   "group": "head: armour h-face-neck"
+  },
+  {
+   "step": "vent into the rear panel, from inside, on the bench",
+   "parts": [
+    "h_rear_vent"
+   ],
+   "way_out_world": [
+    0,
+    1,
+    0
+   ],
+   "against": [
+    "h_rear_panel"
+   ],
+   "snap": [
+    {
+     "part": "h_rear_vent",
+     "hook": "two legs of the vent over the beads of a post",
+     "bend_mm": 0.1,
+     "strain_percent": 2.12
+    }
+   ],
+   "group": "head: armour h-helmet-rear"
   },
   {
    "step": "side panel right",
@@ -24930,110 +24892,6 @@
    "group": "head: armour h-helmet-rear"
   },
   {
-   "step": "knuckle left",
-   "parts": [
-    "h_ear_barrel_joint_l"
-   ],
-   "way_out_world": [
-    -1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_ear_barrel_joint_l",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 1.28,
-     "overlap_between": [
-      [
-       "h_ear_barrel_joint_l",
-       "h_skull"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-ear-barrel"
-  },
-  {
-   "step": "knuckle right",
-   "parts": [
-    "h_ear_barrel_joint_r"
-   ],
-   "way_out_world": [
-    1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_ear_barrel_joint_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 1.28,
-     "overlap_between": [
-      [
-       "h_ear_barrel_joint_r",
-       "h_skull"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-ear-barrel"
-  },
-  {
-   "step": "short barrel into the left knuckle",
-   "parts": [
-    "h_ear_barrel"
-   ],
-   "way_out_world": [
-    0.0,
-    -0.9808,
-    0.195
-   ],
-   "snap": [
-    {
-     "part": "h_ear_barrel",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.08,
-     "strain_percent": 1.02,
-     "overlap_between": [
-      [
-       "h_ear_barrel",
-       "h_ear_barrel_joint_l"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-ear-barrel"
-  },
-  {
-   "step": "cap into the short barrel",
-   "parts": [
-    "h_ear_barrel_cap"
-   ],
-   "way_out_world": [
-    0.0,
-    -0.9808,
-    0.195
-   ],
-   "snap": [
-    {
-     "part": "h_ear_barrel_cap",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.08,
-     "strain_percent": 0.73,
-     "overlap_between": [
-      [
-       "h_ear_barrel_cap",
-       "h_ear_barrel"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-ear-barrel"
-  },
-  {
    "step": "ear disc left",
    "parts": [
     "h_ear_disc_l"
@@ -25086,58 +24944,6 @@
    "group": "head: armour h-face-ear-discs"
   },
   {
-   "step": "gold plate left",
-   "parts": [
-    "h_visor_plate_l"
-   ],
-   "way_out_world": [
-    -1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_visor_plate_l",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.37,
-     "overlap_between": [
-      [
-       "h_visor_plate_l",
-       "h_visor"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-visor"
-  },
-  {
-   "step": "gold plate right",
-   "parts": [
-    "h_visor_plate_r"
-   ],
-   "way_out_world": [
-    1,
-    0,
-    0
-   ],
-   "snap": [
-    {
-     "part": "h_visor_plate_r",
-     "hook": "split pegs (1)",
-     "bend_mm": 0.09,
-     "strain_percent": 2.37,
-     "overlap_between": [
-      [
-       "h_visor_plate_r",
-       "h_visor"
-      ]
-     ]
-    }
-   ],
-   "group": "head: armour h-face-visor"
-  },
-  {
    "step": "crown strip over the pegs of the helmet",
    "parts": [
     "h_crown_strip"
@@ -25183,27 +24989,20 @@
     "h_pitch_pin_2",
     "h_neck_pin_3",
     "h_neck_pin_2",
-    "h_rear_vent",
-    "h_neck_rear",
     "h_neck_hose_l",
     "h_neck_hose_r",
-    "h_neck_rod_l",
-    "h_neck_rod_r",
+    "h_neck_rear",
     "h_visor",
     "h_helmet",
     "h_side_panel_l",
+    "h_neck_plate",
+    "h_rear_vent",
     "h_side_panel_r",
     "h_rear_panel",
     "h_rear_band_l",
     "h_rear_band_r",
-    "h_ear_barrel_joint_l",
-    "h_ear_barrel_joint_r",
-    "h_ear_barrel",
-    "h_ear_barrel_cap",
     "h_ear_disc_l",
     "h_ear_disc_r",
-    "h_visor_plate_l",
-    "h_visor_plate_r",
     "h_crown_strip"
    ],
    "way_out_world": [
@@ -32520,36 +32319,6 @@
    "group": "head: armour h-face-neck"
   },
   {
-   "step": "steel strut from below into the jaw, on the bench: left",
-   "parts": [
-    "h_visor_strut_l"
-   ],
-   "way_out_world": [
-    -0.0156,
-    -0.2425,
-    -0.97
-   ],
-   "against": [
-    "h_jaw"
-   ],
-   "group": "head: armour h-face-jaw"
-  },
-  {
-   "step": "steel strut from below into the jaw, on the bench: right",
-   "parts": [
-    "h_visor_strut_r"
-   ],
-   "way_out_world": [
-    0.0156,
-    -0.2425,
-    -0.97
-   ],
-   "against": [
-    "h_jaw"
-   ],
-   "group": "head: armour h-face-jaw"
-  },
-  {
    "step": "lip from below into the jaw, on the bench",
    "parts": [
     "h_jaw_lip"
@@ -32560,9 +32329,7 @@
     -1
    ],
    "against": [
-    "h_jaw",
-    "h_visor_strut_l",
-    "h_visor_strut_r"
+    "h_jaw"
    ],
    "snap": [
     {
@@ -32592,9 +32359,7 @@
    ],
    "against": [
     "h_jaw",
-    "h_jaw_lip",
-    "h_visor_strut_l",
-    "h_visor_strut_r"
+    "h_jaw_lip"
    ],
    "snap": [
     {
@@ -32616,8 +32381,6 @@
    "step": "jaw group onto the visor, up and back",
    "parts": [
     "h_jaw",
-    "h_visor_strut_l",
-    "h_visor_strut_r",
     "h_jaw_lip",
     "h_chin_plate"
    ],

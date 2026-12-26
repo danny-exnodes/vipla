@@ -19,7 +19,8 @@ from transformers import ClapModel, ClapProcessor
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 CL = ROOT / "env/models/audio/clap"
-_m = ClapModel.from_pretrained(CL).to("cuda").eval()
+DEV = "cuda" if torch.cuda.is_available() else "cpu"                # đặt CUDA_VISIBLE_DEVICES=-1 để chạy bằng CPU, không tranh GPU với việc khác
+_m = ClapModel.from_pretrained(CL).to(DEV).eval()
 _p = ClapProcessor.from_pretrained(CL)
 
 
@@ -30,7 +31,7 @@ def load(f, sr=48000):
 
 @torch.inference_mode()
 def emb_a(ys):
-    x = _p(audio=[y.mean(0) for y in ys], sampling_rate=48000, return_tensors="pt", padding=True).to("cuda")
+    x = _p(audio=[y.mean(0) for y in ys], sampling_rate=48000, return_tensors="pt", padding=True).to(DEV)
     e = _m.get_audio_features(**x)
     e = e if torch.is_tensor(e) else e.pooler_output
     return torch.nn.functional.normalize(e, dim=-1)
@@ -38,7 +39,7 @@ def emb_a(ys):
 
 @torch.inference_mode()
 def emb_t(ts):
-    e = _m.get_text_features(**_p(text=ts, return_tensors="pt", padding=True, truncation=True).to("cuda"))
+    e = _m.get_text_features(**_p(text=ts, return_tensors="pt", padding=True, truncation=True).to(DEV))
     e = e if torch.is_tensor(e) else e.pooler_output
     return torch.nn.functional.normalize(e, dim=-1)
 

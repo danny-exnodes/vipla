@@ -1,4 +1,4 @@
-"""Kiểm độc lập cả robot VPII (305 loại mảnh, 519 khối, 292 bước lắp). Mô hình trên máy, chưa in mảnh nào.
+"""Kiểm độc lập cả robot VPII (296 loại mảnh, 510 khối, 283 bước lắp). Mô hình trên máy, chưa in mảnh nào.
 
     "$VIPLA_PY" docs/vipla/tools/lower-body/check_whole.py self       tự thử: cố ý gây va chạm, cố ý cho đường sai; phải bắt được hết
     ... check_whole.py solids | static | single | combo | arms | edge | hunt | steps | legsteps | risk [số giây]     một bước kiểm; hết giờ thì dừng, chạy lại là làm tiếp
@@ -331,7 +331,7 @@ HOME = dict(torso="t_chest_core", arm="a_yoke", head="h_skull")             # c�
 
 
 def units():
-    """Lần theo thứ tự 292 bước: bước nào ghép mảnh vào cụm nào. Cụm nhận = cụm của các mảnh ghi ở 'against', hoặc của mảnh mà ngàm, gân ép bám vào, hoặc cụm chính của nhóm.
+    """Lần theo thứ tự lắp: bước nào ghép mảnh vào cụm nào. Cụm nhận = cụm của các mảnh ghi ở 'against', hoặc của mảnh mà ngàm, gân ép bám vào, hoặc cụm chính của nhóm.
     Trả về (danh sách vật cản theo tên mảnh của từng bước mới, chỗ thứ tự không khớp, cụm cuối)."""
     U, odd, fixed = {n: frozenset([n]) for n in MAN}, [], {}
     for n in {n for s in ORDER[:FIRST_NEW] for n in s["parts"]} | {"pelvis_frame", "thigh_bone", "shin_bone"}:
@@ -620,6 +620,9 @@ def run(step, jobs, seconds=1e9):
     todo = [(k, j) for k, j in jobs.items() if k not in R]
     if todo and seconds > 0:
         t0, n = time.time(), len(todo)
+        for p in MAN:                                                       # ghi đủ tệp lưới trước khi chia việc: trên Windows, hai tiến trình con vừa ghi vừa đọc một tệp thì bị từ chối
+            if not (home() / "mesh" / f"{p}.npz").exists():
+                arrays(p)
         with ProcessPoolExecutor(2, initializer=begin) as ex, f.open("a", encoding="utf-8") as o:
             F, todo = {}, todo[::-1]
             while F or todo and time.time() - t0 < seconds:
@@ -703,12 +706,15 @@ def poses(n, seed, push):
 
 
 GAP_POSE = {"L.hip_pitch": 45, "L.hip_roll": 20, "crunch": 15, "waist_yaw": -10.99, "L.shoulder_roll": 5, "L.arm_twist": -0.9, "L.elbow": -17.9}      # lỗ hổng quy tắc researcher đã biết; họ ghi 'waist 11' cho tay phải, tức -11 cho tay trái, và không ghi shoulder_roll (quy tắc đòi ít nhất 5)
-LEAN_POSE = {"waist_yaw": 8.344, "crunch": 15.0, "R.hip_pitch": -0.618, "R.hip_roll": 0.999, "R.knee": 17.797, "R.shoulder_pitch": 9.772, "R.arm_twist": 7.923, "R.elbow": -57.537, "R.wrist": 8.592}      # dò thấy chiều 24/12 với bộ 24 hộp: chân gần thẳng lọt giữa các hộp 11, 12, 13, 23
+LEAN_POSE = {"waist_yaw": 8.344, "crunch": 15.0, "R.hip_pitch": -0.618, "R.hip_roll": 0.999, "R.knee": 17.797, "R.shoulder_pitch": 9.772, "R.arm_twist": 7.923, "R.elbow": -57.537, "R.wrist": 8.592}      # ngả ra sau; dò thấy chiều 24/12 với bộ 24 hộp: chân gần thẳng lọt giữa các hộp 11, 12, 13, 23
+BOW_POSE = {"waist_yaw": -1.062, "crunch": -25.0, "L.hip_pitch": -1.125, "L.hip_roll": 0.904, "L.knee": 3.99, "L.shoulder_pitch": -19.997, "L.arm_twist": -1.983, "L.elbow": 63.458, "L.wrist": 3.374}      # cúi ra trước, tay đưa hết ra sau; dò thấy cùng lúc với LEAN_POSE. Giữ đủ số lẻ: làm tròn arm_twist thành -2 là rơi vào hộp 3 cũ, phép thử mất nghĩa
+KNEE_POSE = {"waist_yaw": -8.511, "crunch": -25.0, "L.hip_pitch": 45.0, "L.hip_roll": 20.0, "L.knee": -1.0, "L.shoulder_pitch": 62.004, "L.shoulder_roll": 5.0, "L.arm_twist": -0.983, "L.elbow": -29.998, "L.wrist": 18.371}      # tay chạm knee_cap ngay trên biên 62 cũ của hộp 10; dò thấy tối 24/12
+UPRIGHT_POSE = {"waist_yaw": -3.985, "crunch": -4.969, "L.hip_pitch": 44.965, "L.hip_roll": 0.997, "L.knee": 5.651, "L.shoulder_pitch": -20, "L.arm_twist": -0.994, "L.elbow": 44.49, "L.wrist": -21.014}      # người gần thẳng, chân nhấc, tay ra sau: hở lại nếu hộp 24 chỉ cấm khi cúi
 mirrored = lambda q: {(j if j in ONCE else ("R" if j[0] == "L" else "L") + j[1:]): -v if j in ("waist_yaw", "neck_yaw") else v for j, v in q.items()}
 
 
 def step_combo(t=0):
-    Q = {f"đều {i}": q for i, q in enumerate(poses(400, 11, False))} | {f"đẩy {i}": q for i, q in enumerate(poses(400, 12, True))} | {"lỗ hổng đã biết, tay trái": GAP_POSE, "lỗ hổng đã biết, tay phải": mirrored(GAP_POSE), "lỗ hổng cúi người, chân thẳng": LEAN_POSE}
+    Q = {f"đều {i}": q for i, q in enumerate(poses(400, 11, False))} | {f"đẩy {i}": q for i, q in enumerate(poses(400, 12, True))} | {"lỗ hổng đã biết, tay trái": GAP_POSE, "lỗ hổng đã biết, tay phải": mirrored(GAP_POSE), "lỗ hổng ngả người, chân thẳng": LEAN_POSE, "lỗ hổng cúi người, tay ra sau": BOW_POSE, "lỗ hổng tay chạm nắp gối": KNEE_POSE, "lỗ hổng người thẳng, chân nhấc": UPRIGHT_POSE}
     return run("combo", {k: ("pose", q) for k, q in Q.items()}, t), Q
 
 
@@ -864,7 +870,7 @@ def motion_reason(q, rule, more, a, b):
 
 def report():
     need = dict(self=step_self(-1), solids=step_solids(-1), static=step_static(-1)[0], single=step_single(-1), combo=step_combo(-1)[0], arms=step_arms(-1)[0], edge=step_edge(-1)[0], hunt=step_hunt(-1), steps=step_steps(-1), legsteps=step_legsteps(-1), wall=step_risk(-1)[0], pocket=step_risk(-1)[1])
-    want = dict(self=len(SELF), solids=len(MAN), static=40, single=None, combo=803, arms=120, edge=60, hunt=864, steps=None, legsteps=FIRST_NEW + 4, wall=len(PRINTED), pocket=len(PRINTED))
+    want = dict(self=len(SELF), solids=len(MAN), static=40, single=None, combo=806, arms=120, edge=60, hunt=864, steps=None, legsteps=FIRST_NEW + 4, wall=len(PRINTED), pocket=len(PRINTED))
     lack = {k: (len(v), want[k]) for k, v in need.items() if want[k] and len(v) < want[k] or not v}
     if lack:
         print("CHƯA ĐỦ, kết quả dưới đây chỉ là tạm:", lack)
@@ -935,7 +941,7 @@ def report():
                   single_joint=dict(joints=len(JOINTS), angles=sum(len(range(int(np.ceil(reach(j.split(".")[-1])[0])), int(reach(j.split(".")[-1])[1]) + 1)) for j in JOINTS), step_deg=1, contacts=single),
                   combined=dict(poses=sum(not k.startswith("lỗ hổng") for k in N["combo"]), seeds=[11, 12], half="nửa bốc đều, nửa đẩy từng khớp ra sát ranh giới quy tắc", pairs="mọi cặp khối mà vị trí với nhau phụ thuộc từ hai góc trở lên; cặp chỉ phụ thuộc một góc đã quét hết ở single_joint", contacts=combo),
                   arms_pushed=dict(poses=sum(len(range(i, min(i + 50, 6000))) for i in range(0, 6000, 50) if str(i) in N["arms"]), seed=13, pairs="cẳng tay, bàn tay với mọi khối ngoài cánh tay đó", contacts=arms),
-                  known_gap=dict(pose=GAP_POSE, allowed_by_rules=broken_rule(GAP_POSE) is None, lean_pose=LEAN_POSE, lean_pose_allowed_by_rules=broken_rule(LEAN_POSE) is None, contacts=gap, around=dict(poses=len(E), seed=15, touching=len(touched), range_of_angles_when_touching=span, contacts=edge)),
+                  known_gap=dict(pose=GAP_POSE, allowed_by_rules=broken_rule(GAP_POSE) is None, lean_pose=LEAN_POSE, lean_pose_allowed_by_rules=broken_rule(LEAN_POSE) is None, bow_pose=BOW_POSE, bow_pose_allowed_by_rules=broken_rule(BOW_POSE) is None, contacts=gap, around=dict(poses=len(E), seed=15, touching=len(touched), range_of_angles_when_touching=span, contacts=edge)),
                   downhill_search=dict(how="Mỗi lượt bốc 25 tư thế được phép, lấy tư thế gần nhất rồi nhích các góc 400 lần để cẳng tay, bàn tay lại gần một đích (đùi, gối, ống chân, hông, thân) mà vẫn trong quy tắc; tư thế cuối đo chồng lấn thật.", rules_now=found, old_rules_as_control=dict(meaning="Dò y như vậy với 20 hộp avoid cũ: phải tìm ra chỗ chạm, nếu không thì phép dò vô nghĩa.", source=OLD_RULES.relative_to(ROOT).as_posix(), **control)))
 
     # 4. lắp
@@ -976,7 +982,7 @@ def report():
     risk = dict(printed_part_types=len(PRINTED), walls=dict(how="12000 tia mỗi mảnh, bắn từ mặt vào trong; chỗ mỏng = hai mặt gần song song cách nhau dưới 0,3 mm, vùng từ 1 mm² trở lên", places_under_03=thin, thin_05_mm2_by_part=dict(sorted(((n, r["thin_05_mm2"]) for n, r in W.items() if r["thin_05_mm2"] >= 5), key=lambda x: -x[1]))),
                 trapped_resin=dict(how="hốc mà bi 0,6 mm nằm lọt nhưng không ra ngoài được; lưới ô vuông 0,12 mm trở lên (cell_mm), hốc dưới 2 mm³ bỏ qua", pockets=trap), named_in_letter=dict(h_skull=H.get("h_skull"), sole_outsole=H.get("sole_outsole")))
 
-    R = dict(what="Kiểm độc lập cả robot VPII trên bản giao 24/12/2026, quy tắc avoid 24 hộp lúc 16:20 (305 loại, 519 khối, 292 bước). Tính trên máy, chưa in mảnh nào.", tool="docs/vipla/tools/lower-body/check_whole.py", input="docs/vipla/armors/Tusker/vpii-modular/whole-robot", input_sha256_12=home().name, complete=not lack,
+    R = dict(what=f"Kiểm độc lập cả robot VPII trên bản giao 25/12/2026 lúc 00:45, đầu theo phương án A, quy tắc avoid {len(K['avoid'])} hộp, pelvis_frame có lỗ luồn dây ({len(MAN)} loại, {sum(p['copies'] for p in MAN.values())} khối, {len(ORDER)} bước). Tính trên máy, chưa in mảnh nào.", tool="docs/vipla/tools/lower-body/check_whole.py", input="docs/vipla/armors/Tusker/vpii-modular/whole-robot", input_sha256_12=home().name, complete=not lack,
              passed={"solids": solids["passed"], "static": static["passed"], "motion": motion["passed"], "assembly": assembly["passed"], "self_tests": all(v[0] for v in N["self"].values())}, limits_mm3=dict(recorded_from=TOUCH, contact_from=HIT),
              rerun='cd D:/Projects/Danny/en-gunpla; source env/activate.sh; export PYTHONIOENCODING=utf-8; for k in self solids static single combo arms edge hunt steps legsteps risk report; do "$VIPLA_PY" docs/vipla/tools/lower-body/check_whole.py $k; done',
              zero_pose="Tư thế thẳng do mục static xét: mọi chỗ chồng trên 0,05 mm³ đều đã khai. Phép tự thử chỉ xét một tư thế đi bộ quen thuộc.",
@@ -986,7 +992,7 @@ def report():
     print(R["passed"])
 
 
-NOT_CHECKED = ["Thể tích 165 loại mảnh thân trên: manifest không ghi nên không có số để so.", "Khe hẹp dưới 0,6 mm giữ resin (ví dụ khe ở sole_outsole trong thư): cách đo dùng bi 0,6 mm nên không thấy.", "Khi nhiều góc cùng đổi chỉ bốc ngẫu nhiên có đẩy ra biên, không chứng minh được là hết va chạm.",
+NOT_CHECKED = [f"Thể tích {sum('volume_mm3' not in p for p in MAN.values())} loại mảnh thân trên: manifest không ghi nên không có số để so.", "Khe hẹp dưới 0,6 mm giữ resin (ví dụ khe ở sole_outsole trong thư): cách đo dùng bi 0,6 mm nên không thấy.", "Khi nhiều góc cùng đổi chỉ bốc ngẫu nhiên có đẩy ra biên, không chứng minh được là hết va chạm.",
                "Chỗ cho ngón tay và dụng cụ, lực bấm, độ bền, sai số in, co ngót, độ rơ.", "Ngàm uốn thật: chỉ so độ lấn đo được với độ uốn đã khai.", "Dây điện; ống đế kéo dài ra sau (chỉ có đoạn ống trong mẫu); đế trưng bày.", "Đường đi từ tư thế này sang tư thế khác: chỉ thử từng tư thế, không thử quãng ở giữa.",
                "Tải của servo.", "Độ dư khi nắp vai có độ rơ: chỉ thử nắp vai đúng góc 0,68 x shoulder_roll.", "Mảnh đã lắp có tự rơi ra không (phép 'hold' cũ chỉ có cho thân dưới bản 140 loại)."]
 

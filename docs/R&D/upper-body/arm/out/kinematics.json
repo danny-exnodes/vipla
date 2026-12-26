@@ -407,7 +407,7 @@
     ],
     "shoulder_roll": [
      0,
-     66
+     74
     ],
     "elbow": [
      5,
@@ -418,7 +418,7 @@
      45
     ]
    },
-   "why": "arm forward, elbow bent and the ring of the upper arm turned out: the tip of the blade meets belt, hip or thigh; measured 24 Dec on the real armour (integrator); widened 24 Dec 06:27 after the independent motion check; widened 24 Dec afternoon from twist 23 and roll 60: the tip met the thigh of a raised leg (4.7 mm3)"
+   "why": "arm forward, elbow bent and the ring of the upper arm turned out: the tip of the blade meets belt, hip or thigh; measured 24 Dec on the real armour (integrator); widened 24 Dec 06:27 after the independent motion check; widened 24 Dec afternoon from twist 23 and roll 60: the tip met the thigh of a raised leg (4.7 mm3); roll up to 72 instead of 66, 24 Dec evening: with the waist turned the other way and the chest leaning back the tip met the belt (0.26 mm3); up to 74, 24 Dec 21:05: at 72 the tip passed the belt at less than 0.1 mm, too little for a printed part"
   },
   {
    "pose": {
@@ -513,14 +513,14 @@
     ],
     "shoulder_pitch": [
      -20,
-     62
+     65
     ],
     "crunch": [
      -25,
      -5
     ]
    },
-   "why": "leg raised and chest bowed: hand and knee meet up to shoulder_pitch 60 (149 mm3); found by the independent motion check, added 24 Dec 06:27"
+   "why": "leg raised and chest bowed: hand and knee meet up to shoulder_pitch 60 (149 mm3); found by the independent motion check, added 24 Dec 06:27; shoulder_pitch up to 65 instead of 62, 24 Dec 21:05: with leg and chest at their ends and the elbow at -30 the hand still met the knee cap (5.7 mm3), found by the builder's search"
   },
   {
    "pose": {
@@ -758,6 +758,44 @@
     ]
    },
    "why": "leg backward and elbow bent backward: the hand meets the thigh (12 mm3 with the chest leaning back); found 24 Dec afternoon by the builder's check and a downhill search"
+  },
+  {
+   "pose": {
+    "shoulder_pitch": [
+     -20,
+     -12
+    ],
+    "shoulder_roll": [
+     0,
+     5
+    ],
+    "elbow": [
+     35,
+     70
+    ]
+   },
+   "why": "arm back and elbow bent forward: a hanging arm must be spread more than 5 deg, else the hand meets the thigh, with the chest bowed (42 mm3 at crunch -25) and also with the chest nearly upright and the leg raised (9.6 mm3 at crunch -5, hip_pitch 45); both found by the builder's search, 24 Dec evening. Do not limit it to a bowed chest: tried 24 Dec 21:05, it let the second contact through"
+  },
+  {
+   "pose": {
+    "crunch": [
+     5,
+     15
+    ],
+    "shoulder_pitch": [
+     -20,
+     20
+    ],
+    "shoulder_roll": [
+     0,
+     8
+    ],
+    "elbow": [
+     -90,
+     -30
+    ]
+   },
+   "why": "chest leaning back and elbow bent backward: a hanging arm must be spread more than 8 deg, else the hand meets the thigh, also of a straight leg (39 mm3 at crunch 15, elbow -57); found by the builder's downhill search, added 24 Dec evening"
   }
  ]
 }

@@ -135,7 +135,7 @@ TWIN = ("pelvis", "abdomen", "chest", "shoulder", "neck", "head")     # có thâ
 def step_scene(k, M, seen):
     """Hình một công đoạn: mảnh nào hiện, đặt đâu, nhìn từ đâu. Mỗi nhóm rút ra theo hướng tháo đến khi bóng của nó rời khỏi phần còn lại."""
     name, idx, pose, _ = T.STEPS[k]
-    X = K.pose(pose or {})
+    X = K.place(pose or {}, idx)
     show = upper.SHOW.get(name) if P.WHOLE else None
     base, moves = set(), []
     for i in idx:
@@ -148,7 +148,7 @@ def step_scene(k, M, seen):
     moves = [([n for n in q if n in base], d) for q, d in moves]
     moving = {n for q, _ in moves for n in q}
     twin = sorted(n for n in base if P.MAN[n]["copies"] == 2 and BODY[n] in TWIN and not n.startswith("a_")) if P.WHOLE and base & {"t_chest_core", "t_abdomen_core", "h_skull"} else []
-    pts = {n: (M[n][0] @ X[BODY[n]][:3, :3].T + X[BODY[n]][:3, 3], M[n][1]) for n in base}
+    pts = {n: (M[n][0] @ X[n][:3, :3].T + X[n][:3, 3], M[n][1]) for n in base}
     best = None
     for v, (az, el) in VIEWS.items() if name not in LOOK else [(LOOK[name], VIEWS[LOOK[name]])]:
         if twin and az < 0 and name not in LOOK:
@@ -158,7 +158,7 @@ def step_scene(k, M, seen):
             for n, a in APART[name].items():
                 off[n] = off[n] + np.array(a, float)
         there = base - moving
-        sil = {n: shade(n, v, R, X[BODY[n]], pts[n]) for n in base}
+        sil = {n: shade(n, v, R, X[n], pts[n]) for n in base}
         cen = np.round((R @ np.mean([(pts[n][0].min(0) + pts[n][0].max(0)) / 2 for n in base], axis=0))[:2])
 
         def union(names, grow=0):
@@ -195,7 +195,7 @@ def step_scene(k, M, seen):
     _, v, off = best
     place = {}
     for n in sorted(base):
-        W = X[BODY[n]].copy()
+        W = X[n].copy()
         W[:3, 3] += off[n]
         place[n] = dict(M=W.tolist(), new=n not in seen, moved=bool(np.linalg.norm(off[n]) > 0))
     return dict(name=name, view=v, az_el=VIEWS[v], place=place, twin=twin, moves=[dict(parts=q, d=d.tolist()) for q, d in moves])
@@ -281,6 +281,8 @@ def main():
             o["material"] = f"resin {P.RESIN(n)}, {P.resin_kind(n)}"
             o["finish"] = FINISH[p["colour"]] if n not in RELIEF else FINISH["black"]
             extra = [FINISH[c] for c in dict.fromkeys(paint.values()) if FINISH[c] != o["finish"]]
+            if n in P.GLASS:
+                o["finish"] = "đen bóng như kính"
             o["finish"] += f"; vùng {', '.join(extra)}" if extra else ""
         out[n] = o
     (CACHE / "parts.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

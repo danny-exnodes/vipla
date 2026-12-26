@@ -38,7 +38,7 @@ for d, (g, dai, sl, gia, link, tr) in PIN.items():
     xep[d] = len(cay); assert len(cay) <= sl
     dong("mua", f"chốt inox 304 trơn, {g} ({sl} cái)", f"Ø{d:g} x {dai}, dung sai h8, không ren", len(can), f"{sl-len(cay)} cây", "M1", [], "Mecsu, Bình Tân", gia, 1, f"gói {sl} cái", link, f"cần {len(can)} chốt, cắt ra từ {len(cay)} cây"+("; giao sau khoảng 7 ngày" if d in (4.0, 1.5) else "")+("; bốn trục hông chạy trong ổ bi: đo và chọn cây sát 4.00" if d == 4.0 else ""), "đợt 1", tr)
 dong("mua", "dây hoặc thanh thép cứng Ø1.6", "cắt thẳng, chốt ngắn cần thép tôi", sum(c["count"] for c in CUT if c["d"] == 1.6), "cắt dư 10 %", "M2", [], "Kim loại Hồng Kim hoặc Lưới Thép Phan Lương", None, 1, "mét", "https://nikeninox.com/san-pham/day-soi-thep-dan-hoi", "thử chốt 1.6 vào lỗ đĩa servo thật rồi mới mua; cần khoảng 0.4 mét. Cách thử rẻ: thân mũi khoan 1.6 ở Dụng Cụ Sáng Tạo, 50000 đồng 10 cái", "đợt 2", None)
-dong("mua", "dây inox lò xo Ø1.2", "cho 4 thanh kéo cổ chân và 10 chốt nhỏ", sum(c["count"] for c in CUT if c["d"] == 1.2)+n("ankle_rod_upper", "ankle_rod_lower"), "mua 1 mét", "M2", [], "Lưới Thép Phan Lương, Quận 5", None, 1, "mét", PL, "trang ghi 185000 đồng một kg, giá cũ, chưa rõ cỡ; hỏi bán vài mét", "đợt 1", None)
+dong("mua", "dây inox lò xo Ø1.2", "cho 4 thanh kéo cổ chân và 8 chốt nhỏ", sum(c["count"] for c in CUT if c["d"] == 1.2)+n("ankle_rod_upper", "ankle_rod_lower"), "mua 1 mét", "M2", [], "Lưới Thép Phan Lương, Quận 5", None, 1, "mét", PL, "trang ghi 185000 đồng một kg, giá cũ, chưa rõ cỡ; hỏi bán vài mét", "đợt 1", None)
 dong("mua", "dây inox lò xo Ø1.0", "cho 2 dây kéo nhỏ và 2 chốt nắp vai", n("slide_wire")+sum(c["count"] for c in CUT if c["d"] == 1.0), "mua 1 mét", "M2", [], "Lưới Thép Phan Lương, Quận 5", None, 1, "mét", PL, "hỏi cùng lúc với dây 1.2", "đợt 1", None)
 # ---- chốt cắt từ gói
 TU = {**{d: v[0] for d, v in PIN.items()}, 1.6: "dây hoặc thanh Ø1.6", 1.2: "dây lò xo Ø1.2", 1.0: "dây lò xo Ø1.0"}
@@ -73,8 +73,8 @@ for t, ps, mat, ghi in ((1, ["ankle_hub_out", "ankle_hub_in"], "đồng thau, ti
 
 # ---- tự kiểm
 ms = [x for r in R if r["loai"] in ("mua", "cắt") for x in r["_m"]]; muc = [x for x, r in B.items() if r["nhom"] in ("M1", "M2", "S")]
-assert sorted(ms) == sorted(muc) and len(muc) == 84, (set(ms) ^ set(muc), len(ms), len(muc))
-assert sum(r["so_can"] for r in R if r["loai"] == "cắt" and "chốt trơn" in r["mon"]) == 97
+assert sorted(ms) == sorted(muc) and len(muc) == 82, (set(ms) ^ set(muc), len(ms), len(muc))
+assert sum(r["so_can"] for r in R if r["loai"] == "cắt" and "chốt trơn" in r["mon"]) == 95
 for r in R:
     if r["_m"] and r["loai"] != "cắt": assert r["so_can"] == n(*r["_m"]), r["mon"]
     if r["loai"] == "mua" and r["_m"] and isinstance(r["du_phong"], int): assert r["so_goi_mua"] == r["so_can"]+r["du_phong"], r["mon"]
@@ -87,4 +87,4 @@ W = list(csv.DictReader(open(OUT, encoding="utf-8-sig", newline=""))); assert le
 tien = lambda f: sum(int(r["thanh_tien_dong"]) for r in W if r["thanh_tien_dong"] and f(r))
 T = dict(so_dong=len(W), goi_chot=tien(lambda r: "chốt inox" in r["mon"]), kim_loai_da_co_gia=tien(lambda r: r["nhom"][0] == "M"), dien_da_co_gia=tien(lambda r: r["nhom"] == "điện"), scs=tien(lambda r: "SC09" in r["mon"] and r["nhom"] == "S"), sts=tien(lambda r: "STS3032, mã" in r["mon"]),
          chua_co_gia=[r["mon"]+" "+r["quy_cach_mm"] for r in W if r["loai"] == "mua" and r["gia_da_thay"] == "chưa có giá"], cay_dung={str(k): v for k, v in xep.items()}, dot1=2*590000+3*27*USD+tien(lambda r: r["dot_mua"] == "đợt 1")+390000)
-json.dump(T, open(os.path.join(H, "tien.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1); print("Đạt: 84 loại mảnh kim loại và servo, mỗi loại đúng một lần; 97 chốt; mọi giá khớp trang đã lưu"); print(json.dumps(T, ensure_ascii=False, indent=1))
+json.dump(T, open(os.path.join(H, "tien.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1); print("Đạt: 82 loại mảnh kim loại và servo, mỗi loại đúng một lần; 95 chốt; mọi giá khớp trang đã lưu"); print(json.dumps(T, ensure_ascii=False, indent=1))

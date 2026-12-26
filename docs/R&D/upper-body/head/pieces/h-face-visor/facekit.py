@@ -11,6 +11,9 @@ add, box = J.add, J.box
 SKIN, FRAME = UP / "skins/head/stl", UP / "head/frame/stl"
 skin = lambda n: L.load(SKIN / f"{n}.stl")
 frame = lambda n: L.load(FRAME / f"{n}.stl")
+def KEEP(cover=True):
+    """Room the neck needs seen from the head: cheeks (head/build/frame.py) and covers (h-face-neck/build.py) over the whole nod, 0.3 mm larger."""
+    return add(*[L.load(UP / f"head/build/keepout-{n}.stl") for n in (("neck", "cover") if cover else ("neck",))])
 def rod(p, d, r, l0, l1, n=48, r1=None):
     """Cylinder about the line p + t d, t from l0 to l1."""
     return J.move(mf.Manifold.cylinder(float(l1 - l0), float(r), float(r if r1 is None else r1), n).translate((0, 0, float(l0))).transform(J.X_FROM_Z[:3]), J.at(p, d, (0, 0, 1) if abs(L.unit(d)[2]) < .9 else (0, 1, 0)))
@@ -34,7 +37,7 @@ def peg(p, out, d=2., length=4., catch=.12, z=None):
 
 
 def guide(name, t):
-    """Solid below the skin guide 'G', 'GV' or 'GJ' (skins/head/build.py): everything deeper than t. Cached."""
+    """Solid below the skin guide 'G', 'GV', 'GF' or 'GJ' (skins/head/build.py): everything deeper than t. Cached."""
     f = TMP / f"guide_{name}_{t:.2f}.stl"
     if not f.exists():
         TMP.mkdir(parents=True, exist_ok=True); sys.path.insert(0, str(UP / "skins/head")); import build as B

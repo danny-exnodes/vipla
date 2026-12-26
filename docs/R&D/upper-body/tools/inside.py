@@ -19,6 +19,8 @@ sys.path.insert(0, str(UB / "tools"))
 from wb.pairs import low_priority
 STL = np.dtype([("n", "<f4", 3), ("v", "<f4", (3, 3)), ("a", "<u2")])
 BRIGHT, STEP, SIDE = {"white", "gold", "gunmetal", "light", "steel"}, 0.3, 1.25
+SOLID = {"h_neck_hose_l", "h_neck_hose_r"}      # rods in a groove, no inside
+FACE = {"h_ear_disc_l": 21.2, "h_ear_disc_r": 21.2}      # beyond this |x| everything is the face with its rings
 
 
 def raw(f): return np.frombuffer(pathlib.Path(f).read_bytes(), STL, offset=84).copy()
@@ -39,7 +41,8 @@ def skin(module):
     for f in sorted((UB / "skins" / module / "stl").glob("*.stl")):
         p, n = points(raw(f)["v"].astype(float), g); P.append(p); N.append(n)
     P, N = np.concatenate(P), np.concatenate(N); Q, M = zip(*(points(raw(UB / f"ref/{f}.stl")["v"].astype(float), g) for f in ("outer", "blade", "cuff", "barrels"))); Q, M = np.concatenate(Q), np.concatenate(M)
-    side = (M[cKDTree(Q).query(P, 6, workers=4)[1]] * N[:, None]).sum(2).mean(1)      # the lumps have a back too: only the closed outside of the concept tells which side is which
+    look = lambda P, N: (M[cKDTree(Q).query(P, 6, workers=4)[1]] * N[:, None]).sum(2).mean(1)      # the lumps have a back too: only the closed outside of the concept tells which side is which
+    side = np.maximum(look(P, N), look(P * [-1, 1, 1], N * [-1, 1, 1])) if module == "head" else look(P, N)      # the concept has a barrel at the left ear only, the head is alike on both sides
     face = side > 0.4; edge = side > -0.4
     return cKDTree(P[edge]), P[edge], N[edge], cKDTree(P[face]), N[face], P[face]
 
@@ -71,13 +74,14 @@ def main():
             if not d.get("finished") or (a.piece and pj.parent.name not in a.piece.split(",")): continue
             for p in d["parts"]:
                 n = p["name"]; paint = {k: v for k, v in (p.get("paint") or {n: [p["colour"], p.get("ref") or ""]}).items() if k != f"{n}_inside"}; names = list(paint)
-                if not any(c in BRIGHT for c, _ in paint.values()): continue
+                if n in SOLID or not any(c in BRIGHT for c, _ in paint.values()): continue
                 f = pj.parent / p.get("file", f"{n}.stl"); T = raw(f); area = T["a"].astype(int)
                 if "paint" not in p: area[:] = 0
                 old = list(p.get("paint") or {}); area[area == (old.index(f"{n}_inside") if f"{n}_inside" in old else -1)] = 0
                 hit, on = inner(T["v"].astype(float), *S); A = normals(T["v"].astype(float))[1]; share = A[on].sum() / A.sum()
                 if share < 0.15: print(f"  {m} {n}: only {share:.0%} lies on a skin, not painted"); continue
                 hit &= np.isin(area, [i for i, k in enumerate(names) if paint[k][0] in BRIGHT])
+                hit &= abs(T["v"][:, :, 0].mean(1)) < FACE.get(n, np.inf)
                 hit = specks(T["v"], hit, A) if hit.any() else hit
                 print(f"  {m} {n}: {A[hit].sum():.0f} of {A.sum():.0f} mm2 black, on the skin {share:.0%}")
                 if a.dry or not hit.any(): continue

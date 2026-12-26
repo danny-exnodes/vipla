@@ -1,6 +1,6 @@
 # Hai chân VPII Tusker: bản in, Blender, video
 
-> **Đã có bản thay thế để in: [`../lower-body`](../lower-body/README.md)** (không vít, không keo, kèm hông và khung chậu). Thư mục này giữ lại cho phần video.
+> **Đã có bản thay thế để in: [`../whole-robot`](../whole-robot/README.md)** (cả robot, không vít, không keo). Thư mục này giữ lại cho phần video.
 
 > **TẠM DỪNG (2026-12-23). KHÔNG IN bất kỳ tệp nào trong `print/`.** Danny chốt: không ốc vít, không keo, mọi liên kết bằng chốt và ngàm (`mem:decisions/no-glue-no-screws`). Mẫu chân đang nằm ở đây còn 34 vít, 4 chỗ trám và 14 khối có ren hoặc keo mỗi bên. Researcher đang đổi sang chốt ở `docs/R&D/leg-snap/`; có mẫu mới thì sinh lại toàn bộ thư mục này.
 
